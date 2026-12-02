@@ -1,0 +1,653 @@
+{
+  "guion": {
+    "tema": "Por qué bostezar es contagioso (hasta leyendo sobre bostezos)",
+    "titulo": "Bostezar se contagia… ¡hasta leyendo esto! 🥱",
+    "descripcion": "El bostezo contagioso se relaciona con la conexión social: nuestro cerebro tiende a imitar lo que ve en los demás, sobre todo en las personas cercanas. Se puede contagiar con solo ver, oír o leer sobre un bostezo, e incluso muchos perros bostezan al ver bostezar a sus dueños. Curiosamente, los bebés no lo contagian: suele aparecer cerca de los cuatro o cinco años.",
+    "hashtags": [
+      "#curiosidades",
+      "#datoscuriosos",
+      "#bostezo",
+      "#cerebro",
+      "#perros"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Solo con escuchar la palabra 'bostezo', ya te dieron ganas de bostezar.",
+        "rotulo": "¿YA TE DIERON GANAS? 🥱",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Bostezar es contagioso, y tiene que ver con algo muy bonito: la conexión. Tu cerebro imita, sin querer, lo que ve en los demás.",
+        "rotulo": "TU CEREBRO TE IMITA 🧠",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Por eso se contagia más con quienes quieres. Tu mamá, tu pareja, tu mejor amiga… mucho más que con un desconocido.",
+        "rotulo": "MÁS CON QUIEN AMAS ❤️",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Y pasa con solo verlo, oírlo o leerlo. Hasta muchos perros bostezan al ver bostezar a su dueño.",
+        "rotulo": "SE CONTAGIA ASÍ 🥱",
+        "entorno": "parque",
+        "personaje": "perro",
+        "accion": "quieto",
+        "items": [
+          "👀 Al verlo",
+          "👂 Al oírlo",
+          "📖 Al leerlo",
+          "🐶 Tu perro también"
+        ],
+        "comparacion": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[warmly] Y algo tierno: los bebés no se contagian. Eso aparece cerca de los cuatro o cinco años, cuando aprendemos a conectar con otros.",
+        "rotulo": "LOS BEBÉS NO SE CONTAGIAN",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Sin mentir: ¿cuántas veces bostezaste con este video? ¿Y tu perro también te copia?",
+        "rotulo": "¿CUÁNTAS VECES BOSTEZASTE?",
+        "entorno": "noche",
+        "personaje": "perro",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-02T20-54-19.mp3",
+  "palabras": [
+    {
+      "texto": "Solo",
+      "inicio": 0,
+      "fin": 0.24
+    },
+    {
+      "texto": "con",
+      "inicio": 0.32,
+      "fin": 0.4
+    },
+    {
+      "texto": "escuchar",
+      "inicio": 0.48,
+      "fin": 0.88
+    },
+    {
+      "texto": "la",
+      "inicio": 0.96,
+      "fin": 1.04
+    },
+    {
+      "texto": "palabra",
+      "inicio": 1.12,
+      "fin": 1.44
+    },
+    {
+      "texto": "'bostezo',",
+      "inicio": 1.68,
+      "fin": 2.56
+    },
+    {
+      "texto": "ya",
+      "inicio": 2.64,
+      "fin": 2.8
+    },
+    {
+      "texto": "te",
+      "inicio": 2.88,
+      "fin": 2.96
+    },
+    {
+      "texto": "dieron",
+      "inicio": 3.04,
+      "fin": 3.28
+    },
+    {
+      "texto": "ganas",
+      "inicio": 3.44,
+      "fin": 3.68
+    },
+    {
+      "texto": "de",
+      "inicio": 3.76,
+      "fin": 3.8
+    },
+    {
+      "texto": "bostezar.",
+      "inicio": 3.84,
+      "fin": 4.6
+    },
+    {
+      "texto": "Bostezar",
+      "inicio": 4.88,
+      "fin": 5.36
+    },
+    {
+      "texto": "es",
+      "inicio": 5.44,
+      "fin": 5.52
+    },
+    {
+      "texto": "contagioso,",
+      "inicio": 5.64,
+      "fin": 6.56
+    },
+    {
+      "texto": "y",
+      "inicio": 6.6,
+      "fin": 6.64
+    },
+    {
+      "texto": "tiene",
+      "inicio": 6.72,
+      "fin": 6.88
+    },
+    {
+      "texto": "que",
+      "inicio": 6.96,
+      "fin": 7.04
+    },
+    {
+      "texto": "ver",
+      "inicio": 7.12,
+      "fin": 7.2
+    },
+    {
+      "texto": "con",
+      "inicio": 7.28,
+      "fin": 7.36
+    },
+    {
+      "texto": "algo",
+      "inicio": 7.44,
+      "fin": 7.68
+    },
+    {
+      "texto": "muy",
+      "inicio": 7.92,
+      "fin": 8.08
+    },
+    {
+      "texto": "bonito:",
+      "inicio": 8.16,
+      "fin": 8.88
+    },
+    {
+      "texto": "la",
+      "inicio": 8.96,
+      "fin": 9.04
+    },
+    {
+      "texto": "conexión.",
+      "inicio": 9.12,
+      "fin": 9.92
+    },
+    {
+      "texto": "Tu",
+      "inicio": 10.08,
+      "fin": 10.24
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 10.28,
+      "fin": 10.64
+    },
+    {
+      "texto": "imita,",
+      "inicio": 10.84,
+      "fin": 11.36
+    },
+    {
+      "texto": "sin",
+      "inicio": 11.44,
+      "fin": 11.52
+    },
+    {
+      "texto": "querer,",
+      "inicio": 11.6,
+      "fin": 12.08
+    },
+    {
+      "texto": "lo",
+      "inicio": 12.12,
+      "fin": 12.16
+    },
+    {
+      "texto": "que",
+      "inicio": 12.24,
+      "fin": 12.4
+    },
+    {
+      "texto": "ve",
+      "inicio": 12.48,
+      "fin": 12.56
+    },
+    {
+      "texto": "en",
+      "inicio": 12.6,
+      "fin": 12.64
+    },
+    {
+      "texto": "los",
+      "inicio": 12.72,
+      "fin": 12.8
+    },
+    {
+      "texto": "demás.",
+      "inicio": 12.92,
+      "fin": 13.44
+    },
+    {
+      "texto": "Por",
+      "inicio": 13.48,
+      "fin": 13.52
+    },
+    {
+      "texto": "eso",
+      "inicio": 13.6,
+      "fin": 13.84
+    },
+    {
+      "texto": "se",
+      "inicio": 13.92,
+      "fin": 14
+    },
+    {
+      "texto": "contagia",
+      "inicio": 14.12,
+      "fin": 14.48
+    },
+    {
+      "texto": "más",
+      "inicio": 14.56,
+      "fin": 14.8
+    },
+    {
+      "texto": "con",
+      "inicio": 14.88,
+      "fin": 14.96
+    },
+    {
+      "texto": "quienes",
+      "inicio": 15,
+      "fin": 15.28
+    },
+    {
+      "texto": "quieres.",
+      "inicio": 15.4,
+      "fin": 15.8
+    },
+    {
+      "texto": "Tu",
+      "inicio": 15.92,
+      "fin": 16
+    },
+    {
+      "texto": "mamá,",
+      "inicio": 16.04,
+      "fin": 16.64
+    },
+    {
+      "texto": "tu",
+      "inicio": 16.68,
+      "fin": 16.72
+    },
+    {
+      "texto": "pareja,",
+      "inicio": 16.8,
+      "fin": 17.52
+    },
+    {
+      "texto": "tu",
+      "inicio": 17.56,
+      "fin": 17.6
+    },
+    {
+      "texto": "mejor",
+      "inicio": 17.68,
+      "fin": 17.84
+    },
+    {
+      "texto": "amiga…",
+      "inicio": 17.92,
+      "fin": 18.64
+    },
+    {
+      "texto": "mucho",
+      "inicio": 18.72,
+      "fin": 18.96
+    },
+    {
+      "texto": "más",
+      "inicio": 19.12,
+      "fin": 19.28
+    },
+    {
+      "texto": "que",
+      "inicio": 19.36,
+      "fin": 19.44
+    },
+    {
+      "texto": "con",
+      "inicio": 19.52,
+      "fin": 19.6
+    },
+    {
+      "texto": "un",
+      "inicio": 19.64,
+      "fin": 19.68
+    },
+    {
+      "texto": "desconocido.",
+      "inicio": 19.76,
+      "fin": 20.64
+    },
+    {
+      "texto": "Y",
+      "inicio": 20.693,
+      "fin": 20.747
+    },
+    {
+      "texto": "pasa",
+      "inicio": 20.8,
+      "fin": 21.04
+    },
+    {
+      "texto": "con",
+      "inicio": 21.12,
+      "fin": 21.28
+    },
+    {
+      "texto": "solo",
+      "inicio": 21.32,
+      "fin": 21.52
+    },
+    {
+      "texto": "verlo,",
+      "inicio": 21.6,
+      "fin": 22.24
+    },
+    {
+      "texto": "oírlo",
+      "inicio": 22.32,
+      "fin": 22.8
+    },
+    {
+      "texto": "o",
+      "inicio": 22.96,
+      "fin": 23
+    },
+    {
+      "texto": "leerlo.",
+      "inicio": 23.04,
+      "fin": 23.76
+    },
+    {
+      "texto": "Hasta",
+      "inicio": 23.8,
+      "fin": 24.08
+    },
+    {
+      "texto": "muchos",
+      "inicio": 24.2,
+      "fin": 24.4
+    },
+    {
+      "texto": "perros",
+      "inicio": 24.56,
+      "fin": 24.88
+    },
+    {
+      "texto": "bostezan",
+      "inicio": 24.96,
+      "fin": 25.44
+    },
+    {
+      "texto": "al",
+      "inicio": 25.52,
+      "fin": 25.6
+    },
+    {
+      "texto": "ver",
+      "inicio": 25.68,
+      "fin": 25.76
+    },
+    {
+      "texto": "bostezar",
+      "inicio": 25.8,
+      "fin": 26.24
+    },
+    {
+      "texto": "a",
+      "inicio": 26.28,
+      "fin": 26.32
+    },
+    {
+      "texto": "su",
+      "inicio": 26.36,
+      "fin": 26.4
+    },
+    {
+      "texto": "dueño.",
+      "inicio": 26.48,
+      "fin": 26.88
+    },
+    {
+      "texto": "Y",
+      "inicio": 27.187,
+      "fin": 27.2
+    },
+    {
+      "texto": "algo",
+      "inicio": 27.28,
+      "fin": 27.52
+    },
+    {
+      "texto": "tierno:",
+      "inicio": 27.6,
+      "fin": 28.24
+    },
+    {
+      "texto": "los",
+      "inicio": 28.32,
+      "fin": 28.4
+    },
+    {
+      "texto": "bebés",
+      "inicio": 28.48,
+      "fin": 28.88
+    },
+    {
+      "texto": "no",
+      "inicio": 29.12,
+      "fin": 29.2
+    },
+    {
+      "texto": "se",
+      "inicio": 29.28,
+      "fin": 29.36
+    },
+    {
+      "texto": "contagian.",
+      "inicio": 29.44,
+      "fin": 30.16
+    },
+    {
+      "texto": "Eso",
+      "inicio": 30.2,
+      "fin": 30.4
+    },
+    {
+      "texto": "aparece",
+      "inicio": 30.48,
+      "fin": 30.88
+    },
+    {
+      "texto": "cerca",
+      "inicio": 30.96,
+      "fin": 31.2
+    },
+    {
+      "texto": "de",
+      "inicio": 31.28,
+      "fin": 31.32
+    },
+    {
+      "texto": "los",
+      "inicio": 31.36,
+      "fin": 31.52
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 31.6,
+      "fin": 32
+    },
+    {
+      "texto": "o",
+      "inicio": 32.08,
+      "fin": 32.16
+    },
+    {
+      "texto": "cinco",
+      "inicio": 32.24,
+      "fin": 32.48
+    },
+    {
+      "texto": "años,",
+      "inicio": 32.56,
+      "fin": 33.04
+    },
+    {
+      "texto": "cuando",
+      "inicio": 33.08,
+      "fin": 33.2
+    },
+    {
+      "texto": "aprendemos",
+      "inicio": 33.28,
+      "fin": 33.84
+    },
+    {
+      "texto": "a",
+      "inicio": 33.88,
+      "fin": 33.92
+    },
+    {
+      "texto": "conectar",
+      "inicio": 34,
+      "fin": 34.32
+    },
+    {
+      "texto": "con",
+      "inicio": 34.4,
+      "fin": 34.56
+    },
+    {
+      "texto": "otros.",
+      "inicio": 34.76,
+      "fin": 35.28
+    },
+    {
+      "texto": "Sin",
+      "inicio": 35.36,
+      "fin": 35.44
+    },
+    {
+      "texto": "mentir:",
+      "inicio": 35.52,
+      "fin": 36.16
+    },
+    {
+      "texto": "¿cuántas",
+      "inicio": 36.187,
+      "fin": 36.48
+    },
+    {
+      "texto": "veces",
+      "inicio": 36.56,
+      "fin": 36.8
+    },
+    {
+      "texto": "bostezaste",
+      "inicio": 36.84,
+      "fin": 37.44
+    },
+    {
+      "texto": "con",
+      "inicio": 37.52,
+      "fin": 37.6
+    },
+    {
+      "texto": "este",
+      "inicio": 37.72,
+      "fin": 37.84
+    },
+    {
+      "texto": "video?",
+      "inicio": 38,
+      "fin": 38.48
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 38.56,
+      "fin": 38.72
+    },
+    {
+      "texto": "tu",
+      "inicio": 38.96,
+      "fin": 39.04
+    },
+    {
+      "texto": "perro",
+      "inicio": 39.12,
+      "fin": 39.36
+    },
+    {
+      "texto": "también",
+      "inicio": 39.413,
+      "fin": 39.68
+    },
+    {
+      "texto": "te",
+      "inicio": 39.76,
+      "fin": 39.84
+    },
+    {
+      "texto": "copia?",
+      "inicio": 39.947,
+      "fin": 40.48
+    }
+  ],
+  "cortes": [
+    0,
+    4.76,
+    13.360000000000001,
+    20.573,
+    27.067,
+    35.24
+  ],
+  "duracion": 42.08
+}

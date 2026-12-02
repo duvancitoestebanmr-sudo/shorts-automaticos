@@ -1,0 +1,79 @@
+{
+  "tema": "Por qué bostezar es contagioso (hasta leyendo sobre bostezos)",
+  "titulo": "Bostezar se contagia… ¡hasta leyendo esto! 🥱",
+  "descripcion": "El bostezo contagioso se relaciona con la conexión social: nuestro cerebro tiende a imitar lo que ve en los demás, sobre todo en las personas cercanas. Se puede contagiar con solo ver, oír o leer sobre un bostezo, e incluso muchos perros bostezan al ver bostezar a sus dueños. Curiosamente, los bebés no lo contagian: suele aparecer cerca de los cuatro o cinco años.",
+  "hashtags": [
+    "#curiosidades",
+    "#datoscuriosos",
+    "#bostezo",
+    "#cerebro",
+    "#perros"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Solo con escuchar la palabra 'bostezo', ya te dieron ganas de bostezar.",
+      "rotulo": "¿YA TE DIERON GANAS? 🥱",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Bostezar es contagioso, y tiene que ver con algo muy bonito: la conexión. Tu cerebro imita, sin querer, lo que ve en los demás.",
+      "rotulo": "TU CEREBRO TE IMITA 🧠",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Por eso se contagia más con quienes quieres. Tu mamá, tu pareja, tu mejor amiga… mucho más que con un desconocido.",
+      "rotulo": "MÁS CON QUIEN AMAS ❤️",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "lista",
+      "voz": "Y pasa con solo verlo, oírlo o leerlo. Hasta muchos perros bostezan al ver bostezar a su dueño.",
+      "rotulo": "SE CONTAGIA ASÍ 🥱",
+      "entorno": "parque",
+      "personaje": "perro",
+      "accion": "quieto",
+      "items": [
+        "👀 Al verlo",
+        "👂 Al oírlo",
+        "📖 Al leerlo",
+        "🐶 Tu perro también"
+      ],
+      "comparacion": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[warmly] Y algo tierno: los bebés no se contagian. Eso aparece cerca de los cuatro o cinco años, cuando aprendemos a conectar con otros.",
+      "rotulo": "LOS BEBÉS NO SE CONTAGIAN",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "Sin mentir: ¿cuántas veces bostezaste con este video? ¿Y tu perro también te copia?",
+      "rotulo": "¿CUÁNTAS VECES BOSTEZASTE?",
+      "entorno": "noche",
+      "personaje": "perro",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null
+    }
+  ]
+}
