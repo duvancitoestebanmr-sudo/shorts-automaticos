@@ -202,7 +202,7 @@ export const EscenaAuto: React.FC<{ escena: EscenaGuion; primera: boolean }> = (
             <Pill
               key={item}
               text={item}
-              x={i % 2 ? 760 : 320}
+              x={540}
               y={480 + i * 150}
               delay={Math.round(((i + 0.5) / arr.length) * durationInFrames * 0.85)}
               color="#FFD23F"
