@@ -1,0 +1,684 @@
+{
+  "guion": {
+    "tema": "Por qué los gatos ronronean y qué sientes tú al escucharlos",
+    "titulo": "Tu gato no siempre ronronea porque está feliz 🐱",
+    "descripcion": "El ronroneo nace en la garganta del gato: unos músculos abren y cierran el paso del aire muy rápido mientras respira. No solo lo hace cuando está a gusto; también cuando tiene miedo o algo le molesta, como una forma de calmarse. Y para pedir comida puede mezclarlo con un tono agudo que se parece al llanto de un bebé.",
+    "hashtags": [
+      "#gatos",
+      "#curiosidades",
+      "#datoscuriosos",
+      "#ronroneo",
+      "#michis"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Ese ronroneo en tu regazo no siempre significa que tu gato está feliz.",
+        "rotulo": "NO SIEMPRE ES FELICIDAD 🐱",
+        "entorno": "casa",
+        "personaje": "gato",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] El sonido nace en su garganta: unos músculos abren y cierran el paso del aire, muy rápido, al respirar.",
+        "rotulo": "NACE EN SU GARGANTA",
+        "entorno": "casa",
+        "personaje": "gato",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Vibra entre unas veinticinco y ciento cincuenta veces por segundo. Por eso lo sientes cuando se acuesta sobre ti.",
+        "rotulo": "",
+        "entorno": "casa",
+        "personaje": "gato",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "🐾 Grave",
+          "valorA": 25,
+          "etiquetaB": "🐾 Agudo",
+          "valorB": 150,
+          "unidad": "vibraciones por segundo"
+        }
+      },
+      {
+        "tipo": "lista",
+        "voz": "Y no solo ronronea de gusto. También cuando tiene miedo o algo le molesta. Así se calma solito.",
+        "rotulo": "NO SOLO DE GUSTO",
+        "entorno": "casa",
+        "personaje": "gato",
+        "accion": "esperar",
+        "items": [
+          "😌 Cuando está a gusto",
+          "😿 Cuando tiene miedo",
+          "😣 Cuando algo molesta"
+        ],
+        "comparacion": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[whispers] Y tiene un truco: para pedir comida, mezcla el ronroneo con un tono parecido al llanto de un bebé. Difícil decirle que no.",
+        "rotulo": "SU TRUCO PARA PEDIR 🍽️",
+        "entorno": "cocina",
+        "personaje": "gato",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[warmly] Y a muchas personas, ese murmullo suave les transmite calma y compañía.",
+        "rotulo": "TE CONTAGIA SU CALMA",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tu gato te ronronea para pedirte comida? Cuéntame en los comentarios.",
+        "rotulo": "¿TU GATO HACE ESTO? 🐱",
+        "entorno": "casa",
+        "personaje": "gato",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-02T15-53-47.mp3",
+  "palabras": [
+    {
+      "texto": "Ese",
+      "inicio": 0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ronroneo",
+      "inicio": 0.32,
+      "fin": 0.88
+    },
+    {
+      "texto": "en",
+      "inicio": 0.92,
+      "fin": 0.96
+    },
+    {
+      "texto": "tu",
+      "inicio": 1.04,
+      "fin": 1.12
+    },
+    {
+      "texto": "regazo",
+      "inicio": 1.2,
+      "fin": 1.68
+    },
+    {
+      "texto": "no",
+      "inicio": 1.84,
+      "fin": 2
+    },
+    {
+      "texto": "siempre",
+      "inicio": 2.16,
+      "fin": 2.56
+    },
+    {
+      "texto": "significa",
+      "inicio": 2.68,
+      "fin": 3.12
+    },
+    {
+      "texto": "que",
+      "inicio": 3.16,
+      "fin": 3.2
+    },
+    {
+      "texto": "tu",
+      "inicio": 3.28,
+      "fin": 3.36
+    },
+    {
+      "texto": "gato",
+      "inicio": 3.44,
+      "fin": 3.6
+    },
+    {
+      "texto": "está",
+      "inicio": 3.68,
+      "fin": 3.84
+    },
+    {
+      "texto": "feliz.",
+      "inicio": 3.92,
+      "fin": 4.52
+    },
+    {
+      "texto": "El",
+      "inicio": 4.784,
+      "fin": 4.8
+    },
+    {
+      "texto": "sonido",
+      "inicio": 4.88,
+      "fin": 5.2
+    },
+    {
+      "texto": "nace",
+      "inicio": 5.36,
+      "fin": 5.6
+    },
+    {
+      "texto": "en",
+      "inicio": 5.64,
+      "fin": 5.68
+    },
+    {
+      "texto": "su",
+      "inicio": 5.76,
+      "fin": 5.84
+    },
+    {
+      "texto": "garganta:",
+      "inicio": 5.88,
+      "fin": 6.72
+    },
+    {
+      "texto": "unos",
+      "inicio": 6.84,
+      "fin": 6.96
+    },
+    {
+      "texto": "músculos",
+      "inicio": 7.04,
+      "fin": 7.52
+    },
+    {
+      "texto": "abren",
+      "inicio": 7.64,
+      "fin": 7.92
+    },
+    {
+      "texto": "y",
+      "inicio": 7.96,
+      "fin": 8
+    },
+    {
+      "texto": "cierran",
+      "inicio": 8.08,
+      "fin": 8.4
+    },
+    {
+      "texto": "el",
+      "inicio": 8.48,
+      "fin": 8.56
+    },
+    {
+      "texto": "paso",
+      "inicio": 8.64,
+      "fin": 8.8
+    },
+    {
+      "texto": "del",
+      "inicio": 8.88,
+      "fin": 8.96
+    },
+    {
+      "texto": "aire,",
+      "inicio": 9.04,
+      "fin": 9.44
+    },
+    {
+      "texto": "muy",
+      "inicio": 9.52,
+      "fin": 9.68
+    },
+    {
+      "texto": "rápido,",
+      "inicio": 9.76,
+      "fin": 10.24
+    },
+    {
+      "texto": "al",
+      "inicio": 10.28,
+      "fin": 10.32
+    },
+    {
+      "texto": "respirar.",
+      "inicio": 10.4,
+      "fin": 11.2
+    },
+    {
+      "texto": "Vibra",
+      "inicio": 11.253,
+      "fin": 11.44
+    },
+    {
+      "texto": "entre",
+      "inicio": 11.56,
+      "fin": 11.68
+    },
+    {
+      "texto": "unas",
+      "inicio": 11.76,
+      "fin": 12
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 12.04,
+      "fin": 12.72
+    },
+    {
+      "texto": "y",
+      "inicio": 12.88,
+      "fin": 13.04
+    },
+    {
+      "texto": "ciento",
+      "inicio": 13.08,
+      "fin": 13.36
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 13.44,
+      "fin": 13.84
+    },
+    {
+      "texto": "veces",
+      "inicio": 13.92,
+      "fin": 14.16
+    },
+    {
+      "texto": "por",
+      "inicio": 14.24,
+      "fin": 14.32
+    },
+    {
+      "texto": "segundo.",
+      "inicio": 14.4,
+      "fin": 15.12
+    },
+    {
+      "texto": "Por",
+      "inicio": 15.16,
+      "fin": 15.2
+    },
+    {
+      "texto": "eso",
+      "inicio": 15.28,
+      "fin": 15.44
+    },
+    {
+      "texto": "lo",
+      "inicio": 15.48,
+      "fin": 15.52
+    },
+    {
+      "texto": "sientes",
+      "inicio": 15.6,
+      "fin": 15.92
+    },
+    {
+      "texto": "cuando",
+      "inicio": 16,
+      "fin": 16.16
+    },
+    {
+      "texto": "se",
+      "inicio": 16.24,
+      "fin": 16.32
+    },
+    {
+      "texto": "acuesta",
+      "inicio": 16.36,
+      "fin": 16.64
+    },
+    {
+      "texto": "sobre",
+      "inicio": 16.68,
+      "fin": 16.88
+    },
+    {
+      "texto": "ti.",
+      "inicio": 16.96,
+      "fin": 17.44
+    },
+    {
+      "texto": "Y",
+      "inicio": 17.52,
+      "fin": 17.6
+    },
+    {
+      "texto": "no",
+      "inicio": 17.76,
+      "fin": 17.84
+    },
+    {
+      "texto": "solo",
+      "inicio": 18,
+      "fin": 18.24
+    },
+    {
+      "texto": "ronronea",
+      "inicio": 18.32,
+      "fin": 18.8
+    },
+    {
+      "texto": "de",
+      "inicio": 18.84,
+      "fin": 18.88
+    },
+    {
+      "texto": "gusto.",
+      "inicio": 18.96,
+      "fin": 19.6
+    },
+    {
+      "texto": "También",
+      "inicio": 19.653,
+      "fin": 19.92
+    },
+    {
+      "texto": "cuando",
+      "inicio": 19.96,
+      "fin": 20.16
+    },
+    {
+      "texto": "tiene",
+      "inicio": 20.24,
+      "fin": 20.4
+    },
+    {
+      "texto": "miedo",
+      "inicio": 20.56,
+      "fin": 20.88
+    },
+    {
+      "texto": "o",
+      "inicio": 21.04,
+      "fin": 21.12
+    },
+    {
+      "texto": "algo",
+      "inicio": 21.24,
+      "fin": 21.36
+    },
+    {
+      "texto": "le",
+      "inicio": 21.4,
+      "fin": 21.44
+    },
+    {
+      "texto": "molesta.",
+      "inicio": 21.52,
+      "fin": 22.24
+    },
+    {
+      "texto": "Así",
+      "inicio": 22.36,
+      "fin": 22.56
+    },
+    {
+      "texto": "se",
+      "inicio": 22.64,
+      "fin": 22.72
+    },
+    {
+      "texto": "calma",
+      "inicio": 22.8,
+      "fin": 23.04
+    },
+    {
+      "texto": "solito.",
+      "inicio": 23.16,
+      "fin": 23.68
+    },
+    {
+      "texto": "Y",
+      "inicio": 23.973,
+      "fin": 24
+    },
+    {
+      "texto": "tiene",
+      "inicio": 24.08,
+      "fin": 24.32
+    },
+    {
+      "texto": "un",
+      "inicio": 24.4,
+      "fin": 24.48
+    },
+    {
+      "texto": "truco:",
+      "inicio": 24.56,
+      "fin": 25.44
+    },
+    {
+      "texto": "para",
+      "inicio": 25.52,
+      "fin": 25.6
+    },
+    {
+      "texto": "pedir",
+      "inicio": 25.68,
+      "fin": 25.92
+    },
+    {
+      "texto": "comida,",
+      "inicio": 26,
+      "fin": 26.56
+    },
+    {
+      "texto": "mezcla",
+      "inicio": 26.64,
+      "fin": 26.96
+    },
+    {
+      "texto": "el",
+      "inicio": 27,
+      "fin": 27.04
+    },
+    {
+      "texto": "ronroneo",
+      "inicio": 27.16,
+      "fin": 27.6
+    },
+    {
+      "texto": "con",
+      "inicio": 27.68,
+      "fin": 27.84
+    },
+    {
+      "texto": "un",
+      "inicio": 27.88,
+      "fin": 27.92
+    },
+    {
+      "texto": "tono",
+      "inicio": 28,
+      "fin": 28.24
+    },
+    {
+      "texto": "parecido",
+      "inicio": 28.32,
+      "fin": 28.8
+    },
+    {
+      "texto": "al",
+      "inicio": 28.88,
+      "fin": 28.96
+    },
+    {
+      "texto": "llanto",
+      "inicio": 29,
+      "fin": 29.28
+    },
+    {
+      "texto": "de",
+      "inicio": 29.32,
+      "fin": 29.36
+    },
+    {
+      "texto": "un",
+      "inicio": 29.4,
+      "fin": 29.44
+    },
+    {
+      "texto": "bebé.",
+      "inicio": 29.52,
+      "fin": 30.08
+    },
+    {
+      "texto": "Difícil",
+      "inicio": 30.16,
+      "fin": 30.72
+    },
+    {
+      "texto": "decirle",
+      "inicio": 30.8,
+      "fin": 31.12
+    },
+    {
+      "texto": "que",
+      "inicio": 31.2,
+      "fin": 31.28
+    },
+    {
+      "texto": "no.",
+      "inicio": 31.36,
+      "fin": 31.6
+    },
+    {
+      "texto": "Y",
+      "inicio": 31.827,
+      "fin": 31.84
+    },
+    {
+      "texto": "a",
+      "inicio": 31.88,
+      "fin": 31.92
+    },
+    {
+      "texto": "muchas",
+      "inicio": 32,
+      "fin": 32.32
+    },
+    {
+      "texto": "personas,",
+      "inicio": 32.52,
+      "fin": 33.04
+    },
+    {
+      "texto": "ese",
+      "inicio": 33.16,
+      "fin": 33.28
+    },
+    {
+      "texto": "murmullo",
+      "inicio": 33.4,
+      "fin": 33.76
+    },
+    {
+      "texto": "suave",
+      "inicio": 33.84,
+      "fin": 34.24
+    },
+    {
+      "texto": "les",
+      "inicio": 34.32,
+      "fin": 34.4
+    },
+    {
+      "texto": "transmite",
+      "inicio": 34.48,
+      "fin": 34.96
+    },
+    {
+      "texto": "calma",
+      "inicio": 35.12,
+      "fin": 35.44
+    },
+    {
+      "texto": "y",
+      "inicio": 35.6,
+      "fin": 35.68
+    },
+    {
+      "texto": "compañía.",
+      "inicio": 35.76,
+      "fin": 36.64
+    },
+    {
+      "texto": "¿Tu",
+      "inicio": 36.693,
+      "fin": 36.8
+    },
+    {
+      "texto": "gato",
+      "inicio": 36.84,
+      "fin": 37.04
+    },
+    {
+      "texto": "te",
+      "inicio": 37.12,
+      "fin": 37.2
+    },
+    {
+      "texto": "ronronea",
+      "inicio": 37.28,
+      "fin": 37.76
+    },
+    {
+      "texto": "para",
+      "inicio": 37.84,
+      "fin": 37.92
+    },
+    {
+      "texto": "pedirte",
+      "inicio": 38,
+      "fin": 38.32
+    },
+    {
+      "texto": "comida?",
+      "inicio": 38.4,
+      "fin": 39.04
+    },
+    {
+      "texto": "Cuéntame",
+      "inicio": 39.08,
+      "fin": 39.36
+    },
+    {
+      "texto": "en",
+      "inicio": 39.4,
+      "fin": 39.44
+    },
+    {
+      "texto": "los",
+      "inicio": 39.52,
+      "fin": 39.6
+    },
+    {
+      "texto": "comentarios.",
+      "inicio": 39.64,
+      "fin": 40.48
+    }
+  ],
+  "cortes": [
+    0,
+    4.664,
+    11.133000000000001,
+    17.4,
+    23.852999999999998,
+    31.707,
+    36.573
+  ],
+  "duracion": 42.08
+}

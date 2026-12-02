@@ -1,0 +1,94 @@
+{
+  "tema": "Por qué los gatos ronronean y qué sientes tú al escucharlos",
+  "titulo": "Tu gato no siempre ronronea porque está feliz 🐱",
+  "descripcion": "El ronroneo nace en la garganta del gato: unos músculos abren y cierran el paso del aire muy rápido mientras respira. No solo lo hace cuando está a gusto; también cuando tiene miedo o algo le molesta, como una forma de calmarse. Y para pedir comida puede mezclarlo con un tono agudo que se parece al llanto de un bebé.",
+  "hashtags": [
+    "#gatos",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#ronroneo",
+    "#michis"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Ese ronroneo en tu regazo no siempre significa que tu gato está feliz.",
+      "rotulo": "NO SIEMPRE ES FELICIDAD 🐱",
+      "entorno": "casa",
+      "personaje": "gato",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] El sonido nace en su garganta: unos músculos abren y cierran el paso del aire, muy rápido, al respirar.",
+      "rotulo": "NACE EN SU GARGANTA",
+      "entorno": "casa",
+      "personaje": "gato",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Vibra entre unas veinticinco y ciento cincuenta veces por segundo. Por eso lo sientes cuando se acuesta sobre ti.",
+      "rotulo": "",
+      "entorno": "casa",
+      "personaje": "gato",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "🐾 Grave",
+        "valorA": 25,
+        "etiquetaB": "🐾 Agudo",
+        "valorB": 150,
+        "unidad": "vibraciones por segundo"
+      }
+    },
+    {
+      "tipo": "lista",
+      "voz": "Y no solo ronronea de gusto. También cuando tiene miedo o algo le molesta. Así se calma solito.",
+      "rotulo": "NO SOLO DE GUSTO",
+      "entorno": "casa",
+      "personaje": "gato",
+      "accion": "esperar",
+      "items": [
+        "😌 Cuando está a gusto",
+        "😿 Cuando tiene miedo",
+        "😣 Cuando algo molesta"
+      ],
+      "comparacion": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[whispers] Y tiene un truco: para pedir comida, mezcla el ronroneo con un tono parecido al llanto de un bebé. Difícil decirle que no.",
+      "rotulo": "SU TRUCO PARA PEDIR 🍽️",
+      "entorno": "cocina",
+      "personaje": "gato",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[warmly] Y a muchas personas, ese murmullo suave les transmite calma y compañía.",
+      "rotulo": "TE CONTAGIA SU CALMA",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Tu gato te ronronea para pedirte comida? Cuéntame en los comentarios.",
+      "rotulo": "¿TU GATO HACE ESTO? 🐱",
+      "entorno": "casa",
+      "personaje": "gato",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null
+    }
+  ]
+}
