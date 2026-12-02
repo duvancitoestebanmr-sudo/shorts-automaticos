@@ -1,0 +1,78 @@
+{
+  "tema": "Por qué tu perro da vueltas antes de acostarse",
+  "titulo": "Tu perro da vueltas antes de acostarse por una razón ancestral 🐕",
+  "descripcion": "Dar vueltas antes de dormir es un comportamiento que los perros heredaron de sus ancestros salvajes, que aplastaban el pasto o la nieve para hacerse una cama segura. Además, sus patas tienen glándulas que dejan su olor, así que cada vuelta también marca su lugar. Es un ritual de miles de años que sigue vivo en tu sala.",
+  "hashtags": [
+    "#perros",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#mascotas",
+    "#comportamientocanino"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Tu perro tiene una cama suave y perfecta… y aun así le da vueltas como si buscara algo.",
+      "rotulo": "TIENE CAMA… Y AÚN ASÍ GIRA 🌀",
+      "entorno": "casa",
+      "personaje": "perro",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Ese ritual no lo inventó él. Lo heredó de sus ancestros salvajes, que dormían sobre pasto, hojas o nieve.",
+      "rotulo": "HERENCIA DE SUS ANCESTROS 🐺",
+      "entorno": "parque",
+      "personaje": "perro",
+      "accion": "olfatear",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "lista",
+      "voz": "Dar vueltas les servía para aplastar el terreno, espantar bichos escondidos y acomodarse mejor contra el frío.",
+      "rotulo": "POR QUÉ LO HACÍAN",
+      "entorno": "parque",
+      "personaje": "perro",
+      "accion": "caminar",
+      "items": [
+        "🌾 Aplastar el pasto",
+        "🐜 Espantar bichos",
+        "❄️ Protegerse del frío"
+      ],
+      "comparacion": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Y hay algo más tierno: en sus patitas tiene glándulas que dejan su olor. Con cada vuelta, marca su lugar como diciendo: aquí duermo yo.",
+      "rotulo": "MARCA SU LUGAR CON OLOR 🐾",
+      "entorno": "casa",
+      "personaje": "perro",
+      "accion": "olfatear",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[warmly] Así que cuando lo veas girar, no está confundido. Está armando su nido, igual que sus ancestros hace miles de años.",
+      "rotulo": "ESTÁ HACIENDO SU NIDO 🏡",
+      "entorno": "noche",
+      "personaje": "perro",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Cuántas vueltas da tu perro antes de dormir? Cuéntamelo en los comentarios.",
+      "rotulo": "¿TU PERRO TAMBIÉN GIRA? 💬",
+      "entorno": "casa",
+      "personaje": "perro",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null
+    }
+  ]
+}

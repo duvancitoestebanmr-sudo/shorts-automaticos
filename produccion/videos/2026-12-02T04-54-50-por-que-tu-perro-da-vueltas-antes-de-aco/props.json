@@ -1,0 +1,652 @@
+{
+  "guion": {
+    "tema": "Por qué tu perro da vueltas antes de acostarse",
+    "titulo": "Tu perro da vueltas antes de acostarse por una razón ancestral 🐕",
+    "descripcion": "Dar vueltas antes de dormir es un comportamiento que los perros heredaron de sus ancestros salvajes, que aplastaban el pasto o la nieve para hacerse una cama segura. Además, sus patas tienen glándulas que dejan su olor, así que cada vuelta también marca su lugar. Es un ritual de miles de años que sigue vivo en tu sala.",
+    "hashtags": [
+      "#perros",
+      "#curiosidades",
+      "#datoscuriosos",
+      "#mascotas",
+      "#comportamientocanino"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Tu perro tiene una cama suave y perfecta… y aun así le da vueltas como si buscara algo.",
+        "rotulo": "TIENE CAMA… Y AÚN ASÍ GIRA 🌀",
+        "entorno": "casa",
+        "personaje": "perro",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Ese ritual no lo inventó él. Lo heredó de sus ancestros salvajes, que dormían sobre pasto, hojas o nieve.",
+        "rotulo": "HERENCIA DE SUS ANCESTROS 🐺",
+        "entorno": "parque",
+        "personaje": "perro",
+        "accion": "olfatear",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Dar vueltas les servía para aplastar el terreno, espantar bichos escondidos y acomodarse mejor contra el frío.",
+        "rotulo": "POR QUÉ LO HACÍAN",
+        "entorno": "parque",
+        "personaje": "perro",
+        "accion": "caminar",
+        "items": [
+          "🌾 Aplastar el pasto",
+          "🐜 Espantar bichos",
+          "❄️ Protegerse del frío"
+        ],
+        "comparacion": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y hay algo más tierno: en sus patitas tiene glándulas que dejan su olor. Con cada vuelta, marca su lugar como diciendo: aquí duermo yo.",
+        "rotulo": "MARCA SU LUGAR CON OLOR 🐾",
+        "entorno": "casa",
+        "personaje": "perro",
+        "accion": "olfatear",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[warmly] Así que cuando lo veas girar, no está confundido. Está armando su nido, igual que sus ancestros hace miles de años.",
+        "rotulo": "ESTÁ HACIENDO SU NIDO 🏡",
+        "entorno": "noche",
+        "personaje": "perro",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Cuántas vueltas da tu perro antes de dormir? Cuéntamelo en los comentarios.",
+        "rotulo": "¿TU PERRO TAMBIÉN GIRA? 💬",
+        "entorno": "casa",
+        "personaje": "perro",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-02T04-54-50.mp3",
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "texto": "perro",
+      "inicio": 0.24,
+      "fin": 0.48
+    },
+    {
+      "texto": "tiene",
+      "inicio": 0.52,
+      "fin": 0.64
+    },
+    {
+      "texto": "una",
+      "inicio": 0.72,
+      "fin": 0.88
+    },
+    {
+      "texto": "cama",
+      "inicio": 0.92,
+      "fin": 1.12
+    },
+    {
+      "texto": "suave",
+      "inicio": 1.28,
+      "fin": 1.76
+    },
+    {
+      "texto": "y",
+      "inicio": 1.8,
+      "fin": 1.84
+    },
+    {
+      "texto": "perfecta…",
+      "inicio": 1.92,
+      "fin": 3.12
+    },
+    {
+      "texto": "y",
+      "inicio": 3.16,
+      "fin": 3.2
+    },
+    {
+      "texto": "aun",
+      "inicio": 3.24,
+      "fin": 3.44
+    },
+    {
+      "texto": "así",
+      "inicio": 3.56,
+      "fin": 3.84
+    },
+    {
+      "texto": "le",
+      "inicio": 3.92,
+      "fin": 4
+    },
+    {
+      "texto": "da",
+      "inicio": 4.08,
+      "fin": 4.16
+    },
+    {
+      "texto": "vueltas",
+      "inicio": 4.24,
+      "fin": 4.64
+    },
+    {
+      "texto": "como",
+      "inicio": 4.72,
+      "fin": 4.8
+    },
+    {
+      "texto": "si",
+      "inicio": 4.88,
+      "fin": 4.96
+    },
+    {
+      "texto": "buscara",
+      "inicio": 5.04,
+      "fin": 5.36
+    },
+    {
+      "texto": "algo.",
+      "inicio": 5.44,
+      "fin": 6
+    },
+    {
+      "texto": "Ese",
+      "inicio": 6.368,
+      "fin": 6.56
+    },
+    {
+      "texto": "ritual",
+      "inicio": 6.68,
+      "fin": 6.96
+    },
+    {
+      "texto": "no",
+      "inicio": 7.04,
+      "fin": 7.12
+    },
+    {
+      "texto": "lo",
+      "inicio": 7.16,
+      "fin": 7.2
+    },
+    {
+      "texto": "inventó",
+      "inicio": 7.28,
+      "fin": 7.6
+    },
+    {
+      "texto": "él.",
+      "inicio": 7.68,
+      "fin": 8.04
+    },
+    {
+      "texto": "Lo",
+      "inicio": 8.24,
+      "fin": 8.32
+    },
+    {
+      "texto": "heredó",
+      "inicio": 8.36,
+      "fin": 8.64
+    },
+    {
+      "texto": "de",
+      "inicio": 8.68,
+      "fin": 8.72
+    },
+    {
+      "texto": "sus",
+      "inicio": 8.8,
+      "fin": 8.96
+    },
+    {
+      "texto": "ancestros",
+      "inicio": 9.08,
+      "fin": 9.44
+    },
+    {
+      "texto": "salvajes,",
+      "inicio": 9.52,
+      "fin": 10.16
+    },
+    {
+      "texto": "que",
+      "inicio": 10.2,
+      "fin": 10.24
+    },
+    {
+      "texto": "dormían",
+      "inicio": 10.32,
+      "fin": 10.64
+    },
+    {
+      "texto": "sobre",
+      "inicio": 10.72,
+      "fin": 10.88
+    },
+    {
+      "texto": "pasto,",
+      "inicio": 11.04,
+      "fin": 11.76
+    },
+    {
+      "texto": "hojas",
+      "inicio": 11.88,
+      "fin": 12.24
+    },
+    {
+      "texto": "o",
+      "inicio": 12.32,
+      "fin": 12.4
+    },
+    {
+      "texto": "nieve.",
+      "inicio": 12.48,
+      "fin": 12.8
+    },
+    {
+      "texto": "Dar",
+      "inicio": 13.28,
+      "fin": 13.44
+    },
+    {
+      "texto": "vueltas",
+      "inicio": 13.48,
+      "fin": 13.84
+    },
+    {
+      "texto": "les",
+      "inicio": 13.92,
+      "fin": 14
+    },
+    {
+      "texto": "servía",
+      "inicio": 14.08,
+      "fin": 14.4
+    },
+    {
+      "texto": "para",
+      "inicio": 14.48,
+      "fin": 14.64
+    },
+    {
+      "texto": "aplastar",
+      "inicio": 14.72,
+      "fin": 15.04
+    },
+    {
+      "texto": "el",
+      "inicio": 15.12,
+      "fin": 15.2
+    },
+    {
+      "texto": "terreno,",
+      "inicio": 15.28,
+      "fin": 15.92
+    },
+    {
+      "texto": "espantar",
+      "inicio": 16,
+      "fin": 16.4
+    },
+    {
+      "texto": "bichos",
+      "inicio": 16.44,
+      "fin": 16.72
+    },
+    {
+      "texto": "escondidos",
+      "inicio": 16.8,
+      "fin": 17.36
+    },
+    {
+      "texto": "y",
+      "inicio": 17.6,
+      "fin": 17.68
+    },
+    {
+      "texto": "acomodarse",
+      "inicio": 17.76,
+      "fin": 18.16
+    },
+    {
+      "texto": "mejor",
+      "inicio": 18.24,
+      "fin": 18.56
+    },
+    {
+      "texto": "contra",
+      "inicio": 18.64,
+      "fin": 18.8
+    },
+    {
+      "texto": "el",
+      "inicio": 18.88,
+      "fin": 18.92
+    },
+    {
+      "texto": "frío.",
+      "inicio": 18.96,
+      "fin": 19.76
+    },
+    {
+      "texto": "Y",
+      "inicio": 19.8,
+      "fin": 19.84
+    },
+    {
+      "texto": "hay",
+      "inicio": 19.92,
+      "fin": 20
+    },
+    {
+      "texto": "algo",
+      "inicio": 20.12,
+      "fin": 20.24
+    },
+    {
+      "texto": "más",
+      "inicio": 20.4,
+      "fin": 20.56
+    },
+    {
+      "texto": "tierno:",
+      "inicio": 20.64,
+      "fin": 21.44
+    },
+    {
+      "texto": "en",
+      "inicio": 21.48,
+      "fin": 21.52
+    },
+    {
+      "texto": "sus",
+      "inicio": 21.6,
+      "fin": 21.76
+    },
+    {
+      "texto": "patitas",
+      "inicio": 21.84,
+      "fin": 22.24
+    },
+    {
+      "texto": "tiene",
+      "inicio": 22.32,
+      "fin": 22.56
+    },
+    {
+      "texto": "glándulas",
+      "inicio": 22.64,
+      "fin": 23.12
+    },
+    {
+      "texto": "que",
+      "inicio": 23.16,
+      "fin": 23.2
+    },
+    {
+      "texto": "dejan",
+      "inicio": 23.28,
+      "fin": 23.52
+    },
+    {
+      "texto": "su",
+      "inicio": 23.6,
+      "fin": 23.68
+    },
+    {
+      "texto": "olor.",
+      "inicio": 23.84,
+      "fin": 24.08
+    },
+    {
+      "texto": "Con",
+      "inicio": 24.48,
+      "fin": 24.64
+    },
+    {
+      "texto": "cada",
+      "inicio": 24.72,
+      "fin": 24.88
+    },
+    {
+      "texto": "vuelta,",
+      "inicio": 24.96,
+      "fin": 25.52
+    },
+    {
+      "texto": "marca",
+      "inicio": 25.68,
+      "fin": 25.84
+    },
+    {
+      "texto": "su",
+      "inicio": 25.88,
+      "fin": 25.92
+    },
+    {
+      "texto": "lugar",
+      "inicio": 26,
+      "fin": 26.24
+    },
+    {
+      "texto": "como",
+      "inicio": 26.32,
+      "fin": 26.48
+    },
+    {
+      "texto": "diciendo:",
+      "inicio": 26.56,
+      "fin": 27.12
+    },
+    {
+      "texto": "aquí",
+      "inicio": 27.44,
+      "fin": 27.76
+    },
+    {
+      "texto": "duermo",
+      "inicio": 27.92,
+      "fin": 28.24
+    },
+    {
+      "texto": "yo.",
+      "inicio": 28.32,
+      "fin": 28.56
+    },
+    {
+      "texto": "Así",
+      "inicio": 29.013,
+      "fin": 29.12
+    },
+    {
+      "texto": "que",
+      "inicio": 29.16,
+      "fin": 29.2
+    },
+    {
+      "texto": "cuando",
+      "inicio": 29.28,
+      "fin": 29.52
+    },
+    {
+      "texto": "lo",
+      "inicio": 29.56,
+      "fin": 29.6
+    },
+    {
+      "texto": "veas",
+      "inicio": 29.68,
+      "fin": 29.92
+    },
+    {
+      "texto": "girar,",
+      "inicio": 29.96,
+      "fin": 30.48
+    },
+    {
+      "texto": "no",
+      "inicio": 30.56,
+      "fin": 30.64
+    },
+    {
+      "texto": "está",
+      "inicio": 30.72,
+      "fin": 30.92
+    },
+    {
+      "texto": "confundido.",
+      "inicio": 30.96,
+      "fin": 31.84
+    },
+    {
+      "texto": "Está",
+      "inicio": 31.96,
+      "fin": 32.133
+    },
+    {
+      "texto": "armando",
+      "inicio": 32.187,
+      "fin": 32.48
+    },
+    {
+      "texto": "su",
+      "inicio": 32.56,
+      "fin": 32.64
+    },
+    {
+      "texto": "nido,",
+      "inicio": 32.72,
+      "fin": 33.28
+    },
+    {
+      "texto": "igual",
+      "inicio": 33.36,
+      "fin": 33.6
+    },
+    {
+      "texto": "que",
+      "inicio": 33.64,
+      "fin": 33.68
+    },
+    {
+      "texto": "sus",
+      "inicio": 33.76,
+      "fin": 33.92
+    },
+    {
+      "texto": "ancestros",
+      "inicio": 34.08,
+      "fin": 34.56
+    },
+    {
+      "texto": "hace",
+      "inicio": 34.6,
+      "fin": 34.88
+    },
+    {
+      "texto": "miles",
+      "inicio": 35.04,
+      "fin": 35.36
+    },
+    {
+      "texto": "de",
+      "inicio": 35.4,
+      "fin": 35.44
+    },
+    {
+      "texto": "años.",
+      "inicio": 35.52,
+      "fin": 35.92
+    },
+    {
+      "texto": "¿Cuántas",
+      "inicio": 36.48,
+      "fin": 36.8
+    },
+    {
+      "texto": "vueltas",
+      "inicio": 36.88,
+      "fin": 37.2
+    },
+    {
+      "texto": "da",
+      "inicio": 37.24,
+      "fin": 37.28
+    },
+    {
+      "texto": "tu",
+      "inicio": 37.36,
+      "fin": 37.44
+    },
+    {
+      "texto": "perro",
+      "inicio": 37.52,
+      "fin": 37.68
+    },
+    {
+      "texto": "antes",
+      "inicio": 37.76,
+      "fin": 38
+    },
+    {
+      "texto": "de",
+      "inicio": 38.04,
+      "fin": 38.08
+    },
+    {
+      "texto": "dormir?",
+      "inicio": 38.12,
+      "fin": 38.88
+    },
+    {
+      "texto": "Cuéntamelo",
+      "inicio": 38.92,
+      "fin": 39.28
+    },
+    {
+      "texto": "en",
+      "inicio": 39.32,
+      "fin": 39.36
+    },
+    {
+      "texto": "los",
+      "inicio": 39.44,
+      "fin": 39.52
+    },
+    {
+      "texto": "comentarios.",
+      "inicio": 39.6,
+      "fin": 40.4
+    }
+  ],
+  "cortes": [
+    0,
+    6.248,
+    13.16,
+    19.68,
+    28.893,
+    36.36
+  ],
+  "duracion": 42
+}
