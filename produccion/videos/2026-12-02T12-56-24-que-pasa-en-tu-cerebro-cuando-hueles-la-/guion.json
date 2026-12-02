@@ -1,0 +1,84 @@
+{
+  "tema": "Qué pasa en tu cerebro cuando hueles la comida de tu mamá",
+  "titulo": "Por qué el olor de la comida de tu mamá te hace llorar 🍲",
+  "descripcion": "El olfato es el único sentido que viaja casi directo a las zonas del cerebro ligadas a las emociones y los recuerdos. Por eso un aroma familiar puede traerte de golpe escenas completas de tu infancia. Además, tu nariz tiene cerca de 400 tipos de receptores, muchísimos más que los que usan tus ojos para ver colores.",
+  "hashtags": [
+    "#curiosidades",
+    "#datoscuriosos",
+    "#olfato",
+    "#cerebro",
+    "#comidacasera"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Ese olor a la comida de tu mamá puede hacerte llorar, y no es casualidad.",
+      "rotulo": "EL OLOR QUE TE ABRAZA 🍲",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "olfatear",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] El olfato es el único sentido que toma un atajo. Va casi directo a la zona de tus emociones y tus recuerdos.",
+      "rotulo": "UN ATAJO A TUS EMOCIONES",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "[impressed] Tus ojos usan solo tres tipos de receptores para ver colores. Tu nariz tiene cerca de cuatrocientos.",
+      "rotulo": "",
+      "entorno": "casa",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "👀 Ojos",
+        "valorA": 3,
+        "etiquetaB": "👃 Nariz",
+        "valorB": 400,
+        "unidad": "tipos de receptores"
+      }
+    },
+    {
+      "tipo": "lista",
+      "voz": "Por eso un aroma te devuelve la infancia completa: la mesa, las voces, hasta cómo te sentías.",
+      "rotulo": "TODO VUELVE DE GOLPE",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [
+        "🍽️ La mesa familiar",
+        "🗣️ Las voces de casa",
+        "💛 Lo que sentías"
+      ],
+      "comparacion": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[warmly] No estás recordando nada más un sabor. Tu cerebro está reviviendo un momento en el que te sentías en casa.",
+      "rotulo": "REVIVES UN MOMENTO 🏠",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Qué comida de tu mamá te regresa directo a la infancia? Cuéntamelo en los comentarios.",
+      "rotulo": "¿CUÁL ES TU PLATILLO? 💬",
+      "entorno": "cocina",
+      "personaje": "gato",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null
+    }
+  ]
+}
