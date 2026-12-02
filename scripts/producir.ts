@@ -3,6 +3,7 @@
 // Uso:
 //   npm run producir                         guion nuevo, render y subida como privado
 //   npm run producir -- --sin-subir          igual, pero sin subir a YouTube
+//   npm run producir -- --sin-programar      lo sube privado, sin hora de publicación
 //   npm run producir -- --tema "los gatos y el agua"
 //   npm run producir -- --solo-guion         solo escribe el guion (para revisarlo)
 //   npm run producir -- --guion ruta/guion.json   usa un guion ya escrito o editado a mano
@@ -13,10 +14,11 @@ import { escribirGuion } from "./guion";
 import { generarVoz } from "./voz";
 import { renderizar } from "./render";
 import { subirVideo } from "./youtube";
+import { enHoraLocal, siguienteHorario, type ConfigPublicacion } from "./horario";
 import type { Guion, PropsVideo } from "../src/auto/tipos";
 
-type Registro = { fecha: string; tema: string; titulo: string; carpeta: string; youtubeId: string | null };
-type Config = { voiceId: string; modeloVoz: string };
+type Registro = { fecha: string; tema: string; titulo: string; carpeta: string; youtubeId: string | null; publicarEn?: string | null };
+type Config = { voiceId: string; modeloVoz: string; publicacion?: ConfigPublicacion & { programar: boolean } };
 
 const args = process.argv.slice(2);
 const flag = (n: string) => args.includes(n);
@@ -71,15 +73,30 @@ async function main() {
 
   // 4. YouTube
   let youtubeId: string | null = null;
+  let publicarEn: Date | null = null;
   if (flag("--sin-subir")) {
     console.log("4/4 Subida omitida (--sin-subir)");
   } else {
-    console.log("4/4 Subiendo a YouTube como privado");
-    youtubeId = await subirVideo(mp4, guion);
-    console.log(`   Listo para revisar: https://studio.youtube.com/video/${youtubeId}/edit`);
+    const pub = config.publicacion;
+    if (pub?.programar && !flag("--sin-programar")) {
+      const ocupados = historial.map((h) => h.publicarEn).filter((s): s is string => !!s);
+      publicarEn = siguienteHorario(pub, ocupados);
+      console.log(`4/4 Subiendo a YouTube, programado para ${enHoraLocal(publicarEn, pub.zonaUTC)} (hora local)`);
+    } else {
+      console.log("4/4 Subiendo a YouTube como privado");
+    }
+    youtubeId = await subirVideo(mp4, guion, publicarEn ?? undefined);
+    console.log(`   Revísalo antes de esa hora: https://studio.youtube.com/video/${youtubeId}/edit`);
   }
 
-  historial.push({ fecha: new Date().toISOString(), tema: guion.tema, titulo: guion.titulo, carpeta, youtubeId });
+  historial.push({
+    fecha: new Date().toISOString(),
+    tema: guion.tema,
+    titulo: guion.titulo,
+    carpeta,
+    youtubeId,
+    publicarEn: publicarEn?.toISOString() ?? null,
+  });
   await writeFile("produccion/historial.json", JSON.stringify(historial, null, 2));
   if (!valor("--tema") && (pendientes[0] === temaPedido || pendientes[0] === guion.tema)) {
     await writeFile("produccion/temas.json", JSON.stringify(pendientes.slice(1), null, 2));

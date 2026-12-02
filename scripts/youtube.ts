@@ -10,7 +10,8 @@ export function clienteOAuth() {
   return new google.auth.OAuth2(id, secreto, "http://localhost:53682/callback");
 }
 
-export async function subirVideo(archivo: string, guion: Guion): Promise<string> {
+// Sin publicarEn queda privado; con publicarEn, YouTube lo hace público solo a esa hora.
+export async function subirVideo(archivo: string, guion: Guion, publicarEn?: Date): Promise<string> {
   const refresh = process.env.YT_REFRESH_TOKEN;
   if (!refresh) throw new Error("Falta YT_REFRESH_TOKEN (ejecuta: npm run autorizar-youtube).");
   const auth = clienteOAuth();
@@ -30,7 +31,8 @@ export async function subirVideo(archivo: string, guion: Guion): Promise<string>
         defaultAudioLanguage: "es",
       },
       status: {
-        privacyStatus: "private", // tú lo publicas después de revisarlo
+        privacyStatus: "private", // privado hasta la hora programada (o hasta que tú lo publiques)
+        ...(publicarEn ? { publishAt: publicarEn.toISOString() } : {}),
         selfDeclaredMadeForKids: false,
         containsSyntheticMedia: true, // voz generada con IA
       },

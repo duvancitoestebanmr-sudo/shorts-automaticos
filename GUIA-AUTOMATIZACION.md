@@ -84,13 +84,16 @@ Hace todo, incluida la subida como privado.
 
 ## Tu rutina diaria (2 minutos)
 
-1. YouTube Studio → *Contenido*: verás 2 videos nuevos en **Privado**.
-2. Míralos. Si están bien, cámbialos a **Público** o prográmalos.
-3. Si uno tiene un error o un dato dudoso, bórralo.
+Cada video se sube **programado**: el de la mañana sale a las **12:00 p. m.** y el de la tarde a las **7:00 p. m.** (hora de Colombia).
+
+1. YouTube Studio → *Contenido*: verás los videos nuevos como **Programados**.
+2. Míralos antes de su hora. Si están bien, no hagas nada: se publican solos.
+3. Si uno tiene un error o un dato dudoso, bórralo antes de que salga.
 
 ## Ajustes
 
 - **Temas:** edita `produccion/temas.json`. Se usan en orden.
 - **Voz:** cambia `voiceId` en `produccion/config.json`.
-- **Horario:** cambia las líneas `cron` del archivo del flujo (están en hora UTC; Colombia = UTC−5).
+- **Hora en que se publican:** cambia `horas` dentro de `publicacion` en `produccion/config.json`. Para volver a dejarlos privados sin programar, pon `"programar": false`.
+- **Hora en que se hacen:** cambia las líneas `cron` del archivo del flujo (están en hora UTC; Colombia = UTC−5). Deja al menos 2 horas antes de la publicación para revisarlos.
 - **Estilo del guion:** está en el texto `SISTEMA` de `scripts/guion.ts`.
