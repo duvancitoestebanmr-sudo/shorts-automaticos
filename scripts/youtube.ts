@@ -1,0 +1,43 @@
+// Sube un video a YouTube como PRIVADO para revisarlo antes de publicarlo.
+import { createReadStream } from "node:fs";
+import { google } from "googleapis";
+import type { Guion } from "../src/auto/tipos";
+
+export function clienteOAuth() {
+  const id = process.env.YT_CLIENT_ID;
+  const secreto = process.env.YT_CLIENT_SECRET;
+  if (!id || !secreto) throw new Error("Faltan YT_CLIENT_ID y YT_CLIENT_SECRET.");
+  return new google.auth.OAuth2(id, secreto, "http://localhost:53682/callback");
+}
+
+export async function subirVideo(archivo: string, guion: Guion): Promise<string> {
+  const refresh = process.env.YT_REFRESH_TOKEN;
+  if (!refresh) throw new Error("Falta YT_REFRESH_TOKEN (ejecuta: npm run autorizar-youtube).");
+  const auth = clienteOAuth();
+  auth.setCredentials({ refresh_token: refresh });
+  const youtube = google.youtube({ version: "v3", auth });
+
+  const hashtags = guion.hashtags.map((h) => (h.startsWith("#") ? h : `#${h}`));
+  const res = await youtube.videos.insert({
+    part: ["snippet", "status"],
+    requestBody: {
+      snippet: {
+        title: guion.titulo.slice(0, 100),
+        description: `${guion.descripcion}\n\n${hashtags.join(" ")} #shorts`,
+        tags: hashtags.map((h) => h.slice(1)),
+        categoryId: "27", // Educación
+        defaultLanguage: "es",
+        defaultAudioLanguage: "es",
+      },
+      status: {
+        privacyStatus: "private", // tú lo publicas después de revisarlo
+        selfDeclaredMadeForKids: false,
+        containsSyntheticMedia: true, // voz generada con IA
+      },
+    },
+    media: { body: createReadStream(archivo) },
+  });
+  const id = res.data.id;
+  if (!id) throw new Error("YouTube no devolvió el id del video.");
+  return id;
+}

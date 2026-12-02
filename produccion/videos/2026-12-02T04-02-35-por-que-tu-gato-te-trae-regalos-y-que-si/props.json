@@ -1,0 +1,687 @@
+{
+  "guion": {
+    "tema": "Por qué tu gato te trae 'regalos' (y qué significa)",
+    "titulo": "Si tu gato te trae 'regalos', esto es lo que significa 🐱🎁",
+    "descripcion": "Las mamás gatas llevan presas a sus crías para enseñarles a cazar, y una teoría propone que tu gato repite ese comportamiento contigo. Aunque esté bien alimentado, su instinto cazador sigue activo, incluso si vive dentro de casa. Por eso calcetines, ligas y juguetes también pueden convertirse en sus trofeos.",
+    "hashtags": [
+      "#gatos",
+      "#curiosidades",
+      "#datoscuriosos",
+      "#comportamientofelino"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Cuando tu gato te deja un ratón en la puerta, no te está asustando. Te está demostrando cariño.",
+        "rotulo": "TU GATO TE ESTÁ CUIDANDO 🐱",
+        "entorno": "casa",
+        "personaje": "gato",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Las mamás gatas llevan presas a sus crías para enseñarles a cazar. Y una teoría dice que tu gato hace lo mismo contigo.",
+        "rotulo": "TE ENSEÑA A CAZAR 🐭",
+        "entorno": "parque",
+        "personaje": "gato",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[playful] Sí, para él eres un gato grandote y bastante torpe que nunca caza nada.",
+        "rotulo": "ERES SU CRÍA TORPE 😅",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Y ojo, no te trae todo. Estudios con cámaras en gatos vieron que solo llega a casa cerca de una de cada cuatro presas.",
+        "rotulo": "",
+        "entorno": "calle",
+        "personaje": "gato",
+        "accion": "olfatear",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "🏠 Llegan a casa",
+          "valorA": 1,
+          "etiquetaB": "🐭 Cazadas",
+          "valorB": 4,
+          "unidad": "presas"
+        }
+      },
+      {
+        "tipo": "lista",
+        "voz": "Si vive adentro, el instinto no se apaga. Calcetines, ligas, juguetes... todo cuenta como trofeo.",
+        "rotulo": "SUS TROFEOS DE CASA 🏆",
+        "entorno": "casa",
+        "personaje": "gato",
+        "accion": "saltar",
+        "items": [
+          "🧦 Calcetines",
+          "🎀 Ligas del cabello",
+          "🧸 Juguetes"
+        ],
+        "comparacion": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] Así que no lo regañes: te está tratando como parte de su familia. ¿Qué es lo más raro que te ha traído tu gato?",
+        "rotulo": "¿QUÉ TE HA TRAÍDO? 👇",
+        "entorno": "casa",
+        "personaje": "gato",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-02T04-02-35.mp3",
+  "palabras": [
+    {
+      "texto": "Cuando",
+      "inicio": 0,
+      "fin": 0.24
+    },
+    {
+      "texto": "tu",
+      "inicio": 0.32,
+      "fin": 0.4
+    },
+    {
+      "texto": "gato",
+      "inicio": 0.44,
+      "fin": 0.64
+    },
+    {
+      "texto": "te",
+      "inicio": 0.72,
+      "fin": 0.8
+    },
+    {
+      "texto": "deja",
+      "inicio": 0.88,
+      "fin": 1.04
+    },
+    {
+      "texto": "un",
+      "inicio": 1.12,
+      "fin": 1.2
+    },
+    {
+      "texto": "ratón",
+      "inicio": 1.32,
+      "fin": 1.52
+    },
+    {
+      "texto": "en",
+      "inicio": 1.56,
+      "fin": 1.6
+    },
+    {
+      "texto": "la",
+      "inicio": 1.68,
+      "fin": 1.76
+    },
+    {
+      "texto": "puerta,",
+      "inicio": 1.84,
+      "fin": 2.4
+    },
+    {
+      "texto": "no",
+      "inicio": 2.56,
+      "fin": 2.64
+    },
+    {
+      "texto": "te",
+      "inicio": 2.72,
+      "fin": 2.8
+    },
+    {
+      "texto": "está",
+      "inicio": 2.88,
+      "fin": 3.04
+    },
+    {
+      "texto": "asustando.",
+      "inicio": 3.12,
+      "fin": 3.92
+    },
+    {
+      "texto": "Te",
+      "inicio": 3.96,
+      "fin": 4
+    },
+    {
+      "texto": "está",
+      "inicio": 4.08,
+      "fin": 4.24
+    },
+    {
+      "texto": "demostrando",
+      "inicio": 4.36,
+      "fin": 4.8
+    },
+    {
+      "texto": "cariño.",
+      "inicio": 4.88,
+      "fin": 5.44
+    },
+    {
+      "texto": "Las",
+      "inicio": 5.92,
+      "fin": 6
+    },
+    {
+      "texto": "mamás",
+      "inicio": 6.08,
+      "fin": 6.32
+    },
+    {
+      "texto": "gatas",
+      "inicio": 6.4,
+      "fin": 6.72
+    },
+    {
+      "texto": "llevan",
+      "inicio": 6.8,
+      "fin": 7.04
+    },
+    {
+      "texto": "presas",
+      "inicio": 7.2,
+      "fin": 7.52
+    },
+    {
+      "texto": "a",
+      "inicio": 7.56,
+      "fin": 7.6
+    },
+    {
+      "texto": "sus",
+      "inicio": 7.72,
+      "fin": 7.84
+    },
+    {
+      "texto": "crías",
+      "inicio": 7.88,
+      "fin": 8.24
+    },
+    {
+      "texto": "para",
+      "inicio": 8.32,
+      "fin": 8.4
+    },
+    {
+      "texto": "enseñarles",
+      "inicio": 8.52,
+      "fin": 8.96
+    },
+    {
+      "texto": "a",
+      "inicio": 9.04,
+      "fin": 9.08
+    },
+    {
+      "texto": "cazar.",
+      "inicio": 9.12,
+      "fin": 9.76
+    },
+    {
+      "texto": "Y",
+      "inicio": 9.8,
+      "fin": 9.84
+    },
+    {
+      "texto": "una",
+      "inicio": 9.92,
+      "fin": 10.08
+    },
+    {
+      "texto": "teoría",
+      "inicio": 10.16,
+      "fin": 10.48
+    },
+    {
+      "texto": "dice",
+      "inicio": 10.64,
+      "fin": 10.8
+    },
+    {
+      "texto": "que",
+      "inicio": 10.88,
+      "fin": 10.96
+    },
+    {
+      "texto": "tu",
+      "inicio": 11.04,
+      "fin": 11.12
+    },
+    {
+      "texto": "gato",
+      "inicio": 11.2,
+      "fin": 11.52
+    },
+    {
+      "texto": "hace",
+      "inicio": 11.68,
+      "fin": 11.92
+    },
+    {
+      "texto": "lo",
+      "inicio": 12,
+      "fin": 12.08
+    },
+    {
+      "texto": "mismo",
+      "inicio": 12.24,
+      "fin": 12.48
+    },
+    {
+      "texto": "contigo.",
+      "inicio": 12.6,
+      "fin": 13.04
+    },
+    {
+      "texto": "Sí,",
+      "inicio": 13.36,
+      "fin": 14
+    },
+    {
+      "texto": "para",
+      "inicio": 14.08,
+      "fin": 14.24
+    },
+    {
+      "texto": "él",
+      "inicio": 14.32,
+      "fin": 14.48
+    },
+    {
+      "texto": "eres",
+      "inicio": 14.56,
+      "fin": 14.8
+    },
+    {
+      "texto": "un",
+      "inicio": 14.84,
+      "fin": 14.88
+    },
+    {
+      "texto": "gato",
+      "inicio": 14.96,
+      "fin": 15.2
+    },
+    {
+      "texto": "grandote",
+      "inicio": 15.28,
+      "fin": 15.92
+    },
+    {
+      "texto": "y",
+      "inicio": 16,
+      "fin": 16.08
+    },
+    {
+      "texto": "bastante",
+      "inicio": 16.16,
+      "fin": 16.8
+    },
+    {
+      "texto": "torpe",
+      "inicio": 16.88,
+      "fin": 17.2
+    },
+    {
+      "texto": "que",
+      "inicio": 17.28,
+      "fin": 17.44
+    },
+    {
+      "texto": "nunca",
+      "inicio": 17.6,
+      "fin": 17.84
+    },
+    {
+      "texto": "caza",
+      "inicio": 17.92,
+      "fin": 18.24
+    },
+    {
+      "texto": "nada.",
+      "inicio": 18.28,
+      "fin": 18.88
+    },
+    {
+      "texto": "Y",
+      "inicio": 18.92,
+      "fin": 18.96
+    },
+    {
+      "texto": "ojo,",
+      "inicio": 19.04,
+      "fin": 19.52
+    },
+    {
+      "texto": "no",
+      "inicio": 19.68,
+      "fin": 19.76
+    },
+    {
+      "texto": "te",
+      "inicio": 19.84,
+      "fin": 19.92
+    },
+    {
+      "texto": "trae",
+      "inicio": 20,
+      "fin": 20.16
+    },
+    {
+      "texto": "todo.",
+      "inicio": 20.24,
+      "fin": 20.8
+    },
+    {
+      "texto": "Estudios",
+      "inicio": 20.92,
+      "fin": 21.28
+    },
+    {
+      "texto": "con",
+      "inicio": 21.36,
+      "fin": 21.44
+    },
+    {
+      "texto": "cámaras",
+      "inicio": 21.52,
+      "fin": 21.84
+    },
+    {
+      "texto": "en",
+      "inicio": 21.92,
+      "fin": 22
+    },
+    {
+      "texto": "gatos",
+      "inicio": 22.04,
+      "fin": 22.4
+    },
+    {
+      "texto": "vieron",
+      "inicio": 22.56,
+      "fin": 22.8
+    },
+    {
+      "texto": "que",
+      "inicio": 22.88,
+      "fin": 22.96
+    },
+    {
+      "texto": "solo",
+      "inicio": 23.04,
+      "fin": 23.28
+    },
+    {
+      "texto": "llega",
+      "inicio": 23.36,
+      "fin": 23.573
+    },
+    {
+      "texto": "a",
+      "inicio": 23.627,
+      "fin": 23.68
+    },
+    {
+      "texto": "casa",
+      "inicio": 23.787,
+      "fin": 24
+    },
+    {
+      "texto": "cerca",
+      "inicio": 24.08,
+      "fin": 24.4
+    },
+    {
+      "texto": "de",
+      "inicio": 24.52,
+      "fin": 24.64
+    },
+    {
+      "texto": "una",
+      "inicio": 24.72,
+      "fin": 24.96
+    },
+    {
+      "texto": "de",
+      "inicio": 25.04,
+      "fin": 25.12
+    },
+    {
+      "texto": "cada",
+      "inicio": 25.2,
+      "fin": 25.36
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 25.52,
+      "fin": 25.84
+    },
+    {
+      "texto": "presas.",
+      "inicio": 25.92,
+      "fin": 26.64
+    },
+    {
+      "texto": "Si",
+      "inicio": 26.72,
+      "fin": 26.8
+    },
+    {
+      "texto": "vive",
+      "inicio": 26.84,
+      "fin": 27.04
+    },
+    {
+      "texto": "adentro,",
+      "inicio": 27.08,
+      "fin": 27.6
+    },
+    {
+      "texto": "el",
+      "inicio": 27.68,
+      "fin": 27.76
+    },
+    {
+      "texto": "instinto",
+      "inicio": 27.88,
+      "fin": 28.4
+    },
+    {
+      "texto": "no",
+      "inicio": 28.48,
+      "fin": 28.56
+    },
+    {
+      "texto": "se",
+      "inicio": 28.64,
+      "fin": 28.72
+    },
+    {
+      "texto": "apaga.",
+      "inicio": 28.8,
+      "fin": 29.36
+    },
+    {
+      "texto": "Calcetines,",
+      "inicio": 29.48,
+      "fin": 30.4
+    },
+    {
+      "texto": "ligas,",
+      "inicio": 30.56,
+      "fin": 31.04
+    },
+    {
+      "texto": "juguetes...",
+      "inicio": 31.12,
+      "fin": 32
+    },
+    {
+      "texto": "todo",
+      "inicio": 32.16,
+      "fin": 32.32
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 32.4,
+      "fin": 32.72
+    },
+    {
+      "texto": "como",
+      "inicio": 32.8,
+      "fin": 32.96
+    },
+    {
+      "texto": "trofeo.",
+      "inicio": 33.04,
+      "fin": 33.68
+    },
+    {
+      "texto": "Así",
+      "inicio": 33.76,
+      "fin": 33.96
+    },
+    {
+      "texto": "que",
+      "inicio": 34,
+      "fin": 34.08
+    },
+    {
+      "texto": "no",
+      "inicio": 34.16,
+      "fin": 34.24
+    },
+    {
+      "texto": "lo",
+      "inicio": 34.28,
+      "fin": 34.32
+    },
+    {
+      "texto": "regañes:",
+      "inicio": 34.4,
+      "fin": 35.2
+    },
+    {
+      "texto": "te",
+      "inicio": 35.24,
+      "fin": 35.28
+    },
+    {
+      "texto": "está",
+      "inicio": 35.36,
+      "fin": 35.48
+    },
+    {
+      "texto": "tratando",
+      "inicio": 35.52,
+      "fin": 36
+    },
+    {
+      "texto": "como",
+      "inicio": 36.08,
+      "fin": 36.32
+    },
+    {
+      "texto": "parte",
+      "inicio": 36.4,
+      "fin": 36.64
+    },
+    {
+      "texto": "de",
+      "inicio": 36.68,
+      "fin": 36.72
+    },
+    {
+      "texto": "su",
+      "inicio": 36.8,
+      "fin": 36.88
+    },
+    {
+      "texto": "familia.",
+      "inicio": 36.96,
+      "fin": 37.68
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 37.707,
+      "fin": 37.76
+    },
+    {
+      "texto": "es",
+      "inicio": 37.84,
+      "fin": 37.92
+    },
+    {
+      "texto": "lo",
+      "inicio": 38,
+      "fin": 38.08
+    },
+    {
+      "texto": "más",
+      "inicio": 38.24,
+      "fin": 38.48
+    },
+    {
+      "texto": "raro",
+      "inicio": 38.56,
+      "fin": 38.8
+    },
+    {
+      "texto": "que",
+      "inicio": 38.88,
+      "fin": 38.92
+    },
+    {
+      "texto": "te",
+      "inicio": 38.96,
+      "fin": 39.04
+    },
+    {
+      "texto": "ha",
+      "inicio": 39.08,
+      "fin": 39.12
+    },
+    {
+      "texto": "traído",
+      "inicio": 39.2,
+      "fin": 39.44
+    },
+    {
+      "texto": "tu",
+      "inicio": 39.52,
+      "fin": 39.6
+    },
+    {
+      "texto": "gato?",
+      "inicio": 39.68,
+      "fin": 40.24
+    }
+  ],
+  "cortes": [
+    0,
+    5.8,
+    13.24,
+    18.8,
+    26.599999999999998,
+    33.64
+  ],
+  "duracion": 41.84
+}

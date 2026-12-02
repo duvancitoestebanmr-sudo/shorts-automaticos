@@ -1,0 +1,220 @@
+import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
+import { CameraRig, Dog, Lights, Mat, Person } from "../three/parts";
+import { Pill, Stage, Sticker, ease } from "../scenes/common";
+import { CIELOS, Escenario } from "./Entornos";
+import type { Accion, EscenaGuion, Personaje } from "./tipos";
+
+const Protagonista: React.FC<{ personaje: Personaje; accion: Accion; t: number; x: number }> = ({
+  personaje,
+  accion,
+  t,
+  x,
+}) => {
+  const jump = accion === "saltar" ? Math.abs(Math.sin(t * 5)) * 0.8 : 0;
+  if (personaje === "ninguno") return null;
+  if (personaje === "persona") {
+    return <Person t={t} position={[x, jump, 0]} rotationY={0.7} walk={accion === "caminar" ? 1 : 0} wave={accion === "saltar" ? 1 : 0} />;
+  }
+  return (
+    <Dog
+      t={t}
+      gato={personaje === "gato"}
+      position={[x, 0, 0]}
+      jump={jump}
+      walk={accion === "caminar" ? 1 : 0}
+      sniff={accion === "olfatear" ? 1 : 0.3}
+      noseDown={accion === "olfatear" ? 0.6 : 0}
+      scale={personaje === "gato" ? 0.85 : 1}
+      wagSpeed={accion === "saltar" ? 20 : accion === "esperar" ? 4 : 10}
+    />
+  );
+};
+
+const Particulas: React.FC<{ t: number }> = ({ t }) => {
+  const colores = ["#ff8a3d", "#b46cff", "#4dd6a8", "#ff5f8f", "#ffd23f"];
+  return (
+    <>
+      {Array.from({ length: 22 }).map((_, i) => {
+        const fase = ((t * 0.35 + i / 22) % 1 + 1) % 1;
+        const a = i * 2.39 + t;
+        return (
+          <mesh
+            key={i}
+            position={[Math.cos(a) * 2.2, 0.6 + fase * 4.5, Math.sin(a) * 1.6]}
+            scale={0.09 * Math.sin(fase * Math.PI) + 0.01}
+          >
+            <icosahedronGeometry args={[1, 0]} />
+            <Mat color={colores[i % colores.length]} emissive={colores[i % colores.length]} />
+          </mesh>
+        );
+      })}
+    </>
+  );
+};
+
+const formatear = (n: number) => Math.round(n).toLocaleString("es-ES");
+// "presas" → "presa", "palabras" → "palabra", "millones" → "millón"
+const singular = (u: string) => (u.endsWith("ones") ? u.slice(0, -4) + "ón" : u.endsWith("s") ? u.slice(0, -1) : u);
+
+const Comparacion: React.FC<{ escena: EscenaGuion }> = ({ escena }) => {
+  const frame = useCurrentFrame();
+  const { fps, durationInFrames } = useVideoConfig();
+  const c = escena.comparacion!;
+  const max = Math.max(c.valorA, c.valorB, 1e-9);
+  const rA = 0.5 + 2.0 * Math.sqrt(c.valorA / max);
+  const rB = 0.5 + 2.0 * Math.sqrt(c.valorB / max);
+  const aparecerB = Math.round(durationInFrames * 0.4);
+  const inA = ease(frame, 0, 15, 0, 1);
+  const inB = ease(frame, aparecerB, aparecerB + 15, 0, 1);
+  const cuentaB = interpolate(frame, [aparecerB, aparecerB + fps * 1.5], [0, c.valorB], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const sway = Math.sin(frame / fps) * 0.12;
+  const k = ease(frame, 0, durationInFrames, 0, 1);
+  const disco = (r: number, color: string, borde: string, puntos: string, n: number) => (
+    <>
+      <mesh rotation={[Math.PI / 2, 0, 0]}>
+        <cylinderGeometry args={[r + 0.15, r + 0.15, 0.3, 40]} />
+        <Mat color={borde} />
+      </mesh>
+      <mesh position={[0, 0, 0.16]}>
+        <circleGeometry args={[r, 40]} />
+        <Mat color={color} />
+      </mesh>
+      {Array.from({ length: n }).map((_, i) => {
+        const rr = (r - 0.15) * Math.sqrt((i + 0.5) / n);
+        const a = i * 2.39996;
+        return (
+          <mesh key={i} position={n === 1 ? [0, 0, 0.2] : [Math.cos(a) * rr, Math.sin(a) * rr, 0.2]} scale={Math.min(0.32, r / Math.sqrt(n) / 2.2)}>
+            <icosahedronGeometry args={[1, 0]} />
+            <Mat color={puntos} emissive={puntos} />
+          </mesh>
+        );
+      })}
+    </>
+  );
+  // Con cantidades pequeñas se dibuja exactamente un punto por unidad; si no, a escala
+  const exacto = max <= 240 && Number.isInteger(c.valorA) && Number.isInteger(c.valorB);
+  const nA = exacto ? Math.max(1, c.valorA) : Math.max(3, Math.round(240 * (c.valorA / max)));
+  const nB = exacto ? Math.max(1, c.valorB) : Math.max(3, Math.round(240 * (c.valorB / max)));
+  return (
+    <AbsoluteFill>
+      <Stage sky="#2b2d6e" skyBottom="#6a3fa0">
+        <Lights />
+        <CameraRig position={[0, 0.6, 17 - 1.2 * k]} lookAt={[0, 0.6, 0]} />
+        <group position={[0, 3.4, 0]} rotation={[0.15, sway, 0]} scale={inA}>
+          {disco(Math.min(rA, 1.3), "#f6c7b6", "#d99a86", "#ff6b6b", Math.min(nA, 120))}
+        </group>
+        <group position={[0, -1.7, 0]} rotation={[0.15, -sway, 0]} scale={inB}>
+          {disco(Math.max(rB, 1.0), "#3a2a22", "#1b1b1b", "#ffd23f", nB)}
+        </group>
+      </Stage>
+      <Pill text={`${c.etiquetaA}: ${formatear(c.valorA)} ${c.valorA === 1 ? singular(c.unidad) : c.unidad}`} x={540} y={160} delay={5} />
+      <Pill text={`${c.etiquetaB}: ${formatear(cuentaB)} ${c.unidad}`} x={540} y={1760} delay={aparecerB} color="#FFD23F" />
+    </AbsoluteFill>
+  );
+};
+
+const Corazones: React.FC = () => {
+  const frame = useCurrentFrame();
+  return (
+    <>
+      {Array.from({ length: 8 }).map((_, i) => {
+        const start = 15 + i * 9;
+        if (frame < start) return null;
+        const p = (frame - start) / 50;
+        return (
+          <div
+            key={i}
+            style={{
+              position: "absolute",
+              left: 430 + ((i * 97) % 260),
+              top: 980 - p * 420,
+              fontSize: 80,
+              opacity: interpolate(p, [0, 0.2, 1], [0, 1, 0], { extrapolateRight: "clamp" }),
+            }}
+          >
+            ❤️
+          </div>
+        );
+      })}
+    </>
+  );
+};
+
+export const EscenaAuto: React.FC<{ escena: EscenaGuion; primera: boolean }> = ({ escena, primera }) => {
+  const frame = useCurrentFrame();
+  const { fps, durationInFrames } = useVideoConfig();
+  const t = frame / fps;
+  const k = ease(frame, 0, durationInFrames, 0, 1);
+
+  if (escena.tipo === "comparacion" && escena.comparacion) {
+    return <Comparacion escena={escena} />;
+  }
+
+  const cielo = CIELOS[escena.entorno];
+  const camina = escena.accion === "caminar";
+  const x = camina ? interpolate(frame, [0, durationInFrames], [-2.5, 2.5]) : 0;
+  const cierre = escena.tipo === "cierre";
+
+  return (
+    <AbsoluteFill>
+      <Stage sky={cielo.sky} skyBottom={cielo.skyBottom}>
+        <Lights warm={cielo.warm} />
+        <CameraRig
+          position={[x + 5.6 - 1.4 * k, 3.0 - 0.8 * k + (cierre ? 3 * k : 0), 8.5 - 2.2 * k]}
+          lookAt={[x + 0.6, 1.2, 0]}
+        />
+        <Escenario entorno={escena.entorno} t={t} />
+        {cierre ? (
+          <>
+            <Person t={t} position={[-1.2, 0, -0.8]} rotationY={0.5} wave={1} />
+            {escena.personaje === "gato" || escena.personaje === "perro" ? (
+              <Dog
+                t={t}
+                gato={escena.personaje === "gato"}
+                scale={escena.personaje === "gato" ? 0.85 : 1}
+                position={[1.0, 0, 0.6]}
+                rotationY={2.4}
+                jump={Math.abs(Math.sin(t * 5)) * 0.9}
+                wagSpeed={22}
+                sniff={1}
+              />
+            ) : null}
+          </>
+        ) : (
+          <Protagonista personaje={escena.personaje} accion={escena.accion} t={t} x={x} />
+        )}
+        {escena.tipo === "lista" || escena.accion === "olfatear" ? <Particulas t={t} /> : null}
+      </Stage>
+      {escena.rotulo ? (
+        <Sticker
+          text={escena.rotulo}
+          top={210}
+          size={escena.rotulo.length > 26 ? 88 : 104}
+          instant={primera}
+          delay={primera ? 0 : 6}
+        />
+      ) : null}
+      {escena.tipo === "lista"
+        ? escena.items.slice(0, 4).map((item, i, arr) => (
+            <Pill
+              key={item}
+              text={item}
+              x={i % 2 ? 760 : 320}
+              y={480 + i * 150}
+              delay={Math.round(((i + 0.5) / arr.length) * durationInFrames * 0.85)}
+              color="#FFD23F"
+            />
+          ))
+        : null}
+      {cierre ? (
+        <>
+          <Corazones />
+          <Sticker text="Cuéntamelo en los comentarios 👇" top={1640} delay={Math.round(durationInFrames * 0.4)} size={58} color="#ffffff" rotate={0} />
+        </>
+      ) : null}
+    </AbsoluteFill>
+  );
+};

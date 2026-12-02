@@ -1,0 +1,7 @@
+node_modules/
+out/
+.env
+public/auto/
+produccion/videos/*/video.mp4
+public/voz.mp3
+public/gancho.mp3

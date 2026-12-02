@@ -1,0 +1,74 @@
+name: Producir video diario
+
+on:
+  schedule:
+    # 2 videos al día (hora UTC). 11:00 UTC = 6:00 a. m. en Colombia; 21:00 UTC = 4:00 p. m.
+    - cron: "0 11 * * *"
+    - cron: "0 21 * * *"
+  workflow_dispatch:
+    inputs:
+      tema:
+        description: "Tema opcional (vacío = siguiente de la lista o uno nuevo)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write # para guardar historial.json y temas.json
+
+concurrency:
+  group: producir
+  cancel-in-progress: false
+
+jobs:
+  producir:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Librerías del sistema (navegador y emojis)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-color-emoji libnss3 libgbm1 libasound2t64 libxkbcommon0 libatk-bridge2.0-0 libcups2 libxcomposite1 libxdamage1 libxrandr2 libpango-1.0-0 libcairo2
+
+      - run: npm ci
+
+      - name: Navegador de Remotion
+        run: npx remotion browser ensure
+
+      - name: Producir y subir como privado
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          TEMA: ${{ github.event.inputs.tema }}
+        run: |
+          if [ -n "$TEMA" ]; then
+            npm run producir -- --tema "$TEMA"
+          else
+            npm run producir
+          fi
+
+      - name: Guardar el video como artefacto (7 días)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ github.run_id }}
+          path: produccion/videos/**/video.mp4
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Guardar historial
+        run: |
+          git config user.name "produccion-automatica"
+          git config user.email "produccion-automatica@users.noreply.github.com"
+          git add produccion/historial.json produccion/temas.json produccion/videos
+          git diff --cached --quiet || git commit -m "Video producido: $(date -u +%Y-%m-%d\ %H:%M)"
+          git push

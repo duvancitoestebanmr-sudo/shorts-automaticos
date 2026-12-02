@@ -1,0 +1,83 @@
+{
+  "tema": "Por qué tu gato te trae 'regalos' (y qué significa)",
+  "titulo": "Si tu gato te trae 'regalos', esto es lo que significa 🐱🎁",
+  "descripcion": "Las mamás gatas llevan presas a sus crías para enseñarles a cazar, y una teoría propone que tu gato repite ese comportamiento contigo. Aunque esté bien alimentado, su instinto cazador sigue activo, incluso si vive dentro de casa. Por eso calcetines, ligas y juguetes también pueden convertirse en sus trofeos.",
+  "hashtags": [
+    "#gatos",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#comportamientofelino"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Cuando tu gato te deja un ratón en la puerta, no te está asustando. Te está demostrando cariño.",
+      "rotulo": "TU GATO TE ESTÁ CUIDANDO 🐱",
+      "entorno": "casa",
+      "personaje": "gato",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Las mamás gatas llevan presas a sus crías para enseñarles a cazar. Y una teoría dice que tu gato hace lo mismo contigo.",
+      "rotulo": "TE ENSEÑA A CAZAR 🐭",
+      "entorno": "parque",
+      "personaje": "gato",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[playful] Sí, para él eres un gato grandote y bastante torpe que nunca caza nada.",
+      "rotulo": "ERES SU CRÍA TORPE 😅",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Y ojo, no te trae todo. Estudios con cámaras en gatos vieron que solo llega a casa cerca de una de cada cuatro presas.",
+      "rotulo": "",
+      "entorno": "calle",
+      "personaje": "gato",
+      "accion": "olfatear",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "🏠 Llegan a casa",
+        "valorA": 1,
+        "etiquetaB": "🐭 Cazadas",
+        "valorB": 4,
+        "unidad": "presas"
+      }
+    },
+    {
+      "tipo": "lista",
+      "voz": "Si vive adentro, el instinto no se apaga. Calcetines, ligas, juguetes... todo cuenta como trofeo.",
+      "rotulo": "SUS TROFEOS DE CASA 🏆",
+      "entorno": "casa",
+      "personaje": "gato",
+      "accion": "saltar",
+      "items": [
+        "🧦 Calcetines",
+        "🎀 Ligas del cabello",
+        "🧸 Juguetes"
+      ],
+      "comparacion": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] Así que no lo regañes: te está tratando como parte de su familia. ¿Qué es lo más raro que te ha traído tu gato?",
+      "rotulo": "¿QUÉ TE HA TRAÍDO? 👇",
+      "entorno": "casa",
+      "personaje": "gato",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null
+    }
+  ]
+}

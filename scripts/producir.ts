@@ -1,0 +1,93 @@
+// Produce un video completo: guion (Claude) → voz (ElevenLabs) → video 3D (Remotion) → YouTube (privado).
+//
+// Uso:
+//   npm run producir                         guion nuevo, render y subida como privado
+//   npm run producir -- --sin-subir          igual, pero sin subir a YouTube
+//   npm run producir -- --tema "los gatos y el agua"
+//   npm run producir -- --solo-guion         solo escribe el guion (para revisarlo)
+//   npm run producir -- --guion ruta/guion.json   usa un guion ya escrito o editado a mano
+import { existsSync } from "node:fs";
+import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import path from "node:path";
+import { escribirGuion } from "./guion";
+import { generarVoz } from "./voz";
+import { renderizar } from "./render";
+import { subirVideo } from "./youtube";
+import type { Guion, PropsVideo } from "../src/auto/tipos";
+
+type Registro = { fecha: string; tema: string; titulo: string; carpeta: string; youtubeId: string | null };
+type Config = { voiceId: string; modeloVoz: string };
+
+const args = process.argv.slice(2);
+const flag = (n: string) => args.includes(n);
+const valor = (n: string) => {
+  const i = args.indexOf(n);
+  return i >= 0 ? args[i + 1] ?? null : null;
+};
+
+const leerJson = async <T,>(archivo: string, porDefecto: T): Promise<T> =>
+  existsSync(archivo) ? (JSON.parse(await readFile(archivo, "utf8")) as T) : porDefecto;
+
+const slug = (s: string) =>
+  s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40);
+
+async function main() {
+  const config = await leerJson<Config>("produccion/config.json", { voiceId: "MFczlrjgpEos5t8Rwlto", modeloVoz: "eleven_v3" });
+  const historial = await leerJson<Registro[]>("produccion/historial.json", []);
+  const pendientes = await leerJson<string[]>("produccion/temas.json", []);
+
+  // 1. Tema: el que se pida, el siguiente de la lista, o uno nuevo elegido por Claude
+  const guionExistente = valor("--guion"); // reutiliza un guion ya escrito (o editado a mano)
+  const temaPedido = guionExistente ? null : valor("--tema") ?? pendientes[0] ?? null;
+  console.log(`1/4 Guion${guionExistente ? ` (desde ${guionExistente})` : temaPedido ? `: ${temaPedido}` : " (tema nuevo)"}`);
+  const guion: Guion = guionExistente
+    ? JSON.parse(await readFile(guionExistente, "utf8"))
+    : await escribirGuion(temaPedido, historial.slice(-60).map((h) => h.tema));
+  console.log(`   "${guion.titulo}" — ${guion.escenas.length} escenas`);
+
+  const marca = new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19);
+  const carpeta = path.join("produccion", "videos", `${marca}-${slug(guion.tema)}`);
+  await mkdir(carpeta, { recursive: true });
+  await writeFile(path.join(carpeta, "guion.json"), JSON.stringify(guion, null, 2));
+  if (flag("--solo-guion")) {
+    console.log(`Guion guardado en ${carpeta}`);
+    return;
+  }
+
+  // 2. Voz (se guarda dentro de public/ para que Remotion la empaquete)
+  console.log("2/4 Voz");
+  await mkdir("public/auto", { recursive: true });
+  const audioRel = `auto/voz-${marca}.mp3`;
+  const voz = await generarVoz(guion, path.join("public", audioRel), { voiceId: config.voiceId, modelo: config.modeloVoz });
+  console.log(`   ${voz.duracion.toFixed(1)} s de video`);
+
+  // 3. Video
+  console.log("3/4 Video 3D");
+  const props: PropsVideo = { guion, audio: audioRel, ...voz };
+  await writeFile(path.join(carpeta, "props.json"), JSON.stringify(props, null, 2));
+  const mp4 = path.join(carpeta, "video.mp4");
+  await renderizar(props, mp4);
+  await rm(path.join("public", audioRel)); // ya quedó dentro del video
+
+  // 4. YouTube
+  let youtubeId: string | null = null;
+  if (flag("--sin-subir")) {
+    console.log("4/4 Subida omitida (--sin-subir)");
+  } else {
+    console.log("4/4 Subiendo a YouTube como privado");
+    youtubeId = await subirVideo(mp4, guion);
+    console.log(`   Listo para revisar: https://studio.youtube.com/video/${youtubeId}/edit`);
+  }
+
+  historial.push({ fecha: new Date().toISOString(), tema: guion.tema, titulo: guion.titulo, carpeta, youtubeId });
+  await writeFile("produccion/historial.json", JSON.stringify(historial, null, 2));
+  if (!valor("--tema") && (pendientes[0] === temaPedido || pendientes[0] === guion.tema)) {
+    await writeFile("produccion/temas.json", JSON.stringify(pendientes.slice(1), null, 2));
+  }
+  console.log(`Video: ${mp4}`);
+}
+
+main().catch((e) => {
+  console.error(`ERROR: ${e instanceof Error ? e.message : String(e)}`);
+  process.exit(1);
+});

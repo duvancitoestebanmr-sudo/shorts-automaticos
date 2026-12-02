@@ -1,0 +1,38 @@
+{
+  "name": "olfato-perro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shorts 3D de curiosidades: video del olfato del perro y producción automática diaria",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render OlfatoPerro out/olfato-perro.mp4",
+    "producir": "node --env-file-if-exists=.env --import tsx scripts/producir.ts",
+    "autorizar-youtube": "node --env-file-if-exists=.env --import tsx scripts/autorizar-youtube.ts",
+    "probar-render": "node --import tsx scripts/probar-render.ts",
+    "re-render": "node --import tsx scripts/re-render.ts",
+    "subir": "node --env-file-if-exists=.env --import tsx scripts/subir-existente.ts",
+    "verificar": "tsc -p ."
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/bundler": "4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "@remotion/three": "4.0.548",
+    "googleapis": "^190.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.548",
+    "three": "^0.187.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/three": "^0.187.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
