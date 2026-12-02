@@ -64,7 +64,7 @@ export async function escribirGuion(tema: string | null, temasRecientes: string[
   const client = new Anthropic();
   const pedido = tema
     ? `Escribe el guion sobre este tema: ${tema}`
-    : `Elige tú un tema nuevo de curiosidades cotidianas (mascotas, el cuerpo humano, la casa, la comida, la naturaleza o el espacio) y escribe el guion.`;
+    : `Elige tú un tema nuevo de curiosidades cotidianas y escribe el guion. Varía las áreas: el cuerpo humano, el sueño, la mente, la comida y la cocina, la casa, la calle y la ciudad, el clima, el cielo y el espacio, y de vez en cuando las mascotas (no más de 1 de cada 4 videos). Mira los temas ya publicados y elige un área distinta a la de los últimos.`;
   const evitar = temasRecientes.length
     ? `\n\nTemas ya publicados (no los repitas ni hagas uno casi igual):\n- ${temasRecientes.join("\n- ")}`
     : "";
