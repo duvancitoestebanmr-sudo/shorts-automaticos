@@ -11,6 +11,8 @@
     "probar-render": "node --import tsx scripts/probar-render.ts",
     "re-render": "node --import tsx scripts/re-render.ts",
     "subir": "node --env-file-if-exists=.env --import tsx scripts/subir-existente.ts",
+    "subir-facebook": "node --env-file-if-exists=.env --import tsx scripts/subir-facebook.ts",
+    "autorizar-facebook": "node --env-file-if-exists=.env --import tsx scripts/autorizar-facebook.ts",
     "verificar": "tsc -p ."
   },
   "dependencies": {

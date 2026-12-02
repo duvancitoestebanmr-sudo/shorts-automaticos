@@ -14,10 +14,11 @@ import { escribirGuion } from "./guion";
 import { generarVoz } from "./voz";
 import { renderizar } from "./render";
 import { subirVideo } from "./youtube";
+import { facebookConfigurado, subirReel } from "./facebook";
 import { enHoraLocal, siguienteHorario, type ConfigPublicacion } from "./horario";
 import type { Guion, PropsVideo } from "../src/auto/tipos";
 
-type Registro = { fecha: string; tema: string; titulo: string; carpeta: string; youtubeId: string | null; publicarEn?: string | null };
+type Registro = { fecha: string; tema: string; titulo: string; carpeta: string; youtubeId: string | null; facebookId?: string | null; publicarEn?: string | null };
 type Config = { voiceId: string; modeloVoz: string; publicacion?: ConfigPublicacion & { programar: boolean } };
 
 const args = process.argv.slice(2);
@@ -74,6 +75,8 @@ async function main() {
   // 4. YouTube
   let youtubeId: string | null = null;
   let publicarEn: Date | null = null;
+  let facebookId: string | null = null;
+  let errorFacebook: string | null = null;
   if (flag("--sin-subir")) {
     console.log("4/4 Subida omitida (--sin-subir)");
   } else {
@@ -87,6 +90,17 @@ async function main() {
     }
     youtubeId = await subirVideo(mp4, guion, publicarEn ?? undefined);
     console.log(`   Revísalo antes de esa hora: https://studio.youtube.com/video/${youtubeId}/edit`);
+
+    // Facebook: mismo video y misma hora. Si falla, YouTube ya quedó listo y solo se avisa.
+    if (facebookConfigurado() && !flag("--sin-facebook")) {
+      try {
+        facebookId = await subirReel(mp4, guion, publicarEn ?? undefined);
+        console.log(`   Facebook: Reel ${publicarEn ? "programado" : "guardado como borrador"} (id ${facebookId})`);
+      } catch (e) {
+        errorFacebook = e instanceof Error ? e.message : String(e);
+        console.error(`   AVISO Facebook: ${errorFacebook}`);
+      }
+    }
   }
 
   historial.push({
@@ -95,6 +109,7 @@ async function main() {
     titulo: guion.titulo,
     carpeta,
     youtubeId,
+    facebookId,
     publicarEn: publicarEn?.toISOString() ?? null,
   });
   await writeFile("produccion/historial.json", JSON.stringify(historial, null, 2));
@@ -102,6 +117,8 @@ async function main() {
     await writeFile("produccion/temas.json", JSON.stringify(pendientes.slice(1), null, 2));
   }
   console.log(`Video: ${mp4}`);
+  // Termina con error para que GitHub lo marque en rojo y te llegue el aviso
+  if (errorFacebook) process.exit(2);
 }
 
 main().catch((e) => {
