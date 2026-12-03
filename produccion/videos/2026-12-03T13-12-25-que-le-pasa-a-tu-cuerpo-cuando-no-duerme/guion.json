@@ -1,0 +1,83 @@
+{
+  "tema": "Qué le pasa a tu cuerpo cuando no duermes bien una noche",
+  "titulo": "Después de una mala noche, tu cerebro te pide pan dulce 😴🍩",
+  "descripcion": "Una sola noche de mal sueño cambia las señales de hambre y saciedad de tu cuerpo, por eso al día siguiente todo se te antoja. Además, la zona del cerebro que procesa las emociones reacciona con más fuerza y te vuelves más sensible a todo. La buena noticia es que una buena noche de descanso suele devolverte el equilibrio.",
+  "hashtags": [
+    "#curiosidades",
+    "#sueño",
+    "#datoscuriosos",
+    "#cerebro"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Después de una mala noche, tu cerebro te pide pan dulce. Y no, no es falta de voluntad.",
+      "rotulo": "NO ES ANTOJO, ES SUEÑO 🍩",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Cuando duermes poco, sube la hormona que te da hambre y baja la que te avisa que ya estás satisfecha. Por eso todo se te antoja.",
+      "rotulo": "MÁS HAMBRE, MENOS LLENURA",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "olfatear",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "[impressed] Y hay más: la zona del cerebro que maneja tus emociones puede reaccionar cerca de un sesenta por ciento más fuerte.",
+      "rotulo": "",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "😴 Descansada",
+        "valorA": 100,
+        "etiquetaB": "🥱 Desvelada",
+        "valorB": 160,
+        "unidad": "% de reacción"
+      }
+    },
+    {
+      "tipo": "escena",
+      "voz": "Por eso un comentario cualquiera te cae como bomba, y hasta lloras con un comercial.",
+      "rotulo": "TODO TE AFECTA MÁS 😢",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "lista",
+      "voz": "Además, se te olvidan las cosas, reaccionas más lento y bostezas todo el día.",
+      "rotulo": "TU CUERPO AL DÍA SIGUIENTE",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [
+        "🧠 Olvidas cosas",
+        "🐢 Reacción más lenta",
+        "🥱 Bostezos sin fin"
+      ],
+      "comparacion": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] La buena noticia: una buena noche de sueño suele ponerte en orden otra vez. ¿A ti también se te antoja todo después de desvelarte?",
+      "rotulo": "¿TE PASA? 👇",
+      "entorno": "noche",
+      "personaje": "gato",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null
+    }
+  ]
+}

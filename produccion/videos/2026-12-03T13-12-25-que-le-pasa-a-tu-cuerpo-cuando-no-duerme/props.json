@@ -1,0 +1,687 @@
+{
+  "guion": {
+    "tema": "Qué le pasa a tu cuerpo cuando no duermes bien una noche",
+    "titulo": "Después de una mala noche, tu cerebro te pide pan dulce 😴🍩",
+    "descripcion": "Una sola noche de mal sueño cambia las señales de hambre y saciedad de tu cuerpo, por eso al día siguiente todo se te antoja. Además, la zona del cerebro que procesa las emociones reacciona con más fuerza y te vuelves más sensible a todo. La buena noticia es que una buena noche de descanso suele devolverte el equilibrio.",
+    "hashtags": [
+      "#curiosidades",
+      "#sueño",
+      "#datoscuriosos",
+      "#cerebro"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Después de una mala noche, tu cerebro te pide pan dulce. Y no, no es falta de voluntad.",
+        "rotulo": "NO ES ANTOJO, ES SUEÑO 🍩",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Cuando duermes poco, sube la hormona que te da hambre y baja la que te avisa que ya estás satisfecha. Por eso todo se te antoja.",
+        "rotulo": "MÁS HAMBRE, MENOS LLENURA",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "olfatear",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "[impressed] Y hay más: la zona del cerebro que maneja tus emociones puede reaccionar cerca de un sesenta por ciento más fuerte.",
+        "rotulo": "",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "😴 Descansada",
+          "valorA": 100,
+          "etiquetaB": "🥱 Desvelada",
+          "valorB": 160,
+          "unidad": "% de reacción"
+        }
+      },
+      {
+        "tipo": "escena",
+        "voz": "Por eso un comentario cualquiera te cae como bomba, y hasta lloras con un comercial.",
+        "rotulo": "TODO TE AFECTA MÁS 😢",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Además, se te olvidan las cosas, reaccionas más lento y bostezas todo el día.",
+        "rotulo": "TU CUERPO AL DÍA SIGUIENTE",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [
+          "🧠 Olvidas cosas",
+          "🐢 Reacción más lenta",
+          "🥱 Bostezos sin fin"
+        ],
+        "comparacion": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] La buena noticia: una buena noche de sueño suele ponerte en orden otra vez. ¿A ti también se te antoja todo después de desvelarte?",
+        "rotulo": "¿TE PASA? 👇",
+        "entorno": "noche",
+        "personaje": "gato",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-03T13-12-25.mp3",
+  "palabras": [
+    {
+      "texto": "Después",
+      "inicio": 0,
+      "fin": 0.4
+    },
+    {
+      "texto": "de",
+      "inicio": 0.44,
+      "fin": 0.48
+    },
+    {
+      "texto": "una",
+      "inicio": 0.6,
+      "fin": 0.72
+    },
+    {
+      "texto": "mala",
+      "inicio": 0.8,
+      "fin": 1.04
+    },
+    {
+      "texto": "noche,",
+      "inicio": 1.12,
+      "fin": 1.68
+    },
+    {
+      "texto": "tu",
+      "inicio": 1.72,
+      "fin": 1.76
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 1.84,
+      "fin": 2.16
+    },
+    {
+      "texto": "te",
+      "inicio": 2.24,
+      "fin": 2.32
+    },
+    {
+      "texto": "pide",
+      "inicio": 2.36,
+      "fin": 2.56
+    },
+    {
+      "texto": "pan",
+      "inicio": 2.72,
+      "fin": 2.96
+    },
+    {
+      "texto": "dulce.",
+      "inicio": 3,
+      "fin": 3.68
+    },
+    {
+      "texto": "Y",
+      "inicio": 3.76,
+      "fin": 3.84
+    },
+    {
+      "texto": "no,",
+      "inicio": 3.92,
+      "fin": 4.32
+    },
+    {
+      "texto": "no",
+      "inicio": 4.48,
+      "fin": 4.56
+    },
+    {
+      "texto": "es",
+      "inicio": 4.64,
+      "fin": 4.8
+    },
+    {
+      "texto": "falta",
+      "inicio": 4.88,
+      "fin": 5.12
+    },
+    {
+      "texto": "de",
+      "inicio": 5.16,
+      "fin": 5.2
+    },
+    {
+      "texto": "voluntad.",
+      "inicio": 5.28,
+      "fin": 5.96
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 6.224,
+      "fin": 6.4
+    },
+    {
+      "texto": "duermes",
+      "inicio": 6.44,
+      "fin": 6.8
+    },
+    {
+      "texto": "poco,",
+      "inicio": 6.88,
+      "fin": 7.36
+    },
+    {
+      "texto": "sube",
+      "inicio": 7.44,
+      "fin": 7.64
+    },
+    {
+      "texto": "la",
+      "inicio": 7.68,
+      "fin": 7.76
+    },
+    {
+      "texto": "hormona",
+      "inicio": 7.813,
+      "fin": 8.08
+    },
+    {
+      "texto": "que",
+      "inicio": 8.16,
+      "fin": 8.24
+    },
+    {
+      "texto": "te",
+      "inicio": 8.32,
+      "fin": 8.4
+    },
+    {
+      "texto": "da",
+      "inicio": 8.48,
+      "fin": 8.56
+    },
+    {
+      "texto": "hambre",
+      "inicio": 8.6,
+      "fin": 8.96
+    },
+    {
+      "texto": "y",
+      "inicio": 9.12,
+      "fin": 9.2
+    },
+    {
+      "texto": "baja",
+      "inicio": 9.28,
+      "fin": 9.6
+    },
+    {
+      "texto": "la",
+      "inicio": 9.68,
+      "fin": 9.76
+    },
+    {
+      "texto": "que",
+      "inicio": 9.8,
+      "fin": 9.84
+    },
+    {
+      "texto": "te",
+      "inicio": 9.92,
+      "fin": 10
+    },
+    {
+      "texto": "avisa",
+      "inicio": 10.04,
+      "fin": 10.32
+    },
+    {
+      "texto": "que",
+      "inicio": 10.4,
+      "fin": 10.48
+    },
+    {
+      "texto": "ya",
+      "inicio": 10.56,
+      "fin": 10.72
+    },
+    {
+      "texto": "estás",
+      "inicio": 10.8,
+      "fin": 11.04
+    },
+    {
+      "texto": "satisfecha.",
+      "inicio": 11.08,
+      "fin": 11.92
+    },
+    {
+      "texto": "Por",
+      "inicio": 12,
+      "fin": 12.08
+    },
+    {
+      "texto": "eso",
+      "inicio": 12.2,
+      "fin": 12.32
+    },
+    {
+      "texto": "todo",
+      "inicio": 12.48,
+      "fin": 12.8
+    },
+    {
+      "texto": "se",
+      "inicio": 12.88,
+      "fin": 12.96
+    },
+    {
+      "texto": "te",
+      "inicio": 13,
+      "fin": 13.04
+    },
+    {
+      "texto": "antoja.",
+      "inicio": 13.2,
+      "fin": 13.68
+    },
+    {
+      "texto": "Y",
+      "inicio": 13.907,
+      "fin": 13.92
+    },
+    {
+      "texto": "hay",
+      "inicio": 14,
+      "fin": 14.08
+    },
+    {
+      "texto": "más:",
+      "inicio": 14.16,
+      "fin": 14.72
+    },
+    {
+      "texto": "la",
+      "inicio": 14.76,
+      "fin": 14.8
+    },
+    {
+      "texto": "zona",
+      "inicio": 14.88,
+      "fin": 15.04
+    },
+    {
+      "texto": "del",
+      "inicio": 15.12,
+      "fin": 15.2
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 15.28,
+      "fin": 15.6
+    },
+    {
+      "texto": "que",
+      "inicio": 15.68,
+      "fin": 15.76
+    },
+    {
+      "texto": "maneja",
+      "inicio": 15.84,
+      "fin": 16.08
+    },
+    {
+      "texto": "tus",
+      "inicio": 16.16,
+      "fin": 16.24
+    },
+    {
+      "texto": "emociones",
+      "inicio": 16.32,
+      "fin": 16.88
+    },
+    {
+      "texto": "puede",
+      "inicio": 17.04,
+      "fin": 17.2
+    },
+    {
+      "texto": "reaccionar",
+      "inicio": 17.28,
+      "fin": 17.76
+    },
+    {
+      "texto": "cerca",
+      "inicio": 17.88,
+      "fin": 18.08
+    },
+    {
+      "texto": "de",
+      "inicio": 18.12,
+      "fin": 18.16
+    },
+    {
+      "texto": "un",
+      "inicio": 18.24,
+      "fin": 18.32
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 18.4,
+      "fin": 18.88
+    },
+    {
+      "texto": "por",
+      "inicio": 19.04,
+      "fin": 19.2
+    },
+    {
+      "texto": "ciento",
+      "inicio": 19.24,
+      "fin": 19.52
+    },
+    {
+      "texto": "más",
+      "inicio": 19.68,
+      "fin": 19.92
+    },
+    {
+      "texto": "fuerte.",
+      "inicio": 20,
+      "fin": 20.56
+    },
+    {
+      "texto": "Por",
+      "inicio": 20.64,
+      "fin": 20.72
+    },
+    {
+      "texto": "eso",
+      "inicio": 20.84,
+      "fin": 20.96
+    },
+    {
+      "texto": "un",
+      "inicio": 21.12,
+      "fin": 21.2
+    },
+    {
+      "texto": "comentario",
+      "inicio": 21.28,
+      "fin": 21.68
+    },
+    {
+      "texto": "cualquiera",
+      "inicio": 21.76,
+      "fin": 22.24
+    },
+    {
+      "texto": "te",
+      "inicio": 22.32,
+      "fin": 22.4
+    },
+    {
+      "texto": "cae",
+      "inicio": 22.48,
+      "fin": 22.64
+    },
+    {
+      "texto": "como",
+      "inicio": 22.72,
+      "fin": 22.96
+    },
+    {
+      "texto": "bomba,",
+      "inicio": 23.04,
+      "fin": 23.52
+    },
+    {
+      "texto": "y",
+      "inicio": 23.6,
+      "fin": 23.68
+    },
+    {
+      "texto": "hasta",
+      "inicio": 23.76,
+      "fin": 23.92
+    },
+    {
+      "texto": "lloras",
+      "inicio": 24,
+      "fin": 24.4
+    },
+    {
+      "texto": "con",
+      "inicio": 24.48,
+      "fin": 24.56
+    },
+    {
+      "texto": "un",
+      "inicio": 24.6,
+      "fin": 24.64
+    },
+    {
+      "texto": "comercial.",
+      "inicio": 24.72,
+      "fin": 25.52
+    },
+    {
+      "texto": "Además,",
+      "inicio": 25.56,
+      "fin": 26.08
+    },
+    {
+      "texto": "se",
+      "inicio": 26.12,
+      "fin": 26.16
+    },
+    {
+      "texto": "te",
+      "inicio": 26.24,
+      "fin": 26.32
+    },
+    {
+      "texto": "olvidan",
+      "inicio": 26.36,
+      "fin": 26.64
+    },
+    {
+      "texto": "las",
+      "inicio": 26.72,
+      "fin": 26.8
+    },
+    {
+      "texto": "cosas,",
+      "inicio": 26.88,
+      "fin": 27.52
+    },
+    {
+      "texto": "reaccionas",
+      "inicio": 27.56,
+      "fin": 28
+    },
+    {
+      "texto": "más",
+      "inicio": 28.08,
+      "fin": 28.24
+    },
+    {
+      "texto": "lento",
+      "inicio": 28.32,
+      "fin": 28.72
+    },
+    {
+      "texto": "y",
+      "inicio": 28.88,
+      "fin": 28.96
+    },
+    {
+      "texto": "bostezas",
+      "inicio": 29,
+      "fin": 29.68
+    },
+    {
+      "texto": "todo",
+      "inicio": 29.76,
+      "fin": 30.08
+    },
+    {
+      "texto": "el",
+      "inicio": 30.12,
+      "fin": 30.16
+    },
+    {
+      "texto": "día.",
+      "inicio": 30.24,
+      "fin": 30.8
+    },
+    {
+      "texto": "La",
+      "inicio": 30.869,
+      "fin": 30.88
+    },
+    {
+      "texto": "buena",
+      "inicio": 30.96,
+      "fin": 31.12
+    },
+    {
+      "texto": "noticia:",
+      "inicio": 31.2,
+      "fin": 31.92
+    },
+    {
+      "texto": "una",
+      "inicio": 32,
+      "fin": 32.08
+    },
+    {
+      "texto": "buena",
+      "inicio": 32.24,
+      "fin": 32.48
+    },
+    {
+      "texto": "noche",
+      "inicio": 32.56,
+      "fin": 32.8
+    },
+    {
+      "texto": "de",
+      "inicio": 32.84,
+      "fin": 32.88
+    },
+    {
+      "texto": "sueño",
+      "inicio": 32.96,
+      "fin": 33.36
+    },
+    {
+      "texto": "suele",
+      "inicio": 33.44,
+      "fin": 33.68
+    },
+    {
+      "texto": "ponerte",
+      "inicio": 33.76,
+      "fin": 34.08
+    },
+    {
+      "texto": "en",
+      "inicio": 34.16,
+      "fin": 34.24
+    },
+    {
+      "texto": "orden",
+      "inicio": 34.4,
+      "fin": 34.56
+    },
+    {
+      "texto": "otra",
+      "inicio": 34.72,
+      "fin": 34.96
+    },
+    {
+      "texto": "vez.",
+      "inicio": 35.04,
+      "fin": 35.6
+    },
+    {
+      "texto": "¿A",
+      "inicio": 35.627,
+      "fin": 35.68
+    },
+    {
+      "texto": "ti",
+      "inicio": 35.76,
+      "fin": 35.84
+    },
+    {
+      "texto": "también",
+      "inicio": 35.92,
+      "fin": 36.16
+    },
+    {
+      "texto": "se",
+      "inicio": 36.24,
+      "fin": 36.32
+    },
+    {
+      "texto": "te",
+      "inicio": 36.36,
+      "fin": 36.4
+    },
+    {
+      "texto": "antoja",
+      "inicio": 36.52,
+      "fin": 36.88
+    },
+    {
+      "texto": "todo",
+      "inicio": 37.04,
+      "fin": 37.2
+    },
+    {
+      "texto": "después",
+      "inicio": 37.32,
+      "fin": 37.6
+    },
+    {
+      "texto": "de",
+      "inicio": 37.64,
+      "fin": 37.68
+    },
+    {
+      "texto": "desvelarte?",
+      "inicio": 37.76,
+      "fin": 38.56
+    }
+  ],
+  "cortes": [
+    0,
+    6.104,
+    13.787,
+    20.52,
+    25.439999999999998,
+    30.749
+  ],
+  "duracion": 40.160000000000004
+}
