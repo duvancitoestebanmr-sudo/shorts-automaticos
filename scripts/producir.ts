@@ -19,6 +19,7 @@ import { enHoraLocal, siguienteHorario, type ConfigPublicacion } from "./horario
 import type { Guion, PropsVideo } from "../src/auto/tipos";
 
 type Registro = { fecha: string; tema: string; titulo: string; carpeta: string; youtubeId: string | null; facebookId?: string | null; publicarEn?: string | null };
+type TemaParrilla = { tema: string; gancho?: string; area?: string; fecha?: string };
 type Config = { voiceId: string; modeloVoz: string; publicacion?: ConfigPublicacion & { programar: boolean } };
 
 const args = process.argv.slice(2);
@@ -37,15 +38,21 @@ const slug = (s: string) =>
 async function main() {
   const config = await leerJson<Config>("produccion/config.json", { voiceId: "MFczlrjgpEos5t8Rwlto", modeloVoz: "eleven_v3" });
   const historial = await leerJson<Registro[]>("produccion/historial.json", []);
-  const pendientes = await leerJson<string[]>("produccion/temas.json", []);
+  // Cada tema puede ser un texto o { tema, gancho, area, fecha } (la parrilla del mes)
+  const pendientes = await leerJson<(string | TemaParrilla)[]>("produccion/temas.json", []);
+  const siguiente = pendientes[0];
+  const temaLista = typeof siguiente === "string" ? siguiente : siguiente?.tema ?? null;
+  const ganchoLista = typeof siguiente === "object" ? siguiente.gancho ?? null : null;
 
   // 1. Tema: el que se pida, el siguiente de la lista, o uno nuevo elegido por Claude
   const guionExistente = valor("--guion"); // reutiliza un guion ya escrito (o editado a mano)
-  const temaPedido = guionExistente ? null : valor("--tema") ?? pendientes[0] ?? null;
+  const temaManual = valor("--tema");
+  const temaPedido = guionExistente ? null : temaManual ?? temaLista;
+  const gancho = temaManual ? null : ganchoLista;
   console.log(`1/4 Guion${guionExistente ? ` (desde ${guionExistente})` : temaPedido ? `: ${temaPedido}` : " (tema nuevo)"}`);
   const guion: Guion = guionExistente
     ? JSON.parse(await readFile(guionExistente, "utf8"))
-    : await escribirGuion(temaPedido, historial.slice(-60).map((h) => h.tema));
+    : await escribirGuion(temaPedido, historial.slice(-60).map((h) => h.tema), gancho);
   console.log(`   "${guion.titulo}" — ${guion.escenas.length} escenas`);
 
   const marca = new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19);
@@ -113,7 +120,7 @@ async function main() {
     publicarEn: publicarEn?.toISOString() ?? null,
   });
   await writeFile("produccion/historial.json", JSON.stringify(historial, null, 2));
-  if (!valor("--tema") && (pendientes[0] === temaPedido || pendientes[0] === guion.tema)) {
+  if (!guionExistente && !temaManual && temaLista && temaPedido === temaLista) {
     await writeFile("produccion/temas.json", JSON.stringify(pendientes.slice(1), null, 2));
   }
   console.log(`Video: ${mp4}`);

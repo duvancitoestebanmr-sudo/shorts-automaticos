@@ -8,7 +8,119 @@ export const CIELOS: Record<Entorno, { sky: string; skyBottom: string; warm: boo
   cocina: { sky: "#ffe7c7", skyBottom: "#ffd09a", warm: true },
   espacio: { sky: "#05061a", skyBottom: "#1d1547", warm: false },
   noche: { sky: "#0f1d45", skyBottom: "#3b2e6e", warm: false },
+  cerebro: { sky: "#1a0b3d", skyBottom: "#5b1f6e", warm: false },
+  cielo: { sky: "#3d8bff", skyBottom: "#ffd9a8", warm: true },
+  navidad: { sky: "#0e2a2a", skyBottom: "#3a1f2e", warm: true },
 };
+
+// Cerebro low-poly: dos hemisferios con surcos y chispas que viajan entre neuronas
+const Cerebro: React.FC<{ t: number }> = ({ t }) => {
+  const chispas = ["#ffd23f", "#4dd6ff", "#ff7ad9", "#7dffb0"];
+  return (
+    <group position={[0, 2.6, -0.5]} rotation={[0.1, t * 0.25, 0]} scale={0.62 + 0.02 * Math.sin(t * 3)}>
+      {[-1, 1].map((lado) => (
+        <group key={lado} position={[lado * 0.95, 0, 0]}>
+          <mesh scale={[1.05, 1.25, 1.7]}>
+            <icosahedronGeometry args={[1.5, 1]} />
+            <Mat color="#ff9fb8" />
+          </mesh>
+          {Array.from({ length: 5 }).map((_, i) => (
+            <mesh key={i} position={[lado * 0.35, 0.9 - i * 0.45, 0]} rotation={[0, Math.PI / 2, 0.3 * lado]} scale={[1.1, 0.5, 1.5]}>
+              <torusGeometry args={[1.3, 0.09, 4, 14, Math.PI]} />
+              <Mat color="#e5708f" />
+            </mesh>
+          ))}
+        </group>
+      ))}
+      {Array.from({ length: 26 }).map((_, i) => {
+        const fase = ((t * 0.8 + i / 26) % 1 + 1) % 1;
+        const a = i * 2.39996;
+        const r = 2.6 + fase * 1.6;
+        const c = chispas[i % chispas.length];
+        return (
+          <mesh key={i} position={[Math.cos(a) * r, Math.sin(a * 1.3) * 1.8, Math.sin(a) * r * 0.8]} scale={0.1 * Math.sin(fase * Math.PI) + 0.02}>
+            <icosahedronGeometry args={[1, 0]} />
+            <Mat color={c} emissive={c} />
+          </mesh>
+        );
+      })}
+    </group>
+  );
+};
+
+const Avion: React.FC<{ t: number }> = ({ t }) => {
+  const x = -14 + ((t * 3) % 28);
+  return (
+    <group position={[x, 7.5, -10]} rotation={[0, 0, 0.05]}>
+      <mesh rotation={[0, 0, Math.PI / 2]}>
+        <cylinderGeometry args={[0.35, 0.25, 3.2, 8]} />
+        <Mat color="#f4f6fb" />
+      </mesh>
+      <mesh position={[0, 0, 0]}>
+        <boxGeometry args={[0.8, 0.08, 3.4]} />
+        <Mat color="#d9dde8" />
+      </mesh>
+      <mesh position={[-1.4, 0.45, 0]}>
+        <boxGeometry args={[0.5, 0.8, 0.08]} />
+        <Mat color="#e0574a" />
+      </mesh>
+      {/* estela */}
+      {Array.from({ length: 10 }).map((_, i) => (
+        <mesh key={i} position={[-2 - i * 0.9, 0, 0]} scale={0.18 + i * 0.03}>
+          <icosahedronGeometry args={[1, 0]} />
+          <Mat color="#ffffff" opacity={Math.max(0.1, 0.8 - i * 0.07)} />
+        </mesh>
+      ))}
+    </group>
+  );
+};
+
+const Luces: React.FC<{ t: number; y: number; z: number; ancho: number }> = ({ t, y, z, ancho }) => {
+  const colores = ["#ff4d4d", "#ffd23f", "#4dff88", "#4dc3ff", "#ff7ad9"];
+  return (
+    <>
+      {Array.from({ length: 22 }).map((_, i) => {
+        const x = -ancho / 2 + (ancho * i) / 21;
+        const on = Math.sin(t * 4 + i * 1.7) > -0.3;
+        const c = colores[i % colores.length];
+        return (
+          <mesh key={i} position={[x, y - 0.35 * Math.sin((i / 21) * Math.PI), z]} scale={on ? 0.16 : 0.1}>
+            <icosahedronGeometry args={[1, 0]} />
+            <Mat color={c} emissive={on ? c : undefined} />
+          </mesh>
+        );
+      })}
+    </>
+  );
+};
+
+const Arbolito: React.FC<{ t: number; position: [number, number, number] }> = ({ t, position }) => (
+  <group position={position}>
+    <Block size={[0.4, 0.8, 0.4]} position={[0, 0.4, 0]} color="#6b4226" />
+    {[0, 1, 2].map((i) => (
+      <mesh key={i} position={[0, 1.4 + i * 1.0, 0]}>
+        <coneGeometry args={[1.7 - i * 0.45, 1.6, 7]} />
+        <Mat color={["#1f7a3f", "#249049", "#2ba554"][i]} />
+      </mesh>
+    ))}
+    <mesh position={[0, 4.3, 0]} rotation={[0, t, 0]} scale={0.35}>
+      <octahedronGeometry args={[1, 0]} />
+      <Mat color="#ffd23f" emissive="#ffd23f" />
+    </mesh>
+    {Array.from({ length: 12 }).map((_, i) => {
+      const a = i * 2.39996;
+      const h = 1.1 + (i % 4) * 0.75;
+      const r = 1.45 - (h - 1.1) * 0.38;
+      const c = ["#ff4d4d", "#ffd23f", "#4dc3ff"][i % 3];
+      return (
+        <mesh key={i} position={[Math.cos(a) * r, h, Math.sin(a) * r]} scale={0.14}>
+          <icosahedronGeometry args={[1, 0]} />
+          <Mat color={c} emissive={Math.sin(t * 3 + i) > 0 ? c : undefined} />
+        </mesh>
+      );
+    })}
+  </group>
+);
 
 const Estrellas: React.FC<{ t: number }> = ({ t }) => (
   <>
@@ -143,6 +255,57 @@ export const Escenario: React.FC<{ entorno: Entorno; t: number }> = ({ entorno, 
             <mesh key={i} position={[-8 + i * 2.6, 0.02, -3 - (i % 3) * 2]} rotation={[-Math.PI / 2, 0, 0]}>
               <ringGeometry args={[0.4, 0.7, 12]} />
               <Mat color="#7d7d8c" />
+            </mesh>
+          ))}
+        </>
+      );
+    case "cerebro":
+      return <Cerebro t={t} />;
+    case "cielo":
+      return (
+        <>
+          {/* mar de nubes */}
+          {Array.from({ length: 14 }).map((_, i) => (
+            <Cloud key={i} position={[-12 + (i % 7) * 4 + ((t * 0.4) % 4), -2.6 - Math.floor(i / 7) * 0.8, -3 - Math.floor(i / 7) * 5]} scale={2} />
+          ))}
+          <mesh position={[6, 9, -22]}>
+            <icosahedronGeometry args={[3, 1]} />
+            <meshBasicMaterial color="#fff1b8" />
+          </mesh>
+          <Cloud position={[-5, 6, -14]} scale={1.4} />
+          <Avion t={t} />
+        </>
+      );
+    case "navidad":
+      return (
+        <>
+          <mesh rotation={[-Math.PI / 2, 0, 0]}>
+            <planeGeometry args={[30, 30]} />
+            <Mat color="#7a4a35" />
+          </mesh>
+          <Block size={[20, 9, 0.3]} position={[0, 4.5, -3.5]} color="#3d5a4a" />
+          <Luces t={t} y={6.2} z={-3.3} ancho={14} />
+          <Arbolito t={t} position={[-3.2, 0, -1.8]} />
+          {[
+            [-1.4, "#e0574a", "#ffd23f"],
+            [-4.6, "#4dc3ff", "#ffffff"],
+            [-2.2, "#ffd23f", "#e0574a"],
+          ].map(([x, c, cinta], i) => (
+            <group key={i} position={[x as number, 0.35, -0.6 + i * 0.3]}>
+              <Block size={[0.8, 0.7, 0.8]} color={c as string} />
+              <Block size={[0.82, 0.72, 0.16]} color={cinta as string} />
+            </group>
+          ))}
+          {/* ventana con nieve */}
+          <Block size={[2.6, 2.6, 0.1]} position={[3.4, 4.4, -3.3]} color="#ffffff" />
+          <mesh position={[3.4, 4.4, -3.22]}>
+            <planeGeometry args={[2.3, 2.3]} />
+            <meshBasicMaterial color="#1b2d5e" />
+          </mesh>
+          {Array.from({ length: 12 }).map((_, i) => (
+            <mesh key={i} position={[2.4 + (i % 4) * 0.65, 5.4 - (((t * 0.6 + i * 0.37) % 1) * 2), -3.15]} scale={0.06}>
+              <icosahedronGeometry args={[1, 0]} />
+              <meshBasicMaterial color="#ffffff" />
             </mesh>
           ))}
         </>

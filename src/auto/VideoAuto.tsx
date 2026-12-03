@@ -25,6 +25,10 @@ const Subtitulos: React.FC<{ palabras: Palabra[] }> = ({ palabras }) => {
   const pop = spring({ frame: frame - Math.round(p.inicio * fps), fps, config: { damping: 12, mass: 0.5 } });
   const texto = limpiar(p.texto);
   if (!texto) return null;
+  const clave = resaltar(p.texto);
+  // las palabras clave saltan más grandes y con un pequeño giro
+  const giro = clave ? (idx % 2 ? 3 : -3) : 0;
+  const extra = clave ? 1.08 : 1;
   return (
     <AbsoluteFill style={{ alignItems: "center", pointerEvents: "none" }}>
       <div
@@ -34,11 +38,11 @@ const Subtitulos: React.FC<{ palabras: Palabra[] }> = ({ palabras }) => {
           fontFamily,
           fontWeight: 700,
           fontSize: texto.length > 11 ? 96 : 118,
-          color: resaltar(p.texto) ? "#FFD23F" : "#FFFFFF",
+          color: clave ? "#FFD23F" : "#FFFFFF",
           WebkitTextStroke: "14px #111",
           paintOrder: "stroke fill",
           textShadow: "0 10px 0 rgba(0,0,0,0.35)",
-          transform: `scale(${interpolate(pop, [0, 1], [0.7, 1])})`,
+          transform: `scale(${interpolate(pop, [0, 1], [0.6, extra])}) rotate(${giro}deg)`,
         }}
       >
         {texto}
@@ -47,19 +51,64 @@ const Subtitulos: React.FC<{ palabras: Palabra[] }> = ({ palabras }) => {
   );
 };
 
+// Entrada de cada escena (menos la primera): se alternan 3 estilos para que los cortes tengan energía
+const Transicion: React.FC<{ indice: number; children: React.ReactNode }> = ({ indice, children }) => {
+  const frame = useCurrentFrame();
+  if (indice === 0) return <>{children}</>;
+  const p = interpolate(frame, [0, 9], [0, 1], { extrapolateRight: "clamp", easing: (x) => 1 - Math.pow(1 - x, 3) });
+  const estilo = indice % 3;
+  const transform =
+    estilo === 0
+      ? `scale(${1.3 - 0.3 * p})` // zoom de golpe
+      : estilo === 1
+        ? `translateX(${(1 - p) * 100}%) rotate(${(1 - p) * 4}deg)` // barrido lateral
+        : `scale(${1.12 - 0.12 * p})`; // destello
+  const destello = estilo === 2 ? interpolate(frame, [0, 7], [0.85, 0], { extrapolateRight: "clamp" }) : 0;
+  return (
+    <AbsoluteFill style={{ transform }}>
+      {children}
+      {destello > 0 ? <AbsoluteFill style={{ backgroundColor: "#fff", opacity: destello }} /> : null}
+    </AbsoluteFill>
+  );
+};
+
+// Barra de progreso arriba: muestra que el video es corto y anima a verlo completo
+const BarraProgreso: React.FC<{ total: number }> = ({ total }) => {
+  const frame = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 14, background: "rgba(0,0,0,0.35)" }} />
+      <div
+        style={{
+          position: "absolute",
+          top: 0,
+          left: 0,
+          height: 14,
+          width: `${Math.min(100, (frame / Math.max(1, total - 1)) * 100)}%`,
+          background: "linear-gradient(90deg, #FFD23F, #ff7a3d)",
+          borderRadius: "0 7px 7px 0",
+        }}
+      />
+    </AbsoluteFill>
+  );
+};
+
 export const VideoAuto: React.FC<PropsVideo> = ({ guion, audio, palabras, cortes, duracion }) => {
   const total = Math.round(duracion * FPS_AUTO);
   return (
-    <AbsoluteFill style={{ backgroundColor: "#000" }}>
+    <AbsoluteFill style={{ backgroundColor: "#000", overflow: "hidden" }}>
       {guion.escenas.map((escena, i) => {
         const desde = Math.round(cortes[i] * FPS_AUTO);
         const hasta = i + 1 < cortes.length ? Math.round(cortes[i + 1] * FPS_AUTO) : total;
         return (
           <Sequence key={i} from={desde} durationInFrames={Math.max(1, hasta - desde)} name={`${i + 1}-${escena.tipo}`}>
-            <EscenaAuto escena={escena} primera={i === 0} />
+            <Transicion indice={i}>
+              <EscenaAuto escena={escena} primera={i === 0} indice={i} />
+            </Transicion>
           </Sequence>
         );
       })}
+      <BarraProgreso total={total} />
       <Subtitulos palabras={palabras} />
       {audio ? <Html5Audio src={staticFile(audio)} /> : null}
     </AbsoluteFill>

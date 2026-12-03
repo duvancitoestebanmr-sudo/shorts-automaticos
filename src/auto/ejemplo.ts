@@ -6,11 +6,13 @@ const escenas: PropsVideo["guion"]["escenas"] = [
   { tipo: "comparacion", voz: "Un perro reconoce unas 165 palabras. Un gato, su nombre... y unas pocas más.", rotulo: "", entorno: "casa", personaje: "ninguno", accion: "quieto", items: [], comparacion: { etiquetaA: "🐱 Gato", valorA: 25, etiquetaB: "🐶 Perro", valorB: 165, unidad: "palabras" } },
   { tipo: "lista", voz: "Cuando lo llamas, mueve las orejas, gira la cola y sigue durmiendo.", rotulo: "TE ESCUCHA, PERO…", entorno: "casa", personaje: "gato", accion: "quieto", items: ["👂 Mueve las orejas", "🐾 Gira la cola", "😴 Sigue durmiendo"], comparacion: null },
   { tipo: "escena", voz: "No es que no te quiera: es que decide cuándo responder.", rotulo: "ÉL DECIDE CUÁNDO", entorno: "parque", personaje: "gato", accion: "caminar", items: [], comparacion: null },
-  { tipo: "cierre", voz: "¿Tu gato también te ignora? Cuéntamelo.", rotulo: "¿TU GATO TAMBIÉN? 🐱", entorno: "casa", personaje: "gato", accion: "saltar", items: [], comparacion: null },
+  { tipo: "escena", voz: "Su cerebro reconoce tu voz entre muchas otras.", rotulo: "RECONOCE TU VOZ 🧠", entorno: "cerebro", personaje: "ninguno", accion: "quieto", items: [], comparacion: null },
+  { tipo: "dato", voz: "Y lo hace desde unos 2.500 años de convivir con nosotros.", rotulo: "AÑOS A NUESTRO LADO", entorno: "cielo", personaje: "ninguno", accion: "quieto", items: [], comparacion: null, cifra: { valor: 2500, unidad: "años" } },
+  { tipo: "cierre", voz: "¿Tu gato también te ignora? Cuéntamelo.", rotulo: "¿TU GATO TAMBIÉN? 🐱", entorno: "navidad", personaje: "gato", accion: "saltar", items: [], comparacion: null },
 ];
 
-const cortes = [0, 3.5, 8.5, 13.5, 17.5];
-const duracion = 21;
+const cortes = [0, 3.5, 8.5, 13.5, 17.5, 21, 25];
+const duracion = 29;
 
 // reparte palabras de forma pareja dentro de cada escena
 const palabras = escenas.flatMap((e, i) => {

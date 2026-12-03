@@ -1,6 +1,7 @@
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { CameraRig, Dog, Lights, Mat, Person } from "../three/parts";
 import { Pill, Stage, Sticker, ease } from "../scenes/common";
+import { fontFamily } from "../font";
 import { CIELOS, Escenario } from "./Entornos";
 import type { Accion, EscenaGuion, Personaje } from "./tipos";
 
@@ -143,7 +144,86 @@ const Corazones: React.FC = () => {
   );
 };
 
-export const EscenaAuto: React.FC<{ escena: EscenaGuion; primera: boolean }> = ({ escena, primera }) => {
+// Cifra grande que cuenta hacia arriba (escena "dato")
+const formatoCifra = (n: number, decimales: number) => {
+  const [ent, dec] = n.toFixed(decimales).split(".");
+  return ent.replace(/\B(?=(\d{3})+(?!\d))/g, ".") + (dec ? `,${dec}` : "");
+};
+
+const Cifra: React.FC<{ valor: number; unidad: string }> = ({ valor, unidad }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const decimales = Number.isInteger(valor) ? 0 : 1;
+  const cuenta = ease(frame, 4, 4 + fps * 1.3, 0, valor);
+  const llego = frame >= 4 + fps * 1.3;
+  const golpe = llego ? 1 + 0.12 * Math.exp(-(frame - (4 + fps * 1.3)) / 5) : 1;
+  const entra = ease(frame, 0, 8, 0, 1);
+  const texto = formatoCifra(cuenta, decimales);
+  return (
+    <AbsoluteFill style={{ alignItems: "center", pointerEvents: "none" }}>
+      <div
+        style={{
+          position: "absolute",
+          top: 470,
+          textAlign: "center",
+          fontFamily,
+          fontWeight: 700,
+          transform: `scale(${entra * golpe})`,
+        }}
+      >
+        <div
+          style={{
+            fontSize: texto.length > 7 ? 190 : 250,
+            lineHeight: 1,
+            color: "#FFD23F",
+            WebkitTextStroke: "20px #111",
+            paintOrder: "stroke fill",
+            textShadow: "0 16px 0 rgba(0,0,0,0.35)",
+          }}
+        >
+          {texto}
+        </div>
+        <div
+          style={{
+            fontSize: 96,
+            color: "#fff",
+            WebkitTextStroke: "14px #111",
+            paintOrder: "stroke fill",
+            marginTop: 10,
+            opacity: ease(frame, 10, 20, 0, 1),
+          }}
+        >
+          {unidad}
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+type V3 = [number, number, number];
+
+// Movimiento de cámara distinto en cada escena para que la imagen nunca se sienta quieta
+const camara = (estilo: number, k: number, x: number, foco: number): { position: V3; lookAt: V3 } => {
+  const mira: V3 = [x, foco, 0];
+  switch (estilo) {
+    case 1: // empuje frontal rápido (ganchos)
+      return { position: [x + 0.8, foco + 1.2, 13 - 4 * k], lookAt: mira };
+    case 2: {
+      // órbita alrededor del protagonista
+      const a = -0.7 + 1.4 * k;
+      return { position: [x + Math.sin(a) * 8, foco + 1.6, Math.cos(a) * 8], lookAt: mira };
+    }
+    case 3: // picado: baja desde arriba
+      return { position: [x + 1, foco + 8 - 4.5 * k, 6.5], lookAt: [x, foco - 0.4, 0] };
+    case 4: // contrapicado: desde abajo, deslizándose
+      return { position: [x - 4 + 2.5 * k, 0.4, 7 - 1.5 * k], lookAt: [x, foco + 0.9, 0] };
+    default: // diagonal clásica
+      return { position: [x + 5.6 - 1.4 * k, foco + 1.8 - 0.8 * k, 8.5 - 2.2 * k], lookAt: [x + 0.6, foco, 0] };
+  }
+};
+const ROTACION = [2, 4, 3, 0];
+
+export const EscenaAuto: React.FC<{ escena: EscenaGuion; primera: boolean; indice?: number }> = ({ escena, primera, indice = 0 }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
   const t = frame / fps;
@@ -153,19 +233,23 @@ export const EscenaAuto: React.FC<{ escena: EscenaGuion; primera: boolean }> = (
     return <Comparacion escena={escena} />;
   }
 
-  const cielo = CIELOS[escena.entorno];
+  const cielo = CIELOS[escena.entorno] ?? CIELOS.parque;
   const camina = escena.accion === "caminar";
   const x = camina ? interpolate(frame, [0, durationInFrames], [-2.5, 2.5]) : 0;
   const cierre = escena.tipo === "cierre";
+  const dato = escena.tipo === "dato" && escena.cifra;
+  const foco = escena.entorno === "cerebro" ? 2.6 : escena.entorno === "cielo" ? 3 : 1.2;
+  // el gancho entra con un empuje rápido (en 1 segundo) para atrapar desde el primer fotograma
+  const kGancho = ease(frame, 0, fps * 1.2, 0, 1) * 0.7 + 0.3 * k;
+  const estilo = escena.tipo === "gancho" ? 1 : cierre ? 0 : ROTACION[(indice - 1 + 4) % 4];
+  const cam = camara(estilo, escena.tipo === "gancho" ? kGancho : k, x, foco);
+  if (cierre) cam.position[1] += 3 * k;
 
   return (
     <AbsoluteFill>
       <Stage sky={cielo.sky} skyBottom={cielo.skyBottom}>
         <Lights warm={cielo.warm} />
-        <CameraRig
-          position={[x + 5.6 - 1.4 * k, 3.0 - 0.8 * k + (cierre ? 3 * k : 0), 8.5 - 2.2 * k]}
-          lookAt={[x + 0.6, 1.2, 0]}
-        />
+        <CameraRig position={cam.position} lookAt={cam.lookAt} />
         <Escenario entorno={escena.entorno} t={t} />
         {cierre ? (
           <>
@@ -186,8 +270,9 @@ export const EscenaAuto: React.FC<{ escena: EscenaGuion; primera: boolean }> = (
         ) : (
           <Protagonista personaje={escena.personaje} accion={escena.accion} t={t} x={x} />
         )}
-        {escena.tipo === "lista" || escena.accion === "olfatear" ? <Particulas t={t} /> : null}
+        {escena.tipo === "lista" || escena.tipo === "dato" || escena.accion === "olfatear" ? <Particulas t={t} /> : null}
       </Stage>
+      {dato ? <Cifra valor={escena.cifra!.valor} unidad={escena.cifra!.unidad} /> : null}
       {escena.rotulo ? (
         <Sticker
           text={escena.rotulo}
