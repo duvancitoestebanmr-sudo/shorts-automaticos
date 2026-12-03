@@ -1,0 +1,68 @@
+{
+  "tema": "Por qué la cebolla te hace llorar y cómo evitarlo",
+  "titulo": "La cebolla no te pone triste: te está atacando 🧅",
+  "descripcion": "Al cortar una cebolla rompes sus células y se mezclan sustancias que normalmente están separadas. Esa reacción crea un gas que llega a tus ojos, y ellos producen lágrimas para limpiarlo. Enfriarla, usar un cuchillo afilado y dejar la raíz para el final ayuda a llorar menos.",
+  "hashtags": [
+    "#curiosidades",
+    "#datoscuriosos",
+    "#cebolla",
+    "#cocina",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "No estás triste. Esa cebolla te está atacando, literal.",
+      "rotulo": "LA CEBOLLA TE ATACA 🧅",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Cuando la cortas, rompes sus células y se mezclan sustancias que estaban separadas. Es su forma de defenderse de quien intenta morderla.",
+      "rotulo": "SU ARMA SECRETA 🛡️",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Esa mezcla crea un gas invisible que flota hasta tus ojos. Ellos lo detectan como algo irritante y sueltan lágrimas para lavarlo.",
+      "rotulo": "UN GAS INVISIBLE 💨",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null
+    },
+    {
+      "tipo": "lista",
+      "voz": "[playful] Pero puedes ganarle. Déjala un rato en el refrigerador: el frío hace que suelte menos gas. Usa un cuchillo bien afilado, que rompe menos células. Y deja la raíz para el final.",
+      "rotulo": "CÓMO GANARLE 💪",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [
+        "❄️ Enfríala antes",
+        "🔪 Cuchillo afilado",
+        "🌱 Raíz al final"
+      ],
+      "comparacion": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] Así que no es drama, es química. ¿Tú lloras con la cebolla o ya tienes tu propio truco?",
+      "rotulo": "ES QUÍMICA, NO DRAMA 🧪",
+      "entorno": "cocina",
+      "personaje": "gato",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null
+    }
+  ]
+}

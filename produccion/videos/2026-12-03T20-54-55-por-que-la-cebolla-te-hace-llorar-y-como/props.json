@@ -1,0 +1,596 @@
+{
+  "guion": {
+    "tema": "Por qué la cebolla te hace llorar y cómo evitarlo",
+    "titulo": "La cebolla no te pone triste: te está atacando 🧅",
+    "descripcion": "Al cortar una cebolla rompes sus células y se mezclan sustancias que normalmente están separadas. Esa reacción crea un gas que llega a tus ojos, y ellos producen lágrimas para limpiarlo. Enfriarla, usar un cuchillo afilado y dejar la raíz para el final ayuda a llorar menos.",
+    "hashtags": [
+      "#curiosidades",
+      "#datoscuriosos",
+      "#cebolla",
+      "#cocina",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "No estás triste. Esa cebolla te está atacando, literal.",
+        "rotulo": "LA CEBOLLA TE ATACA 🧅",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Cuando la cortas, rompes sus células y se mezclan sustancias que estaban separadas. Es su forma de defenderse de quien intenta morderla.",
+        "rotulo": "SU ARMA SECRETA 🛡️",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Esa mezcla crea un gas invisible que flota hasta tus ojos. Ellos lo detectan como algo irritante y sueltan lágrimas para lavarlo.",
+        "rotulo": "UN GAS INVISIBLE 💨",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "[playful] Pero puedes ganarle. Déjala un rato en el refrigerador: el frío hace que suelte menos gas. Usa un cuchillo bien afilado, que rompe menos células. Y deja la raíz para el final.",
+        "rotulo": "CÓMO GANARLE 💪",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [
+          "❄️ Enfríala antes",
+          "🔪 Cuchillo afilado",
+          "🌱 Raíz al final"
+        ],
+        "comparacion": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] Así que no es drama, es química. ¿Tú lloras con la cebolla o ya tienes tu propio truco?",
+        "rotulo": "ES QUÍMICA, NO DRAMA 🧪",
+        "entorno": "cocina",
+        "personaje": "gato",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-03T20-54-55.mp3",
+  "palabras": [
+    {
+      "texto": "No",
+      "inicio": 0,
+      "fin": 0.12
+    },
+    {
+      "texto": "estás",
+      "inicio": 0.16,
+      "fin": 0.4
+    },
+    {
+      "texto": "triste.",
+      "inicio": 0.48,
+      "fin": 0.96
+    },
+    {
+      "texto": "Esa",
+      "inicio": 1.36,
+      "fin": 1.52
+    },
+    {
+      "texto": "cebolla",
+      "inicio": 1.6,
+      "fin": 2
+    },
+    {
+      "texto": "te",
+      "inicio": 2.08,
+      "fin": 2.16
+    },
+    {
+      "texto": "está",
+      "inicio": 2.24,
+      "fin": 2.4
+    },
+    {
+      "texto": "atacando,",
+      "inicio": 2.56,
+      "fin": 3.36
+    },
+    {
+      "texto": "literal.",
+      "inicio": 3.44,
+      "fin": 4.2
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 4.507,
+      "fin": 4.56
+    },
+    {
+      "texto": "la",
+      "inicio": 4.64,
+      "fin": 4.72
+    },
+    {
+      "texto": "cortas,",
+      "inicio": 4.8,
+      "fin": 5.36
+    },
+    {
+      "texto": "rompes",
+      "inicio": 5.44,
+      "fin": 5.76
+    },
+    {
+      "texto": "sus",
+      "inicio": 5.84,
+      "fin": 5.92
+    },
+    {
+      "texto": "células",
+      "inicio": 5.96,
+      "fin": 6.4
+    },
+    {
+      "texto": "y",
+      "inicio": 6.48,
+      "fin": 6.56
+    },
+    {
+      "texto": "se",
+      "inicio": 6.6,
+      "fin": 6.64
+    },
+    {
+      "texto": "mezclan",
+      "inicio": 6.72,
+      "fin": 7.04
+    },
+    {
+      "texto": "sustancias",
+      "inicio": 7.08,
+      "fin": 7.6
+    },
+    {
+      "texto": "que",
+      "inicio": 7.64,
+      "fin": 7.68
+    },
+    {
+      "texto": "estaban",
+      "inicio": 7.76,
+      "fin": 8.08
+    },
+    {
+      "texto": "separadas.",
+      "inicio": 8.16,
+      "fin": 8.88
+    },
+    {
+      "texto": "Es",
+      "inicio": 9.04,
+      "fin": 9.12
+    },
+    {
+      "texto": "su",
+      "inicio": 9.2,
+      "fin": 9.28
+    },
+    {
+      "texto": "forma",
+      "inicio": 9.36,
+      "fin": 9.6
+    },
+    {
+      "texto": "de",
+      "inicio": 9.64,
+      "fin": 9.68
+    },
+    {
+      "texto": "defenderse",
+      "inicio": 9.76,
+      "fin": 10.32
+    },
+    {
+      "texto": "de",
+      "inicio": 10.4,
+      "fin": 10.48
+    },
+    {
+      "texto": "quien",
+      "inicio": 10.52,
+      "fin": 10.64
+    },
+    {
+      "texto": "intenta",
+      "inicio": 10.72,
+      "fin": 11.12
+    },
+    {
+      "texto": "morderla.",
+      "inicio": 11.2,
+      "fin": 11.84
+    },
+    {
+      "texto": "Esa",
+      "inicio": 12,
+      "fin": 12.16
+    },
+    {
+      "texto": "mezcla",
+      "inicio": 12.24,
+      "fin": 12.64
+    },
+    {
+      "texto": "crea",
+      "inicio": 12.72,
+      "fin": 12.92
+    },
+    {
+      "texto": "un",
+      "inicio": 12.96,
+      "fin": 13.04
+    },
+    {
+      "texto": "gas",
+      "inicio": 13.12,
+      "fin": 13.28
+    },
+    {
+      "texto": "invisible",
+      "inicio": 13.6,
+      "fin": 13.92
+    },
+    {
+      "texto": "que",
+      "inicio": 14,
+      "fin": 14.08
+    },
+    {
+      "texto": "flota",
+      "inicio": 14.24,
+      "fin": 14.56
+    },
+    {
+      "texto": "hasta",
+      "inicio": 14.613,
+      "fin": 14.72
+    },
+    {
+      "texto": "tus",
+      "inicio": 14.8,
+      "fin": 14.96
+    },
+    {
+      "texto": "ojos.",
+      "inicio": 15.04,
+      "fin": 15.68
+    },
+    {
+      "texto": "Ellos",
+      "inicio": 15.76,
+      "fin": 16
+    },
+    {
+      "texto": "lo",
+      "inicio": 16.04,
+      "fin": 16.08
+    },
+    {
+      "texto": "detectan",
+      "inicio": 16.16,
+      "fin": 16.56
+    },
+    {
+      "texto": "como",
+      "inicio": 16.64,
+      "fin": 16.8
+    },
+    {
+      "texto": "algo",
+      "inicio": 16.88,
+      "fin": 16.96
+    },
+    {
+      "texto": "irritante",
+      "inicio": 17.04,
+      "fin": 17.6
+    },
+    {
+      "texto": "y",
+      "inicio": 17.68,
+      "fin": 17.76
+    },
+    {
+      "texto": "sueltan",
+      "inicio": 17.84,
+      "fin": 18.16
+    },
+    {
+      "texto": "lágrimas",
+      "inicio": 18.24,
+      "fin": 18.72
+    },
+    {
+      "texto": "para",
+      "inicio": 18.8,
+      "fin": 18.88
+    },
+    {
+      "texto": "lavarlo.",
+      "inicio": 18.96,
+      "fin": 19.52
+    },
+    {
+      "texto": "Pero",
+      "inicio": 19.747,
+      "fin": 19.92
+    },
+    {
+      "texto": "puedes",
+      "inicio": 20,
+      "fin": 20.32
+    },
+    {
+      "texto": "ganarle.",
+      "inicio": 20.4,
+      "fin": 21.04
+    },
+    {
+      "texto": "Déjala",
+      "inicio": 21.2,
+      "fin": 21.44
+    },
+    {
+      "texto": "un",
+      "inicio": 21.52,
+      "fin": 21.6
+    },
+    {
+      "texto": "rato",
+      "inicio": 21.64,
+      "fin": 21.84
+    },
+    {
+      "texto": "en",
+      "inicio": 21.88,
+      "fin": 21.92
+    },
+    {
+      "texto": "el",
+      "inicio": 21.96,
+      "fin": 22
+    },
+    {
+      "texto": "refrigerador:",
+      "inicio": 22.08,
+      "fin": 22.96
+    },
+    {
+      "texto": "el",
+      "inicio": 23,
+      "fin": 23.04
+    },
+    {
+      "texto": "frío",
+      "inicio": 23.2,
+      "fin": 23.52
+    },
+    {
+      "texto": "hace",
+      "inicio": 23.6,
+      "fin": 23.76
+    },
+    {
+      "texto": "que",
+      "inicio": 23.84,
+      "fin": 23.92
+    },
+    {
+      "texto": "suelte",
+      "inicio": 23.96,
+      "fin": 24.24
+    },
+    {
+      "texto": "menos",
+      "inicio": 24.4,
+      "fin": 24.64
+    },
+    {
+      "texto": "gas.",
+      "inicio": 24.72,
+      "fin": 25.28
+    },
+    {
+      "texto": "Usa",
+      "inicio": 25.36,
+      "fin": 25.48
+    },
+    {
+      "texto": "un",
+      "inicio": 25.52,
+      "fin": 25.56
+    },
+    {
+      "texto": "cuchillo",
+      "inicio": 25.6,
+      "fin": 26
+    },
+    {
+      "texto": "bien",
+      "inicio": 26.16,
+      "fin": 26.4
+    },
+    {
+      "texto": "afilado,",
+      "inicio": 26.48,
+      "fin": 27.04
+    },
+    {
+      "texto": "que",
+      "inicio": 27.08,
+      "fin": 27.12
+    },
+    {
+      "texto": "rompe",
+      "inicio": 27.2,
+      "fin": 27.52
+    },
+    {
+      "texto": "menos",
+      "inicio": 27.6,
+      "fin": 27.84
+    },
+    {
+      "texto": "células.",
+      "inicio": 27.88,
+      "fin": 28.64
+    },
+    {
+      "texto": "Y",
+      "inicio": 28.68,
+      "fin": 28.72
+    },
+    {
+      "texto": "deja",
+      "inicio": 28.8,
+      "fin": 29.12
+    },
+    {
+      "texto": "la",
+      "inicio": 29.16,
+      "fin": 29.2
+    },
+    {
+      "texto": "raíz",
+      "inicio": 29.28,
+      "fin": 29.6
+    },
+    {
+      "texto": "para",
+      "inicio": 29.68,
+      "fin": 29.84
+    },
+    {
+      "texto": "el",
+      "inicio": 29.867,
+      "fin": 29.893
+    },
+    {
+      "texto": "final.",
+      "inicio": 29.92,
+      "fin": 30.32
+    },
+    {
+      "texto": "Así",
+      "inicio": 30.693,
+      "fin": 30.8
+    },
+    {
+      "texto": "que",
+      "inicio": 30.88,
+      "fin": 31.04
+    },
+    {
+      "texto": "no",
+      "inicio": 31.28,
+      "fin": 31.36
+    },
+    {
+      "texto": "es",
+      "inicio": 31.4,
+      "fin": 31.44
+    },
+    {
+      "texto": "drama,",
+      "inicio": 31.52,
+      "fin": 32.08
+    },
+    {
+      "texto": "es",
+      "inicio": 32.16,
+      "fin": 32.32
+    },
+    {
+      "texto": "química.",
+      "inicio": 32.4,
+      "fin": 33.2
+    },
+    {
+      "texto": "¿Tú",
+      "inicio": 33.227,
+      "fin": 33.32
+    },
+    {
+      "texto": "lloras",
+      "inicio": 33.36,
+      "fin": 33.6
+    },
+    {
+      "texto": "con",
+      "inicio": 33.68,
+      "fin": 33.76
+    },
+    {
+      "texto": "la",
+      "inicio": 33.8,
+      "fin": 33.84
+    },
+    {
+      "texto": "cebolla",
+      "inicio": 33.92,
+      "fin": 34.32
+    },
+    {
+      "texto": "o",
+      "inicio": 34.48,
+      "fin": 34.72
+    },
+    {
+      "texto": "ya",
+      "inicio": 34.8,
+      "fin": 34.96
+    },
+    {
+      "texto": "tienes",
+      "inicio": 35,
+      "fin": 35.2
+    },
+    {
+      "texto": "tu",
+      "inicio": 35.28,
+      "fin": 35.36
+    },
+    {
+      "texto": "propio",
+      "inicio": 35.44,
+      "fin": 35.6
+    },
+    {
+      "texto": "truco?",
+      "inicio": 35.68,
+      "fin": 36.32
+    }
+  ],
+  "cortes": [
+    0,
+    4.387,
+    11.88,
+    19.627,
+    30.573
+  ],
+  "duracion": 37.92
+}
