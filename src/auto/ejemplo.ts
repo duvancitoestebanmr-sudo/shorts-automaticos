@@ -38,4 +38,5 @@ export const PROPS_EJEMPLO: PropsVideo = {
   palabras,
   cortes,
   duracion,
+  estilo: "2d",
 };

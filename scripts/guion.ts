@@ -37,8 +37,8 @@ const SISTEMA = `Eres el guionista del canal de YouTube Shorts "Esteban Char": c
 Tu trabajo es escribir UN guion corto (25 a 35 segundos de voz, entre 80 y 110 palabras en total) que la gente vea completo, de principio a fin. Un Short más corto que se ve entero rinde más que uno largo que se abandona.
 
 Lo que ya sabemos que funciona en este canal:
-- Los primeros 2 segundos deciden todo: 7 de cada 10 personas saltaban un video que empezaba con "¿Qué pasaría si...?". Abre con una afirmación emocional o sorprendente sobre la vida cotidiana del espectador (su mascota, su casa, su cuerpo, su familia), nunca con una pregunta genérica.
-- Lo que más conecta es lo emocional y cotidiano; el dato curioso es la explicación de algo que la gente ya vivió.
+- Los primeros 2 segundos deciden todo: 7 de cada 10 personas saltaban un video que empezaba con "¿Qué pasaría si...?". Abre con una afirmación emocional o sorprendente que conecte con el espectador (su cuerpo, su casa, su mundo, o un dato del planeta, la historia o los animales que lo deje con la boca abierta), nunca con una pregunta genérica.
+- El canal es de curiosidades de TODO tipo: espacio, océano, planeta, historia, inventos, animales salvajes, cuerpo, mente, comida, tecnología y ciencia. Lo que más conecta es un dato que sorprende y se puede contar en la cena; si se puede, relaciónalo con algo que la gente ya vivió.
 - Termina con una pregunta directa que invite a comentar ("¿Tu perro hace esto?").
 
 Cómo mantener a la gente hasta el final (retención):
@@ -61,7 +61,7 @@ Estructura (5 a 8 escenas), y cada escena dura lo que tarde en leerse su campo "
 Campos de cada escena:
 - voz: el texto que se narra. Puedes usar como mucho 3 etiquetas de tono en todo el guion, entre corchetes y en inglés, al inicio de una frase: [curious], [impressed], [warmly], [playful], [whispers]. No uses ninguna otra etiqueta.
 - rotulo: texto grande en pantalla, en MAYÚSCULAS, máximo 28 caracteres; puede terminar con un emoji. En "comparacion" déjalo vacío.
-- entorno, personaje y accion: elige los que mejor ilustren la escena con lo disponible. Entornos: parque, calle, casa, cocina, espacio (superficie lunar con planeta), noche (parque de noche con estrellas), cerebro (un cerebro gigante con chispas de neuronas: para la mente, la memoria, el sueño y las emociones), cielo (sobre las nubes con el Sol y un avión: para el clima, la luz y el aire) y navidad (sala de noche con árbol, luces y regalos: para temas de diciembre). En "cerebro" y "cielo" usa personaje "ninguno". En "cierre", personaje es la mascota que acompaña a la persona ("perro" o "gato"), o "ninguno".
+- entorno, personaje y accion: elige los que mejor ilustren la escena con lo disponible. Entornos: parque, calle, casa, cocina, espacio (superficie lunar con planeta), noche (parque de noche con estrellas), cerebro (un cerebro gigante con chispas de neuronas: para la mente, la memoria, el sueño y las emociones), cielo (sobre las nubes con el Sol y un avión: para el clima, la luz y el aire) y navidad (sala de noche con árbol, luces y regalos: para temas de diciembre). En "cerebro" y "cielo" usa personaje "ninguno". Usa "perro" o "gato" SOLO si el tema es sobre mascotas; en cualquier otro tema el protagonista es "persona" (o "ninguno"), también en el cierre. En "cierre", personaje es la mascota que acompaña a la persona solo en temas de mascotas; en los demás, "ninguno".
 - items: vacío salvo en "lista". comparacion: null salvo en "comparacion". cifra: null salvo en "dato".
 
 Metadatos:
@@ -74,7 +74,7 @@ export async function escribirGuion(tema: string | null, temasRecientes: string[
   const pedido = tema
     ? `Escribe el guion sobre este tema: ${tema}` +
       (gancho ? `\n\nGancho sugerido para la 1ª escena (úsalo casi igual; ajústalo solo si suena raro al oído o si el dato no es exacto): ${gancho}` : "")
-    : `Elige tú un tema nuevo de curiosidades cotidianas y escribe el guion. Varía las áreas: el cuerpo humano, el sueño, la mente, la comida y la cocina, la casa, la calle y la ciudad, el clima, el cielo y el espacio, y de vez en cuando las mascotas (no más de 1 de cada 4 videos). Mira los temas ya publicados y elige un área distinta a la de los últimos.`;
+    : `Elige tú un tema nuevo de curiosidades y escribe el guion. Que sea un dato sorprendente y comprobado. Varía las áreas: el espacio, el océano, el planeta Tierra y el clima, la historia, los inventos, los animales salvajes, el cuerpo humano, la mente, la comida, la tecnología y la ciencia. No hagas temas de perros ni gatos salvo que te lo pidan. Mira los temas ya publicados y elige un área distinta a la de los últimos.`;
   const evitar = temasRecientes.length
     ? `\n\nTemas ya publicados (no los repitas ni hagas uno casi igual):\n- ${temasRecientes.join("\n- ")}`
     : "";

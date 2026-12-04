@@ -1,3 +1,4 @@
+import { useDuracionEscena } from "./duracion";
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { CameraRig, Dog, Lights, Mat, Person } from "../three/parts";
 import { Pill, Stage, Sticker, ease } from "../scenes/common";
@@ -53,13 +54,14 @@ const Particulas: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 
-const formatear = (n: number) => Math.round(n).toLocaleString("es-ES");
+export const formatear = (n: number) => Math.round(n).toLocaleString("es-ES");
 // "presas" → "presa", "palabras" → "palabra", "millones" → "millón"
-const singular = (u: string) => (u.endsWith("ones") ? u.slice(0, -4) + "ón" : u.endsWith("s") ? u.slice(0, -1) : u);
+export const singular = (u: string) => (u.endsWith("ones") ? u.slice(0, -4) + "ón" : u.endsWith("s") ? u.slice(0, -1) : u);
 
 const Comparacion: React.FC<{ escena: EscenaGuion }> = ({ escena }) => {
   const frame = useCurrentFrame();
-  const { fps, durationInFrames } = useVideoConfig();
+  const { fps } = useVideoConfig();
+  const durationInFrames = useDuracionEscena();
   const c = escena.comparacion!;
   const max = Math.max(c.valorA, c.valorB, 1e-9);
   const rA = 0.5 + 2.0 * Math.sqrt(c.valorA / max);
@@ -117,7 +119,7 @@ const Comparacion: React.FC<{ escena: EscenaGuion }> = ({ escena }) => {
   );
 };
 
-const Corazones: React.FC = () => {
+export const Corazones: React.FC = () => {
   const frame = useCurrentFrame();
   return (
     <>
@@ -150,7 +152,7 @@ const formatoCifra = (n: number, decimales: number) => {
   return ent.replace(/\B(?=(\d{3})+(?!\d))/g, ".") + (dec ? `,${dec}` : "");
 };
 
-const Cifra: React.FC<{ valor: number; unidad: string }> = ({ valor, unidad }) => {
+export const Cifra: React.FC<{ valor: number; unidad: string }> = ({ valor, unidad }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const decimales = Number.isInteger(valor) ? 0 : 1;
@@ -225,7 +227,8 @@ const ROTACION = [2, 4, 3, 0];
 
 export const EscenaAuto: React.FC<{ escena: EscenaGuion; primera: boolean; indice?: number }> = ({ escena, primera, indice = 0 }) => {
   const frame = useCurrentFrame();
-  const { fps, durationInFrames } = useVideoConfig();
+  const { fps } = useVideoConfig();
+  const durationInFrames = useDuracionEscena();
   const t = frame / fps;
   const k = ease(frame, 0, durationInFrames, 0, 1);
 

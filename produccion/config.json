@@ -1,6 +1,7 @@
 {
   "voiceId": "MFczlrjgpEos5t8Rwlto",
   "modeloVoz": "eleven_v4",
+  "estilo": "3d",
   "publicacion": {
     "programar": true,
     "horas": ["12:00", "19:00"],

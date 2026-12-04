@@ -1,7 +1,10 @@
+import { DuracionEscena } from "./duracion";
 import { AbsoluteFill, Html5Audio, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import type { CalculateMetadataFunction } from "remotion";
 import { fontFamily } from "../font";
 import { EscenaAuto } from "./EscenaAuto";
+import { Escena2D } from "../auto2d/Escena2D";
+import { EscenaGarabato } from "../garabato/EscenaGarabato";
 import type { Palabra, PropsVideo } from "./tipos";
 
 export const FPS_AUTO = 30;
@@ -93,8 +96,9 @@ const BarraProgreso: React.FC<{ total: number }> = ({ total }) => {
   );
 };
 
-export const VideoAuto: React.FC<PropsVideo> = ({ guion, audio, palabras, cortes, duracion }) => {
+export const VideoAuto: React.FC<PropsVideo> = ({ guion, audio, palabras, cortes, duracion, estilo }) => {
   const total = Math.round(duracion * FPS_AUTO);
+  const Escena = estilo === "garabato" ? EscenaGarabato : estilo === "2d" ? Escena2D : EscenaAuto;
   return (
     <AbsoluteFill style={{ backgroundColor: "#000", overflow: "hidden" }}>
       {guion.escenas.map((escena, i) => {
@@ -102,9 +106,11 @@ export const VideoAuto: React.FC<PropsVideo> = ({ guion, audio, palabras, cortes
         const hasta = i + 1 < cortes.length ? Math.round(cortes[i + 1] * FPS_AUTO) : total;
         return (
           <Sequence key={i} from={desde} durationInFrames={Math.max(1, hasta - desde)} name={`${i + 1}-${escena.tipo}`}>
-            <Transicion indice={i}>
-              <EscenaAuto escena={escena} primera={i === 0} indice={i} />
-            </Transicion>
+            <DuracionEscena.Provider value={Math.max(1, hasta - desde)}>
+              <Transicion indice={i}>
+                <Escena escena={escena} primera={i === 0} indice={i} />
+              </Transicion>
+            </DuracionEscena.Provider>
           </Sequence>
         );
       })}

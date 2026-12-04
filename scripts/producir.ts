@@ -20,7 +20,7 @@ import type { Guion, PropsVideo } from "../src/auto/tipos";
 
 type Registro = { fecha: string; tema: string; titulo: string; carpeta: string; youtubeId: string | null; facebookId?: string | null; publicarEn?: string | null };
 type TemaParrilla = { tema: string; gancho?: string; area?: string; fecha?: string };
-type Config = { voiceId: string; modeloVoz: string; publicacion?: ConfigPublicacion & { programar: boolean } };
+type Config = { voiceId: string; modeloVoz: string; estilo?: "2d" | "3d" | "garabato"; publicacion?: ConfigPublicacion & { programar: boolean } };
 
 const args = process.argv.slice(2);
 const flag = (n: string) => args.includes(n);
@@ -73,7 +73,7 @@ async function main() {
 
   // 3. Video
   console.log("3/4 Video 3D");
-  const props: PropsVideo = { guion, audio: audioRel, ...voz };
+  const props: PropsVideo = { guion, audio: audioRel, ...voz, estilo: config.estilo ?? "3d" };
   await writeFile(path.join(carpeta, "props.json"), JSON.stringify(props, null, 2));
   const mp4 = path.join(carpeta, "video.mp4");
   await renderizar(props, mp4);
