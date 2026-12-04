@@ -1,57 +1,326 @@
 [
-  { "fecha": "2026-12-04 19:00", "area": "Océano", "tema": "Conocemos mejor la superficie de Marte que el fondo del mar", "gancho": "Tenemos mapas más detallados de Marte que del fondo de nuestro propio mar." },
-  { "fecha": "2026-12-05 12:00", "area": "Mente", "tema": "Por qué olvidas a qué entraste a un cuarto", "gancho": "Entraste a la cocina y se te olvidó a qué… y la culpa la tiene la puerta." },
-  { "fecha": "2026-12-05 19:00", "area": "Historia", "tema": "Cleopatra vivió más cerca de nuestra época que de la construcción de las pirámides", "gancho": "Cleopatra vivió más cerca de la llegada a la Luna que de la construcción de la Gran Pirámide." },
-  { "fecha": "2026-12-06 12:00", "area": "Animales", "tema": "El pulpo: tres corazones y sangre azul", "gancho": "Un pulpo tiene tres corazones, sangre azul… y piensa hasta con los brazos." },
-  { "fecha": "2026-12-06 19:00", "area": "Espacio", "tema": "En Venus un día dura más que un año", "gancho": "En Venus un día dura más que un año entero. Y no es un error." },
-  { "fecha": "2026-12-07 12:00", "area": "Navidad", "tema": "Por qué las velitas y las luces de Navidad nos ponen felices", "gancho": "Hoy prendes velitas y te sientes distinto… tu cerebro tiene una razón muy antigua." },
-  { "fecha": "2026-12-07 19:00", "area": "Inventos", "tema": "El microondas se inventó por accidente con un chocolate derretido", "gancho": "El microondas existe porque a un ingeniero se le derritió un chocolate en el bolsillo." },
-  { "fecha": "2026-12-08 12:00", "area": "Planeta Tierra", "tema": "Por qué el cielo es azul de día y naranja al atardecer", "gancho": "El cielo no es azul… es la luz del Sol rebotando como bolita de pinball." },
-  { "fecha": "2026-12-08 19:00", "area": "Cuerpo humano", "tema": "Tienes suficiente hierro en el cuerpo para hacer un clavo", "gancho": "Dentro de ti hay suficiente hierro para fabricar un clavo pequeño." },
-  { "fecha": "2026-12-09 12:00", "area": "Comida", "tema": "La miel es el alimento que nunca se daña", "gancho": "En tumbas de Egipto encontraron miel de miles de años… y seguía siendo comestible." },
-  { "fecha": "2026-12-09 19:00", "area": "Animales", "tema": "Los flamencos son rosados por lo que comen", "gancho": "Los flamencos nacen grises: se vuelven rosados por lo que comen." },
-  { "fecha": "2026-12-10 12:00", "area": "Planeta Tierra", "tema": "Cuánto pesa una nube", "gancho": "Esa nube que ves flotando puede pesar lo mismo que 100 elefantes." },
-  { "fecha": "2026-12-10 19:00", "area": "Historia", "tema": "La guerra más corta de la historia duró menos que un partido de fútbol", "gancho": "La guerra más corta de la historia duró unos 38 minutos… menos que un tiempo de un partido." },
-  { "fecha": "2026-12-11 12:00", "area": "Tecnología", "tema": "Tu celular es millones de veces más potente que las computadoras que llevaron al hombre a la Luna", "gancho": "El celular que tienes en la mano es más potente que las computadoras que llevaron al hombre a la Luna." },
-  { "fecha": "2026-12-11 19:00", "area": "Espacio", "tema": "La luz del Sol que ves salió hace 8 minutos", "gancho": "El Sol que ves ahora mismo no es el Sol de ahora: es el de hace 8 minutos." },
-  { "fecha": "2026-12-12 12:00", "area": "Animales", "tema": "Las vacas tienen mejores amigas", "gancho": "Las vacas tienen mejores amigas… y se estresan cuando las separan." },
-  { "fecha": "2026-12-12 19:00", "area": "Planeta Tierra", "tema": "En la Antártida hay un lugar donde casi no ha llovido en muchísimo tiempo", "gancho": "En la Antártida hay valles donde casi no ha caído una gota en muchísimo tiempo." },
-  { "fecha": "2026-12-13 12:00", "area": "Inventos", "tema": "Por qué las letras del teclado no están en orden alfabético", "gancho": "Las letras de tu teclado están desordenadas a propósito… por culpa de las máquinas de escribir." },
-  { "fecha": "2026-12-13 19:00", "area": "Mente", "tema": "Qué pasa en tu cerebro cuando suena tu canción favorita", "gancho": "Cuando suena tu canción favorita, tu cerebro reacciona como si te dieran un premio." },
-  { "fecha": "2026-12-14 12:00", "area": "Comida", "tema": "Las fresas no son bayas, pero los plátanos sí", "gancho": "Para la ciencia, la fresa no es una baya… pero el plátano sí." },
-  { "fecha": "2026-12-14 19:00", "area": "Espacio", "tema": "A qué velocidad giras ahora mismo sin darte cuenta", "gancho": "Ahora mismo, sin moverte, vas a más de 1.600 kilómetros por hora… y no lo sientes." },
-  { "fecha": "2026-12-15 12:00", "area": "Animales", "tema": "Los tiburones existen desde antes que los árboles", "gancho": "Los tiburones ya nadaban en el mar antes de que existiera el primer árbol." },
-  { "fecha": "2026-12-15 19:00", "area": "Cuerpo humano", "tema": "Eres más alto por la mañana que por la noche", "gancho": "En la mañana eres un poquito más alto que en la noche. Y tiene explicación." },
-  { "fecha": "2026-12-16 12:00", "area": "Navidad", "tema": "Por qué la natilla y los buñuelos nos saben a Navidad", "gancho": "La natilla de diciembre no sabe mejor por la receta… sabe mejor por tu memoria." },
-  { "fecha": "2026-12-16 19:00", "area": "Historia", "tema": "Quiénes construyeron de verdad las pirámides de Egipto", "gancho": "Las pirámides de Egipto no las construyeron esclavos, como nos contaron." },
-  { "fecha": "2026-12-17 12:00", "area": "Planeta Tierra", "tema": "Por qué el olor a lluvia es tan rico", "gancho": "Ese olor rico antes de que llueva tiene nombre… y lo producen bacterias en la tierra." },
-  { "fecha": "2026-12-17 19:00", "area": "Ciencia", "tema": "Los átomos están casi vacíos", "gancho": "Si quitaras el espacio vacío de tus átomos, cabrías en un grano de arena." },
-  { "fecha": "2026-12-18 12:00", "area": "Animales", "tema": "El colibrí: el único pájaro que vuela hacia atrás", "gancho": "El colibrí es el único pájaro que puede volar hacia atrás… y Colombia es su casa." },
-  { "fecha": "2026-12-18 19:00", "area": "Espacio", "tema": "Cuántas estrellas puedes ver a simple vista en una noche oscura", "gancho": "En una noche oscura puedes ver unas 2.500 estrellas… pero en la ciudad casi ninguna." },
-  { "fecha": "2026-12-19 12:00", "area": "Inventos", "tema": "El velcro se inventó mirando unas semillas pegadas a la ropa", "gancho": "El velcro existe porque alguien se fijó en unas semillas que no se le despegaban del pantalón." },
-  { "fecha": "2026-12-19 19:00", "area": "Mente", "tema": "Por qué sueñas cosas que no tienen ningún sentido", "gancho": "Sueñas cosas sin sentido porque mientras duermes la parte lógica de tu cerebro se apaga." },
-  { "fecha": "2026-12-20 12:00", "area": "Planeta Tierra", "tema": "Por qué la nieve es blanca si el agua es transparente", "gancho": "El agua es transparente, el hielo también… entonces, ¿por qué la nieve es blanca?" },
-  { "fecha": "2026-12-20 19:00", "area": "Océano", "tema": "Gran parte del oxígeno que respiras viene del mar", "gancho": "Cerca de la mitad del oxígeno que respiras no viene de los árboles: viene del mar." },
-  { "fecha": "2026-12-21 12:00", "area": "Espacio", "tema": "Hoy es el día más corto del año (pero en Colombia casi no se nota)", "gancho": "Hoy es el día más corto del año… pero si vives en Colombia, casi ni lo notas." },
-  { "fecha": "2026-12-21 19:00", "area": "Mente", "tema": "Por qué sentimos nostalgia en diciembre", "gancho": "Diciembre nos pone nostálgicos y no es casualidad: tu cerebro guarda la Navidad distinto." },
-  { "fecha": "2026-12-22 12:00", "area": "Animales", "tema": "Las nutrias marinas se toman de la mano para dormir", "gancho": "Las nutrias marinas se toman de la mano para dormir… para no separarse en el mar." },
-  { "fecha": "2026-12-22 19:00", "area": "Navidad", "tema": "Qué tan rápido tendría que viajar Papá Noel para repartir todos los regalos", "gancho": "Para repartir todos los regalos en una noche, Papá Noel tendría que ir a una velocidad absurda." },
-  { "fecha": "2026-12-23 12:00", "area": "Tecnología", "tema": "Cómo sabe tu celular dónde estás", "gancho": "Tu celular sabe dónde estás gracias a satélites que están a 20.000 kilómetros." },
-  { "fecha": "2026-12-23 19:00", "area": "Historia", "tema": "Los vikingos llegaron a América siglos antes que Colón", "gancho": "Colón no fue el primer europeo en llegar a América: los vikingos llegaron casi 500 años antes." },
-  { "fecha": "2026-12-24 12:00", "area": "Navidad", "tema": "Por qué los abrazos de Navidad se sienten tan bien", "gancho": "Un abrazo largo hace que tu cerebro suelte una sustancia que te calma… hoy abraza más fuerte." },
-  { "fecha": "2026-12-24 19:00", "area": "Navidad", "tema": "Por qué los fuegos artificiales tienen colores", "gancho": "Cada color de los fuegos artificiales sale de un metal distinto que se enciende en el cielo." },
-  { "fecha": "2026-12-25 12:00", "area": "Cuerpo humano", "tema": "Por qué después de comer mucho te da tanto sueño", "gancho": "Después de la cena de Navidad te da sueño… y no es solo por el pavo." },
-  { "fecha": "2026-12-25 19:00", "area": "Animales", "tema": "Los pingüinos le regalan piedras a su pareja", "gancho": "Algunos pingüinos conquistan a su pareja regalándole la piedra más bonita que encuentran." },
-  { "fecha": "2026-12-26 12:00", "area": "Espacio", "tema": "Por qué la Luna se ve gigante cerca del horizonte", "gancho": "La Luna gigante del horizonte es una ilusión: tiene el mismo tamaño de siempre." },
-  { "fecha": "2026-12-26 19:00", "area": "Planeta Tierra", "tema": "El río Amazonas no tiene ni un solo puente", "gancho": "El Amazonas es uno de los ríos más grandes del mundo… y no tiene ni un solo puente que lo cruce." },
-  { "fecha": "2026-12-27 12:00", "area": "Comida", "tema": "Por qué el chocolate te pone de buen humor", "gancho": "El chocolate te pone feliz, y no solo porque es rico: se derrite justo a la temperatura de tu boca." },
-  { "fecha": "2026-12-27 19:00", "area": "Mente", "tema": "Por qué recuerdas canciones de la infancia y no lo que comiste ayer", "gancho": "Te sabes completa una canción de cuando eras pequeño… pero no qué almorzaste ayer." },
-  { "fecha": "2026-12-28 12:00", "area": "Planeta Tierra", "tema": "Por qué el trueno suena después del rayo", "gancho": "Cuenta los segundos entre el rayo y el trueno… y sabrás a qué distancia cayó." },
-  { "fecha": "2026-12-28 19:00", "area": "Mente", "tema": "Por qué tu cerebro cae en las bromas del Día de los Inocentes", "gancho": "Hoy te van a hacer una broma y vas a caer… aunque sepas qué día es." },
-  { "fecha": "2026-12-29 12:00", "area": "Océano", "tema": "En el fondo del mar hay lagos y ríos", "gancho": "En el fondo del mar hay lagos… con orillas y todo." },
-  { "fecha": "2026-12-29 19:00", "area": "Historia", "tema": "Por qué el año empieza el 1 de enero", "gancho": "El año no siempre empezó el 1 de enero… y el cambio se lo debemos a los romanos." },
-  { "fecha": "2026-12-30 12:00", "area": "Mente", "tema": "Por qué los años se sienten más cortos a medida que creces", "gancho": "Este año se te pasó volando… y el próximo se te va a pasar todavía más rápido." },
-  { "fecha": "2026-12-30 19:00", "area": "Mente", "tema": "Por qué casi nunca cumplimos los propósitos de año nuevo", "gancho": "La mayoría abandona sus propósitos de año nuevo antes de febrero… y hay una razón." },
-  { "fecha": "2026-12-31 12:00", "area": "Tradiciones", "tema": "Por qué comemos 12 uvas a la medianoche", "gancho": "Te comes 12 uvas a la medianoche… pero ¿sabes de dónde salió esa costumbre?" },
-  { "fecha": "2026-12-31 19:00", "area": "Espacio", "tema": "Cuánto viajaste alrededor del Sol este año sin moverte", "gancho": "Este año viajaste unos 940 millones de kilómetros alrededor del Sol… sin salir de tu casa." }
+  {
+    "fecha": "2026-12-05 12:00",
+    "area": "Mente",
+    "tema": "Por qué olvidas a qué entraste a un cuarto",
+    "gancho": "Entraste a la cocina y se te olvidó a qué… y la culpa la tiene la puerta."
+  },
+  {
+    "fecha": "2026-12-05 19:00",
+    "area": "Historia",
+    "tema": "Cleopatra vivió más cerca de nuestra época que de la construcción de las pirámides",
+    "gancho": "Cleopatra vivió más cerca de la llegada a la Luna que de la construcción de la Gran Pirámide."
+  },
+  {
+    "fecha": "2026-12-06 12:00",
+    "area": "Animales",
+    "tema": "El pulpo: tres corazones y sangre azul",
+    "gancho": "Un pulpo tiene tres corazones, sangre azul… y piensa hasta con los brazos."
+  },
+  {
+    "fecha": "2026-12-06 19:00",
+    "area": "Espacio",
+    "tema": "En Venus un día dura más que un año",
+    "gancho": "En Venus un día dura más que un año entero. Y no es un error."
+  },
+  {
+    "fecha": "2026-12-07 12:00",
+    "area": "Navidad",
+    "tema": "Por qué las velitas y las luces de Navidad nos ponen felices",
+    "gancho": "Hoy prendes velitas y te sientes distinto… tu cerebro tiene una razón muy antigua."
+  },
+  {
+    "fecha": "2026-12-07 19:00",
+    "area": "Inventos",
+    "tema": "El microondas se inventó por accidente con un chocolate derretido",
+    "gancho": "El microondas existe porque a un ingeniero se le derritió un chocolate en el bolsillo."
+  },
+  {
+    "fecha": "2026-12-08 12:00",
+    "area": "Planeta Tierra",
+    "tema": "Por qué el cielo es azul de día y naranja al atardecer",
+    "gancho": "El cielo no es azul… es la luz del Sol rebotando como bolita de pinball."
+  },
+  {
+    "fecha": "2026-12-08 19:00",
+    "area": "Cuerpo humano",
+    "tema": "Tienes suficiente hierro en el cuerpo para hacer un clavo",
+    "gancho": "Dentro de ti hay suficiente hierro para fabricar un clavo pequeño."
+  },
+  {
+    "fecha": "2026-12-09 12:00",
+    "area": "Comida",
+    "tema": "La miel es el alimento que nunca se daña",
+    "gancho": "En tumbas de Egipto encontraron miel de miles de años… y seguía siendo comestible."
+  },
+  {
+    "fecha": "2026-12-09 19:00",
+    "area": "Animales",
+    "tema": "Los flamencos son rosados por lo que comen",
+    "gancho": "Los flamencos nacen grises: se vuelven rosados por lo que comen."
+  },
+  {
+    "fecha": "2026-12-10 12:00",
+    "area": "Planeta Tierra",
+    "tema": "Cuánto pesa una nube",
+    "gancho": "Esa nube que ves flotando puede pesar lo mismo que 100 elefantes."
+  },
+  {
+    "fecha": "2026-12-10 19:00",
+    "area": "Historia",
+    "tema": "La guerra más corta de la historia duró menos que un partido de fútbol",
+    "gancho": "La guerra más corta de la historia duró unos 38 minutos… menos que un tiempo de un partido."
+  },
+  {
+    "fecha": "2026-12-11 12:00",
+    "area": "Tecnología",
+    "tema": "Tu celular es millones de veces más potente que las computadoras que llevaron al hombre a la Luna",
+    "gancho": "El celular que tienes en la mano es más potente que las computadoras que llevaron al hombre a la Luna."
+  },
+  {
+    "fecha": "2026-12-11 19:00",
+    "area": "Espacio",
+    "tema": "La luz del Sol que ves salió hace 8 minutos",
+    "gancho": "El Sol que ves ahora mismo no es el Sol de ahora: es el de hace 8 minutos."
+  },
+  {
+    "fecha": "2026-12-12 12:00",
+    "area": "Animales",
+    "tema": "Las vacas tienen mejores amigas",
+    "gancho": "Las vacas tienen mejores amigas… y se estresan cuando las separan."
+  },
+  {
+    "fecha": "2026-12-12 19:00",
+    "area": "Planeta Tierra",
+    "tema": "En la Antártida hay un lugar donde casi no ha llovido en muchísimo tiempo",
+    "gancho": "En la Antártida hay valles donde casi no ha caído una gota en muchísimo tiempo."
+  },
+  {
+    "fecha": "2026-12-13 12:00",
+    "area": "Inventos",
+    "tema": "Por qué las letras del teclado no están en orden alfabético",
+    "gancho": "Las letras de tu teclado están desordenadas a propósito… por culpa de las máquinas de escribir."
+  },
+  {
+    "fecha": "2026-12-13 19:00",
+    "area": "Mente",
+    "tema": "Qué pasa en tu cerebro cuando suena tu canción favorita",
+    "gancho": "Cuando suena tu canción favorita, tu cerebro reacciona como si te dieran un premio."
+  },
+  {
+    "fecha": "2026-12-14 12:00",
+    "area": "Comida",
+    "tema": "Las fresas no son bayas, pero los plátanos sí",
+    "gancho": "Para la ciencia, la fresa no es una baya… pero el plátano sí."
+  },
+  {
+    "fecha": "2026-12-14 19:00",
+    "area": "Espacio",
+    "tema": "A qué velocidad giras ahora mismo sin darte cuenta",
+    "gancho": "Ahora mismo, sin moverte, vas a más de 1.600 kilómetros por hora… y no lo sientes."
+  },
+  {
+    "fecha": "2026-12-15 12:00",
+    "area": "Animales",
+    "tema": "Los tiburones existen desde antes que los árboles",
+    "gancho": "Los tiburones ya nadaban en el mar antes de que existiera el primer árbol."
+  },
+  {
+    "fecha": "2026-12-15 19:00",
+    "area": "Cuerpo humano",
+    "tema": "Eres más alto por la mañana que por la noche",
+    "gancho": "En la mañana eres un poquito más alto que en la noche. Y tiene explicación."
+  },
+  {
+    "fecha": "2026-12-16 12:00",
+    "area": "Navidad",
+    "tema": "Por qué la natilla y los buñuelos nos saben a Navidad",
+    "gancho": "La natilla de diciembre no sabe mejor por la receta… sabe mejor por tu memoria."
+  },
+  {
+    "fecha": "2026-12-16 19:00",
+    "area": "Historia",
+    "tema": "Quiénes construyeron de verdad las pirámides de Egipto",
+    "gancho": "Las pirámides de Egipto no las construyeron esclavos, como nos contaron."
+  },
+  {
+    "fecha": "2026-12-17 12:00",
+    "area": "Planeta Tierra",
+    "tema": "Por qué el olor a lluvia es tan rico",
+    "gancho": "Ese olor rico antes de que llueva tiene nombre… y lo producen bacterias en la tierra."
+  },
+  {
+    "fecha": "2026-12-17 19:00",
+    "area": "Ciencia",
+    "tema": "Los átomos están casi vacíos",
+    "gancho": "Si quitaras el espacio vacío de tus átomos, cabrías en un grano de arena."
+  },
+  {
+    "fecha": "2026-12-18 12:00",
+    "area": "Animales",
+    "tema": "El colibrí: el único pájaro que vuela hacia atrás",
+    "gancho": "El colibrí es el único pájaro que puede volar hacia atrás… y Colombia es su casa."
+  },
+  {
+    "fecha": "2026-12-18 19:00",
+    "area": "Espacio",
+    "tema": "Cuántas estrellas puedes ver a simple vista en una noche oscura",
+    "gancho": "En una noche oscura puedes ver unas 2.500 estrellas… pero en la ciudad casi ninguna."
+  },
+  {
+    "fecha": "2026-12-19 12:00",
+    "area": "Inventos",
+    "tema": "El velcro se inventó mirando unas semillas pegadas a la ropa",
+    "gancho": "El velcro existe porque alguien se fijó en unas semillas que no se le despegaban del pantalón."
+  },
+  {
+    "fecha": "2026-12-19 19:00",
+    "area": "Mente",
+    "tema": "Por qué sueñas cosas que no tienen ningún sentido",
+    "gancho": "Sueñas cosas sin sentido porque mientras duermes la parte lógica de tu cerebro se apaga."
+  },
+  {
+    "fecha": "2026-12-20 12:00",
+    "area": "Planeta Tierra",
+    "tema": "Por qué la nieve es blanca si el agua es transparente",
+    "gancho": "El agua es transparente, el hielo también… entonces, ¿por qué la nieve es blanca?"
+  },
+  {
+    "fecha": "2026-12-20 19:00",
+    "area": "Océano",
+    "tema": "Gran parte del oxígeno que respiras viene del mar",
+    "gancho": "Cerca de la mitad del oxígeno que respiras no viene de los árboles: viene del mar."
+  },
+  {
+    "fecha": "2026-12-21 12:00",
+    "area": "Espacio",
+    "tema": "Hoy es el día más corto del año (pero en Colombia casi no se nota)",
+    "gancho": "Hoy es el día más corto del año… pero si vives en Colombia, casi ni lo notas."
+  },
+  {
+    "fecha": "2026-12-21 19:00",
+    "area": "Mente",
+    "tema": "Por qué sentimos nostalgia en diciembre",
+    "gancho": "Diciembre nos pone nostálgicos y no es casualidad: tu cerebro guarda la Navidad distinto."
+  },
+  {
+    "fecha": "2026-12-22 12:00",
+    "area": "Animales",
+    "tema": "Las nutrias marinas se toman de la mano para dormir",
+    "gancho": "Las nutrias marinas se toman de la mano para dormir… para no separarse en el mar."
+  },
+  {
+    "fecha": "2026-12-22 19:00",
+    "area": "Navidad",
+    "tema": "Qué tan rápido tendría que viajar Papá Noel para repartir todos los regalos",
+    "gancho": "Para repartir todos los regalos en una noche, Papá Noel tendría que ir a una velocidad absurda."
+  },
+  {
+    "fecha": "2026-12-23 12:00",
+    "area": "Tecnología",
+    "tema": "Cómo sabe tu celular dónde estás",
+    "gancho": "Tu celular sabe dónde estás gracias a satélites que están a 20.000 kilómetros."
+  },
+  {
+    "fecha": "2026-12-23 19:00",
+    "area": "Historia",
+    "tema": "Los vikingos llegaron a América siglos antes que Colón",
+    "gancho": "Colón no fue el primer europeo en llegar a América: los vikingos llegaron casi 500 años antes."
+  },
+  {
+    "fecha": "2026-12-24 12:00",
+    "area": "Navidad",
+    "tema": "Por qué los abrazos de Navidad se sienten tan bien",
+    "gancho": "Un abrazo largo hace que tu cerebro suelte una sustancia que te calma… hoy abraza más fuerte."
+  },
+  {
+    "fecha": "2026-12-24 19:00",
+    "area": "Navidad",
+    "tema": "Por qué los fuegos artificiales tienen colores",
+    "gancho": "Cada color de los fuegos artificiales sale de un metal distinto que se enciende en el cielo."
+  },
+  {
+    "fecha": "2026-12-25 12:00",
+    "area": "Cuerpo humano",
+    "tema": "Por qué después de comer mucho te da tanto sueño",
+    "gancho": "Después de la cena de Navidad te da sueño… y no es solo por el pavo."
+  },
+  {
+    "fecha": "2026-12-25 19:00",
+    "area": "Animales",
+    "tema": "Los pingüinos le regalan piedras a su pareja",
+    "gancho": "Algunos pingüinos conquistan a su pareja regalándole la piedra más bonita que encuentran."
+  },
+  {
+    "fecha": "2026-12-26 12:00",
+    "area": "Espacio",
+    "tema": "Por qué la Luna se ve gigante cerca del horizonte",
+    "gancho": "La Luna gigante del horizonte es una ilusión: tiene el mismo tamaño de siempre."
+  },
+  {
+    "fecha": "2026-12-26 19:00",
+    "area": "Planeta Tierra",
+    "tema": "El río Amazonas no tiene ni un solo puente",
+    "gancho": "El Amazonas es uno de los ríos más grandes del mundo… y no tiene ni un solo puente que lo cruce."
+  },
+  {
+    "fecha": "2026-12-27 12:00",
+    "area": "Comida",
+    "tema": "Por qué el chocolate te pone de buen humor",
+    "gancho": "El chocolate te pone feliz, y no solo porque es rico: se derrite justo a la temperatura de tu boca."
+  },
+  {
+    "fecha": "2026-12-27 19:00",
+    "area": "Mente",
+    "tema": "Por qué recuerdas canciones de la infancia y no lo que comiste ayer",
+    "gancho": "Te sabes completa una canción de cuando eras pequeño… pero no qué almorzaste ayer."
+  },
+  {
+    "fecha": "2026-12-28 12:00",
+    "area": "Planeta Tierra",
+    "tema": "Por qué el trueno suena después del rayo",
+    "gancho": "Cuenta los segundos entre el rayo y el trueno… y sabrás a qué distancia cayó."
+  },
+  {
+    "fecha": "2026-12-28 19:00",
+    "area": "Mente",
+    "tema": "Por qué tu cerebro cae en las bromas del Día de los Inocentes",
+    "gancho": "Hoy te van a hacer una broma y vas a caer… aunque sepas qué día es."
+  },
+  {
+    "fecha": "2026-12-29 12:00",
+    "area": "Océano",
+    "tema": "En el fondo del mar hay lagos y ríos",
+    "gancho": "En el fondo del mar hay lagos… con orillas y todo."
+  },
+  {
+    "fecha": "2026-12-29 19:00",
+    "area": "Historia",
+    "tema": "Por qué el año empieza el 1 de enero",
+    "gancho": "El año no siempre empezó el 1 de enero… y el cambio se lo debemos a los romanos."
+  },
+  {
+    "fecha": "2026-12-30 12:00",
+    "area": "Mente",
+    "tema": "Por qué los años se sienten más cortos a medida que creces",
+    "gancho": "Este año se te pasó volando… y el próximo se te va a pasar todavía más rápido."
+  },
+  {
+    "fecha": "2026-12-30 19:00",
+    "area": "Mente",
+    "tema": "Por qué casi nunca cumplimos los propósitos de año nuevo",
+    "gancho": "La mayoría abandona sus propósitos de año nuevo antes de febrero… y hay una razón."
+  },
+  {
+    "fecha": "2026-12-31 12:00",
+    "area": "Tradiciones",
+    "tema": "Por qué comemos 12 uvas a la medianoche",
+    "gancho": "Te comes 12 uvas a la medianoche… pero ¿sabes de dónde salió esa costumbre?"
+  },
+  {
+    "fecha": "2026-12-31 19:00",
+    "area": "Espacio",
+    "tema": "Cuánto viajaste alrededor del Sol este año sin moverte",
+    "gancho": "Este año viajaste unos 940 millones de kilómetros alrededor del Sol… sin salir de tu casa."
+  }
 ]

@@ -1,0 +1,666 @@
+{
+  "guion": {
+    "tema": "Conocemos mejor la superficie de Marte que el fondo del mar",
+    "titulo": "Tenemos mejores mapas de Marte que del fondo del mar 🌊🔴",
+    "descripcion": "Gracias a las sondas espaciales, prácticamente toda la superficie de Marte está mapeada con gran detalle. En cambio, solo cerca de una cuarta parte del fondo marino se ha medido con sonar moderno, porque la luz y el radar no atraviesan kilómetros de agua. Por eso podría haber miles de montañas submarinas que nadie ha visto todavía.",
+    "hashtags": [
+      "#curiosidades",
+      "#datoscuriosos",
+      "#oceano",
+      "#marte",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Tenemos mapas más detallados de Marte que del fondo de nuestro propio mar.",
+        "rotulo": "MARTE > NUESTRO MAR 🔴",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔴"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y eso que el mar está aquí, en tu planeta. Pero el detalle más raro viene al final.",
+        "rotulo": "Y ESTÁ AQUÍ MISMO 🌊",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐠"
+      },
+      {
+        "tipo": "dato",
+        "voz": "El océano cubre cerca del 71 por ciento de la Tierra, y casi todo sigue a oscuras.",
+        "rotulo": "LO QUE CUBRE EL OCÉANO 🌍",
+        "entorno": "noche",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 71,
+          "unidad": "por ciento"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "[impressed] Con sonar moderno hemos mapeado solo una cuarta parte del fondo marino. De Marte, prácticamente todo.",
+        "rotulo": "",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "🌊 Fondo del mar",
+          "valorA": 25,
+          "etiquetaB": "🔴 Marte",
+          "valorB": 99,
+          "unidad": "% mapeado"
+        },
+        "cifra": null,
+        "emoji": "🛰️"
+      },
+      {
+        "tipo": "escena",
+        "voz": "¿La razón? La luz y el radar de los satélites no atraviesan kilómetros de agua.",
+        "rotulo": "EL AGUA LO TAPA TODO 🛰️",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛰️"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[whispers] Y lo más raro: podría haber miles de montañas submarinas que nadie ha visto jamás.",
+        "rotulo": "MONTAÑAS SIN DESCUBRIR 🏔️",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏔️"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Si pudieras elegir, ¿explorarías el fondo del mar o la superficie de Marte?",
+        "rotulo": "¿MAR O MARTE? 🤔",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐙"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-04T11-54-06.mp3",
+  "palabras": [
+    {
+      "texto": "Tenemos",
+      "inicio": 0,
+      "fin": 0.4
+    },
+    {
+      "texto": "mapas",
+      "inicio": 0.52,
+      "fin": 0.88
+    },
+    {
+      "texto": "más",
+      "inicio": 0.92,
+      "fin": 1.12
+    },
+    {
+      "texto": "detallados",
+      "inicio": 1.2,
+      "fin": 1.68
+    },
+    {
+      "texto": "de",
+      "inicio": 1.72,
+      "fin": 1.76
+    },
+    {
+      "texto": "Marte",
+      "inicio": 1.84,
+      "fin": 2.16
+    },
+    {
+      "texto": "que",
+      "inicio": 2.32,
+      "fin": 2.4
+    },
+    {
+      "texto": "del",
+      "inicio": 2.48,
+      "fin": 2.56
+    },
+    {
+      "texto": "fondo",
+      "inicio": 2.72,
+      "fin": 2.96
+    },
+    {
+      "texto": "de",
+      "inicio": 3.04,
+      "fin": 3.08
+    },
+    {
+      "texto": "nuestro",
+      "inicio": 3.12,
+      "fin": 3.44
+    },
+    {
+      "texto": "propio",
+      "inicio": 3.6,
+      "fin": 3.92
+    },
+    {
+      "texto": "mar.",
+      "inicio": 4,
+      "fin": 4.32
+    },
+    {
+      "texto": "Y",
+      "inicio": 4.72,
+      "fin": 4.8
+    },
+    {
+      "texto": "eso",
+      "inicio": 4.88,
+      "fin": 5.04
+    },
+    {
+      "texto": "que",
+      "inicio": 5.12,
+      "fin": 5.2
+    },
+    {
+      "texto": "el",
+      "inicio": 5.24,
+      "fin": 5.28
+    },
+    {
+      "texto": "mar",
+      "inicio": 5.36,
+      "fin": 5.44
+    },
+    {
+      "texto": "está",
+      "inicio": 5.52,
+      "fin": 5.68
+    },
+    {
+      "texto": "aquí,",
+      "inicio": 5.8,
+      "fin": 6.24
+    },
+    {
+      "texto": "en",
+      "inicio": 6.32,
+      "fin": 6.4
+    },
+    {
+      "texto": "tu",
+      "inicio": 6.48,
+      "fin": 6.56
+    },
+    {
+      "texto": "planeta.",
+      "inicio": 6.68,
+      "fin": 7.12
+    },
+    {
+      "texto": "Pero",
+      "inicio": 7.6,
+      "fin": 7.76
+    },
+    {
+      "texto": "el",
+      "inicio": 7.8,
+      "fin": 7.84
+    },
+    {
+      "texto": "detalle",
+      "inicio": 8.08,
+      "fin": 8.32
+    },
+    {
+      "texto": "más",
+      "inicio": 8.4,
+      "fin": 8.56
+    },
+    {
+      "texto": "raro",
+      "inicio": 8.72,
+      "fin": 8.96
+    },
+    {
+      "texto": "viene",
+      "inicio": 9.12,
+      "fin": 9.28
+    },
+    {
+      "texto": "al",
+      "inicio": 9.36,
+      "fin": 9.44
+    },
+    {
+      "texto": "final.",
+      "inicio": 9.6,
+      "fin": 9.84
+    },
+    {
+      "texto": "El",
+      "inicio": 10.24,
+      "fin": 10.4
+    },
+    {
+      "texto": "océano",
+      "inicio": 10.48,
+      "fin": 10.8
+    },
+    {
+      "texto": "cubre",
+      "inicio": 10.88,
+      "fin": 11.12
+    },
+    {
+      "texto": "cerca",
+      "inicio": 11.2,
+      "fin": 11.44
+    },
+    {
+      "texto": "del",
+      "inicio": 11.52,
+      "fin": 11.6
+    },
+    {
+      "texto": "71",
+      "inicio": 11.68,
+      "fin": 12.48
+    },
+    {
+      "texto": "por",
+      "inicio": 12.56,
+      "fin": 12.72
+    },
+    {
+      "texto": "ciento",
+      "inicio": 12.8,
+      "fin": 12.96
+    },
+    {
+      "texto": "de",
+      "inicio": 13.04,
+      "fin": 13.12
+    },
+    {
+      "texto": "la",
+      "inicio": 13.16,
+      "fin": 13.2
+    },
+    {
+      "texto": "Tierra,",
+      "inicio": 13.28,
+      "fin": 13.84
+    },
+    {
+      "texto": "y",
+      "inicio": 13.88,
+      "fin": 13.92
+    },
+    {
+      "texto": "casi",
+      "inicio": 14,
+      "fin": 14.32
+    },
+    {
+      "texto": "todo",
+      "inicio": 14.48,
+      "fin": 14.8
+    },
+    {
+      "texto": "sigue",
+      "inicio": 14.96,
+      "fin": 15.2
+    },
+    {
+      "texto": "a",
+      "inicio": 15.227,
+      "fin": 15.253
+    },
+    {
+      "texto": "oscuras.",
+      "inicio": 15.28,
+      "fin": 16.04
+    },
+    {
+      "texto": "Con",
+      "inicio": 16.373,
+      "fin": 16.4
+    },
+    {
+      "texto": "sonar",
+      "inicio": 16.52,
+      "fin": 16.72
+    },
+    {
+      "texto": "moderno",
+      "inicio": 16.8,
+      "fin": 17.28
+    },
+    {
+      "texto": "hemos",
+      "inicio": 17.36,
+      "fin": 17.6
+    },
+    {
+      "texto": "mapeado",
+      "inicio": 17.68,
+      "fin": 18.08
+    },
+    {
+      "texto": "solo",
+      "inicio": 18.12,
+      "fin": 18.32
+    },
+    {
+      "texto": "una",
+      "inicio": 18.4,
+      "fin": 18.48
+    },
+    {
+      "texto": "cuarta",
+      "inicio": 18.64,
+      "fin": 19.04
+    },
+    {
+      "texto": "parte",
+      "inicio": 19.12,
+      "fin": 19.44
+    },
+    {
+      "texto": "del",
+      "inicio": 19.52,
+      "fin": 19.6
+    },
+    {
+      "texto": "fondo",
+      "inicio": 19.68,
+      "fin": 19.84
+    },
+    {
+      "texto": "marino.",
+      "inicio": 19.92,
+      "fin": 20.52
+    },
+    {
+      "texto": "De",
+      "inicio": 20.72,
+      "fin": 20.8
+    },
+    {
+      "texto": "Marte,",
+      "inicio": 20.88,
+      "fin": 21.44
+    },
+    {
+      "texto": "prácticamente",
+      "inicio": 21.52,
+      "fin": 22.16
+    },
+    {
+      "texto": "todo.",
+      "inicio": 22.32,
+      "fin": 22.88
+    },
+    {
+      "texto": "¿La",
+      "inicio": 23.12,
+      "fin": 23.2
+    },
+    {
+      "texto": "razón?",
+      "inicio": 23.28,
+      "fin": 23.68
+    },
+    {
+      "texto": "La",
+      "inicio": 24.16,
+      "fin": 24.24
+    },
+    {
+      "texto": "luz",
+      "inicio": 24.32,
+      "fin": 24.56
+    },
+    {
+      "texto": "y",
+      "inicio": 24.587,
+      "fin": 24.613
+    },
+    {
+      "texto": "el",
+      "inicio": 24.64,
+      "fin": 24.68
+    },
+    {
+      "texto": "radar",
+      "inicio": 24.72,
+      "fin": 24.96
+    },
+    {
+      "texto": "de",
+      "inicio": 25.04,
+      "fin": 25.12
+    },
+    {
+      "texto": "los",
+      "inicio": 25.16,
+      "fin": 25.2
+    },
+    {
+      "texto": "satélites",
+      "inicio": 25.32,
+      "fin": 25.92
+    },
+    {
+      "texto": "no",
+      "inicio": 26.08,
+      "fin": 26.16
+    },
+    {
+      "texto": "atraviesan",
+      "inicio": 26.24,
+      "fin": 26.8
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 26.88,
+      "fin": 27.44
+    },
+    {
+      "texto": "de",
+      "inicio": 27.52,
+      "fin": 27.6
+    },
+    {
+      "texto": "agua.",
+      "inicio": 27.68,
+      "fin": 28.08
+    },
+    {
+      "texto": "Y",
+      "inicio": 28.307,
+      "fin": 28.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 28.4,
+      "fin": 28.48
+    },
+    {
+      "texto": "más",
+      "inicio": 28.56,
+      "fin": 28.72
+    },
+    {
+      "texto": "raro:",
+      "inicio": 28.8,
+      "fin": 29.52
+    },
+    {
+      "texto": "podría",
+      "inicio": 29.6,
+      "fin": 29.84
+    },
+    {
+      "texto": "haber",
+      "inicio": 29.92,
+      "fin": 30.08
+    },
+    {
+      "texto": "miles",
+      "inicio": 30.32,
+      "fin": 30.64
+    },
+    {
+      "texto": "de",
+      "inicio": 30.68,
+      "fin": 30.72
+    },
+    {
+      "texto": "montañas",
+      "inicio": 30.8,
+      "fin": 31.2
+    },
+    {
+      "texto": "submarinas",
+      "inicio": 31.32,
+      "fin": 31.84
+    },
+    {
+      "texto": "que",
+      "inicio": 31.92,
+      "fin": 32.08
+    },
+    {
+      "texto": "nadie",
+      "inicio": 32.16,
+      "fin": 32.48
+    },
+    {
+      "texto": "ha",
+      "inicio": 32.52,
+      "fin": 32.56
+    },
+    {
+      "texto": "visto",
+      "inicio": 32.6,
+      "fin": 32.88
+    },
+    {
+      "texto": "jamás.",
+      "inicio": 32.96,
+      "fin": 33.76
+    },
+    {
+      "texto": "Si",
+      "inicio": 34.08,
+      "fin": 34.16
+    },
+    {
+      "texto": "pudieras",
+      "inicio": 34.24,
+      "fin": 34.56
+    },
+    {
+      "texto": "elegir,",
+      "inicio": 34.64,
+      "fin": 35.28
+    },
+    {
+      "texto": "¿explorarías",
+      "inicio": 35.36,
+      "fin": 36
+    },
+    {
+      "texto": "el",
+      "inicio": 36.08,
+      "fin": 36.16
+    },
+    {
+      "texto": "fondo",
+      "inicio": 36.24,
+      "fin": 36.48
+    },
+    {
+      "texto": "del",
+      "inicio": 36.56,
+      "fin": 36.64
+    },
+    {
+      "texto": "mar",
+      "inicio": 36.72,
+      "fin": 36.88
+    },
+    {
+      "texto": "o",
+      "inicio": 37.12,
+      "fin": 37.2
+    },
+    {
+      "texto": "la",
+      "inicio": 37.24,
+      "fin": 37.28
+    },
+    {
+      "texto": "superficie",
+      "inicio": 37.36,
+      "fin": 37.92
+    },
+    {
+      "texto": "de",
+      "inicio": 37.96,
+      "fin": 38
+    },
+    {
+      "texto": "Marte?",
+      "inicio": 38.08,
+      "fin": 38.72
+    }
+  ],
+  "cortes": [
+    0,
+    4.6,
+    10.120000000000001,
+    16.253,
+    23,
+    28.186999999999998,
+    33.96
+  ],
+  "duracion": 40.32,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 3,
+    "fuente": 4,
+    "subtitulos": 0,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 2
+  }
+}

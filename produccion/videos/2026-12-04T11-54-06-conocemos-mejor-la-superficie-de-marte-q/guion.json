@@ -1,0 +1,107 @@
+{
+  "tema": "Conocemos mejor la superficie de Marte que el fondo del mar",
+  "titulo": "Tenemos mejores mapas de Marte que del fondo del mar 🌊🔴",
+  "descripcion": "Gracias a las sondas espaciales, prácticamente toda la superficie de Marte está mapeada con gran detalle. En cambio, solo cerca de una cuarta parte del fondo marino se ha medido con sonar moderno, porque la luz y el radar no atraviesan kilómetros de agua. Por eso podría haber miles de montañas submarinas que nadie ha visto todavía.",
+  "hashtags": [
+    "#curiosidades",
+    "#datoscuriosos",
+    "#oceano",
+    "#marte",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Tenemos mapas más detallados de Marte que del fondo de nuestro propio mar.",
+      "rotulo": "MARTE > NUESTRO MAR 🔴",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🔴"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Y eso que el mar está aquí, en tu planeta. Pero el detalle más raro viene al final.",
+      "rotulo": "Y ESTÁ AQUÍ MISMO 🌊",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐠"
+    },
+    {
+      "tipo": "dato",
+      "voz": "El océano cubre cerca del 71 por ciento de la Tierra, y casi todo sigue a oscuras.",
+      "rotulo": "LO QUE CUBRE EL OCÉANO 🌍",
+      "entorno": "noche",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 71,
+        "unidad": "por ciento"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "[impressed] Con sonar moderno hemos mapeado solo una cuarta parte del fondo marino. De Marte, prácticamente todo.",
+      "rotulo": "",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "🌊 Fondo del mar",
+        "valorA": 25,
+        "etiquetaB": "🔴 Marte",
+        "valorB": 99,
+        "unidad": "% mapeado"
+      },
+      "cifra": null,
+      "emoji": "🛰️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "¿La razón? La luz y el radar de los satélites no atraviesan kilómetros de agua.",
+      "rotulo": "EL AGUA LO TAPA TODO 🛰️",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🛰️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[whispers] Y lo más raro: podría haber miles de montañas submarinas que nadie ha visto jamás.",
+      "rotulo": "MONTAÑAS SIN DESCUBRIR 🏔️",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🏔️"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "Si pudieras elegir, ¿explorarías el fondo del mar o la superficie de Marte?",
+      "rotulo": "¿MAR O MARTE? 🤔",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐙"
+    }
+  ]
+}
