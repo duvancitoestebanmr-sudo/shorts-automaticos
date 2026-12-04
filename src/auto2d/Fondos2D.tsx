@@ -14,6 +14,22 @@ export const CIELOS_2D: Record<Entorno, [string, string]> = {
   cerebro: ["#2a0f52", "#7a2a8c"],
   cielo: ["#4aa3ff", "#ffd9b0"],
   navidad: ["#123a36", "#2d1b3a"],
+  oceano: ["#0b5c9e", "#2bb3d9"],
+};
+
+const Pez2D: React.FC<{ t: number; y: number; vel: number; fase: number; color: string; s?: number }> = ({ t, y, vel, fase, color, s = 1 }) => {
+  const ciclo = (t * vel + fase) % 2;
+  const ida = ciclo < 1;
+  const x = ida ? -150 + 1380 * ciclo : 1230 - 1380 * (ciclo - 1);
+  return (
+    <g transform={`translate(${x} ${y + Math.sin(t * 2 + fase) * 20}) scale(${ida ? s : -s} ${s})`}>
+      <path d={`M -60 0 L -110 ${-40 + Math.sin(t * 10) * 8} L -110 ${40 + Math.sin(t * 10) * 8} Z`} fill={color} {...borde} strokeWidth={6} />
+      <ellipse cx={0} cy={0} rx={75} ry={45} fill={color} {...borde} strokeWidth={6} />
+      <path d="M 10 -40 Q 0 -10 10 40" fill="none" stroke={LINEA} strokeWidth={5} opacity={0.5} />
+      <circle cx={40} cy={-10} r={10} fill="#fff" stroke={LINEA} strokeWidth={4} />
+      <circle cx={43} cy={-10} r={5} fill={LINEA} />
+    </g>
+  );
 };
 
 const Nube: React.FC<{ x: number; y: number; s?: number; t: number; vel?: number }> = ({ x, y, s = 1, t, vel = 12 }) => {
@@ -317,6 +333,34 @@ export const Fondo2D: React.FC<{ entorno: Entorno; t: number }> = ({ entorno, t 
               <Nube key={`${fila}-${i}`} x={i * 220 + fila * 90} y={y} s={2.3} t={t} vel={18 + fila * 6} />
             )),
           )}
+        </>
+      );
+    case "oceano":
+      return (
+        <>
+          {[0, 1, 2, 3].map((i) => (
+            <path key={i} d={`M ${120 + i * 260} 0 L ${40 + i * 260 + Math.sin(t + i) * 30} 1300 L ${200 + i * 260 + Math.sin(t + i) * 30} 1300 L ${190 + i * 260} 0 Z`} fill="#ffffff" opacity={0.07} />
+          ))}
+          <Pez2D t={t} y={520} vel={0.18} fase={0} color="#ffb020" />
+          <Pez2D t={t} y={780} vel={0.13} fase={0.7} color="#ff6f91" s={1.3} />
+          <Pez2D t={t} y={1050} vel={0.22} fase={1.4} color="#7cf0d0" s={0.8} />
+          {Array.from({ length: 16 }).map((_, i) => {
+            const f = ((t * 0.22 + i / 16) % 1 + 1) % 1;
+            return <circle key={i} cx={(i * 173) % 1080 + Math.sin(t * 2 + i) * 15} cy={1550 - f * 1400} r={8 + (i % 3) * 7} fill="none" stroke="#e8fbff" strokeWidth={5} opacity={0.8} />;
+          })}
+          <path d="M -50 1420 Q 300 1360 560 1430 Q 820 1490 1130 1410 L 1130 1960 L -50 1960 Z" fill="#f0d79a" {...borde} />
+          {[80, 230, 880, 1000].map((x, i) => (
+            <path key={x} d={`M ${x} 1450 Q ${x - 40 + Math.sin(t * 1.6 + i) * 30} 1300 ${x + Math.sin(t * 1.6 + i) * 40} 1150 Q ${x + 40 + Math.sin(t * 1.6 + i) * 30} 1050 ${x + Math.sin(t * 1.6 + i) * 50} ${960 + i * 30}`} fill="none" stroke={LINEA} strokeWidth={34} strokeLinecap="round" />
+          ))}
+          {[80, 230, 880, 1000].map((x, i) => (
+            <path key={`v${x}`} d={`M ${x} 1450 Q ${x - 40 + Math.sin(t * 1.6 + i) * 30} 1300 ${x + Math.sin(t * 1.6 + i) * 40} 1150 Q ${x + 40 + Math.sin(t * 1.6 + i) * 30} 1050 ${x + Math.sin(t * 1.6 + i) * 50} ${960 + i * 30}`} fill="none" stroke="#3dbb6c" strokeWidth={20} strokeLinecap="round" />
+          ))}
+          <g transform="translate(720 1470)">
+            <path d="M 0 0 L -40 -120 M 0 0 L 10 -150 M 0 0 L 55 -110 M 10 -90 L 40 -140" stroke={LINEA} strokeWidth={30} strokeLinecap="round" />
+            <path d="M 0 0 L -40 -120 M 0 0 L 10 -150 M 0 0 L 55 -110 M 10 -90 L 40 -140" stroke="#ff7a8a" strokeWidth={16} strokeLinecap="round" />
+          </g>
+          <ellipse cx={400} cy={1600} rx={110} ry={60} fill="#9aa0ad" {...borde} />
+          <path d="M 560 1700 l 20 -40 l 20 40 l 40 10 l -30 25 l 10 40 l -40 -20 l -40 20 l 10 -40 l -30 -25 Z" fill="#ffb347" {...borde} strokeWidth={6} />
         </>
       );
     case "navidad":

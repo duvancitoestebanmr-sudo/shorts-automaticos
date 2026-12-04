@@ -8,6 +8,7 @@ import { Chispas, Comparacion2D, ROTACION, camara } from "../auto2d/Escena2D";
 import type { EscenaGuion } from "../auto/tipos";
 import { Dibujo, PAPEL, PISO_G } from "./Dibujos";
 import { Mascotita, Monito } from "./Monitos";
+import { EmojiProtagonista } from "../auto/EmojiProtagonista";
 
 export const EscenaGarabato: React.FC<{ escena: EscenaGuion; primera: boolean; indice?: number }> = ({ escena, primera, indice = 0 }) => {
   const frame = useCurrentFrame();
@@ -77,6 +78,9 @@ export const EscenaGarabato: React.FC<{ escena: EscenaGuion; primera: boolean; i
           </g>
           {escena.tipo === "lista" || dato ? <Chispas t={t} /> : null}
         </svg>
+        {escena.personaje === "emoji" && escena.emoji ? (
+          <EmojiProtagonista emoji={escena.emoji} t={t} accion={cierre ? "saltar" : escena.accion} avance={k} x={cierre ? 800 : apartado ? 800 : 540} piso={PISO_G} tam={cierre ? 280 : apartado ? 240 : 400} />
+        ) : null}
       </AbsoluteFill>
       {escena.rotulo ? <Sticker text={escena.rotulo} top={210} size={escena.rotulo.length > 26 ? 88 : 104} instant={primera} delay={primera ? 0 : 6} /> : null}
       {dato ? <Cifra valor={escena.cifra!.valor} unidad={escena.cifra!.unidad} /> : null}

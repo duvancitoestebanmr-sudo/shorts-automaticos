@@ -11,7 +11,94 @@ export const CIELOS: Record<Entorno, { sky: string; skyBottom: string; warm: boo
   cerebro: { sky: "#1a0b3d", skyBottom: "#5b1f6e", warm: false },
   cielo: { sky: "#3d8bff", skyBottom: "#ffd9a8", warm: true },
   navidad: { sky: "#0e2a2a", skyBottom: "#3a1f2e", warm: true },
+  oceano: { sky: "#0b4f8a", skyBottom: "#1a9bc4", warm: false },
 };
+
+// Pez low-poly que nada de lado a lado
+const Pez: React.FC<{ t: number; y: number; z: number; vel: number; fase: number; color: string; tam?: number }> = ({ t, y, z, vel, fase, color, tam = 1 }) => {
+  const ida = Math.floor((t * vel + fase) / 2) % 2 === 0;
+  const p = ((t * vel + fase) % 2) / 2;
+  const x = ida ? -7 + 14 * p : 7 - 14 * p;
+  return (
+    <group position={[x, y + Math.sin(t * 2 + fase) * 0.3, z]} rotation={[0, ida ? 0 : Math.PI, Math.sin(t * 6 + fase) * 0.08]} scale={tam}>
+      <mesh scale={[1, 0.6, 0.35]}>
+        <icosahedronGeometry args={[0.6, 0]} />
+        <Mat color={color} />
+      </mesh>
+      <mesh position={[-0.7, 0, 0]} rotation={[0, Math.sin(t * 10 + fase) * 0.4, Math.PI / 2]}>
+        <coneGeometry args={[0.35, 0.5, 4]} />
+        <Mat color={color} />
+      </mesh>
+      <mesh position={[0.35, 0.1, 0.2]} scale={0.07}>
+        <icosahedronGeometry args={[1, 0]} />
+        <meshBasicMaterial color="#111" />
+      </mesh>
+    </group>
+  );
+};
+
+const Alga: React.FC<{ x: number; z: number; t: number; alto: number }> = ({ x, z, t, alto }) => (
+  <group position={[x, 0, z]}>
+    {Array.from({ length: alto }).map((_, i) => (
+      <mesh key={i} position={[Math.sin(t * 1.5 + x + i * 0.6) * 0.15 * i, 0.45 + i * 0.75, 0]} rotation={[0, 0, Math.sin(t * 1.5 + x + i) * 0.15]}>
+        <coneGeometry args={[0.28 - i * 0.03, 0.9, 5]} />
+        <Mat color={i % 2 ? "#2f9e5a" : "#3dbb6c"} />
+      </mesh>
+    ))}
+  </group>
+);
+
+const Oceano: React.FC<{ t: number }> = ({ t }) => (
+  <>
+    {/* bruma azul: lo lejano se pierde en el agua */}
+    <fog attach="fog" args={["#1f8fc0", 7, 26]} />
+    <mesh rotation={[-Math.PI / 2, 0, 0]}>
+      <circleGeometry args={[60, 32]} />
+      <Mat color="#e3d39f" />
+    </mesh>
+    {[
+      [-5, -4, 4],
+      [-3.2, -2, 3],
+      [4.5, -3, 5],
+      [7, -6, 4],
+      [-8, -7, 5],
+      [2.5, -8, 3],
+    ].map(([x, z, a], i) => (
+      <Alga key={i} x={x} z={z} t={t} alto={a} />
+    ))}
+    {[
+      [-6, -3, 1.1, "#8a8f9c"],
+      [5.5, -4.5, 1.4, "#7a7f8c"],
+      [9, -2, 0.9, "#8a8f9c"],
+    ].map(([x, z, s, c], i) => (
+      <mesh key={i} position={[x as number, 0.4, z as number]} scale={[s as number, (s as number) * 0.7, s as number]}>
+        <icosahedronGeometry args={[1, 0]} />
+        <Mat color={c as string} />
+      </mesh>
+    ))}
+    {/* coral */}
+    {[0, 1, 2].map((i) => (
+      <mesh key={i} position={[3 + i * 0.5, 0.6 + (i % 2) * 0.3, -2.5 - i * 0.3]} rotation={[0, 0, (i - 1) * 0.4]}>
+        <cylinderGeometry args={[0.12, 0.18, 1.4 + (i % 2) * 0.5, 6]} />
+        <Mat color="#ff7a8a" />
+      </mesh>
+    ))}
+    <Pez t={t} y={3.0} z={-1} vel={0.22} fase={0} color="#ffb020" tam={1.2} />
+    <Pez t={t} y={4.3} z={-3} vel={0.16} fase={1.3} color="#ff5f8f" tam={1.5} />
+    <Pez t={t} y={2.0} z={-2} vel={0.28} fase={0.6} color="#4dd6ff" />
+    <Pez t={t} y={5.4} z={-5} vel={0.12} fase={0.2} color="#ffd23f" tam={1.8} />
+    {/* burbujas */}
+    {Array.from({ length: 18 }).map((_, i) => {
+      const f = ((t * 0.25 + i / 18) % 1 + 1) % 1;
+      return (
+        <mesh key={i} position={[-6 + ((i * 37) % 12) + Math.sin(t * 2 + i) * 0.3, 0.5 + f * 10, -2 - (i % 5)]} scale={0.08 + (i % 3) * 0.05}>
+          <icosahedronGeometry args={[1, 1]} />
+          <Mat color="#dff6ff" opacity={0.6} />
+        </mesh>
+      );
+    })}
+  </>
+);
 
 // Cerebro low-poly: dos hemisferios con surcos y chispas que viajan entre neuronas
 const Cerebro: React.FC<{ t: number }> = ({ t }) => {
@@ -261,6 +348,8 @@ export const Escenario: React.FC<{ entorno: Entorno; t: number }> = ({ entorno, 
       );
     case "cerebro":
       return <Cerebro t={t} />;
+    case "oceano":
+      return <Oceano t={t} />;
     case "cielo":
       return (
         <>

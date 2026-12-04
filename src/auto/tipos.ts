@@ -1,7 +1,7 @@
 // Formato compartido entre el generador de guiones (scripts/) y el video automático.
 
-export const ENTORNOS = ["parque", "calle", "casa", "cocina", "espacio", "noche", "cerebro", "cielo", "navidad"] as const;
-export const PERSONAJES = ["perro", "gato", "persona", "ninguno"] as const;
+export const ENTORNOS = ["parque", "calle", "casa", "cocina", "espacio", "noche", "cerebro", "cielo", "navidad", "oceano"] as const;
+export const PERSONAJES = ["perro", "gato", "persona", "emoji", "ninguno"] as const;
 export const ACCIONES = ["quieto", "caminar", "olfatear", "saltar", "esperar"] as const;
 export const TIPOS = ["gancho", "escena", "dato", "comparacion", "lista", "cierre"] as const;
 
@@ -21,6 +21,8 @@ export type EscenaGuion = {
   comparacion: { etiquetaA: string; valorA: number; etiquetaB: string; valorB: number; unidad: string } | null;
   // para "dato": una cifra grande que cuenta hacia arriba, ej. { valor: 500, unidad: "toneladas" }
   cifra?: { valor: number; unidad: string } | null;
+  // con personaje "emoji": el protagonista es este emoji (animales salvajes 🐙🦈🐧 u objetos 🍯🛰️)
+  emoji?: string | null;
 };
 
 export type Guion = {

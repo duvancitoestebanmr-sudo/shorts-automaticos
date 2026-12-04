@@ -22,6 +22,7 @@ const EscenaSchema = z.object({
     })
     .nullable(),
   cifra: z.object({ valor: z.number(), unidad: z.string() }).nullable(),
+  emoji: z.string().nullable(),
 });
 
 const GuionSchema = z.object({
@@ -61,8 +62,8 @@ Estructura (5 a 8 escenas), y cada escena dura lo que tarde en leerse su campo "
 Campos de cada escena:
 - voz: el texto que se narra. Puedes usar como mucho 3 etiquetas de tono en todo el guion, entre corchetes y en inglés, al inicio de una frase: [curious], [impressed], [warmly], [playful], [whispers]. No uses ninguna otra etiqueta.
 - rotulo: texto grande en pantalla, en MAYÚSCULAS, máximo 28 caracteres; puede terminar con un emoji. En "comparacion" déjalo vacío.
-- entorno, personaje y accion: elige los que mejor ilustren la escena con lo disponible. Entornos: parque, calle, casa, cocina, espacio (superficie lunar con planeta), noche (parque de noche con estrellas), cerebro (un cerebro gigante con chispas de neuronas: para la mente, la memoria, el sueño y las emociones), cielo (sobre las nubes con el Sol y un avión: para el clima, la luz y el aire) y navidad (sala de noche con árbol, luces y regalos: para temas de diciembre). En "cerebro" y "cielo" usa personaje "ninguno". Usa "perro" o "gato" SOLO si el tema es sobre mascotas; en cualquier otro tema el protagonista es "persona" (o "ninguno"), también en el cierre. En "cierre", personaje es la mascota que acompaña a la persona solo en temas de mascotas; en los demás, "ninguno".
-- items: vacío salvo en "lista". comparacion: null salvo en "comparacion". cifra: null salvo en "dato".
+- entorno, personaje y accion: elige los que mejor ilustren la escena con lo disponible. Entornos: parque, calle, casa, cocina, espacio (superficie lunar con planeta), noche (parque de noche con estrellas), cerebro (un cerebro gigante con chispas de neuronas: para la mente, la memoria, el sueño y las emociones), cielo (sobre las nubes con el Sol y un avión: para el clima, la luz y el aire) navidad (sala de noche con árbol, luces y regalos: para temas de diciembre) y oceano (bajo el mar con arena, algas, burbujas y peces: para el mar, los ríos y los animales marinos). Personajes: "persona", "perro" y "gato" (SOLO si el tema es sobre mascotas), "emoji" o "ninguno". Con "emoji" el protagonista de la escena es un emoji grande y animado, que indicas en el campo emoji: úsalo para animales salvajes (🐙 🦈 🦩 🐧 🦦 🐄 🐝) y para objetos o cosas del tema (🍯 ⌨️ 🛰️ 🍓 🏛️ 🚀). Es la mejor forma de mostrar de qué habla el video: úsalo en el gancho y en 1 o 2 escenas más cuando el tema trate de un animal o de un objeto. En "cerebro" y "cielo" usa personaje "ninguno" o "emoji". En el "cierre" el personaje es "emoji" (el animal u objeto del tema, que acompaña a la persona), la mascota en temas de mascotas, o "ninguno".
+- items: vacío salvo en "lista". comparacion: null salvo en "comparacion". cifra: null salvo en "dato". emoji: un solo emoji cuando personaje es "emoji"; si no, null.
 
 Metadatos:
 - titulo: máximo 70 caracteres, con el gancho y un emoji, sin hashtags.

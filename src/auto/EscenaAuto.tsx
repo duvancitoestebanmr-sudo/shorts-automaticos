@@ -4,6 +4,7 @@ import { CameraRig, Dog, Lights, Mat, Person } from "../three/parts";
 import { Pill, Stage, Sticker, ease } from "../scenes/common";
 import { fontFamily } from "../font";
 import { CIELOS, Escenario } from "./Entornos";
+import { EmojiProtagonista } from "./EmojiProtagonista";
 import type { Accion, EscenaGuion, Personaje } from "./tipos";
 
 const Protagonista: React.FC<{ personaje: Personaje; accion: Accion; t: number; x: number }> = ({
@@ -13,7 +14,7 @@ const Protagonista: React.FC<{ personaje: Personaje; accion: Accion; t: number; 
   x,
 }) => {
   const jump = accion === "saltar" ? Math.abs(Math.sin(t * 5)) * 0.8 : 0;
-  if (personaje === "ninguno") return null;
+  if (personaje === "ninguno" || personaje === "emoji") return null; // el emoji se dibuja encima, fuera del 3D
   if (personaje === "persona") {
     return <Person t={t} position={[x, jump, 0]} rotationY={0.7} walk={accion === "caminar" ? 1 : 0} wave={accion === "saltar" ? 1 : 0} />;
   }
@@ -241,7 +242,7 @@ export const EscenaAuto: React.FC<{ escena: EscenaGuion; primera: boolean; indic
   const x = camina ? interpolate(frame, [0, durationInFrames], [-2.5, 2.5]) : 0;
   const cierre = escena.tipo === "cierre";
   const dato = escena.tipo === "dato" && escena.cifra;
-  const foco = escena.entorno === "cerebro" ? 2.6 : escena.entorno === "cielo" ? 3 : 1.2;
+  const foco = escena.entorno === "cerebro" ? 2.6 : escena.entorno === "cielo" ? 3 : escena.entorno === "oceano" ? 2.2 : 1.2;
   // el gancho entra con un empuje rápido (en 1 segundo) para atrapar desde el primer fotograma
   const kGancho = ease(frame, 0, fps * 1.2, 0, 1) * 0.7 + 0.3 * k;
   const estilo = escena.tipo === "gancho" ? 1 : cierre ? 0 : ROTACION[(indice - 1 + 4) % 4];
@@ -275,6 +276,17 @@ export const EscenaAuto: React.FC<{ escena: EscenaGuion; primera: boolean; indic
         )}
         {escena.tipo === "lista" || escena.tipo === "dato" || escena.accion === "olfatear" ? <Particulas t={t} /> : null}
       </Stage>
+      {escena.personaje === "emoji" && escena.emoji ? (
+        <EmojiProtagonista
+          emoji={escena.emoji}
+          t={t}
+          accion={cierre ? "saltar" : escena.accion}
+          avance={k}
+          x={cierre ? 790 : dato || escena.tipo === "lista" ? 820 : 540}
+          piso={cierre ? 1560 : dato || escena.tipo === "lista" ? 1650 : 1520}
+          tam={cierre ? 280 : dato || escena.tipo === "lista" ? 240 : 400}
+        />
+      ) : null}
       {dato ? <Cifra valor={escena.cifra!.valor} unidad={escena.cifra!.unidad} /> : null}
       {escena.rotulo ? (
         <Sticker
@@ -291,7 +303,7 @@ export const EscenaAuto: React.FC<{ escena: EscenaGuion; primera: boolean; indic
               key={item}
               text={item}
               x={540}
-              y={480 + i * 150}
+              y={560 + i * 140}
               delay={Math.round(((i + 0.5) / arr.length) * durationInFrames * 0.85)}
               color="#FFD23F"
             />

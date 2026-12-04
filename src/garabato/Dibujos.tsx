@@ -66,6 +66,7 @@ export const PAPEL: Record<Entorno, string> = {
   cerebro: "#fbf3ff",
   cielo: "#f1f8ff",
   navidad: "#fbfaf4",
+  oceano: "#eaf6ff",
 };
 
 export const Dibujo: React.FC<{ entorno: Entorno; t: number }> = ({ entorno, t }) => {
@@ -207,6 +208,39 @@ export const Dibujo: React.FC<{ entorno: Entorno; t: number }> = ({ entorno, t }
               </g>
             );
           })()}
+        </>
+      );
+    case "oceano":
+      return (
+        <>
+          {[460, 560].map((y, i) => (
+            <path key={y} d={`M 0 ${y} q 67 ${-30 + i * 10} 135 0 t 135 0 t 135 0 t 135 0 t 135 0 t 135 0 t 135 0 t 135 0`} {...fino} stroke="#4aa8e8" transform={`translate(${Math.sin(t * 1.5 + i) * 25} 0)`} />
+          ))}
+          {[
+            [0.16, 760, "#ffb020", 0],
+            [0.12, 1000, "#ff8fab", 0.8],
+            [0.2, 1220, "#7cd9c9", 1.5],
+          ].map(([vel, y, c, fase], i) => {
+            const ciclo = (t * (vel as number) + (fase as number)) % 2;
+            const ida = ciclo < 1;
+            const x = ida ? -120 + 1320 * ciclo : 1200 - 1320 * (ciclo - 1);
+            return (
+              <g key={i} transform={`translate(${x} ${(y as number) + Math.sin(t * 2 + i) * 15}) scale(${ida ? 1 : -1} 1)`}>
+                <path d="M -50 0 L -95 -35 L -95 35 Z" {...fino} fill={c as string} />
+                <ellipse cx={0} cy={0} rx={62} ry={38} {...fino} fill={c as string} />
+                <circle cx={30} cy={-8} r={7} fill={TINTA} />
+              </g>
+            );
+          })}
+          {Array.from({ length: 10 }).map((_, i) => {
+            const f = ((t * 0.25 + i / 10) % 1 + 1) % 1;
+            return <circle key={i} cx={(i * 211) % 1000 + 40} cy={PISO_G - 60 - f * 1000} r={10 + (i % 3) * 6} {...fino} strokeWidth={6} stroke="#4aa8e8" opacity={0.9} />;
+          })}
+          {[120, 260, 860, 980].map((x, i) => (
+            <path key={x} d={`M ${x} ${PISO_G} q ${-30 + Math.sin(t * 1.6 + i) * 20} -120 ${Math.sin(t * 1.6 + i) * 30} -240 q ${30 + Math.sin(t * 1.6 + i) * 20} -100 ${Math.sin(t * 1.6 + i) * 40} -200`} {...linea} stroke="#3aa35b" strokeWidth={16} />
+          ))}
+          <path d={`M 600 ${PISO_G - 20} l 16 -32 l 16 32 l 34 8 l -26 22 l 8 34 l -32 -18 l -32 18 l 8 -34 l -26 -22 Z`} {...fino} fill="#ffb347" strokeWidth={7} />
+          <Suelo />
         </>
       );
     case "navidad":

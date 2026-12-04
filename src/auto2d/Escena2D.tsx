@@ -6,6 +6,7 @@ import { fontFamily } from "../font";
 import { Cifra, Corazones, formatear, singular } from "../auto/EscenaAuto";
 import type { EscenaGuion } from "../auto/tipos";
 import { CIELOS_2D, Fondo2D } from "./Fondos2D";
+import { EmojiProtagonista } from "../auto/EmojiProtagonista";
 import { LINEA, Mascota, Persona } from "./Personajes2D";
 
 const PISO = 1640; // y donde pisan los personajes
@@ -135,6 +136,9 @@ export const Escena2D: React.FC<{ escena: EscenaGuion; primera: boolean; indice?
           ) : null}
           {escena.tipo === "lista" || dato || escena.accion === "olfatear" ? <Chispas t={t} /> : null}
         </svg>
+        {escena.personaje === "emoji" && escena.emoji ? (
+          <EmojiProtagonista emoji={escena.emoji} t={t} accion={cierre ? "saltar" : escena.accion} avance={k} x={cierre ? 790 : apartado ? 800 : 540} piso={cierre ? PISO - 20 : PISO} tam={cierre ? 280 : apartado ? 240 : 400} />
+        ) : null}
       </AbsoluteFill>
       {escena.rotulo ? (
         <Sticker text={escena.rotulo} top={210} size={escena.rotulo.length > 26 ? 88 : 104} instant={primera} delay={primera ? 0 : 6} />
