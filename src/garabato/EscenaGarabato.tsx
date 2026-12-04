@@ -1,3 +1,4 @@
+import { useApariencia } from "../auto/apariencia";
 // Escena estilo "monitos garabateados": papel blanco, trazo negro a mano y toques de color.
 // Las líneas "tiemblan" un poco (como animación dibujada a mano) con un filtro que cambia cada 4 fotogramas.
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
@@ -14,6 +15,7 @@ export const EscenaGarabato: React.FC<{ escena: EscenaGuion; primera: boolean; i
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const durationInFrames = useDuracionEscena();
+  const ap = useApariencia();
   const t = frame / fps;
   const k = ease(frame, 0, durationInFrames, 0, 1);
 
@@ -25,7 +27,7 @@ export const EscenaGarabato: React.FC<{ escena: EscenaGuion; primera: boolean; i
   const gancho = escena.tipo === "gancho";
   const dato = escena.tipo === "dato" && escena.cifra;
   const kGancho = ease(frame, 0, fps * 1.2, 0, 1) * 0.7 + 0.3 * k;
-  const estilo = gancho ? 1 : cierre ? 0 : ROTACION[(indice - 1 + 4) % 4];
+  const estilo = gancho ? 1 : cierre ? 0 : ROTACION[(indice - 1 + 4 + ap.camara) % 4];
   const transform = camara(estilo, gancho ? kGancho : k);
 
   const camina = escena.accion === "caminar";
@@ -86,7 +88,7 @@ export const EscenaGarabato: React.FC<{ escena: EscenaGuion; primera: boolean; i
       {dato ? <Cifra valor={escena.cifra!.valor} unidad={escena.cifra!.unidad} /> : null}
       {escena.tipo === "lista"
         ? escena.items.slice(0, 4).map((item, i, arr) => (
-            <Pill key={item} text={item} x={540} y={560 + i * 140} delay={Math.round(((i + 0.5) / arr.length) * durationInFrames * 0.85)} color="#FFD23F" />
+            <Pill key={item} text={item} x={540} y={560 + i * 140} delay={Math.round(((i + 0.5) / arr.length) * durationInFrames * 0.85)} color="acento" />
           ))
         : null}
       {cierre ? (

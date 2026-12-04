@@ -2,7 +2,7 @@ import { useDuracionEscena } from "./duracion";
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { CameraRig, Dog, Lights, Mat, Person } from "../three/parts";
 import { Pill, Stage, Sticker, ease } from "../scenes/common";
-import { fontFamily } from "../font";
+import { useApariencia } from "./apariencia";
 import { CIELOS, Escenario } from "./Entornos";
 import { EmojiProtagonista } from "./EmojiProtagonista";
 import type { Accion, EscenaGuion, Personaje } from "./tipos";
@@ -115,7 +115,7 @@ const Comparacion: React.FC<{ escena: EscenaGuion }> = ({ escena }) => {
         </group>
       </Stage>
       <Pill text={`${c.etiquetaA}: ${formatear(c.valorA)} ${c.valorA === 1 ? singular(c.unidad) : c.unidad}`} x={540} y={160} delay={5} />
-      <Pill text={`${c.etiquetaB}: ${formatear(cuentaB)} ${c.unidad}`} x={540} y={1760} delay={aparecerB} color="#FFD23F" />
+      <Pill text={`${c.etiquetaB}: ${formatear(cuentaB)} ${c.unidad}`} x={540} y={1760} delay={aparecerB} color="acento" />
     </AbsoluteFill>
   );
 };
@@ -155,6 +155,7 @@ const formatoCifra = (n: number, decimales: number) => {
 
 export const Cifra: React.FC<{ valor: number; unidad: string }> = ({ valor, unidad }) => {
   const frame = useCurrentFrame();
+  const ap = useApariencia();
   const { fps } = useVideoConfig();
   const decimales = Number.isInteger(valor) ? 0 : 1;
   const cuenta = ease(frame, 4, 4 + fps * 1.3, 0, valor);
@@ -169,7 +170,7 @@ export const Cifra: React.FC<{ valor: number; unidad: string }> = ({ valor, unid
           position: "absolute",
           top: 470,
           textAlign: "center",
-          fontFamily,
+          fontFamily: ap.fuente,
           fontWeight: 700,
           transform: `scale(${entra * golpe})`,
         }}
@@ -178,7 +179,7 @@ export const Cifra: React.FC<{ valor: number; unidad: string }> = ({ valor, unid
           style={{
             fontSize: texto.length > 7 ? 190 : 250,
             lineHeight: 1,
-            color: "#FFD23F",
+            color: ap.acento,
             WebkitTextStroke: "20px #111",
             paintOrder: "stroke fill",
             textShadow: "0 16px 0 rgba(0,0,0,0.35)",
@@ -228,6 +229,7 @@ const ROTACION = [2, 4, 3, 0];
 
 export const EscenaAuto: React.FC<{ escena: EscenaGuion; primera: boolean; indice?: number }> = ({ escena, primera, indice = 0 }) => {
   const frame = useCurrentFrame();
+  const ap = useApariencia();
   const { fps } = useVideoConfig();
   const durationInFrames = useDuracionEscena();
   const t = frame / fps;
@@ -245,7 +247,7 @@ export const EscenaAuto: React.FC<{ escena: EscenaGuion; primera: boolean; indic
   const foco = escena.entorno === "cerebro" ? 2.6 : escena.entorno === "cielo" ? 3 : escena.entorno === "oceano" ? 2.2 : 1.2;
   // el gancho entra con un empuje rápido (en 1 segundo) para atrapar desde el primer fotograma
   const kGancho = ease(frame, 0, fps * 1.2, 0, 1) * 0.7 + 0.3 * k;
-  const estilo = escena.tipo === "gancho" ? 1 : cierre ? 0 : ROTACION[(indice - 1 + 4) % 4];
+  const estilo = escena.tipo === "gancho" ? 1 : cierre ? 0 : ROTACION[(indice - 1 + 4 + ap.camara) % 4];
   const cam = camara(estilo, escena.tipo === "gancho" ? kGancho : k, x, foco);
   if (cierre) cam.position[1] += 3 * k;
 
@@ -305,7 +307,7 @@ export const EscenaAuto: React.FC<{ escena: EscenaGuion; primera: boolean; indic
               x={540}
               y={560 + i * 140}
               delay={Math.round(((i + 0.5) / arr.length) * durationInFrames * 0.85)}
-              color="#FFD23F"
+              color="acento"
             />
           ))
         : null}

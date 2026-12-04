@@ -1,6 +1,7 @@
 import { ThreeCanvas } from "@remotion/three";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { fontFamily } from "../font";
+import { useApariencia } from "../auto/apariencia";
 
 export const Stage: React.FC<{ sky: string; skyBottom?: string; children: React.ReactNode }> = ({
   sky,
@@ -27,9 +28,15 @@ export const Sticker: React.FC<{
   rotate?: number;
   until?: number; // fotograma en que desaparece
   instant?: boolean; // visible desde el primer fotograma (para ganchos)
-}> = ({ text, top, delay = 0, color = "#FFD23F", size = 104, rotate = -3, until, instant }) => {
+}> = ({ text, top, delay = 0, color: colorPedido, size = 104, rotate: giroPedido, until, instant }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const ap = useApariencia();
+  // "acento" = color del video; sin color se usa el acento
+  const color = !colorPedido || colorPedido === "acento" ? ap.acento : colorPedido;
+  // forma del rótulo según el video: inclinado a la izquierda, a la derecha o en franja oscura
+  const franja = giroPedido === undefined && ap.rotulo === 2;
+  const rotate = giroPedido ?? (ap.rotulo === 1 ? 3 : franja ? 0 : -3);
   const raw = spring({ frame: frame - delay, fps, config: { damping: 10, mass: 0.6 } });
   const s = instant ? interpolate(raw, [0, 1], [0.75, 1]) : raw;
   if (frame < delay) return null;
@@ -42,12 +49,13 @@ export const Sticker: React.FC<{
           top,
           width: 980,
           textAlign: "center",
-          fontFamily,
+          fontFamily: ap.fuente,
           fontWeight: 700,
           fontSize: size,
           lineHeight: 1.05,
           color,
-          WebkitTextStroke: "16px #111",
+          ...(franja ? { background: "rgba(17,17,24,0.88)", borderRadius: 34, padding: "18px 26px 22px", width: "auto", maxWidth: 980, boxShadow: `0 0 0 8px ${ap.acento2}` } : {}),
+          WebkitTextStroke: franja ? "0px" : "16px #111",
           paintOrder: "stroke fill",
           textShadow: "0 12px 0 rgba(0,0,0,0.3)",
           transform: `scale(${interpolate(s, [0, 1], [0.3, 1])}) rotate(${rotate}deg)`,
@@ -67,9 +75,11 @@ export const Pill: React.FC<{
   y: number;
   delay?: number;
   color?: string;
-}> = ({ text, x, y, delay = 0, color = "#fff" }) => {
+}> = ({ text, x, y, delay = 0, color: colorPedido = "#fff" }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const ap = useApariencia();
+  const color = colorPedido === "acento" ? ap.acento : colorPedido;
   const s = spring({ frame: frame - delay, fps, config: { damping: 14 } });
   if (frame < delay) return null;
   return (
@@ -82,7 +92,7 @@ export const Pill: React.FC<{
         background: "rgba(20,20,28,0.82)",
         borderRadius: 26,
         padding: "14px 30px",
-        fontFamily,
+        fontFamily: ap.fuente,
         fontWeight: 700,
         fontSize: 64,
         color,

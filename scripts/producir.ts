@@ -17,10 +17,11 @@ import { subirVideo } from "./youtube";
 import { facebookConfigurado, subirReel } from "./facebook";
 import { enHoraLocal, siguienteHorario, type ConfigPublicacion } from "./horario";
 import type { Guion, PropsVideo } from "../src/auto/tipos";
+import { aparienciaDelVideo } from "../src/auto/apariencia-dia";
 
 type Registro = { fecha: string; tema: string; titulo: string; carpeta: string; youtubeId: string | null; facebookId?: string | null; publicarEn?: string | null };
 type TemaParrilla = { tema: string; gancho?: string; area?: string; fecha?: string };
-type Config = { voiceId: string; modeloVoz: string; estilo?: "2d" | "3d" | "garabato"; publicacion?: ConfigPublicacion & { programar: boolean } };
+type Config = { voiceId: string; modeloVoz: string; estilo?: "2d" | "3d" | "garabato"; estilos?: ("2d" | "3d" | "garabato")[]; publicacion?: ConfigPublicacion & { programar: boolean } };
 
 const args = process.argv.slice(2);
 const flag = (n: string) => args.includes(n);
@@ -73,7 +74,13 @@ async function main() {
 
   // 3. Video
   console.log("3/4 Video 3D");
-  const props: PropsVideo = { guion, audio: audioRel, ...voz, estilo: config.estilo ?? "3d" };
+  // Cada video se ve distinto: el estilo de dibujo rota entre "estilos" y los colores, la letra,
+  // los subtítulos, las transiciones y la cámara cambian con el número del video.
+  const n = historial.length;
+  const estilo = config.estilos?.length ? config.estilos[n % config.estilos.length] : config.estilo ?? "3d";
+  const apariencia = aparienciaDelVideo(n);
+  console.log(`   Estilo ${estilo}, paleta ${apariencia.paleta + 1}, letra ${apariencia.fuente + 1}, subtítulos ${apariencia.subtitulos + 1}`);
+  const props: PropsVideo = { guion, audio: audioRel, ...voz, estilo, apariencia };
   await writeFile(path.join(carpeta, "props.json"), JSON.stringify(props, null, 2));
   const mp4 = path.join(carpeta, "video.mp4");
   await renderizar(props, mp4);

@@ -41,5 +41,6 @@ export type PropsVideo = {
   palabras: Palabra[];
   cortes: number[]; // segundo en que empieza cada escena (misma longitud que escenas)
   duracion: number; // segundos totales
-  estilo?: "2d" | "3d" | "garabato"; // dibujo de las escenas (sin indicar = 3d, el original)
+  estilo?: "2d" | "3d" | "garabato";
+  apariencia?: import("./apariencia-dia").Apariencia; // colores, letra, subtítulos... de este video // dibujo de las escenas (sin indicar = 3d, el original)
 };

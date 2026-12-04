@@ -2,7 +2,7 @@ import { useDuracionEscena } from "../auto/duracion";
 // Escena en estilo 2D caricatura: mismo guion que la versión 3D, dibujado en SVG.
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { Pill, Sticker, ease } from "../scenes/common";
-import { fontFamily } from "../font";
+import { useApariencia } from "../auto/apariencia";
 import { Cifra, Corazones, formatear, singular } from "../auto/EscenaAuto";
 import type { EscenaGuion } from "../auto/tipos";
 import { CIELOS_2D, Fondo2D } from "./Fondos2D";
@@ -57,6 +57,7 @@ export const ROTACION = [2, 4, 3, 0];
 export const Comparacion2D: React.FC<{ escena: EscenaGuion; fondo?: string }> = ({ escena, fondo = "linear-gradient(#2b2d6e, #6a3fa0)" }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const ap = useApariencia();
   const durationInFrames = useDuracionEscena();
   const c = escena.comparacion!;
   const max = Math.max(c.valorA, c.valorB, 1e-9);
@@ -70,15 +71,15 @@ export const Comparacion2D: React.FC<{ escena: EscenaGuion; fondo?: string }> = 
       <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute" }}>
         <Chispas t={t} />
         <rect x={130} y={490} width={wA} height={170} rx={40} fill="#ff8fab" stroke={LINEA} strokeWidth={10} />
-        <rect x={130} y={780} width={wB} height={170} rx={40} fill="#FFD23F" stroke={LINEA} strokeWidth={10} />
+        <rect x={130} y={780} width={wB} height={170} rx={40} fill={ap.acento} stroke={LINEA} strokeWidth={10} />
         {wB > 200 ? (
-          <text x={130 + wB - 30} y={888} textAnchor="end" fontFamily={fontFamily} fontSize={64} fontWeight={700} fill={LINEA}>
+          <text x={130 + wB - 30} y={888} textAnchor="end" fontFamily={ap.fuente} fontSize={64} fontWeight={700} fill={LINEA}>
             {`×${Math.max(1, Math.round(c.valorB / Math.max(c.valorA, 1e-9)))}`}
           </text>
         ) : null}
       </svg>
       <Pill text={`${c.etiquetaA}: ${formatear(c.valorA)} ${c.valorA === 1 ? singular(c.unidad) : c.unidad}`} x={540} y={410} delay={5} />
-      <Pill text={`${c.etiquetaB}: ${formatear(cuentaB)} ${c.unidad}`} x={540} y={1040} delay={aparecerB} color="#FFD23F" />
+      <Pill text={`${c.etiquetaB}: ${formatear(cuentaB)} ${c.unidad}`} x={540} y={1040} delay={aparecerB} color="acento" />
     </AbsoluteFill>
   );
 };
@@ -86,6 +87,7 @@ export const Comparacion2D: React.FC<{ escena: EscenaGuion; fondo?: string }> = 
 export const Escena2D: React.FC<{ escena: EscenaGuion; primera: boolean; indice?: number }> = ({ escena, primera, indice = 0 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const ap = useApariencia();
   const durationInFrames = useDuracionEscena();
   const t = frame / fps;
   const k = ease(frame, 0, durationInFrames, 0, 1);
@@ -97,7 +99,7 @@ export const Escena2D: React.FC<{ escena: EscenaGuion; primera: boolean; indice?
   const gancho = escena.tipo === "gancho";
   const dato = escena.tipo === "dato" && escena.cifra;
   const kGancho = ease(frame, 0, fps * 1.2, 0, 1) * 0.7 + 0.3 * k;
-  const estilo = gancho ? 1 : cierre ? 0 : ROTACION[(indice - 1 + 4) % 4];
+  const estilo = gancho ? 1 : cierre ? 0 : ROTACION[(indice - 1 + 4 + ap.camara) % 4];
   const transform = camara(estilo, gancho ? kGancho : k);
 
   const camina = escena.accion === "caminar";
@@ -146,7 +148,7 @@ export const Escena2D: React.FC<{ escena: EscenaGuion; primera: boolean; indice?
       {dato ? <Cifra valor={escena.cifra!.valor} unidad={escena.cifra!.unidad} /> : null}
       {escena.tipo === "lista"
         ? escena.items.slice(0, 4).map((item, i, arr) => (
-            <Pill key={item} text={item} x={540} y={560 + i * 140} delay={Math.round(((i + 0.5) / arr.length) * durationInFrames * 0.85)} color="#FFD23F" />
+            <Pill key={item} text={item} x={540} y={560 + i * 140} delay={Math.round(((i + 0.5) / arr.length) * durationInFrames * 0.85)} color="acento" />
           ))
         : null}
       {cierre ? (
