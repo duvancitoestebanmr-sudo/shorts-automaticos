@@ -1,0 +1,101 @@
+{
+  "tema": "Por qué olvidas a qué entraste a un cuarto",
+  "titulo": "Olvidas a qué entraste al cuarto… y la culpa es de la puerta 🚪",
+  "descripcion": "Se llama efecto puerta: al cruzar un umbral, tu cerebro siente que empieza una escena nueva y archiva la anterior. Como tu memoria de trabajo solo sostiene unas pocas ideas a la vez, lo que ibas a hacer se queda atrás. En experimentos pasa incluso con puertas virtuales en un videojuego.",
+  "hashtags": [
+    "#curiosidades",
+    "#datoscuriosos",
+    "#cerebro",
+    "#memoria",
+    "#efectopuerta"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Entraste a la cocina y se te olvidó a qué… y la culpa la tiene la puerta.",
+      "rotulo": "LA CULPA ES DE LA PUERTA 🚪",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🚪"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] No es despiste. Y al final te cuento lo más raro: pasa hasta en un videojuego.",
+      "rotulo": "NO ES DESPISTE 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Los científicos lo llaman efecto puerta: al cruzarla, tu cerebro siente que empezó una escena nueva.",
+      "rotulo": "EL EFECTO PUERTA 🚪",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Y tu memoria de trabajo solo sostiene unas cuatro ideas a la vez.",
+      "rotulo": "LO QUE CABE EN TU MENTE 💭",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 4,
+        "unidad": "ideas"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Entonces archiva el cuarto anterior como un capítulo cerrado… y lo que ibas a hacer se queda allá.",
+      "rotulo": "CAPÍTULO CERRADO 📁",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Y lo más raro: en experimentos, cruzar una puerta en un videojuego también hace olvidar.",
+      "rotulo": "PASA HASTA EN VIDEOJUEGOS 🎮",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🎮"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[playful] ¿Cuál es la puerta de tu casa que más te borra la memoria?",
+      "rotulo": "¿QUÉ PUERTA TE BORRA? 🚪",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🚪"
+    }
+  ]
+}

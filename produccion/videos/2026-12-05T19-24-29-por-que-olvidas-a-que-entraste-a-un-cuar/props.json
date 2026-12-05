@@ -1,0 +1,665 @@
+{
+  "guion": {
+    "tema": "Por qué olvidas a qué entraste a un cuarto",
+    "titulo": "Olvidas a qué entraste al cuarto… y la culpa es de la puerta 🚪",
+    "descripcion": "Se llama efecto puerta: al cruzar un umbral, tu cerebro siente que empieza una escena nueva y archiva la anterior. Como tu memoria de trabajo solo sostiene unas pocas ideas a la vez, lo que ibas a hacer se queda atrás. En experimentos pasa incluso con puertas virtuales en un videojuego.",
+    "hashtags": [
+      "#curiosidades",
+      "#datoscuriosos",
+      "#cerebro",
+      "#memoria",
+      "#efectopuerta"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Entraste a la cocina y se te olvidó a qué… y la culpa la tiene la puerta.",
+        "rotulo": "LA CULPA ES DE LA PUERTA 🚪",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🚪"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] No es despiste. Y al final te cuento lo más raro: pasa hasta en un videojuego.",
+        "rotulo": "NO ES DESPISTE 🧠",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Los científicos lo llaman efecto puerta: al cruzarla, tu cerebro siente que empezó una escena nueva.",
+        "rotulo": "EL EFECTO PUERTA 🚪",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Y tu memoria de trabajo solo sostiene unas cuatro ideas a la vez.",
+        "rotulo": "LO QUE CABE EN TU MENTE 💭",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 4,
+          "unidad": "ideas"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Entonces archiva el cuarto anterior como un capítulo cerrado… y lo que ibas a hacer se queda allá.",
+        "rotulo": "CAPÍTULO CERRADO 📁",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Y lo más raro: en experimentos, cruzar una puerta en un videojuego también hace olvidar.",
+        "rotulo": "PASA HASTA EN VIDEOJUEGOS 🎮",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎮"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[playful] ¿Cuál es la puerta de tu casa que más te borra la memoria?",
+        "rotulo": "¿QUÉ PUERTA TE BORRA? 🚪",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🚪"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-05T19-24-29.mp3",
+  "palabras": [
+    {
+      "texto": "Entraste",
+      "inicio": 0.096291,
+      "fin": 0.605541
+    },
+    {
+      "texto": "a",
+      "inicio": 0.605541,
+      "fin": 0.663416
+    },
+    {
+      "texto": "la",
+      "inicio": 0.686583,
+      "fin": 0.7560410000000001
+    },
+    {
+      "texto": "cocina",
+      "inicio": 0.825458,
+      "fin": 1.230541
+    },
+    {
+      "texto": "y",
+      "inicio": 1.276833,
+      "fin": 1.288416
+    },
+    {
+      "texto": "se",
+      "inicio": 1.311583,
+      "fin": 1.427333
+    },
+    {
+      "texto": "te",
+      "inicio": 1.49675,
+      "fin": 1.5430409
+    },
+    {
+      "texto": "olvidó",
+      "inicio": 1.543041,
+      "fin": 1.855541
+    },
+    {
+      "texto": "a",
+      "inicio": 1.855541,
+      "fin": 1.913416
+    },
+    {
+      "texto": "qué…",
+      "inicio": 1.982875,
+      "fin": 2.133333
+    },
+    {
+      "texto": "y",
+      "inicio": 2.503708,
+      "fin": 2.584708
+    },
+    {
+      "texto": "la",
+      "inicio": 2.619458,
+      "fin": 2.700458
+    },
+    {
+      "texto": "culpa",
+      "inicio": 2.7815,
+      "fin": 3.0361249999999997
+    },
+    {
+      "texto": "la",
+      "inicio": 3.05925,
+      "fin": 3.14025
+    },
+    {
+      "texto": "tiene",
+      "inicio": 3.209708,
+      "fin": 3.418041
+    },
+    {
+      "texto": "la",
+      "inicio": 3.452791,
+      "fin": 3.533791
+    },
+    {
+      "texto": "puerta.",
+      "inicio": 3.614833,
+      "fin": 3.962041
+    },
+    {
+      "texto": "No",
+      "inicio": 4.862041,
+      "fin": 5.024082
+    },
+    {
+      "texto": "es",
+      "inicio": 5.035666,
+      "fin": 5.151416
+    },
+    {
+      "texto": "despiste.",
+      "inicio": 5.197666,
+      "fin": 5.764791
+    },
+    {
+      "texto": "Y",
+      "inicio": 6.6435,
+      "fin": 6.782375
+    },
+    {
+      "texto": "al",
+      "inicio": 6.782416,
+      "fin": 6.886582
+    },
+    {
+      "texto": "final",
+      "inicio": 6.898166,
+      "fin": 7.199082
+    },
+    {
+      "texto": "te",
+      "inicio": 7.256958,
+      "fin": 7.314833
+    },
+    {
+      "texto": "cuento",
+      "inicio": 7.372666,
+      "fin": 7.615707
+    },
+    {
+      "texto": "lo",
+      "inicio": 7.638875,
+      "fin": 7.708333
+    },
+    {
+      "texto": "más",
+      "inicio": 7.7315,
+      "fin": 7.84725
+    },
+    {
+      "texto": "raro:",
+      "inicio": 7.905083,
+      "fin": 8.240749000000001
+    },
+    {
+      "texto": "pasa",
+      "inicio": 8.541666,
+      "fin": 8.726832
+    },
+    {
+      "texto": "hasta",
+      "inicio": 8.726833,
+      "fin": 8.958333
+    },
+    {
+      "texto": "en",
+      "inicio": 8.958333,
+      "fin": 9.016207999999999
+    },
+    {
+      "texto": "un",
+      "inicio": 9.039333,
+      "fin": 9.108790999999998
+    },
+    {
+      "texto": "videojuego.",
+      "inicio": 9.17825,
+      "fin": 9.733791
+    },
+    {
+      "texto": "Los",
+      "inicio": 10.671291,
+      "fin": 10.891207
+    },
+    {
+      "texto": "científicos",
+      "inicio": 10.891208,
+      "fin": 11.562499
+    },
+    {
+      "texto": "lo",
+      "inicio": 11.608791,
+      "fin": 11.678249
+    },
+    {
+      "texto": "llaman",
+      "inicio": 11.724541,
+      "fin": 11.979166000000001
+    },
+    {
+      "texto": "efecto",
+      "inicio": 12.002333,
+      "fin": 12.372708
+    },
+    {
+      "texto": "puerta:",
+      "inicio": 12.442125,
+      "fin": 12.8125
+    },
+    {
+      "texto": "al",
+      "inicio": 13.171291,
+      "fin": 13.275457
+    },
+    {
+      "texto": "cruzarla,",
+      "inicio": 13.333333,
+      "fin": 13.842583
+    },
+    {
+      "texto": "tu",
+      "inicio": 14.224541,
+      "fin": 14.305541
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 14.328708,
+      "fin": 14.733791
+    },
+    {
+      "texto": "siente",
+      "inicio": 14.756958,
+      "fin": 15.046290999999998
+    },
+    {
+      "texto": "que",
+      "inicio": 15.092583,
+      "fin": 15.162040999999999
+    },
+    {
+      "texto": "empezó",
+      "inicio": 15.162041,
+      "fin": 15.486124
+    },
+    {
+      "texto": "una",
+      "inicio": 15.486125,
+      "fin": 15.625
+    },
+    {
+      "texto": "escena",
+      "inicio": 15.625,
+      "fin": 15.925916
+    },
+    {
+      "texto": "nueva.",
+      "inicio": 15.960666,
+      "fin": 16.273166
+    },
+    {
+      "texto": "Y",
+      "inicio": 17.152791,
+      "fin": 17.256957
+    },
+    {
+      "texto": "tu",
+      "inicio": 17.326375,
+      "fin": 17.407375
+    },
+    {
+      "texto": "memoria",
+      "inicio": 17.419,
+      "fin": 17.824083
+    },
+    {
+      "texto": "de",
+      "inicio": 17.824083,
+      "fin": 17.858791
+    },
+    {
+      "texto": "trabajo",
+      "inicio": 17.916666,
+      "fin": 18.252332
+    },
+    {
+      "texto": "solo",
+      "inicio": 18.275458,
+      "fin": 18.553249
+    },
+    {
+      "texto": "sostiene",
+      "inicio": 18.564833,
+      "fin": 18.946749
+    },
+    {
+      "texto": "unas",
+      "inicio": 18.94675,
+      "fin": 19.178250000000002
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 19.224541,
+      "fin": 19.479166
+    },
+    {
+      "texto": "ideas",
+      "inicio": 19.49075,
+      "fin": 19.791666
+    },
+    {
+      "texto": "a",
+      "inicio": 19.80325,
+      "fin": 19.849540899999997
+    },
+    {
+      "texto": "la",
+      "inicio": 19.872666,
+      "fin": 19.976831999999998
+    },
+    {
+      "texto": "vez.",
+      "inicio": 19.988416,
+      "fin": 20.289332
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 21.111125,
+      "fin": 21.678250000000002
+    },
+    {
+      "texto": "archiva",
+      "inicio": 21.67825,
+      "fin": 22.037041
+    },
+    {
+      "texto": "el",
+      "inicio": 22.037041,
+      "fin": 22.106499
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 22.164333,
+      "fin": 22.407374
+    },
+    {
+      "texto": "anterior",
+      "inicio": 22.407416,
+      "fin": 22.754624
+    },
+    {
+      "texto": "como",
+      "inicio": 22.8125,
+      "fin": 22.986125
+    },
+    {
+      "texto": "un",
+      "inicio": 22.986125,
+      "fin": 23.090291
+    },
+    {
+      "texto": "capítulo",
+      "inicio": 23.090291,
+      "fin": 23.564832
+    },
+    {
+      "texto": "cerrado…",
+      "inicio": 23.587958,
+      "fin": 24.062499
+    },
+    {
+      "texto": "y",
+      "inicio": 24.351833,
+      "fin": 24.421291
+    },
+    {
+      "texto": "lo",
+      "inicio": 24.456,
+      "fin": 24.525458
+    },
+    {
+      "texto": "que",
+      "inicio": 24.594916,
+      "fin": 24.664332
+    },
+    {
+      "texto": "ibas",
+      "inicio": 24.664333,
+      "fin": 24.872666
+    },
+    {
+      "texto": "a",
+      "inicio": 24.872666,
+      "fin": 24.895832
+    },
+    {
+      "texto": "hacer",
+      "inicio": 24.895833,
+      "fin": 25.080999
+    },
+    {
+      "texto": "se",
+      "inicio": 25.104166,
+      "fin": 25.208332
+    },
+    {
+      "texto": "queda",
+      "inicio": 25.277791,
+      "fin": 25.439832
+    },
+    {
+      "texto": "allá.",
+      "inicio": 25.439833,
+      "fin": 25.694458
+    },
+    {
+      "texto": "Y",
+      "inicio": 26.597208,
+      "fin": 26.712957999999997
+    },
+    {
+      "texto": "lo",
+      "inicio": 26.747666,
+      "fin": 26.840249
+    },
+    {
+      "texto": "más",
+      "inicio": 26.863416,
+      "fin": 26.990749
+    },
+    {
+      "texto": "raro:",
+      "inicio": 27.048625,
+      "fin": 27.407416
+    },
+    {
+      "texto": "en",
+      "inicio": 27.754625,
+      "fin": 27.858791
+    },
+    {
+      "texto": "experimentos,",
+      "inicio": 27.870375,
+      "fin": 28.807875
+    },
+    {
+      "texto": "cruzar",
+      "inicio": 29.074083,
+      "fin": 29.409708000000002
+    },
+    {
+      "texto": "una",
+      "inicio": 29.409708,
+      "fin": 29.571748999999997
+    },
+    {
+      "texto": "puerta",
+      "inicio": 29.652791,
+      "fin": 29.930541
+    },
+    {
+      "texto": "en",
+      "inicio": 29.930541,
+      "fin": 29.999999000000003
+    },
+    {
+      "texto": "un",
+      "inicio": 30.023166,
+      "fin": 30.092624
+    },
+    {
+      "texto": "videojuego",
+      "inicio": 30.173625,
+      "fin": 30.682875000000003
+    },
+    {
+      "texto": "también",
+      "inicio": 30.74075,
+      "fin": 31.030082999999998
+    },
+    {
+      "texto": "hace",
+      "inicio": 31.041666,
+      "fin": 31.226831999999998
+    },
+    {
+      "texto": "olvidar.",
+      "inicio": 31.226833,
+      "fin": 31.643499
+    },
+    {
+      "texto": "¿Cuál",
+      "inicio": 31.643499,
+      "fin": 32.673582
+    },
+    {
+      "texto": "es",
+      "inicio": 32.685166,
+      "fin": 32.800916
+    },
+    {
+      "texto": "la",
+      "inicio": 32.824083,
+      "fin": 32.905083000000005
+    },
+    {
+      "texto": "puerta",
+      "inicio": 32.974541,
+      "fin": 33.240749
+    },
+    {
+      "texto": "de",
+      "inicio": 33.24075,
+      "fin": 33.2870409
+    },
+    {
+      "texto": "tu",
+      "inicio": 33.3565,
+      "fin": 33.425957999999994
+    },
+    {
+      "texto": "casa",
+      "inicio": 33.472208,
+      "fin": 33.692124
+    },
+    {
+      "texto": "que",
+      "inicio": 33.75,
+      "fin": 33.831
+    },
+    {
+      "texto": "más",
+      "inicio": 33.854166,
+      "fin": 34.016207
+    },
+    {
+      "texto": "te",
+      "inicio": 34.0625,
+      "fin": 34.131958
+    },
+    {
+      "texto": "borra",
+      "inicio": 34.166666,
+      "fin": 34.328707
+    },
+    {
+      "texto": "la",
+      "inicio": 34.351833,
+      "fin": 34.421291
+    },
+    {
+      "texto": "memoria?",
+      "inicio": 34.444458,
+      "fin": 34.803248999999994
+    }
+  ],
+  "cortes": [
+    0,
+    4.7420409999999995,
+    10.551291,
+    17.032791,
+    20.991125,
+    26.477207999999997,
+    31.523498999999997
+  ],
+  "duracion": 36.403248999999995,
+  "estilo": "3d",
+  "apariencia": {
+    "paleta": 4,
+    "fuente": 1,
+    "subtitulos": 1,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 0
+  }
+}
