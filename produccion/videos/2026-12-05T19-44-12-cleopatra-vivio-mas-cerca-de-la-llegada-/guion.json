@@ -1,0 +1,107 @@
+{
+  "tema": "Cleopatra vivió más cerca de la llegada a la Luna que de la construcción de la Gran Pirámide",
+  "titulo": "Cleopatra vivió más cerca de la Luna que de las pirámides 👑🚀",
+  "descripcion": "La Gran Pirámide de Guiza se construyó hace unos 4,500 años, y Cleopatra nació cerca de 2,500 años después. Entre ella y la llegada del ser humano a la Luna hay apenas unos 2,000 años. Y cuando se levantaban las pirámides, todavía quedaban mamuts en una isla de Siberia.",
+  "hashtags": [
+    "#curiosidades",
+    "#historia",
+    "#cleopatra",
+    "#egipto",
+    "#datoscuriosos"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Cleopatra vivió más cerca de la llegada a la Luna que de la Gran Pirámide.",
+      "rotulo": "MÁS CERCA DE LA LUNA 🌙",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "👑"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Y quédate, porque al final te cuento algo de las pirámides todavía más raro.",
+      "rotulo": "ESPERA AL FINAL 👀",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[impressed] Cuando nació Cleopatra, la Gran Pirámide ya tenía unos 2,500 años.",
+      "rotulo": "LA EDAD DE LA PIRÁMIDE 🏛️",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 2500,
+        "unidad": "años"
+      },
+      "emoji": "🏛️"
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "De Cleopatra a la pirámide hay unos 2,500 años. De Cleopatra a la Luna, apenas unos 2,000.",
+      "rotulo": "",
+      "entorno": "espacio",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "👑➡️🚀 La Luna",
+        "valorA": 2000,
+        "etiquetaB": "👑➡️🏛️ La pirámide",
+        "valorB": 2500,
+        "unidad": "años"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "O sea, para ella las pirámides eran más antiguas que Cleopatra para ti.",
+      "rotulo": "ANTIGUAS HASTA PARA ELLA 🤯",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[whispers] Y lo más raro: mientras construían la Gran Pirámide, todavía vivían mamuts en una isla de Siberia.",
+      "rotulo": "AÚN HABÍA MAMUTS 🦣",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🦣"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Tú sabías que Cleopatra estaba más cerca de la Luna que de las pirámides? Cuéntamelo abajo.",
+      "rotulo": "¿TÚ LO SABÍAS? 👇",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "👑"
+    }
+  ]
+}

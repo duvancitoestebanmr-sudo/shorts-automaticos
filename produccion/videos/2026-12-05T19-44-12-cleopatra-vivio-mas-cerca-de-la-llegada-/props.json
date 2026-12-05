@@ -1,0 +1,646 @@
+{
+  "guion": {
+    "tema": "Cleopatra vivió más cerca de la llegada a la Luna que de la construcción de la Gran Pirámide",
+    "titulo": "Cleopatra vivió más cerca de la Luna que de las pirámides 👑🚀",
+    "descripcion": "La Gran Pirámide de Guiza se construyó hace unos 4,500 años, y Cleopatra nació cerca de 2,500 años después. Entre ella y la llegada del ser humano a la Luna hay apenas unos 2,000 años. Y cuando se levantaban las pirámides, todavía quedaban mamuts en una isla de Siberia.",
+    "hashtags": [
+      "#curiosidades",
+      "#historia",
+      "#cleopatra",
+      "#egipto",
+      "#datoscuriosos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Cleopatra vivió más cerca de la llegada a la Luna que de la Gran Pirámide.",
+        "rotulo": "MÁS CERCA DE LA LUNA 🌙",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "👑"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y quédate, porque al final te cuento algo de las pirámides todavía más raro.",
+        "rotulo": "ESPERA AL FINAL 👀",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[impressed] Cuando nació Cleopatra, la Gran Pirámide ya tenía unos 2,500 años.",
+        "rotulo": "LA EDAD DE LA PIRÁMIDE 🏛️",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 2500,
+          "unidad": "años"
+        },
+        "emoji": "🏛️"
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "De Cleopatra a la pirámide hay unos 2,500 años. De Cleopatra a la Luna, apenas unos 2,000.",
+        "rotulo": "",
+        "entorno": "espacio",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "👑➡️🚀 La Luna",
+          "valorA": 2000,
+          "etiquetaB": "👑➡️🏛️ La pirámide",
+          "valorB": 2500,
+          "unidad": "años"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "O sea, para ella las pirámides eran más antiguas que Cleopatra para ti.",
+        "rotulo": "ANTIGUAS HASTA PARA ELLA 🤯",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[whispers] Y lo más raro: mientras construían la Gran Pirámide, todavía vivían mamuts en una isla de Siberia.",
+        "rotulo": "AÚN HABÍA MAMUTS 🦣",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦣"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú sabías que Cleopatra estaba más cerca de la Luna que de las pirámides? Cuéntamelo abajo.",
+        "rotulo": "¿TÚ LO SABÍAS? 👇",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "👑"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-05T19-44-12.mp3",
+  "palabras": [
+    {
+      "texto": "Cleopatra",
+      "inicio": 0.096291,
+      "fin": 0.617124
+    },
+    {
+      "texto": "vivió",
+      "inicio": 0.628708,
+      "fin": 0.8717490000000001
+    },
+    {
+      "texto": "más",
+      "inicio": 0.9065,
+      "fin": 1.0685
+    },
+    {
+      "texto": "cerca",
+      "inicio": 1.0685,
+      "fin": 1.3925830000000001
+    },
+    {
+      "texto": "de",
+      "inicio": 1.427333,
+      "fin": 1.4389159999999999
+    },
+    {
+      "texto": "la",
+      "inicio": 1.462041,
+      "fin": 1.531499
+    },
+    {
+      "texto": "llegada",
+      "inicio": 1.577791,
+      "fin": 1.867124
+    },
+    {
+      "texto": "a",
+      "inicio": 1.959708,
+      "fin": 2.040708
+    },
+    {
+      "texto": "la",
+      "inicio": 2.063875,
+      "fin": 2.1564579999999998
+    },
+    {
+      "texto": "Luna",
+      "inicio": 2.179625,
+      "fin": 2.3879580000000002
+    },
+    {
+      "texto": "que",
+      "inicio": 2.457416,
+      "fin": 2.5268319999999997
+    },
+    {
+      "texto": "de",
+      "inicio": 2.526833,
+      "fin": 2.596291
+    },
+    {
+      "texto": "la",
+      "inicio": 2.631,
+      "fin": 2.700458
+    },
+    {
+      "texto": "Gran",
+      "inicio": 2.74675,
+      "fin": 2.97825
+    },
+    {
+      "texto": "Pirámide.",
+      "inicio": 2.989833,
+      "fin": 3.441208
+    },
+    {
+      "texto": "Y",
+      "inicio": 4.317125,
+      "fin": 4.421291
+    },
+    {
+      "texto": "quédate,",
+      "inicio": 4.49075,
+      "fin": 4.9074160000000004
+    },
+    {
+      "texto": "porque",
+      "inicio": 5.2315,
+      "fin": 5.405082999999999
+    },
+    {
+      "texto": "al",
+      "inicio": 5.405083,
+      "fin": 5.497666000000001
+    },
+    {
+      "texto": "final",
+      "inicio": 5.50925,
+      "fin": 5.810166
+    },
+    {
+      "texto": "te",
+      "inicio": 5.868041,
+      "fin": 5.925916
+    },
+    {
+      "texto": "cuento",
+      "inicio": 5.983791,
+      "fin": 6.249999
+    },
+    {
+      "texto": "algo",
+      "inicio": 6.25,
+      "fin": 6.4815
+    },
+    {
+      "texto": "de",
+      "inicio": 6.493041,
+      "fin": 6.5393319
+    },
+    {
+      "texto": "las",
+      "inicio": 6.5625,
+      "fin": 6.701375
+    },
+    {
+      "texto": "pirámides",
+      "inicio": 6.75925,
+      "fin": 7.233791
+    },
+    {
+      "texto": "todavía",
+      "inicio": 7.2685,
+      "fin": 7.569416
+    },
+    {
+      "texto": "más",
+      "inicio": 7.592583,
+      "fin": 7.6967490000000005
+    },
+    {
+      "texto": "raro.",
+      "inicio": 7.754625,
+      "fin": 8.055541
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 8.958333,
+      "fin": 9.236124
+    },
+    {
+      "texto": "nació",
+      "inicio": 9.270833,
+      "fin": 9.548624
+    },
+    {
+      "texto": "Cleopatra,",
+      "inicio": 9.6065,
+      "fin": 10.208333
+    },
+    {
+      "texto": "la",
+      "inicio": 10.474541,
+      "fin": 10.590291
+    },
+    {
+      "texto": "Gran",
+      "inicio": 10.648166,
+      "fin": 10.868082
+    },
+    {
+      "texto": "Pirámide",
+      "inicio": 10.902791,
+      "fin": 11.319457
+    },
+    {
+      "texto": "ya",
+      "inicio": 11.36575,
+      "fin": 11.458333
+    },
+    {
+      "texto": "tenía",
+      "inicio": 11.527791,
+      "fin": 11.770832
+    },
+    {
+      "texto": "unos",
+      "inicio": 11.794,
+      "fin": 12.309422133333333
+    },
+    {
+      "texto": "2,500",
+      "inicio": 12.438277666666668,
+      "fin": 13.082555333333334
+    },
+    {
+      "texto": "años.",
+      "inicio": 13.211410866666668,
+      "fin": 13.726833000000001
+    },
+    {
+      "texto": "De",
+      "inicio": 14.560166,
+      "fin": 14.687499
+    },
+    {
+      "texto": "Cleopatra",
+      "inicio": 14.756958,
+      "fin": 15.219916
+    },
+    {
+      "texto": "a",
+      "inicio": 15.219916,
+      "fin": 15.254624
+    },
+    {
+      "texto": "la",
+      "inicio": 15.266208,
+      "fin": 15.347208
+    },
+    {
+      "texto": "pirámide",
+      "inicio": 15.416666,
+      "fin": 15.821748999999999
+    },
+    {
+      "texto": "hay",
+      "inicio": 15.82175,
+      "fin": 15.949083
+    },
+    {
+      "texto": "unos",
+      "inicio": 15.949083,
+      "fin": 16.486116306666666
+    },
+    {
+      "texto": "2,500",
+      "inicio": 16.620374633333334,
+      "fin": 17.291666266666667
+    },
+    {
+      "texto": "años.",
+      "inicio": 17.425924593333335,
+      "fin": 17.9629579
+    },
+    {
+      "texto": "De",
+      "inicio": 18.807875,
+      "fin": 18.958333
+    },
+    {
+      "texto": "Cleopatra",
+      "inicio": 19.027791,
+      "fin": 19.525457
+    },
+    {
+      "texto": "a",
+      "inicio": 19.525458,
+      "fin": 19.583333
+    },
+    {
+      "texto": "la",
+      "inicio": 19.6065,
+      "fin": 19.72225
+    },
+    {
+      "texto": "Luna,",
+      "inicio": 19.745375,
+      "fin": 20.127333
+    },
+    {
+      "texto": "apenas",
+      "inicio": 20.370375,
+      "fin": 20.787041
+    },
+    {
+      "texto": "unos",
+      "inicio": 20.798625,
+      "fin": 21.006958
+    },
+    {
+      "texto": "2,000.",
+      "inicio": 21.041666,
+      "fin": 22.3032489
+    },
+    {
+      "texto": "O",
+      "inicio": 23.217583,
+      "fin": 23.310166000000002
+    },
+    {
+      "texto": "sea,",
+      "inicio": 23.344916,
+      "fin": 23.564832000000003
+    },
+    {
+      "texto": "para",
+      "inicio": 23.761583,
+      "fin": 23.935208000000003
+    },
+    {
+      "texto": "ella",
+      "inicio": 23.958333,
+      "fin": 24.143499
+    },
+    {
+      "texto": "las",
+      "inicio": 24.17825,
+      "fin": 24.328708
+    },
+    {
+      "texto": "pirámides",
+      "inicio": 24.386583,
+      "fin": 24.895833000000003
+    },
+    {
+      "texto": "eran",
+      "inicio": 24.919,
+      "fin": 25.104166
+    },
+    {
+      "texto": "más",
+      "inicio": 25.150458,
+      "fin": 25.324083
+    },
+    {
+      "texto": "antiguas",
+      "inicio": 25.324083,
+      "fin": 25.821749
+    },
+    {
+      "texto": "que",
+      "inicio": 25.8565,
+      "fin": 25.925958
+    },
+    {
+      "texto": "Cleopatra",
+      "inicio": 25.983791,
+      "fin": 26.435166
+    },
+    {
+      "texto": "para",
+      "inicio": 26.504625,
+      "fin": 26.678250000000002
+    },
+    {
+      "texto": "ti.",
+      "inicio": 26.75925,
+      "fin": 26.898125
+    },
+    {
+      "texto": "Y",
+      "inicio": 27.789333,
+      "fin": 27.905082999999998
+    },
+    {
+      "texto": "lo",
+      "inicio": 27.939833,
+      "fin": 28.032416
+    },
+    {
+      "texto": "más",
+      "inicio": 28.055541,
+      "fin": 28.182874
+    },
+    {
+      "texto": "raro:",
+      "inicio": 28.24075,
+      "fin": 28.576416
+    },
+    {
+      "texto": "mientras",
+      "inicio": 28.842583,
+      "fin": 29.212958
+    },
+    {
+      "texto": "construían",
+      "inicio": 29.247666,
+      "fin": 29.722206999999997
+    },
+    {
+      "texto": "la",
+      "inicio": 29.756958,
+      "fin": 29.826416000000002
+    },
+    {
+      "texto": "Gran",
+      "inicio": 29.872666,
+      "fin": 30.115707
+    },
+    {
+      "texto": "Pirámide,",
+      "inicio": 30.138875,
+      "fin": 30.648125
+    },
+    {
+      "texto": "todavía",
+      "inicio": 31.006958,
+      "fin": 31.307874
+    },
+    {
+      "texto": "vivían",
+      "inicio": 31.331,
+      "fin": 31.631916
+    },
+    {
+      "texto": "mamuts",
+      "inicio": 31.666666,
+      "fin": 32.037041
+    },
+    {
+      "texto": "en",
+      "inicio": 32.037041,
+      "fin": 32.118041000000005
+    },
+    {
+      "texto": "una",
+      "inicio": 32.152791,
+      "fin": 32.314832
+    },
+    {
+      "texto": "isla",
+      "inicio": 32.372666,
+      "fin": 32.592582
+    },
+    {
+      "texto": "de",
+      "inicio": 32.650458,
+      "fin": 32.662041
+    },
+    {
+      "texto": "Siberia.",
+      "inicio": 32.69675,
+      "fin": 33.159708
+    },
+    {
+      "texto": "¿Tú",
+      "inicio": 33.159708,
+      "fin": 34.120374
+    },
+    {
+      "texto": "sabías",
+      "inicio": 34.155083,
+      "fin": 34.502291
+    },
+    {
+      "texto": "que",
+      "inicio": 34.537041,
+      "fin": 34.606499
+    },
+    {
+      "texto": "Cleopatra",
+      "inicio": 34.664333,
+      "fin": 35.115708
+    },
+    {
+      "texto": "estaba",
+      "inicio": 35.11575,
+      "fin": 35.381958
+    },
+    {
+      "texto": "más",
+      "inicio": 35.416666,
+      "fin": 35.567124
+    },
+    {
+      "texto": "cerca",
+      "inicio": 35.567125,
+      "fin": 35.879625
+    },
+    {
+      "texto": "de",
+      "inicio": 35.914333,
+      "fin": 35.925916
+    },
+    {
+      "texto": "la",
+      "inicio": 35.949083,
+      "fin": 36.041666
+    },
+    {
+      "texto": "Luna",
+      "inicio": 36.064833,
+      "fin": 36.261583
+    },
+    {
+      "texto": "que",
+      "inicio": 36.319458,
+      "fin": 36.400458
+    },
+    {
+      "texto": "de",
+      "inicio": 36.400458,
+      "fin": 36.458333
+    },
+    {
+      "texto": "las",
+      "inicio": 36.4815,
+      "fin": 36.620374999999996
+    },
+    {
+      "texto": "pirámides?",
+      "inicio": 36.67825,
+      "fin": 37.280083
+    },
+    {
+      "texto": "Cuéntamelo",
+      "inicio": 38.101833,
+      "fin": 38.599499
+    },
+    {
+      "texto": "abajo.",
+      "inicio": 38.599541,
+      "fin": 38.981499
+    }
+  ],
+  "cortes": [
+    0,
+    4.197125,
+    8.838333,
+    14.440166000000001,
+    23.097583,
+    27.669332999999998,
+    33.039708000000005
+  ],
+  "duracion": 40.581499,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 5,
+    "fuente": 3,
+    "subtitulos": 2,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 1
+  }
+}
