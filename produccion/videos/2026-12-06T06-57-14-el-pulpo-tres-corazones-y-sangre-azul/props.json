@@ -1,0 +1,654 @@
+{
+  "guion": {
+    "tema": "El pulpo: tres corazones y sangre azul",
+    "titulo": "Un pulpo tiene tres corazones, sangre azul y brazos que piensan 🐙",
+    "descripcion": "Dos de los corazones del pulpo bombean sangre por sus branquias y el tercero la lleva al resto del cuerpo. Su sangre es azul porque usa una proteína con cobre para transportar el oxígeno. Además, cerca de dos tercios de sus neuronas están en sus brazos.",
+    "hashtags": [
+      "#curiosidades",
+      "#pulpo",
+      "#datoscuriosos",
+      "#animalesmarinos",
+      "#oceano"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Un pulpo tiene tres corazones, sangre azul… y piensa hasta con los brazos.",
+        "rotulo": "3 CORAZONES Y SANGRE AZUL 🐙",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐙"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Dos corazones mueven la sangre por sus branquias y uno por todo el cuerpo. Pero ese último guarda un secreto.",
+        "rotulo": "2 + 1 CORAZONES ❤️",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "❤️"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Su sangre es azul porque usa cobre para llevar oxígeno, no hierro como la tuya.",
+        "rotulo": "SANGRE CON COBRE 💙",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐙"
+      },
+      {
+        "tipo": "dato",
+        "voz": "[impressed] Tiene unos 500 millones de neuronas, y cerca de dos tercios están en sus brazos.",
+        "rotulo": "NEURONAS DE UN PULPO 🧠",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 500,
+          "unidad": "millones"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Imagina que tus dedos pudieran saborear y decidir solos. Así funciona cada brazo.",
+        "rotulo": "BRAZOS QUE PIENSAN 🐙",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [
+          "🖐️ Toca",
+          "👅 Saborea",
+          "🤔 Decide solo"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[whispers] Y el secreto: su corazón principal se detiene cuando nada. Por eso prefiere caminar.",
+        "rotulo": "NADAR LO AGOTA 😮",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐙"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Tres corazones, sangre azul y brazos que piensan. ¿Cuál te dejó con la boca abierta?",
+        "rotulo": "¿CUÁL TE SORPRENDIÓ MÁS? 🐙",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐙"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-06T06-57-14.mp3",
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.096291,
+      "fin": 0.235166
+    },
+    {
+      "texto": "pulpo",
+      "inicio": 0.258333,
+      "fin": 0.512958
+    },
+    {
+      "texto": "tiene",
+      "inicio": 0.582416,
+      "fin": 0.790749
+    },
+    {
+      "texto": "tres",
+      "inicio": 0.860166,
+      "fin": 1.056916
+    },
+    {
+      "texto": "corazones,",
+      "inicio": 1.10325,
+      "fin": 1.820833
+    },
+    {
+      "texto": "sangre",
+      "inicio": 2.087041,
+      "fin": 2.468999
+    },
+    {
+      "texto": "azul…",
+      "inicio": 2.480541,
+      "fin": 2.8509160000000002
+    },
+    {
+      "texto": "y",
+      "inicio": 3.105541,
+      "fin": 3.174999
+    },
+    {
+      "texto": "piensa",
+      "inicio": 3.244458,
+      "fin": 3.475916
+    },
+    {
+      "texto": "hasta",
+      "inicio": 3.475916,
+      "fin": 3.707416
+    },
+    {
+      "texto": "con",
+      "inicio": 3.765291,
+      "fin": 3.846291
+    },
+    {
+      "texto": "los",
+      "inicio": 3.881,
+      "fin": 4.031458
+    },
+    {
+      "texto": "brazos.",
+      "inicio": 4.077791,
+      "fin": 4.575457
+    },
+    {
+      "texto": "Dos",
+      "inicio": 5.405083,
+      "fin": 5.659708
+    },
+    {
+      "texto": "corazones",
+      "inicio": 5.706,
+      "fin": 6.226833
+    },
+    {
+      "texto": "mueven",
+      "inicio": 6.273166,
+      "fin": 6.504665999999999
+    },
+    {
+      "texto": "la",
+      "inicio": 6.539333,
+      "fin": 6.6203330000000005
+    },
+    {
+      "texto": "sangre",
+      "inicio": 6.6435,
+      "fin": 6.967583
+    },
+    {
+      "texto": "por",
+      "inicio": 7.025458,
+      "fin": 7.118041000000001
+    },
+    {
+      "texto": "sus",
+      "inicio": 7.141208,
+      "fin": 7.314833
+    },
+    {
+      "texto": "branquias",
+      "inicio": 7.361125,
+      "fin": 7.8125
+    },
+    {
+      "texto": "y",
+      "inicio": 7.835666,
+      "fin": 7.858791
+    },
+    {
+      "texto": "uno",
+      "inicio": 7.858791,
+      "fin": 7.974541
+    },
+    {
+      "texto": "por",
+      "inicio": 8.044,
+      "fin": 8.148166
+    },
+    {
+      "texto": "todo",
+      "inicio": 8.229166,
+      "fin": 8.356499
+    },
+    {
+      "texto": "el",
+      "inicio": 8.379625,
+      "fin": 8.4375
+    },
+    {
+      "texto": "cuerpo.",
+      "inicio": 8.495375,
+      "fin": 8.842583
+    },
+    {
+      "texto": "Pero",
+      "inicio": 9.722208,
+      "fin": 9.942124
+    },
+    {
+      "texto": "ese",
+      "inicio": 9.953708,
+      "fin": 10.127333
+    },
+    {
+      "texto": "último",
+      "inicio": 10.173625,
+      "fin": 10.497708
+    },
+    {
+      "texto": "guarda",
+      "inicio": 10.544,
+      "fin": 10.810208000000001
+    },
+    {
+      "texto": "un",
+      "inicio": 10.844916,
+      "fin": 10.914373999999999
+    },
+    {
+      "texto": "secreto.",
+      "inicio": 10.949083,
+      "fin": 11.412041
+    },
+    {
+      "texto": "Su",
+      "inicio": 12.326375,
+      "fin": 12.5
+    },
+    {
+      "texto": "sangre",
+      "inicio": 12.523166,
+      "fin": 12.835666
+    },
+    {
+      "texto": "es",
+      "inicio": 12.835666,
+      "fin": 12.939832
+    },
+    {
+      "texto": "azul",
+      "inicio": 12.939833,
+      "fin": 13.194458000000001
+    },
+    {
+      "texto": "porque",
+      "inicio": 13.252333,
+      "fin": 13.495374
+    },
+    {
+      "texto": "usa",
+      "inicio": 13.530083,
+      "fin": 13.692124
+    },
+    {
+      "texto": "cobre",
+      "inicio": 13.761583,
+      "fin": 13.969916
+    },
+    {
+      "texto": "para",
+      "inicio": 14.027791,
+      "fin": 14.178249000000001
+    },
+    {
+      "texto": "llevar",
+      "inicio": 14.236125,
+      "fin": 14.479166
+    },
+    {
+      "texto": "oxígeno,",
+      "inicio": 14.479166,
+      "fin": 15.023166
+    },
+    {
+      "texto": "no",
+      "inicio": 15.277791,
+      "fin": 15.439832000000001
+    },
+    {
+      "texto": "hierro",
+      "inicio": 15.486125,
+      "fin": 15.729166
+    },
+    {
+      "texto": "como",
+      "inicio": 15.775458,
+      "fin": 15.949083
+    },
+    {
+      "texto": "la",
+      "inicio": 15.983791,
+      "fin": 16.053249
+    },
+    {
+      "texto": "tuya.",
+      "inicio": 16.13425,
+      "fin": 16.400458
+    },
+    {
+      "texto": "Tiene",
+      "inicio": 17.280083,
+      "fin": 17.488416
+    },
+    {
+      "texto": "unos",
+      "inicio": 17.488416,
+      "fin": 17.744415976470588
+    },
+    {
+      "texto": "500",
+      "inicio": 17.808415970588236,
+      "fin": 18.00041595294118
+    },
+    {
+      "texto": "millones",
+      "inicio": 18.064415947058823,
+      "fin": 18.5764159
+    },
+    {
+      "texto": "de",
+      "inicio": 18.599541,
+      "fin": 18.668999
+    },
+    {
+      "texto": "neuronas,",
+      "inicio": 18.703708,
+      "fin": 19.398166
+    },
+    {
+      "texto": "y",
+      "inicio": 19.722208,
+      "fin": 19.791666
+    },
+    {
+      "texto": "cerca",
+      "inicio": 19.826375,
+      "fin": 20.173582999999997
+    },
+    {
+      "texto": "de",
+      "inicio": 20.208333,
+      "fin": 20.208333
+    },
+    {
+      "texto": "dos",
+      "inicio": 20.277791,
+      "fin": 20.474541000000002
+    },
+    {
+      "texto": "tercios",
+      "inicio": 20.520833,
+      "fin": 20.891208
+    },
+    {
+      "texto": "están",
+      "inicio": 20.891208,
+      "fin": 21.168999
+    },
+    {
+      "texto": "en",
+      "inicio": 21.192125,
+      "fin": 21.296291
+    },
+    {
+      "texto": "sus",
+      "inicio": 21.331,
+      "fin": 21.504625
+    },
+    {
+      "texto": "brazos.",
+      "inicio": 21.550916,
+      "fin": 22.083332000000002
+    },
+    {
+      "texto": "Imagina",
+      "inicio": 22.905083,
+      "fin": 23.321749
+    },
+    {
+      "texto": "que",
+      "inicio": 23.379625,
+      "fin": 23.449083
+    },
+    {
+      "texto": "tus",
+      "inicio": 23.506958,
+      "fin": 23.634291
+    },
+    {
+      "texto": "dedos",
+      "inicio": 23.680541,
+      "fin": 23.900457000000003
+    },
+    {
+      "texto": "pudieran",
+      "inicio": 23.958333,
+      "fin": 24.305540999999998
+    },
+    {
+      "texto": "saborear",
+      "inicio": 24.340291,
+      "fin": 24.837957
+    },
+    {
+      "texto": "y",
+      "inicio": 24.849541,
+      "fin": 24.918999
+    },
+    {
+      "texto": "decidir",
+      "inicio": 24.953708,
+      "fin": 25.300915999999997
+    },
+    {
+      "texto": "solos.",
+      "inicio": 25.324083,
+      "fin": 25.798624
+    },
+    {
+      "texto": "Así",
+      "inicio": 26.633791,
+      "fin": 26.876832
+    },
+    {
+      "texto": "funciona",
+      "inicio": 26.9,
+      "fin": 27.339833
+    },
+    {
+      "texto": "cada",
+      "inicio": 27.40925,
+      "fin": 27.629166
+    },
+    {
+      "texto": "brazo.",
+      "inicio": 27.652333,
+      "fin": 27.987999
+    },
+    {
+      "texto": "Y",
+      "inicio": 28.877333,
+      "fin": 29.016208
+    },
+    {
+      "texto": "el",
+      "inicio": 29.016208,
+      "fin": 29.131957999999997
+    },
+    {
+      "texto": "secreto:",
+      "inicio": 29.1435,
+      "fin": 29.699041
+    },
+    {
+      "texto": "su",
+      "inicio": 29.976833,
+      "fin": 30.127291
+    },
+    {
+      "texto": "corazón",
+      "inicio": 30.185166,
+      "fin": 30.567124
+    },
+    {
+      "texto": "principal",
+      "inicio": 30.601833,
+      "fin": 31.076373999999998
+    },
+    {
+      "texto": "se",
+      "inicio": 31.111125,
+      "fin": 31.238416
+    },
+    {
+      "texto": "detiene",
+      "inicio": 31.238416,
+      "fin": 31.550916
+    },
+    {
+      "texto": "cuando",
+      "inicio": 31.608791,
+      "fin": 31.840291
+    },
+    {
+      "texto": "nada.",
+      "inicio": 31.875,
+      "fin": 32.129625
+    },
+    {
+      "texto": "Por",
+      "inicio": 32.997666,
+      "fin": 33.136541
+    },
+    {
+      "texto": "eso",
+      "inicio": 33.136583,
+      "fin": 33.298624000000004
+    },
+    {
+      "texto": "prefiere",
+      "inicio": 33.344916,
+      "fin": 33.680582
+    },
+    {
+      "texto": "caminar.",
+      "inicio": 33.738416,
+      "fin": 34.155082
+    },
+    {
+      "texto": "Tres",
+      "inicio": 35.011583,
+      "fin": 35.277791
+    },
+    {
+      "texto": "corazones,",
+      "inicio": 35.324083,
+      "fin": 36.087958
+    },
+    {
+      "texto": "sangre",
+      "inicio": 36.354166,
+      "fin": 36.736124
+    },
+    {
+      "texto": "azul",
+      "inicio": 36.747666,
+      "fin": 37.060166
+    },
+    {
+      "texto": "y",
+      "inicio": 37.083333,
+      "fin": 37.175916
+    },
+    {
+      "texto": "brazos",
+      "inicio": 37.210666,
+      "fin": 37.592624
+    },
+    {
+      "texto": "que",
+      "inicio": 37.627333,
+      "fin": 37.696791
+    },
+    {
+      "texto": "piensan.",
+      "inicio": 37.766208,
+      "fin": 38.229166
+    },
+    {
+      "texto": "¿Cuál",
+      "inicio": 38.229166,
+      "fin": 39.270833
+    },
+    {
+      "texto": "te",
+      "inicio": 39.328708,
+      "fin": 39.409708
+    },
+    {
+      "texto": "dejó",
+      "inicio": 39.409708,
+      "fin": 39.606458
+    },
+    {
+      "texto": "con",
+      "inicio": 39.664333,
+      "fin": 39.756916
+    },
+    {
+      "texto": "la",
+      "inicio": 39.791666,
+      "fin": 39.861124
+    },
+    {
+      "texto": "boca",
+      "inicio": 39.895833,
+      "fin": 40.080999000000006
+    },
+    {
+      "texto": "abierta?",
+      "inicio": 40.081,
+      "fin": 40.486083
+    }
+  ],
+  "cortes": [
+    0,
+    5.285083,
+    12.206375000000001,
+    17.160083,
+    22.785083,
+    28.757333,
+    34.891583000000004
+  ],
+  "duracion": 42.086083,
+  "estilo": "3d",
+  "apariencia": {
+    "paleta": 0,
+    "fuente": 0,
+    "subtitulos": 0,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 2
+  }
+}

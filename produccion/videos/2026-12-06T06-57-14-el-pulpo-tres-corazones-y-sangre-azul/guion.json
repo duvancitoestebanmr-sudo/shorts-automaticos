@@ -1,0 +1,105 @@
+{
+  "tema": "El pulpo: tres corazones y sangre azul",
+  "titulo": "Un pulpo tiene tres corazones, sangre azul y brazos que piensan 🐙",
+  "descripcion": "Dos de los corazones del pulpo bombean sangre por sus branquias y el tercero la lleva al resto del cuerpo. Su sangre es azul porque usa una proteína con cobre para transportar el oxígeno. Además, cerca de dos tercios de sus neuronas están en sus brazos.",
+  "hashtags": [
+    "#curiosidades",
+    "#pulpo",
+    "#datoscuriosos",
+    "#animalesmarinos",
+    "#oceano"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Un pulpo tiene tres corazones, sangre azul… y piensa hasta con los brazos.",
+      "rotulo": "3 CORAZONES Y SANGRE AZUL 🐙",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐙"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Dos corazones mueven la sangre por sus branquias y uno por todo el cuerpo. Pero ese último guarda un secreto.",
+      "rotulo": "2 + 1 CORAZONES ❤️",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "❤️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Su sangre es azul porque usa cobre para llevar oxígeno, no hierro como la tuya.",
+      "rotulo": "SANGRE CON COBRE 💙",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐙"
+    },
+    {
+      "tipo": "dato",
+      "voz": "[impressed] Tiene unos 500 millones de neuronas, y cerca de dos tercios están en sus brazos.",
+      "rotulo": "NEURONAS DE UN PULPO 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 500,
+        "unidad": "millones"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "lista",
+      "voz": "Imagina que tus dedos pudieran saborear y decidir solos. Así funciona cada brazo.",
+      "rotulo": "BRAZOS QUE PIENSAN 🐙",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [
+        "🖐️ Toca",
+        "👅 Saborea",
+        "🤔 Decide solo"
+      ],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[whispers] Y el secreto: su corazón principal se detiene cuando nada. Por eso prefiere caminar.",
+      "rotulo": "NADAR LO AGOTA 😮",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐙"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "Tres corazones, sangre azul y brazos que piensan. ¿Cuál te dejó con la boca abierta?",
+      "rotulo": "¿CUÁL TE SORPRENDIÓ MÁS? 🐙",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐙"
+    }
+  ]
+}
