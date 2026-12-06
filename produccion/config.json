@@ -13,6 +13,7 @@
   "publicacion": {
     "programar": true,
     "horas": [
+      "08:00",
       "12:00",
       "19:00"
     ],
