@@ -1,0 +1,107 @@
+{
+  "tema": "En Venus un día dura más que un año",
+  "titulo": "En Venus un día dura más que un año entero 🪐",
+  "descripcion": "Venus tarda cerca de 243 días terrestres en girar sobre sí misma, pero solo unos 225 en darle la vuelta al Sol. Además gira al revés que casi todos los planetas, así que allá el Sol sale por el oeste. Y su superficie supera los 460 grados.",
+  "hashtags": [
+    "#curiosidades",
+    "#venus",
+    "#espacio",
+    "#datoscuriosos",
+    "#astronomia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "En Venus un día dura más que un año entero. Y no es un error.",
+      "rotulo": "EN VENUS 1 DÍA > 1 AÑO 🪐",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🪐"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Venus gira lentísimo. Pero hay un detalle que casi nadie sabe.",
+      "rotulo": "GIRA LENTÍSIMO 🐢",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Tarda unos 225 días en darle la vuelta al Sol, y cerca de 243 en girar sobre sí misma.",
+      "rotulo": "",
+      "entorno": "espacio",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "☀️ Su año",
+        "valorA": 225,
+        "etiquetaB": "🔄 Su día",
+        "valorB": 243,
+        "unidad": "días"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Si vivieras ahí, celebrarías tu cumpleaños antes de que terminara un solo día.",
+      "rotulo": "CUMPLEAÑOS EN UN DÍA 🎂",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Eso sí, ni pienses en visitarla: su superficie llega a unos 465 grados, más que tu horno.",
+      "rotulo": "LA TEMPERATURA DE VENUS 🔥",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 465,
+        "unidad": "grados"
+      },
+      "emoji": "🔥"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Y lo más raro: Venus gira al revés. Allá el Sol sale por el oeste.",
+      "rotulo": "EL SOL SALE AL REVÉS ☀️",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "☀️"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Te imaginas que tu día durara más que tu año? Cuéntame qué harías.",
+      "rotulo": "¿QUÉ HARÍAS TÚ? 🤔",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🪐"
+    }
+  ]
+}

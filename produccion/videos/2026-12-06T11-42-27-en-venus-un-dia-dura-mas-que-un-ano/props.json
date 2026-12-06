@@ -1,0 +1,646 @@
+{
+  "guion": {
+    "tema": "En Venus un día dura más que un año",
+    "titulo": "En Venus un día dura más que un año entero 🪐",
+    "descripcion": "Venus tarda cerca de 243 días terrestres en girar sobre sí misma, pero solo unos 225 en darle la vuelta al Sol. Además gira al revés que casi todos los planetas, así que allá el Sol sale por el oeste. Y su superficie supera los 460 grados.",
+    "hashtags": [
+      "#curiosidades",
+      "#venus",
+      "#espacio",
+      "#datoscuriosos",
+      "#astronomia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "En Venus un día dura más que un año entero. Y no es un error.",
+        "rotulo": "EN VENUS 1 DÍA > 1 AÑO 🪐",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🪐"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Venus gira lentísimo. Pero hay un detalle que casi nadie sabe.",
+        "rotulo": "GIRA LENTÍSIMO 🐢",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Tarda unos 225 días en darle la vuelta al Sol, y cerca de 243 en girar sobre sí misma.",
+        "rotulo": "",
+        "entorno": "espacio",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "☀️ Su año",
+          "valorA": 225,
+          "etiquetaB": "🔄 Su día",
+          "valorB": 243,
+          "unidad": "días"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Si vivieras ahí, celebrarías tu cumpleaños antes de que terminara un solo día.",
+        "rotulo": "CUMPLEAÑOS EN UN DÍA 🎂",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Eso sí, ni pienses en visitarla: su superficie llega a unos 465 grados, más que tu horno.",
+        "rotulo": "LA TEMPERATURA DE VENUS 🔥",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 465,
+          "unidad": "grados"
+        },
+        "emoji": "🔥"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Y lo más raro: Venus gira al revés. Allá el Sol sale por el oeste.",
+        "rotulo": "EL SOL SALE AL REVÉS ☀️",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "☀️"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Te imaginas que tu día durara más que tu año? Cuéntame qué harías.",
+        "rotulo": "¿QUÉ HARÍAS TÚ? 🤔",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🪐"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-06T11-42-27.mp3",
+  "palabras": [
+    {
+      "texto": "En",
+      "inicio": 0.096291,
+      "fin": 0.235166
+    },
+    {
+      "texto": "Venus",
+      "inicio": 0.316208,
+      "fin": 0.5939989999999999
+    },
+    {
+      "texto": "un",
+      "inicio": 0.594,
+      "fin": 0.6749999999999999
+    },
+    {
+      "texto": "día",
+      "inicio": 0.732875,
+      "fin": 0.87175
+    },
+    {
+      "texto": "dura",
+      "inicio": 0.9065,
+      "fin": 1.114833
+    },
+    {
+      "texto": "más",
+      "inicio": 1.149541,
+      "fin": 1.346291
+    },
+    {
+      "texto": "que",
+      "inicio": 1.392583,
+      "fin": 1.462041
+    },
+    {
+      "texto": "un",
+      "inicio": 1.462041,
+      "fin": 1.554624
+    },
+    {
+      "texto": "año",
+      "inicio": 1.554625,
+      "fin": 1.751375
+    },
+    {
+      "texto": "entero.",
+      "inicio": 1.751375,
+      "fin": 2.098583
+    },
+    {
+      "texto": "Y",
+      "inicio": 3.022666,
+      "fin": 3.092124
+    },
+    {
+      "texto": "no",
+      "inicio": 3.126833,
+      "fin": 3.219416
+    },
+    {
+      "texto": "es",
+      "inicio": 3.242583,
+      "fin": 3.3467490000000004
+    },
+    {
+      "texto": "un",
+      "inicio": 3.3815,
+      "fin": 3.450958
+    },
+    {
+      "texto": "error.",
+      "inicio": 3.474083,
+      "fin": 3.844458
+    },
+    {
+      "texto": "Venus",
+      "inicio": 4.666208,
+      "fin": 4.967124
+    },
+    {
+      "texto": "gira",
+      "inicio": 4.978708,
+      "fin": 5.175458
+    },
+    {
+      "texto": "lentísimo.",
+      "inicio": 5.210166,
+      "fin": 5.788874
+    },
+    {
+      "texto": "Pero",
+      "inicio": 6.689833,
+      "fin": 6.898166
+    },
+    {
+      "texto": "hay",
+      "inicio": 6.898166,
+      "fin": 7.048624
+    },
+    {
+      "texto": "un",
+      "inicio": 7.07175,
+      "fin": 7.15275
+    },
+    {
+      "texto": "detalle",
+      "inicio": 7.199083,
+      "fin": 7.546291
+    },
+    {
+      "texto": "que",
+      "inicio": 7.592583,
+      "fin": 7.662041
+    },
+    {
+      "texto": "casi",
+      "inicio": 7.719916,
+      "fin": 7.962956999999999
+    },
+    {
+      "texto": "nadie",
+      "inicio": 7.997666,
+      "fin": 8.263874
+    },
+    {
+      "texto": "sabe.",
+      "inicio": 8.298625,
+      "fin": 8.599541
+    },
+    {
+      "texto": "Tarda",
+      "inicio": 9.49075,
+      "fin": 9.791666000000001
+    },
+    {
+      "texto": "unos",
+      "inicio": 9.814833,
+      "fin": 10.32052496923077
+    },
+    {
+      "texto": "225",
+      "inicio": 10.446947961538463,
+      "fin": 10.826216938461538
+    },
+    {
+      "texto": "días",
+      "inicio": 10.952639930769232,
+      "fin": 11.458331900000001
+    },
+    {
+      "texto": "en",
+      "inicio": 11.469916,
+      "fin": 11.539373999999999
+    },
+    {
+      "texto": "darle",
+      "inicio": 11.608791,
+      "fin": 11.863416
+    },
+    {
+      "texto": "la",
+      "inicio": 11.886583,
+      "fin": 11.979166
+    },
+    {
+      "texto": "vuelta",
+      "inicio": 12.013875,
+      "fin": 12.291666000000001
+    },
+    {
+      "texto": "al",
+      "inicio": 12.291666,
+      "fin": 12.395831999999999
+    },
+    {
+      "texto": "Sol,",
+      "inicio": 12.430541,
+      "fin": 12.731457
+    },
+    {
+      "texto": "y",
+      "inicio": 13.032416,
+      "fin": 13.090290999999999
+    },
+    {
+      "texto": "cerca",
+      "inicio": 13.125,
+      "fin": 13.472208
+    },
+    {
+      "texto": "de",
+      "inicio": 13.506958,
+      "fin": 13.530123999999999
+    },
+    {
+      "texto": "243",
+      "inicio": 13.55325,
+      "fin": 14.722249
+    },
+    {
+      "texto": "en",
+      "inicio": 14.745375,
+      "fin": 14.837957999999999
+    },
+    {
+      "texto": "girar",
+      "inicio": 14.861125,
+      "fin": 15.138916
+    },
+    {
+      "texto": "sobre",
+      "inicio": 15.162041,
+      "fin": 15.439832000000001
+    },
+    {
+      "texto": "sí",
+      "inicio": 15.462958,
+      "fin": 15.601833000000001
+    },
+    {
+      "texto": "misma.",
+      "inicio": 15.625,
+      "fin": 15.972208
+    },
+    {
+      "texto": "Si",
+      "inicio": 16.852791,
+      "fin": 17.037957
+    },
+    {
+      "texto": "vivieras",
+      "inicio": 17.061125,
+      "fin": 17.535666
+    },
+    {
+      "texto": "ahí,",
+      "inicio": 17.535666,
+      "fin": 17.824999
+    },
+    {
+      "texto": "celebrarías",
+      "inicio": 18.068041,
+      "fin": 18.750916
+    },
+    {
+      "texto": "tu",
+      "inicio": 18.797208,
+      "fin": 18.866666000000002
+    },
+    {
+      "texto": "cumpleaños",
+      "inicio": 18.912958,
+      "fin": 19.468499
+    },
+    {
+      "texto": "antes",
+      "inicio": 19.480083,
+      "fin": 19.734708
+    },
+    {
+      "texto": "de",
+      "inicio": 19.769458,
+      "fin": 19.838916
+    },
+    {
+      "texto": "que",
+      "inicio": 19.89675,
+      "fin": 19.966208
+    },
+    {
+      "texto": "terminara",
+      "inicio": 20.024083,
+      "fin": 20.463916
+    },
+    {
+      "texto": "un",
+      "inicio": 20.510166,
+      "fin": 20.591166
+    },
+    {
+      "texto": "solo",
+      "inicio": 20.625916,
+      "fin": 20.868957
+    },
+    {
+      "texto": "día.",
+      "inicio": 20.938416,
+      "fin": 21.135166
+    },
+    {
+      "texto": "Eso",
+      "inicio": 22.013875,
+      "fin": 22.314791
+    },
+    {
+      "texto": "sí,",
+      "inicio": 22.337958,
+      "fin": 22.557874
+    },
+    {
+      "texto": "ni",
+      "inicio": 22.858791,
+      "fin": 23.020832
+    },
+    {
+      "texto": "pienses",
+      "inicio": 23.090291,
+      "fin": 23.449082
+    },
+    {
+      "texto": "en",
+      "inicio": 23.460666,
+      "fin": 23.541666
+    },
+    {
+      "texto": "visitarla:",
+      "inicio": 23.622666,
+      "fin": 24.166666
+    },
+    {
+      "texto": "su",
+      "inicio": 24.49075,
+      "fin": 24.641208
+    },
+    {
+      "texto": "superficie",
+      "inicio": 24.664333,
+      "fin": 25.254624
+    },
+    {
+      "texto": "llega",
+      "inicio": 25.3125,
+      "fin": 25.497666
+    },
+    {
+      "texto": "a",
+      "inicio": 25.497666,
+      "fin": 25.543956899999998
+    },
+    {
+      "texto": "unos",
+      "inicio": 25.578708,
+      "fin": 26.143530133333332
+    },
+    {
+      "texto": "465",
+      "inicio": 26.284735666666666,
+      "fin": 26.708352266666665
+    },
+    {
+      "texto": "grados,",
+      "inicio": 26.8495578,
+      "fin": 27.696790999999997
+    },
+    {
+      "texto": "más",
+      "inicio": 28.067125,
+      "fin": 28.263875000000002
+    },
+    {
+      "texto": "que",
+      "inicio": 28.310166,
+      "fin": 28.379624
+    },
+    {
+      "texto": "tu",
+      "inicio": 28.449083,
+      "fin": 28.541666000000003
+    },
+    {
+      "texto": "horno.",
+      "inicio": 28.576375,
+      "fin": 28.831
+    },
+    {
+      "texto": "Y",
+      "inicio": 29.722208,
+      "fin": 29.826373999999998
+    },
+    {
+      "texto": "lo",
+      "inicio": 29.861125,
+      "fin": 29.942125
+    },
+    {
+      "texto": "más",
+      "inicio": 29.965291,
+      "fin": 30.092624
+    },
+    {
+      "texto": "raro:",
+      "inicio": 30.150458,
+      "fin": 30.497666
+    },
+    {
+      "texto": "Venus",
+      "inicio": 30.775458,
+      "fin": 31.087958
+    },
+    {
+      "texto": "gira",
+      "inicio": 31.111125,
+      "fin": 31.261583
+    },
+    {
+      "texto": "al",
+      "inicio": 31.261583,
+      "fin": 31.354166000000003
+    },
+    {
+      "texto": "revés.",
+      "inicio": 31.377333,
+      "fin": 31.886583
+    },
+    {
+      "texto": "Allá",
+      "inicio": 32.69675,
+      "fin": 32.997666
+    },
+    {
+      "texto": "el",
+      "inicio": 33.00925,
+      "fin": 33.090250000000005
+    },
+    {
+      "texto": "Sol",
+      "inicio": 33.113416,
+      "fin": 33.310166
+    },
+    {
+      "texto": "sale",
+      "inicio": 33.344916,
+      "fin": 33.576415999999995
+    },
+    {
+      "texto": "por",
+      "inicio": 33.645833,
+      "fin": 33.773166
+    },
+    {
+      "texto": "el",
+      "inicio": 33.773166,
+      "fin": 33.877332
+    },
+    {
+      "texto": "oeste.",
+      "inicio": 33.900458,
+      "fin": 34.305541
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 34.305541,
+      "fin": 35.289333000000006
+    },
+    {
+      "texto": "imaginas",
+      "inicio": 35.300916,
+      "fin": 35.740749
+    },
+    {
+      "texto": "que",
+      "inicio": 35.787041,
+      "fin": 35.856499
+    },
+    {
+      "texto": "tu",
+      "inicio": 35.914333,
+      "fin": 35.995333
+    },
+    {
+      "texto": "día",
+      "inicio": 36.041666,
+      "fin": 36.145832
+    },
+    {
+      "texto": "durara",
+      "inicio": 36.169,
+      "fin": 36.458332999999996
+    },
+    {
+      "texto": "más",
+      "inicio": 36.493041,
+      "fin": 36.666666
+    },
+    {
+      "texto": "que",
+      "inicio": 36.701375,
+      "fin": 36.75925
+    },
+    {
+      "texto": "tu",
+      "inicio": 36.817125,
+      "fin": 36.898125
+    },
+    {
+      "texto": "año?",
+      "inicio": 36.898166,
+      "fin": 37.141207
+    },
+    {
+      "texto": "Cuéntame",
+      "inicio": 38.00925,
+      "fin": 38.414333
+    },
+    {
+      "texto": "qué",
+      "inicio": 38.472208,
+      "fin": 38.530083000000005
+    },
+    {
+      "texto": "harías.",
+      "inicio": 38.530083,
+      "fin": 39.016208
+    }
+  ],
+  "cortes": [
+    0,
+    4.546208,
+    9.370750000000001,
+    16.732791,
+    21.893874999999998,
+    29.602207999999997,
+    34.185541
+  ],
+  "duracion": 40.616208,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 1,
+    "fuente": 2,
+    "subtitulos": 1,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 0
+  }
+}
