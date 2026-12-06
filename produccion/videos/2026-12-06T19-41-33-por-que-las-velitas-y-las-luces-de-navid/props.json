@@ -1,0 +1,666 @@
+{
+  "guion": {
+    "tema": "Por qué las velitas y las luces de Navidad nos ponen felices",
+    "titulo": "Por qué las velitas te hacen sentir distinto: tu cerebro sabe 🕯️",
+    "descripcion": "Durante cientos de miles de años, la luz cálida significó fuego: comida, calor y compañía. Su tono naranja se parece al atardecer, y además tu cerebro guarda esas luces junto a los recuerdos de cada diciembre.",
+    "hashtags": [
+      "#curiosidades",
+      "#navidad",
+      "#datoscuriosos",
+      "#cerebro",
+      "#velitas"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Hoy prendes velitas y te sientes distinto… tu cerebro tiene una razón muy antigua.",
+        "rotulo": "TU CEREBRO Y LAS VELITAS 🕯️",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🕯️"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Esa calma no es casualidad… y lo último que hace tu cerebro es lo más bonito.",
+        "rotulo": "NO ES CASUALIDAD 👀",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Durante unos cuatrocientos mil años, luz cálida significó fuego: comida, calor y compañía.",
+        "rotulo": "AÑOS JUNTO AL FUEGO 🔥",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 400000,
+          "unidad": "años"
+        },
+        "emoji": "🔥"
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "[curious] Una vela brilla con unos mil ochocientos kelvin; el sol del mediodía, con más de cinco mil.",
+        "rotulo": "",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "🕯️ Vela",
+          "valorA": 1800,
+          "etiquetaB": "☀️ Mediodía",
+          "valorB": 5500,
+          "unidad": "kelvin"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Ese tono cálido se parece al atardecer, y tu cerebro lo lee como: el día terminó, puedes relajarte.",
+        "rotulo": "LUZ DE ATARDECER 🌅",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[warmly] Y lo más bonito: tu cerebro guarda esas luces junto a abrazos y risas de cada diciembre.",
+        "rotulo": "LUCES = RECUERDOS ✨",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿A qué recuerdo te lleva a ti la primera velita de diciembre?",
+        "rotulo": "¿A QUÉ TE LLEVA A TI? 🎄",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🕯️"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-06T19-41-33.mp3",
+  "palabras": [
+    {
+      "texto": "Hoy",
+      "inicio": 0.096291,
+      "fin": 0.246749
+    },
+    {
+      "texto": "prendes",
+      "inicio": 0.304625,
+      "fin": 0.651833
+    },
+    {
+      "texto": "velitas",
+      "inicio": 0.698166,
+      "fin": 1.230582
+    },
+    {
+      "texto": "y",
+      "inicio": 1.253708,
+      "fin": 1.288416
+    },
+    {
+      "texto": "te",
+      "inicio": 1.357875,
+      "fin": 1.4157499999999998
+    },
+    {
+      "texto": "sientes",
+      "inicio": 1.450458,
+      "fin": 1.843958
+    },
+    {
+      "texto": "distinto…",
+      "inicio": 1.878708,
+      "fin": 2.434249
+    },
+    {
+      "texto": "tu",
+      "inicio": 2.7815,
+      "fin": 2.8625
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 2.897208,
+      "fin": 3.290708
+    },
+    {
+      "texto": "tiene",
+      "inicio": 3.360166,
+      "fin": 3.522207
+    },
+    {
+      "texto": "una",
+      "inicio": 3.522208,
+      "fin": 3.695833
+    },
+    {
+      "texto": "razón",
+      "inicio": 3.719,
+      "fin": 4.0083329999999995
+    },
+    {
+      "texto": "muy",
+      "inicio": 4.043041,
+      "fin": 4.205082
+    },
+    {
+      "texto": "antigua.",
+      "inicio": 4.22825,
+      "fin": 4.679625
+    },
+    {
+      "texto": "Esa",
+      "inicio": 5.567125,
+      "fin": 5.810166
+    },
+    {
+      "texto": "calma",
+      "inicio": 5.879625,
+      "fin": 6.157416
+    },
+    {
+      "texto": "no",
+      "inicio": 6.203708,
+      "fin": 6.307874
+    },
+    {
+      "texto": "es",
+      "inicio": 6.319458,
+      "fin": 6.412041
+    },
+    {
+      "texto": "casualidad…",
+      "inicio": 6.458333,
+      "fin": 7.083333
+    },
+    {
+      "texto": "y",
+      "inicio": 7.337958,
+      "fin": 7.4074160000000004
+    },
+    {
+      "texto": "lo",
+      "inicio": 7.442125,
+      "fin": 7.534708
+    },
+    {
+      "texto": "último",
+      "inicio": 7.569458,
+      "fin": 7.870374
+    },
+    {
+      "texto": "que",
+      "inicio": 7.92825,
+      "fin": 7.997666000000001
+    },
+    {
+      "texto": "hace",
+      "inicio": 7.997666,
+      "fin": 8.171291
+    },
+    {
+      "texto": "tu",
+      "inicio": 8.24075,
+      "fin": 8.310208
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 8.333333,
+      "fin": 8.726833
+    },
+    {
+      "texto": "es",
+      "inicio": 8.726833,
+      "fin": 8.842583
+    },
+    {
+      "texto": "lo",
+      "inicio": 8.877333,
+      "fin": 8.946791
+    },
+    {
+      "texto": "más",
+      "inicio": 8.969916,
+      "fin": 9.131957
+    },
+    {
+      "texto": "bonito.",
+      "inicio": 9.17825,
+      "fin": 9.57175
+    },
+    {
+      "texto": "Durante",
+      "inicio": 10.474541,
+      "fin": 10.914332
+    },
+    {
+      "texto": "unos",
+      "inicio": 10.914333,
+      "fin": 11.145833
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 11.192125,
+      "fin": 11.817125
+    },
+    {
+      "texto": "mil",
+      "inicio": 11.851833,
+      "fin": 12.002291
+    },
+    {
+      "texto": "años,",
+      "inicio": 12.013875,
+      "fin": 12.476833000000001
+    },
+    {
+      "texto": "luz",
+      "inicio": 12.708333,
+      "fin": 12.905083
+    },
+    {
+      "texto": "cálida",
+      "inicio": 12.951375,
+      "fin": 13.275458
+    },
+    {
+      "texto": "significó",
+      "inicio": 13.298625,
+      "fin": 13.819458
+    },
+    {
+      "texto": "fuego:",
+      "inicio": 13.854166,
+      "fin": 14.236124
+    },
+    {
+      "texto": "comida,",
+      "inicio": 14.513875,
+      "fin": 15.011541000000001
+    },
+    {
+      "texto": "calor",
+      "inicio": 15.324083,
+      "fin": 15.659749
+    },
+    {
+      "texto": "y",
+      "inicio": 15.671291,
+      "fin": 15.7175819
+    },
+    {
+      "texto": "compañía.",
+      "inicio": 15.775458,
+      "fin": 16.330999000000002
+    },
+    {
+      "texto": "Una",
+      "inicio": 17.210666,
+      "fin": 17.488457
+    },
+    {
+      "texto": "vela",
+      "inicio": 17.511583,
+      "fin": 17.719916
+    },
+    {
+      "texto": "brilla",
+      "inicio": 17.766208,
+      "fin": 18.055540999999998
+    },
+    {
+      "texto": "con",
+      "inicio": 18.113416,
+      "fin": 18.217582
+    },
+    {
+      "texto": "unos",
+      "inicio": 18.252333,
+      "fin": 18.472249
+    },
+    {
+      "texto": "mil",
+      "inicio": 18.506958,
+      "fin": 18.657416
+    },
+    {
+      "texto": "ochocientos",
+      "inicio": 18.669,
+      "fin": 19.259291
+    },
+    {
+      "texto": "kelvin;",
+      "inicio": 19.305541,
+      "fin": 19.722207
+    },
+    {
+      "texto": "el",
+      "inicio": 19.953708,
+      "fin": 20.069457999999997
+    },
+    {
+      "texto": "sol",
+      "inicio": 20.081,
+      "fin": 20.289333
+    },
+    {
+      "texto": "del",
+      "inicio": 20.335666,
+      "fin": 20.451416
+    },
+    {
+      "texto": "mediodía,",
+      "inicio": 20.486125,
+      "fin": 21.053250000000002
+    },
+    {
+      "texto": "con",
+      "inicio": 21.435166,
+      "fin": 21.539331999999998
+    },
+    {
+      "texto": "más",
+      "inicio": 21.5625,
+      "fin": 21.712958
+    },
+    {
+      "texto": "de",
+      "inicio": 21.747666,
+      "fin": 21.817124
+    },
+    {
+      "texto": "cinco",
+      "inicio": 21.840291,
+      "fin": 22.152791
+    },
+    {
+      "texto": "mil.",
+      "inicio": 22.175916,
+      "fin": 22.465249
+    },
+    {
+      "texto": "Ese",
+      "inicio": 23.263875,
+      "fin": 23.495375
+    },
+    {
+      "texto": "tono",
+      "inicio": 23.564833,
+      "fin": 23.749999
+    },
+    {
+      "texto": "cálido",
+      "inicio": 23.819458,
+      "fin": 24.131958
+    },
+    {
+      "texto": "se",
+      "inicio": 24.155083,
+      "fin": 24.270833
+    },
+    {
+      "texto": "parece",
+      "inicio": 24.328708,
+      "fin": 24.606499
+    },
+    {
+      "texto": "al",
+      "inicio": 24.6065,
+      "fin": 24.6875
+    },
+    {
+      "texto": "atardecer,",
+      "inicio": 24.699083,
+      "fin": 25.381958
+    },
+    {
+      "texto": "y",
+      "inicio": 25.659708,
+      "fin": 25.717582999999998
+    },
+    {
+      "texto": "tu",
+      "inicio": 25.787041,
+      "fin": 25.868040999999998
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 25.902791,
+      "fin": 26.261582
+    },
+    {
+      "texto": "lo",
+      "inicio": 26.296291,
+      "fin": 26.388874
+    },
+    {
+      "texto": "lee",
+      "inicio": 26.412041,
+      "fin": 26.574081999999997
+    },
+    {
+      "texto": "como:",
+      "inicio": 26.631958,
+      "fin": 26.898166
+    },
+    {
+      "texto": "el",
+      "inicio": 27.233791,
+      "fin": 27.337957
+    },
+    {
+      "texto": "día",
+      "inicio": 27.38425,
+      "fin": 27.523125
+    },
+    {
+      "texto": "terminó,",
+      "inicio": 27.592583,
+      "fin": 28.020833
+    },
+    {
+      "texto": "puedes",
+      "inicio": 28.275458,
+      "fin": 28.425916
+    },
+    {
+      "texto": "relajarte.",
+      "inicio": 28.460666,
+      "fin": 29.085666
+    },
+    {
+      "texto": "Y",
+      "inicio": 29.953708,
+      "fin": 30.069457999999997
+    },
+    {
+      "texto": "lo",
+      "inicio": 30.104166,
+      "fin": 30.196749
+    },
+    {
+      "texto": "más",
+      "inicio": 30.219916,
+      "fin": 30.393541000000003
+    },
+    {
+      "texto": "bonito:",
+      "inicio": 30.451375,
+      "fin": 30.925915999999997
+    },
+    {
+      "texto": "tu",
+      "inicio": 31.296291,
+      "fin": 31.377291
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 31.412041,
+      "fin": 31.805540999999998
+    },
+    {
+      "texto": "guarda",
+      "inicio": 31.863416,
+      "fin": 32.152749
+    },
+    {
+      "texto": "esas",
+      "inicio": 32.175916,
+      "fin": 32.418957
+    },
+    {
+      "texto": "luces",
+      "inicio": 32.430541,
+      "fin": 32.789331999999995
+    },
+    {
+      "texto": "junto",
+      "inicio": 32.8125,
+      "fin": 33.090291
+    },
+    {
+      "texto": "a",
+      "inicio": 33.090291,
+      "fin": 33.113457000000004
+    },
+    {
+      "texto": "abrazos",
+      "inicio": 33.148166,
+      "fin": 33.645832000000006
+    },
+    {
+      "texto": "y",
+      "inicio": 33.657416,
+      "fin": 33.692124
+    },
+    {
+      "texto": "risas",
+      "inicio": 33.738416,
+      "fin": 34.085624
+    },
+    {
+      "texto": "de",
+      "inicio": 34.120375,
+      "fin": 34.178250000000006
+    },
+    {
+      "texto": "cada",
+      "inicio": 34.236125,
+      "fin": 34.375
+    },
+    {
+      "texto": "diciembre.",
+      "inicio": 34.432875,
+      "fin": 34.895833
+    },
+    {
+      "texto": "¿A",
+      "inicio": 34.895833,
+      "fin": 35.914332
+    },
+    {
+      "texto": "qué",
+      "inicio": 35.983791,
+      "fin": 36.064791
+    },
+    {
+      "texto": "recuerdo",
+      "inicio": 36.099541,
+      "fin": 36.469916000000005
+    },
+    {
+      "texto": "te",
+      "inicio": 36.527791,
+      "fin": 36.585666
+    },
+    {
+      "texto": "lleva",
+      "inicio": 36.631958,
+      "fin": 36.793999
+    },
+    {
+      "texto": "a",
+      "inicio": 36.794,
+      "fin": 36.8402909
+    },
+    {
+      "texto": "ti",
+      "inicio": 36.909708,
+      "fin": 36.979166
+    },
+    {
+      "texto": "la",
+      "inicio": 37.013875,
+      "fin": 37.083332999999996
+    },
+    {
+      "texto": "primera",
+      "inicio": 37.141208,
+      "fin": 37.465291
+    },
+    {
+      "texto": "velita",
+      "inicio": 37.5,
+      "fin": 37.777791
+    },
+    {
+      "texto": "de",
+      "inicio": 37.789333,
+      "fin": 37.824041
+    },
+    {
+      "texto": "diciembre?",
+      "inicio": 37.870375,
+      "fin": 38.287041
+    }
+  ],
+  "cortes": [
+    0,
+    5.447125,
+    10.354541000000001,
+    17.090666,
+    23.143874999999998,
+    29.833707999999998,
+    34.775833000000006
+  ],
+  "duracion": 39.887041,
+  "estilo": "3d",
+  "apariencia": {
+    "paleta": 2,
+    "fuente": 4,
+    "subtitulos": 2,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 1
+  }
+}

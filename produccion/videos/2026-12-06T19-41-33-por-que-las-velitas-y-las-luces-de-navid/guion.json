@@ -1,0 +1,107 @@
+{
+  "tema": "Por qué las velitas y las luces de Navidad nos ponen felices",
+  "titulo": "Por qué las velitas te hacen sentir distinto: tu cerebro sabe 🕯️",
+  "descripcion": "Durante cientos de miles de años, la luz cálida significó fuego: comida, calor y compañía. Su tono naranja se parece al atardecer, y además tu cerebro guarda esas luces junto a los recuerdos de cada diciembre.",
+  "hashtags": [
+    "#curiosidades",
+    "#navidad",
+    "#datoscuriosos",
+    "#cerebro",
+    "#velitas"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Hoy prendes velitas y te sientes distinto… tu cerebro tiene una razón muy antigua.",
+      "rotulo": "TU CEREBRO Y LAS VELITAS 🕯️",
+      "entorno": "navidad",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🕯️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Esa calma no es casualidad… y lo último que hace tu cerebro es lo más bonito.",
+      "rotulo": "NO ES CASUALIDAD 👀",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Durante unos cuatrocientos mil años, luz cálida significó fuego: comida, calor y compañía.",
+      "rotulo": "AÑOS JUNTO AL FUEGO 🔥",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 400000,
+        "unidad": "años"
+      },
+      "emoji": "🔥"
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "[curious] Una vela brilla con unos mil ochocientos kelvin; el sol del mediodía, con más de cinco mil.",
+      "rotulo": "",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "🕯️ Vela",
+        "valorA": 1800,
+        "etiquetaB": "☀️ Mediodía",
+        "valorB": 5500,
+        "unidad": "kelvin"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Ese tono cálido se parece al atardecer, y tu cerebro lo lee como: el día terminó, puedes relajarte.",
+      "rotulo": "LUZ DE ATARDECER 🌅",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[warmly] Y lo más bonito: tu cerebro guarda esas luces junto a abrazos y risas de cada diciembre.",
+      "rotulo": "LUCES = RECUERDOS ✨",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿A qué recuerdo te lleva a ti la primera velita de diciembre?",
+      "rotulo": "¿A QUÉ TE LLEVA A TI? 🎄",
+      "entorno": "navidad",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🕯️"
+    }
+  ]
+}
