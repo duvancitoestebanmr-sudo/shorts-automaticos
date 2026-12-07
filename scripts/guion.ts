@@ -1,6 +1,5 @@
-// Escribe el guion de un video con Claude (salida estructurada validada con zod).
-import Anthropic from "@anthropic-ai/sdk";
-import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
+// Escribe el guion de un video con IA (Gemini, o Claude de respaldo), validado con zod.
+import { pedirJSON } from "./ia";
 import { z } from "zod";
 import { ACCIONES, ENTORNOS, PERSONAJES, TIPOS, type Guion } from "../src/auto/tipos";
 
@@ -74,7 +73,6 @@ Metadatos:
 - hashtags: 3 a 5, específicos del tema (#curiosidades #perros #datoscuriosos...), nunca #viral, #parati ni #fyp.`;
 
 export async function escribirGuion(tema: string | null, temasRecientes: string[], gancho: string | null = null): Promise<Guion> {
-  const client = new Anthropic();
   const pedido = tema
     ? `Escribe el guion sobre este tema: ${tema}` +
       (gancho ? `\n\nGancho sugerido para la 1ª escena (úsalo casi igual; ajústalo solo si suena raro al oído o si el dato no es exacto): ${gancho}` : "")
@@ -83,26 +81,19 @@ export async function escribirGuion(tema: string | null, temasRecientes: string[
     ? `\n\nTemas ya publicados (no los repitas ni hagas uno casi igual):\n- ${temasRecientes.join("\n- ")}`
     : "";
 
-  const respuesta = await client.beta.messages.parse({
-    model: "claude-opus-5-5",
-    max_tokens: 16000,
-    betas: ["server-side-fallback-2026-07-01"],
-    fallbacks: "default",
-    output_config: { effort: "high", format: betaZodOutputFormat(GuionSchema) },
-    system: SISTEMA,
-    messages: [{ role: "user", content: pedido + evitar }],
-  });
-
-  if (respuesta.stop_reason === "refusal") {
-    throw new Error(`Claude rechazó el pedido: ${respuesta.stop_details?.explanation ?? "sin detalle"}`);
+  let ultimo = "";
+  for (let intento = 1; intento <= 3; intento++) {
+    const extra = ultimo ? `\n\nOJO: el intento anterior no sirvió porque: ${ultimo}. Corrígelo.` : "";
+    const guion = (await pedirJSON(GuionSchema, SISTEMA, pedido + evitar + extra, { esfuerzo: "high", maxTokens: 16000 })) as Guion;
+    try {
+      validar(guion);
+      return guion;
+    } catch (e) {
+      ultimo = (e as Error).message;
+      console.log(`   (guion descartado: ${ultimo})`);
+    }
   }
-  if (respuesta.stop_reason === "max_tokens") {
-    throw new Error("El guion se cortó por longitud (max_tokens).");
-  }
-  const guion = respuesta.parsed_output;
-  if (!guion) throw new Error("Claude no devolvió un guion válido.");
-  validar(guion);
-  return guion;
+  throw new Error(`No salió un guion válido: ${ultimo}`);
 }
 
 // Comprobaciones que el esquema no puede expresar
