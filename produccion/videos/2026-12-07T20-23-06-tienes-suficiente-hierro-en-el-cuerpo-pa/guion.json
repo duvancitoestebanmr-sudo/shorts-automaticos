@@ -1,0 +1,106 @@
+{
+  "tema": "Tienes suficiente hierro en el cuerpo para hacer un clavo",
+  "titulo": "¡Tienes metal dentro de ti! 🔨 #curiosidades",
+  "descripcion": "El cuerpo humano es una maravilla de la naturaleza. Entre todos los minerales que tenemos, el hierro cumple una función vital y además está presente en una cantidad sorprendente.",
+  "hashtags": [
+    "#curiosidades",
+    "#datoscuriosos",
+    "#cuerpohumano",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Dentro de tu cuerpo hay metal suficiente para fabricar un clavo.",
+      "rotulo": "¡TIENES METAL ADENTRO! 🔨",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🔨"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] La mayor parte flota en tu sangre, pero hay un detalle que casi nadie sabe.",
+      "rotulo": "EN TU PROPIA SANGRE 🩸",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[impressed] Tu cuerpo alberga unos cuatro gramos de hierro puro en todo momento.",
+      "rotulo": "CANTIDAD EN TU CUERPO ⚖️",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 4,
+        "unidad": "gramos"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Ese metal atrapa el oxígeno y es lo que le da el característico color rojo a tu sangre.",
+      "rotulo": "TRANSPORTE DE OXÍGENO 🫁",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Y lo increíble es que sin esos gramos de metal, tus células colapsarían al instante.",
+      "rotulo": "ENERGÍA VITAL ⚡",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Esa pequeña cantidad alcanza exactamente para moldear un clavo de siete centímetros.",
+      "rotulo": "",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "Hierro (g)",
+        "valorA": 4,
+        "etiquetaB": "Clavo (cm)",
+        "valorB": 7,
+        "unidad": "medida"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[playful] ¿Imaginabas que tenías metal dentro de ti?",
+      "rotulo": "¿LO IMAGINABAS? 🤔",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🔨"
+    }
+  ]
+}

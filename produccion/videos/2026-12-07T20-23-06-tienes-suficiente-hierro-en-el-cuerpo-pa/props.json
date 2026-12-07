@@ -1,0 +1,580 @@
+{
+  "guion": {
+    "tema": "Tienes suficiente hierro en el cuerpo para hacer un clavo",
+    "titulo": "¡Tienes metal dentro de ti! 🔨 #curiosidades",
+    "descripcion": "El cuerpo humano es una maravilla de la naturaleza. Entre todos los minerales que tenemos, el hierro cumple una función vital y además está presente en una cantidad sorprendente.",
+    "hashtags": [
+      "#curiosidades",
+      "#datoscuriosos",
+      "#cuerpohumano",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Dentro de tu cuerpo hay metal suficiente para fabricar un clavo.",
+        "rotulo": "¡TIENES METAL ADENTRO! 🔨",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔨"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] La mayor parte flota en tu sangre, pero hay un detalle que casi nadie sabe.",
+        "rotulo": "EN TU PROPIA SANGRE 🩸",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[impressed] Tu cuerpo alberga unos cuatro gramos de hierro puro en todo momento.",
+        "rotulo": "CANTIDAD EN TU CUERPO ⚖️",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 4,
+          "unidad": "gramos"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Ese metal atrapa el oxígeno y es lo que le da el característico color rojo a tu sangre.",
+        "rotulo": "TRANSPORTE DE OXÍGENO 🫁",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y lo increíble es que sin esos gramos de metal, tus células colapsarían al instante.",
+        "rotulo": "ENERGÍA VITAL ⚡",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Esa pequeña cantidad alcanza exactamente para moldear un clavo de siete centímetros.",
+        "rotulo": "",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "Hierro (g)",
+          "valorA": 4,
+          "etiquetaB": "Clavo (cm)",
+          "valorB": 7,
+          "unidad": "medida"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[playful] ¿Imaginabas que tenías metal dentro de ti?",
+        "rotulo": "¿LO IMAGINABAS? 🤔",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔨"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-07T20-23-06.mp3",
+  "palabras": [
+    {
+      "texto": "Dentro",
+      "inicio": 0.097208,
+      "fin": 0.44441600000000003
+    },
+    {
+      "texto": "de",
+      "inicio": 0.456,
+      "fin": 0.5022909
+    },
+    {
+      "texto": "tu",
+      "inicio": 0.560166,
+      "fin": 0.6296240000000001
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 0.6875,
+      "fin": 0.942125
+    },
+    {
+      "texto": "hay",
+      "inicio": 0.942125,
+      "fin": 1.023125
+    },
+    {
+      "texto": "metal",
+      "inicio": 1.057875,
+      "fin": 1.347208
+    },
+    {
+      "texto": "suficiente",
+      "inicio": 1.370375,
+      "fin": 1.925916
+    },
+    {
+      "texto": "para",
+      "inicio": 1.995375,
+      "fin": 2.145833
+    },
+    {
+      "texto": "fabricar",
+      "inicio": 2.169,
+      "fin": 2.620375
+    },
+    {
+      "texto": "un",
+      "inicio": 2.620375,
+      "fin": 2.7477080000000003
+    },
+    {
+      "texto": "clavo.",
+      "inicio": 2.75925,
+      "fin": 3.0485830000000003
+    },
+    {
+      "texto": "La",
+      "inicio": 3.94675,
+      "fin": 4.1435
+    },
+    {
+      "texto": "mayor",
+      "inicio": 4.166666,
+      "fin": 4.467582
+    },
+    {
+      "texto": "parte",
+      "inicio": 4.548625,
+      "fin": 4.791666
+    },
+    {
+      "texto": "flota",
+      "inicio": 4.814833,
+      "fin": 5.127333
+    },
+    {
+      "texto": "en",
+      "inicio": 5.127333,
+      "fin": 5.254666
+    },
+    {
+      "texto": "tu",
+      "inicio": 5.266208,
+      "fin": 5.347208
+    },
+    {
+      "texto": "sangre,",
+      "inicio": 5.381958,
+      "fin": 5.787041
+    },
+    {
+      "texto": "pero",
+      "inicio": 6.203708,
+      "fin": 6.377333
+    },
+    {
+      "texto": "hay",
+      "inicio": 6.377333,
+      "fin": 6.516208
+    },
+    {
+      "texto": "un",
+      "inicio": 6.539333,
+      "fin": 6.608791
+    },
+    {
+      "texto": "detalle",
+      "inicio": 6.666666,
+      "fin": 7.013874
+    },
+    {
+      "texto": "que",
+      "inicio": 7.060166,
+      "fin": 7.129624
+    },
+    {
+      "texto": "casi",
+      "inicio": 7.1875,
+      "fin": 7.419
+    },
+    {
+      "texto": "nadie",
+      "inicio": 7.453708,
+      "fin": 7.708333
+    },
+    {
+      "texto": "sabe.",
+      "inicio": 7.743041,
+      "fin": 8.032373999999999
+    },
+    {
+      "texto": "Tu",
+      "inicio": 8.923625,
+      "fin": 9.027790999999999
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 9.085666,
+      "fin": 9.340291
+    },
+    {
+      "texto": "alberga",
+      "inicio": 9.340291,
+      "fin": 9.664374
+    },
+    {
+      "texto": "unos",
+      "inicio": 9.6875,
+      "fin": 9.919
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 9.965291,
+      "fin": 10.208332
+    },
+    {
+      "texto": "gramos",
+      "inicio": 10.243041,
+      "fin": 10.532373999999999
+    },
+    {
+      "texto": "de",
+      "inicio": 10.555541,
+      "fin": 10.613415999999999
+    },
+    {
+      "texto": "hierro",
+      "inicio": 10.671291,
+      "fin": 10.879624
+    },
+    {
+      "texto": "puro",
+      "inicio": 10.960666,
+      "fin": 11.134249
+    },
+    {
+      "texto": "en",
+      "inicio": 11.13425,
+      "fin": 11.25
+    },
+    {
+      "texto": "todo",
+      "inicio": 11.261583,
+      "fin": 11.377333
+    },
+    {
+      "texto": "momento.",
+      "inicio": 11.412041,
+      "fin": 11.840291
+    },
+    {
+      "texto": "Ese",
+      "inicio": 12.7315,
+      "fin": 12.986125000000001
+    },
+    {
+      "texto": "metal",
+      "inicio": 13.00925,
+      "fin": 13.287041
+    },
+    {
+      "texto": "atrapa",
+      "inicio": 13.298625,
+      "fin": 13.668999999999999
+    },
+    {
+      "texto": "el",
+      "inicio": 13.669,
+      "fin": 13.738458
+    },
+    {
+      "texto": "oxígeno",
+      "inicio": 13.75,
+      "fin": 14.270833
+    },
+    {
+      "texto": "y",
+      "inicio": 14.317125,
+      "fin": 14.386583
+    },
+    {
+      "texto": "es",
+      "inicio": 14.409708,
+      "fin": 14.537041
+    },
+    {
+      "texto": "lo",
+      "inicio": 14.57175,
+      "fin": 14.641207999999999
+    },
+    {
+      "texto": "que",
+      "inicio": 14.699083,
+      "fin": 14.768540999999999
+    },
+    {
+      "texto": "le",
+      "inicio": 14.791666,
+      "fin": 14.861123999999998
+    },
+    {
+      "texto": "da",
+      "inicio": 14.895833,
+      "fin": 14.9421239
+    },
+    {
+      "texto": "el",
+      "inicio": 14.942125,
+      "fin": 15.011583
+    },
+    {
+      "texto": "característico",
+      "inicio": 15.069458,
+      "fin": 15.787040999999999
+    },
+    {
+      "texto": "color",
+      "inicio": 15.844916,
+      "fin": 16.099541
+    },
+    {
+      "texto": "rojo",
+      "inicio": 16.099541,
+      "fin": 16.377332
+    },
+    {
+      "texto": "a",
+      "inicio": 16.388875,
+      "fin": 16.412041
+    },
+    {
+      "texto": "tu",
+      "inicio": 16.4815,
+      "fin": 16.5625
+    },
+    {
+      "texto": "sangre.",
+      "inicio": 16.585666,
+      "fin": 16.956041
+    },
+    {
+      "texto": "Y",
+      "inicio": 17.858791,
+      "fin": 17.951374
+    },
+    {
+      "texto": "lo",
+      "inicio": 17.986125,
+      "fin": 18.055541
+    },
+    {
+      "texto": "increíble",
+      "inicio": 18.055541,
+      "fin": 18.553207
+    },
+    {
+      "texto": "es",
+      "inicio": 18.55325,
+      "fin": 18.657415999999998
+    },
+    {
+      "texto": "que",
+      "inicio": 18.703708,
+      "fin": 18.761582999999998
+    },
+    {
+      "texto": "sin",
+      "inicio": 18.784708,
+      "fin": 18.946748999999997
+    },
+    {
+      "texto": "esos",
+      "inicio": 18.969916,
+      "fin": 19.247707000000002
+    },
+    {
+      "texto": "gramos",
+      "inicio": 19.282416,
+      "fin": 19.594916
+    },
+    {
+      "texto": "de",
+      "inicio": 19.629625,
+      "fin": 19.699083
+    },
+    {
+      "texto": "metal,",
+      "inicio": 19.722208,
+      "fin": 20.138873999999998
+    },
+    {
+      "texto": "tus",
+      "inicio": 20.42825,
+      "fin": 20.555540999999998
+    },
+    {
+      "texto": "células",
+      "inicio": 20.555541,
+      "fin": 20.937499000000003
+    },
+    {
+      "texto": "colapsarían",
+      "inicio": 20.983791,
+      "fin": 21.550916
+    },
+    {
+      "texto": "al",
+      "inicio": 21.5625,
+      "fin": 21.655083
+    },
+    {
+      "texto": "instante.",
+      "inicio": 21.67825,
+      "fin": 22.22225
+    },
+    {
+      "texto": "Esa",
+      "inicio": 23.090291,
+      "fin": 23.356499
+    },
+    {
+      "texto": "pequeña",
+      "inicio": 23.425916,
+      "fin": 23.761582
+    },
+    {
+      "texto": "cantidad",
+      "inicio": 23.819458,
+      "fin": 24.155083
+    },
+    {
+      "texto": "alcanza",
+      "inicio": 24.155083,
+      "fin": 24.583333
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 24.594916,
+      "fin": 25.266207
+    },
+    {
+      "texto": "para",
+      "inicio": 25.324083,
+      "fin": 25.474541000000002
+    },
+    {
+      "texto": "moldear",
+      "inicio": 25.50925,
+      "fin": 25.868041
+    },
+    {
+      "texto": "un",
+      "inicio": 25.868041,
+      "fin": 25.983791
+    },
+    {
+      "texto": "clavo",
+      "inicio": 25.995375,
+      "fin": 26.226875
+    },
+    {
+      "texto": "de",
+      "inicio": 26.273166,
+      "fin": 26.296332
+    },
+    {
+      "texto": "siete",
+      "inicio": 26.331,
+      "fin": 26.597208
+    },
+    {
+      "texto": "centímetros.",
+      "inicio": 26.620375,
+      "fin": 27.384249999999998
+    },
+    {
+      "texto": "¿Imaginabas",
+      "inicio": 27.384249999999998,
+      "fin": 28.796291
+    },
+    {
+      "texto": "que",
+      "inicio": 28.831,
+      "fin": 28.900458
+    },
+    {
+      "texto": "tenías",
+      "inicio": 28.958333,
+      "fin": 29.259249
+    },
+    {
+      "texto": "metal",
+      "inicio": 29.294,
+      "fin": 29.571791
+    },
+    {
+      "texto": "dentro",
+      "inicio": 29.618041,
+      "fin": 29.872666000000002
+    },
+    {
+      "texto": "de",
+      "inicio": 29.88425,
+      "fin": 29.9305409
+    },
+    {
+      "texto": "ti?",
+      "inicio": 30.011583,
+      "fin": 30.127333
+    }
+  ],
+  "cortes": [
+    0,
+    3.82675,
+    8.803625,
+    12.611500000000001,
+    17.738791,
+    22.970291,
+    27.264249999999997
+  ],
+  "duracion": 31.727333,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 5,
+    "fuente": 0,
+    "subtitulos": 2,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 1
+  }
+}
