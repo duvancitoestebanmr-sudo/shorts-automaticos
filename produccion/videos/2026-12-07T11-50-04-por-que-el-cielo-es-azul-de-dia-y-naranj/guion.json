@@ -1,0 +1,94 @@
+{
+  "tema": "Por qué el cielo es azul de día y naranja al atardecer",
+  "titulo": "El secreto del cielo: por qué cambia de azul a naranja 🌅",
+  "descripcion": "La luz del Sol parece blanca, pero en realidad oculta todos los colores. Descubre cómo la atmósfera de la Tierra transforma los tonos del cielo a lo largo del día.",
+  "hashtags": [
+    "#curiosidades",
+    "#ciencia",
+    "#cielo",
+    "#datoscuriosos"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[curious] El cielo no es azul por el reflejo del mar… aunque casi todos lo creíamos.",
+      "rotulo": "EL CIELO NO ES POR EL MAR 🌊",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌤️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "La luz del Sol parece blanca, pero guarda todos los colores del arcoíris... y el final cambia todo.",
+      "rotulo": "LA LUZ OCULTA COLORES 🌈",
+      "entorno": "espacio",
+      "personaje": "ninguno",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[impressed] Al chocar con el aire, el azul se dispersa más rápido por viajar en ondas de apenas 400 nanómetros.",
+      "rotulo": "TAMAÑO DE LA ONDA AZUL 💙",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 400,
+        "unidad": "nanómetros"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "En el atardecer, la luz viaja hasta 10 veces más atmósfera. El azul se agota y solo el rojo sobrevive.",
+      "rotulo": "",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "☀️ Mediodía",
+        "valorA": 1,
+        "etiquetaB": "🌅 Atardecer",
+        "valorB": 10,
+        "unidad": "veces más aire"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "De hecho, si la Tierra no tuviera aire, el cielo se vería totalmente negro incluso de día.",
+      "rotulo": "¡SIN AIRE SERÍA NEGRO! 🌌",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Eres más de disfrutar el azul de la tarde o los colores del atardecer?",
+      "rotulo": "¿CUÁL ES TU FAVORITO? 🌅",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌅"
+    }
+  ]
+}

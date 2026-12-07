@@ -1,0 +1,632 @@
+{
+  "guion": {
+    "tema": "Por qué el cielo es azul de día y naranja al atardecer",
+    "titulo": "El secreto del cielo: por qué cambia de azul a naranja 🌅",
+    "descripcion": "La luz del Sol parece blanca, pero en realidad oculta todos los colores. Descubre cómo la atmósfera de la Tierra transforma los tonos del cielo a lo largo del día.",
+    "hashtags": [
+      "#curiosidades",
+      "#ciencia",
+      "#cielo",
+      "#datoscuriosos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[curious] El cielo no es azul por el reflejo del mar… aunque casi todos lo creíamos.",
+        "rotulo": "EL CIELO NO ES POR EL MAR 🌊",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌤️"
+      },
+      {
+        "tipo": "escena",
+        "voz": "La luz del Sol parece blanca, pero guarda todos los colores del arcoíris... y el final cambia todo.",
+        "rotulo": "LA LUZ OCULTA COLORES 🌈",
+        "entorno": "espacio",
+        "personaje": "ninguno",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[impressed] Al chocar con el aire, el azul se dispersa más rápido por viajar en ondas de apenas 400 nanómetros.",
+        "rotulo": "TAMAÑO DE LA ONDA AZUL 💙",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 400,
+          "unidad": "nanómetros"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "En el atardecer, la luz viaja hasta 10 veces más atmósfera. El azul se agota y solo el rojo sobrevive.",
+        "rotulo": "",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "☀️ Mediodía",
+          "valorA": 1,
+          "etiquetaB": "🌅 Atardecer",
+          "valorB": 10,
+          "unidad": "veces más aire"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "De hecho, si la Tierra no tuviera aire, el cielo se vería totalmente negro incluso de día.",
+        "rotulo": "¡SIN AIRE SERÍA NEGRO! 🌌",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Eres más de disfrutar el azul de la tarde o los colores del atardecer?",
+        "rotulo": "¿CUÁL ES TU FAVORITO? 🌅",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌅"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-07T11-50-04.mp3",
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.096291,
+      "fin": 0.269916
+    },
+    {
+      "texto": "cielo",
+      "inicio": 0.269916,
+      "fin": 0.570832
+    },
+    {
+      "texto": "no",
+      "inicio": 0.605541,
+      "fin": 0.709707
+    },
+    {
+      "texto": "es",
+      "inicio": 0.732875,
+      "fin": 0.837041
+    },
+    {
+      "texto": "azul",
+      "inicio": 0.848625,
+      "fin": 1.10325
+    },
+    {
+      "texto": "por",
+      "inicio": 1.172666,
+      "fin": 1.276832
+    },
+    {
+      "texto": "el",
+      "inicio": 1.276833,
+      "fin": 1.380999
+    },
+    {
+      "texto": "reflejo",
+      "inicio": 1.404166,
+      "fin": 1.832416
+    },
+    {
+      "texto": "del",
+      "inicio": 1.878708,
+      "fin": 1.9712910000000001
+    },
+    {
+      "texto": "mar…",
+      "inicio": 1.994458,
+      "fin": 2.237499
+    },
+    {
+      "texto": "aunque",
+      "inicio": 2.480541,
+      "fin": 2.688874
+    },
+    {
+      "texto": "casi",
+      "inicio": 2.74675,
+      "fin": 2.9435000000000002
+    },
+    {
+      "texto": "todos",
+      "inicio": 3.012958,
+      "fin": 3.1749989999999997
+    },
+    {
+      "texto": "lo",
+      "inicio": 3.198166,
+      "fin": 3.267624
+    },
+    {
+      "texto": "creíamos.",
+      "inicio": 3.325458,
+      "fin": 3.9388739999999998
+    },
+    {
+      "texto": "La",
+      "inicio": 4.7685,
+      "fin": 4.976833
+    },
+    {
+      "texto": "luz",
+      "inicio": 5,
+      "fin": 5.162041
+    },
+    {
+      "texto": "del",
+      "inicio": 5.208333,
+      "fin": 5.335666
+    },
+    {
+      "texto": "Sol",
+      "inicio": 5.370375,
+      "fin": 5.5324160000000004
+    },
+    {
+      "texto": "parece",
+      "inicio": 5.590291,
+      "fin": 5.960666
+    },
+    {
+      "texto": "blanca,",
+      "inicio": 5.983791,
+      "fin": 6.435166
+    },
+    {
+      "texto": "pero",
+      "inicio": 6.805541,
+      "fin": 6.967582
+    },
+    {
+      "texto": "guarda",
+      "inicio": 7.025458,
+      "fin": 7.303249
+    },
+    {
+      "texto": "todos",
+      "inicio": 7.372666,
+      "fin": 7.546291
+    },
+    {
+      "texto": "los",
+      "inicio": 7.557875,
+      "fin": 7.7083330000000005
+    },
+    {
+      "texto": "colores",
+      "inicio": 7.743041,
+      "fin": 8.067124
+    },
+    {
+      "texto": "del",
+      "inicio": 8.101833,
+      "fin": 8.194415999999999
+    },
+    {
+      "texto": "arcoíris...",
+      "inicio": 8.206,
+      "fin": 8.854166
+    },
+    {
+      "texto": "y",
+      "inicio": 9.108791,
+      "fin": 9.201374
+    },
+    {
+      "texto": "el",
+      "inicio": 9.201375,
+      "fin": 9.305541
+    },
+    {
+      "texto": "final",
+      "inicio": 9.317125,
+      "fin": 9.618041000000002
+    },
+    {
+      "texto": "cambia",
+      "inicio": 9.675916,
+      "fin": 9.965249
+    },
+    {
+      "texto": "todo.",
+      "inicio": 10.046291,
+      "fin": 10.289332
+    },
+    {
+      "texto": "Al",
+      "inicio": 11.169,
+      "fin": 11.307875000000001
+    },
+    {
+      "texto": "chocar",
+      "inicio": 11.354166,
+      "fin": 11.666666
+    },
+    {
+      "texto": "con",
+      "inicio": 11.724541,
+      "fin": 11.840291
+    },
+    {
+      "texto": "el",
+      "inicio": 11.875,
+      "fin": 11.99075
+    },
+    {
+      "texto": "aire,",
+      "inicio": 12.002333,
+      "fin": 12.303249000000001
+    },
+    {
+      "texto": "el",
+      "inicio": 12.592583,
+      "fin": 12.696748999999999
+    },
+    {
+      "texto": "azul",
+      "inicio": 12.719916,
+      "fin": 12.997707
+    },
+    {
+      "texto": "se",
+      "inicio": 13.032416,
+      "fin": 13.148166
+    },
+    {
+      "texto": "dispersa",
+      "inicio": 13.171291,
+      "fin": 13.564791
+    },
+    {
+      "texto": "más",
+      "inicio": 13.599541,
+      "fin": 13.703707
+    },
+    {
+      "texto": "rápido",
+      "inicio": 13.75,
+      "fin": 14.131958000000001
+    },
+    {
+      "texto": "por",
+      "inicio": 14.189833,
+      "fin": 14.293999
+    },
+    {
+      "texto": "viajar",
+      "inicio": 14.328708,
+      "fin": 14.641208
+    },
+    {
+      "texto": "en",
+      "inicio": 14.652791,
+      "fin": 14.756957
+    },
+    {
+      "texto": "ondas",
+      "inicio": 14.780083,
+      "fin": 15.034708
+    },
+    {
+      "texto": "de",
+      "inicio": 15.081,
+      "fin": 15.1272909
+    },
+    {
+      "texto": "apenas",
+      "inicio": 15.138875,
+      "fin": 15.497666
+    },
+    {
+      "texto": "400",
+      "inicio": 15.544,
+      "fin": 15.824258928571428
+    },
+    {
+      "texto": "nanómetros.",
+      "inicio": 15.917678571428572,
+      "fin": 16.851875
+    },
+    {
+      "texto": "En",
+      "inicio": 17.662041,
+      "fin": 17.812499
+    },
+    {
+      "texto": "el",
+      "inicio": 17.8125,
+      "fin": 17.916666
+    },
+    {
+      "texto": "atardecer,",
+      "inicio": 17.916666,
+      "fin": 18.668999
+    },
+    {
+      "texto": "la",
+      "inicio": 18.900458,
+      "fin": 19.050916
+    },
+    {
+      "texto": "luz",
+      "inicio": 19.085666,
+      "fin": 19.259291
+    },
+    {
+      "texto": "viaja",
+      "inicio": 19.305541,
+      "fin": 19.571749
+    },
+    {
+      "texto": "hasta",
+      "inicio": 19.57175,
+      "fin": 19.814791000000003
+    },
+    {
+      "texto": "10",
+      "inicio": 19.872666,
+      "fin": 20.014457725
+    },
+    {
+      "texto": "veces",
+      "inicio": 20.0853535875,
+      "fin": 20.4398329
+    },
+    {
+      "texto": "más",
+      "inicio": 20.474541,
+      "fin": 20.671291
+    },
+    {
+      "texto": "atmósfera.",
+      "inicio": 20.682875,
+      "fin": 21.238416
+    },
+    {
+      "texto": "El",
+      "inicio": 22.141208,
+      "fin": 22.314833
+    },
+    {
+      "texto": "azul",
+      "inicio": 22.337958,
+      "fin": 22.638874
+    },
+    {
+      "texto": "se",
+      "inicio": 22.662041,
+      "fin": 22.754624
+    },
+    {
+      "texto": "agota",
+      "inicio": 22.754625,
+      "fin": 23.067125
+    },
+    {
+      "texto": "y",
+      "inicio": 23.101833,
+      "fin": 23.113416
+    },
+    {
+      "texto": "solo",
+      "inicio": 23.148166,
+      "fin": 23.391207
+    },
+    {
+      "texto": "el",
+      "inicio": 23.391208,
+      "fin": 23.437498899999998
+    },
+    {
+      "texto": "rojo",
+      "inicio": 23.460666,
+      "fin": 23.738457
+    },
+    {
+      "texto": "sobrevive.",
+      "inicio": 23.761583,
+      "fin": 24.270833000000003
+    },
+    {
+      "texto": "De",
+      "inicio": 25.173625,
+      "fin": 25.289375
+    },
+    {
+      "texto": "hecho,",
+      "inicio": 25.300916,
+      "fin": 25.671291
+    },
+    {
+      "texto": "si",
+      "inicio": 25.960666,
+      "fin": 26.099541
+    },
+    {
+      "texto": "la",
+      "inicio": 26.13425,
+      "fin": 26.21525
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 26.296291,
+      "fin": 26.550916
+    },
+    {
+      "texto": "no",
+      "inicio": 26.585666,
+      "fin": 26.678249
+    },
+    {
+      "texto": "tuviera",
+      "inicio": 26.747666,
+      "fin": 27.036998999999998
+    },
+    {
+      "texto": "aire,",
+      "inicio": 27.083333,
+      "fin": 27.442124
+    },
+    {
+      "texto": "el",
+      "inicio": 27.800916,
+      "fin": 27.928249
+    },
+    {
+      "texto": "cielo",
+      "inicio": 27.92825,
+      "fin": 28.194457999999997
+    },
+    {
+      "texto": "se",
+      "inicio": 28.217583,
+      "fin": 28.356458
+    },
+    {
+      "texto": "vería",
+      "inicio": 28.368041,
+      "fin": 28.599541000000002
+    },
+    {
+      "texto": "totalmente",
+      "inicio": 28.669,
+      "fin": 29.224541000000002
+    },
+    {
+      "texto": "negro",
+      "inicio": 29.247666,
+      "fin": 29.513873999999998
+    },
+    {
+      "texto": "incluso",
+      "inicio": 29.513875,
+      "fin": 29.907375
+    },
+    {
+      "texto": "de",
+      "inicio": 29.965291,
+      "fin": 29.965291
+    },
+    {
+      "texto": "día.",
+      "inicio": 30.069458,
+      "fin": 30.231499
+    },
+    {
+      "texto": "¿Eres",
+      "inicio": 30.231499,
+      "fin": 31.365750000000002
+    },
+    {
+      "texto": "más",
+      "inicio": 31.400458,
+      "fin": 31.562499
+    },
+    {
+      "texto": "de",
+      "inicio": 31.620375,
+      "fin": 31.701375
+    },
+    {
+      "texto": "disfrutar",
+      "inicio": 31.724541,
+      "fin": 32.164332
+    },
+    {
+      "texto": "el",
+      "inicio": 32.164333,
+      "fin": 32.280083
+    },
+    {
+      "texto": "azul",
+      "inicio": 32.291666,
+      "fin": 32.546291
+    },
+    {
+      "texto": "de",
+      "inicio": 32.592583,
+      "fin": 32.650458
+    },
+    {
+      "texto": "la",
+      "inicio": 32.685166,
+      "fin": 32.766166000000005
+    },
+    {
+      "texto": "tarde",
+      "inicio": 32.847208,
+      "fin": 33.148124
+    },
+    {
+      "texto": "o",
+      "inicio": 33.182875,
+      "fin": 33.240750000000006
+    },
+    {
+      "texto": "los",
+      "inicio": 33.263875,
+      "fin": 33.425916
+    },
+    {
+      "texto": "colores",
+      "inicio": 33.460666,
+      "fin": 33.784749000000005
+    },
+    {
+      "texto": "del",
+      "inicio": 33.819458,
+      "fin": 33.923624
+    },
+    {
+      "texto": "atardecer?",
+      "inicio": 33.923625,
+      "fin": 34.548625
+    }
+  ],
+  "cortes": [
+    0,
+    4.6485,
+    11.049000000000001,
+    17.542040999999998,
+    25.053625,
+    30.111499
+  ],
+  "duracion": 36.148625,
+  "estilo": "3d",
+  "apariencia": {
+    "paleta": 4,
+    "fuente": 3,
+    "subtitulos": 1,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 0
+  }
+}
