@@ -1,0 +1,91 @@
+{
+  "tema": "El microondas se inventó por accidente con un chocolate derretido",
+  "titulo": "¡El microondas se inventó por un chocolate! 🍫",
+  "descripcion": "En 1945, el inventor Percy Spencer descubrió las microondas por casualidad cuando un chocolate se derritió en su bolsillo mientras trabajaba con radares. ¡Así nació el electrodoméstico que usas todos los días!",
+  "hashtags": [
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historia",
+    "#inventos"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Tu microondas existe por culpa de un chocolate que se derritió en un bolsillo.",
+      "rotulo": "¡UN CHOCOLATE DERRETIDO! 🍫",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🍫"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Ocurrió en 1945, cuando el ingeniero Percy Spencer probaba tecnología de radares y notó algo muy extraño.",
+      "rotulo": "EL EXPERIMENTO DE 1945",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "lista",
+      "voz": "Para estar seguro de su descubrimiento, probó calentar otros alimentos directamente con las ondas mágicas.",
+      "rotulo": "LOS PRIMEROS ALIMENTOS 🍿",
+      "entorno": "cocina",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [
+        "🍿 Palomitas de maíz",
+        "🥚 Un huevo entero"
+      ],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[impressed] El primer microondas comercial medía casi dos metros y pesaba unos 340 kilos.",
+      "rotulo": "EL PRIMER MICROONDAS ⚖️",
+      "entorno": "calle",
+      "personaje": "ninguno",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 340,
+        "unidad": "kilos"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Y lo más curioso es que las ondas del radar derritieron su chocolate sin calentar su ropa.",
+      "rotulo": "¡SÓLO CALIENTA LA COMIDA!",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🚀"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[playful] ¿Qué es lo que más calientas en tu microondas cada día?",
+      "rotulo": "¿QUÉ CALIENTAS TÚ? ☕",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}

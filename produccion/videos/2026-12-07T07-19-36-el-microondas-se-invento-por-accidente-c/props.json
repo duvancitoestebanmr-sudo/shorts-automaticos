@@ -1,0 +1,549 @@
+{
+  "guion": {
+    "tema": "El microondas se inventó por accidente con un chocolate derretido",
+    "titulo": "¡El microondas se inventó por un chocolate! 🍫",
+    "descripcion": "En 1945, el inventor Percy Spencer descubrió las microondas por casualidad cuando un chocolate se derritió en su bolsillo mientras trabajaba con radares. ¡Así nació el electrodoméstico que usas todos los días!",
+    "hashtags": [
+      "#curiosidades",
+      "#datoscuriosos",
+      "#historia",
+      "#inventos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Tu microondas existe por culpa de un chocolate que se derritió en un bolsillo.",
+        "rotulo": "¡UN CHOCOLATE DERRETIDO! 🍫",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🍫"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Ocurrió en 1945, cuando el ingeniero Percy Spencer probaba tecnología de radares y notó algo muy extraño.",
+        "rotulo": "EL EXPERIMENTO DE 1945",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Para estar seguro de su descubrimiento, probó calentar otros alimentos directamente con las ondas mágicas.",
+        "rotulo": "LOS PRIMEROS ALIMENTOS 🍿",
+        "entorno": "cocina",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [
+          "🍿 Palomitas de maíz",
+          "🥚 Un huevo entero"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[impressed] El primer microondas comercial medía casi dos metros y pesaba unos 340 kilos.",
+        "rotulo": "EL PRIMER MICROONDAS ⚖️",
+        "entorno": "calle",
+        "personaje": "ninguno",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 340,
+          "unidad": "kilos"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y lo más curioso es que las ondas del radar derritieron su chocolate sin calentar su ropa.",
+        "rotulo": "¡SÓLO CALIENTA LA COMIDA!",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🚀"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[playful] ¿Qué es lo que más calientas en tu microondas cada día?",
+        "rotulo": "¿QUÉ CALIENTAS TÚ? ☕",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-07T07-19-36.mp3",
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.096291,
+      "fin": 0.223624
+    },
+    {
+      "texto": "microondas",
+      "inicio": 0.235166,
+      "fin": 0.802291
+    },
+    {
+      "texto": "existe",
+      "inicio": 0.802333,
+      "fin": 1.207416
+    },
+    {
+      "texto": "por",
+      "inicio": 1.265291,
+      "fin": 1.369457
+    },
+    {
+      "texto": "culpa",
+      "inicio": 1.438875,
+      "fin": 1.670375
+    },
+    {
+      "texto": "de",
+      "inicio": 1.739833,
+      "fin": 1.774541
+    },
+    {
+      "texto": "un",
+      "inicio": 1.786125,
+      "fin": 1.901875
+    },
+    {
+      "texto": "chocolate",
+      "inicio": 1.913416,
+      "fin": 2.364791
+    },
+    {
+      "texto": "que",
+      "inicio": 2.422666,
+      "fin": 2.480541
+    },
+    {
+      "texto": "se",
+      "inicio": 2.503708,
+      "fin": 2.619458
+    },
+    {
+      "texto": "derritió",
+      "inicio": 2.642583,
+      "fin": 2.966666
+    },
+    {
+      "texto": "en",
+      "inicio": 2.966666,
+      "fin": 3.024541
+    },
+    {
+      "texto": "un",
+      "inicio": 3.047666,
+      "fin": 3.117124
+    },
+    {
+      "texto": "bolsillo.",
+      "inicio": 3.186583,
+      "fin": 3.6379580000000002
+    },
+    {
+      "texto": "Ocurrió",
+      "inicio": 4.525458,
+      "fin": 4.918958000000001
+    },
+    {
+      "texto": "en",
+      "inicio": 4.919,
+      "fin": 5.03475
+    },
+    {
+      "texto": "1945,",
+      "inicio": 5.057875,
+      "fin": 6.655083
+    },
+    {
+      "texto": "cuando",
+      "inicio": 7.037041,
+      "fin": 7.256957
+    },
+    {
+      "texto": "el",
+      "inicio": 7.256958,
+      "fin": 7.326416
+    },
+    {
+      "texto": "ingeniero",
+      "inicio": 7.349541,
+      "fin": 7.777791000000001
+    },
+    {
+      "texto": "Percy",
+      "inicio": 7.847208,
+      "fin": 8.113416
+    },
+    {
+      "texto": "Spencer",
+      "inicio": 8.113416,
+      "fin": 8.506916
+    },
+    {
+      "texto": "probaba",
+      "inicio": 8.576375,
+      "fin": 8.923583
+    },
+    {
+      "texto": "tecnología",
+      "inicio": 8.993041,
+      "fin": 9.537041
+    },
+    {
+      "texto": "de",
+      "inicio": 9.618041,
+      "fin": 9.629624
+    },
+    {
+      "texto": "radares",
+      "inicio": 9.664333,
+      "fin": 10.092583
+    },
+    {
+      "texto": "y",
+      "inicio": 10.11575,
+      "fin": 10.150458
+    },
+    {
+      "texto": "notó",
+      "inicio": 10.173625,
+      "fin": 10.42825
+    },
+    {
+      "texto": "algo",
+      "inicio": 10.42825,
+      "fin": 10.636583
+    },
+    {
+      "texto": "muy",
+      "inicio": 10.659708,
+      "fin": 10.798583
+    },
+    {
+      "texto": "extraño.",
+      "inicio": 10.82175,
+      "fin": 11.342583
+    },
+    {
+      "texto": "Para",
+      "inicio": 12.199083,
+      "fin": 12.418999
+    },
+    {
+      "texto": "estar",
+      "inicio": 12.419,
+      "fin": 12.662041
+    },
+    {
+      "texto": "seguro",
+      "inicio": 12.69675,
+      "fin": 13.078707999999999
+    },
+    {
+      "texto": "de",
+      "inicio": 13.101833,
+      "fin": 13.124998999999999
+    },
+    {
+      "texto": "su",
+      "inicio": 13.159708,
+      "fin": 13.298583
+    },
+    {
+      "texto": "descubrimiento,",
+      "inicio": 13.32175,
+      "fin": 14.108791
+    },
+    {
+      "texto": "probó",
+      "inicio": 14.525458,
+      "fin": 14.733791
+    },
+    {
+      "texto": "calentar",
+      "inicio": 14.791666,
+      "fin": 15.231499
+    },
+    {
+      "texto": "otros",
+      "inicio": 15.243041,
+      "fin": 15.543957
+    },
+    {
+      "texto": "alimentos",
+      "inicio": 15.544,
+      "fin": 16.006958
+    },
+    {
+      "texto": "directamente",
+      "inicio": 16.041666,
+      "fin": 16.631957
+    },
+    {
+      "texto": "con",
+      "inicio": 16.689833,
+      "fin": 16.793999
+    },
+    {
+      "texto": "las",
+      "inicio": 16.817125,
+      "fin": 16.967583
+    },
+    {
+      "texto": "ondas",
+      "inicio": 16.99075,
+      "fin": 17.245375
+    },
+    {
+      "texto": "mágicas.",
+      "inicio": 17.280083,
+      "fin": 17.881916
+    },
+    {
+      "texto": "El",
+      "inicio": 18.703708,
+      "fin": 18.819457999999997
+    },
+    {
+      "texto": "primer",
+      "inicio": 18.86575,
+      "fin": 19.131957999999997
+    },
+    {
+      "texto": "microondas",
+      "inicio": 19.166666,
+      "fin": 19.722207
+    },
+    {
+      "texto": "comercial",
+      "inicio": 19.756958,
+      "fin": 20.185208
+    },
+    {
+      "texto": "medía",
+      "inicio": 20.219916,
+      "fin": 20.474541000000002
+    },
+    {
+      "texto": "casi",
+      "inicio": 20.544,
+      "fin": 20.810208
+    },
+    {
+      "texto": "dos",
+      "inicio": 20.844916,
+      "fin": 20.995374
+    },
+    {
+      "texto": "metros",
+      "inicio": 21.041666,
+      "fin": 21.446749
+    },
+    {
+      "texto": "y",
+      "inicio": 21.458333,
+      "fin": 21.493040999999998
+    },
+    {
+      "texto": "pesaba",
+      "inicio": 21.550916,
+      "fin": 21.817124
+    },
+    {
+      "texto": "unos",
+      "inicio": 21.875,
+      "fin": 22.33465454285714
+    },
+    {
+      "texto": "340",
+      "inicio": 22.44956817857143,
+      "fin": 22.794309085714286
+    },
+    {
+      "texto": "kilos.",
+      "inicio": 22.90922272142857,
+      "fin": 23.4837909
+    },
+    {
+      "texto": "Y",
+      "inicio": 24.317125,
+      "fin": 24.432875
+    },
+    {
+      "texto": "lo",
+      "inicio": 24.467583,
+      "fin": 24.548583
+    },
+    {
+      "texto": "más",
+      "inicio": 24.57175,
+      "fin": 24.745375000000003
+    },
+    {
+      "texto": "curioso",
+      "inicio": 24.80325,
+      "fin": 25.162041
+    },
+    {
+      "texto": "es",
+      "inicio": 25.162041,
+      "fin": 25.254624
+    },
+    {
+      "texto": "que",
+      "inicio": 25.300916,
+      "fin": 25.370374
+    },
+    {
+      "texto": "las",
+      "inicio": 25.405083,
+      "fin": 25.567124
+    },
+    {
+      "texto": "ondas",
+      "inicio": 25.590291,
+      "fin": 25.833332000000002
+    },
+    {
+      "texto": "del",
+      "inicio": 25.868041,
+      "fin": 25.972207
+    },
+    {
+      "texto": "radar",
+      "inicio": 25.983791,
+      "fin": 26.249999
+    },
+    {
+      "texto": "derritieron",
+      "inicio": 26.319458,
+      "fin": 26.805583000000002
+    },
+    {
+      "texto": "su",
+      "inicio": 26.828708,
+      "fin": 26.932873999999998
+    },
+    {
+      "texto": "chocolate",
+      "inicio": 26.979166,
+      "fin": 27.453706999999998
+    },
+    {
+      "texto": "sin",
+      "inicio": 27.476833,
+      "fin": 27.661998999999998
+    },
+    {
+      "texto": "calentar",
+      "inicio": 27.673625,
+      "fin": 28.078708000000002
+    },
+    {
+      "texto": "su",
+      "inicio": 28.101833,
+      "fin": 28.229166
+    },
+    {
+      "texto": "ropa.",
+      "inicio": 28.252333,
+      "fin": 28.587999
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 28.587999,
+      "fin": 29.548583
+    },
+    {
+      "texto": "es",
+      "inicio": 29.548625,
+      "fin": 29.652791
+    },
+    {
+      "texto": "lo",
+      "inicio": 29.6875,
+      "fin": 29.756958
+    },
+    {
+      "texto": "que",
+      "inicio": 29.814833,
+      "fin": 29.895833
+    },
+    {
+      "texto": "más",
+      "inicio": 29.919,
+      "fin": 30.092625
+    },
+    {
+      "texto": "calientas",
+      "inicio": 30.138875,
+      "fin": 30.613415999999997
+    },
+    {
+      "texto": "en",
+      "inicio": 30.625,
+      "fin": 30.752333
+    },
+    {
+      "texto": "tu",
+      "inicio": 30.763875,
+      "fin": 30.833333
+    },
+    {
+      "texto": "microondas",
+      "inicio": 30.8565,
+      "fin": 31.388916000000002
+    },
+    {
+      "texto": "cada",
+      "inicio": 31.435166,
+      "fin": 31.608791
+    },
+    {
+      "texto": "día?",
+      "inicio": 31.689833,
+      "fin": 31.874999
+    }
+  ],
+  "cortes": [
+    0,
+    4.405458,
+    12.079083,
+    18.583707999999998,
+    24.197125,
+    28.467999
+  ],
+  "duracion": 33.474999,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 3,
+    "fuente": 1,
+    "subtitulos": 0,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 2
+  }
+}
