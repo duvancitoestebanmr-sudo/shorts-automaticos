@@ -1,0 +1,551 @@
+{
+  "guion": {
+    "tema": "Los flamencos son rosados por lo que comen",
+    "titulo": "¡Los flamencos no nacen rosados! 🦩 El secreto de su color",
+    "descripcion": "Los flamencos nacen con plumaje gris y obtienen su característico color rosado a través de su alimentación rica en carotenoides. Te contamos cómo las algas y camarones cambian su apariencia.",
+    "hashtags": [
+      "#curiosidades",
+      "#flamencos",
+      "#animales",
+      "#datoscuriosos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[impressed] Los flamencos nacen grises. Lo que los vuelve totalmente rosados está en su plato.",
+        "rotulo": "NACEN GRISES 🦩",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦩"
+      },
+      {
+        "tipo": "escena",
+        "voz": "De pequeños parecen polluelos comunes, pero ocultan un secreto químico increíble que casi nadie imagina.",
+        "rotulo": "SU SECRETO QUÍMICO 🧪",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Se alimentan de algas y diminutos camarones cargados con pigmentos naturales llamados carotenoides.",
+        "rotulo": "ALGAS Y CAMARONES 🦐",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦐"
+      },
+      {
+        "tipo": "dato",
+        "voz": "[curious] Su hígado procesa este alimento durante unos 3 años hasta transformar su plumaje por completo.",
+        "rotulo": "TIEMPO DEL CAMBIO ⏳",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 3,
+          "unidad": "años"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y lo más raro: si dejan de comer este alimento, sus plumas vuelven a desteñirse.",
+        "rotulo": "SE DESTEÑIRÍAN ⚪",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦩"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[playful] ¿Te imaginabas que su color dependía de su dieta? ¿Qué comida te haría cambiar a ti?",
+        "rotulo": "¿LO SABÍAS? 🤔",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦩"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-08T11-53-03.mp3",
+  "palabras": [
+    {
+      "texto": "Los",
+      "inicio": 0.081,
+      "fin": 0.254625
+    },
+    {
+      "texto": "flamencos",
+      "inicio": 0.266208,
+      "fin": 0.833333
+    },
+    {
+      "texto": "nacen",
+      "inicio": 0.844916,
+      "fin": 1.192124
+    },
+    {
+      "texto": "grises.",
+      "inicio": 1.203708,
+      "fin": 1.8055409999999998
+    },
+    {
+      "texto": "Lo",
+      "inicio": 2.164333,
+      "fin": 2.280083
+    },
+    {
+      "texto": "que",
+      "inicio": 2.291666,
+      "fin": 2.384249
+    },
+    {
+      "texto": "los",
+      "inicio": 2.395833,
+      "fin": 2.557874
+    },
+    {
+      "texto": "vuelve",
+      "inicio": 2.569458,
+      "fin": 2.881958
+    },
+    {
+      "texto": "totalmente",
+      "inicio": 2.8935,
+      "fin": 3.495333
+    },
+    {
+      "texto": "rosados",
+      "inicio": 3.506958,
+      "fin": 4.085666
+    },
+    {
+      "texto": "está",
+      "inicio": 4.097208,
+      "fin": 4.386541
+    },
+    {
+      "texto": "en",
+      "inicio": 4.398166,
+      "fin": 4.490749
+    },
+    {
+      "texto": "su",
+      "inicio": 4.502333,
+      "fin": 4.618083
+    },
+    {
+      "texto": "plato.",
+      "inicio": 4.629625,
+      "fin": 5.11575
+    },
+    {
+      "texto": "De",
+      "inicio": 5.474541,
+      "fin": 5.613416
+    },
+    {
+      "texto": "pequeños",
+      "inicio": 5.625,
+      "fin": 6.111125
+    },
+    {
+      "texto": "parecen",
+      "inicio": 6.122666,
+      "fin": 6.527749
+    },
+    {
+      "texto": "polluelos",
+      "inicio": 6.539333,
+      "fin": 6.979166
+    },
+    {
+      "texto": "comunes,",
+      "inicio": 6.99075,
+      "fin": 7.569458
+    },
+    {
+      "texto": "pero",
+      "inicio": 7.858791,
+      "fin": 8.032416
+    },
+    {
+      "texto": "ocultan",
+      "inicio": 8.044,
+      "fin": 8.47225
+    },
+    {
+      "texto": "un",
+      "inicio": 8.483791,
+      "fin": 8.587957
+    },
+    {
+      "texto": "secreto",
+      "inicio": 8.599541,
+      "fin": 9.016207
+    },
+    {
+      "texto": "químico",
+      "inicio": 9.027791,
+      "fin": 9.421291
+    },
+    {
+      "texto": "increíble",
+      "inicio": 9.432875,
+      "fin": 9.976875
+    },
+    {
+      "texto": "que",
+      "inicio": 9.988416,
+      "fin": 10.115749000000001
+    },
+    {
+      "texto": "casi",
+      "inicio": 10.127333,
+      "fin": 10.439833
+    },
+    {
+      "texto": "nadie",
+      "inicio": 10.451375,
+      "fin": 10.740708
+    },
+    {
+      "texto": "imagina.",
+      "inicio": 10.752333,
+      "fin": 11.354166
+    },
+    {
+      "texto": "Se",
+      "inicio": 11.712958,
+      "fin": 11.851833000000001
+    },
+    {
+      "texto": "alimentan",
+      "inicio": 11.863416,
+      "fin": 12.395832
+    },
+    {
+      "texto": "de",
+      "inicio": 12.407416,
+      "fin": 12.511581999999999
+    },
+    {
+      "texto": "algas",
+      "inicio": 12.523166,
+      "fin": 12.905124
+    },
+    {
+      "texto": "y",
+      "inicio": 12.916666,
+      "fin": 12.951374
+    },
+    {
+      "texto": "diminutos",
+      "inicio": 12.962958,
+      "fin": 13.518499
+    },
+    {
+      "texto": "camarones",
+      "inicio": 13.530083,
+      "fin": 14.062498999999999
+    },
+    {
+      "texto": "cargados",
+      "inicio": 14.074083,
+      "fin": 14.583333
+    },
+    {
+      "texto": "con",
+      "inicio": 14.594916,
+      "fin": 14.756957
+    },
+    {
+      "texto": "pigmentos",
+      "inicio": 14.7685,
+      "fin": 15.300915999999999
+    },
+    {
+      "texto": "naturales",
+      "inicio": 15.3125,
+      "fin": 15.844916
+    },
+    {
+      "texto": "llamados",
+      "inicio": 15.8565,
+      "fin": 16.273166
+    },
+    {
+      "texto": "carotenoides.",
+      "inicio": 16.284708,
+      "fin": 17.199040999999998
+    },
+    {
+      "texto": "Su",
+      "inicio": 17.557875,
+      "fin": 17.743040999999998
+    },
+    {
+      "texto": "hígado",
+      "inicio": 17.754625,
+      "fin": 18.090291
+    },
+    {
+      "texto": "procesa",
+      "inicio": 18.101833,
+      "fin": 18.599498999999998
+    },
+    {
+      "texto": "este",
+      "inicio": 18.611125,
+      "fin": 18.819458
+    },
+    {
+      "texto": "alimento",
+      "inicio": 18.831,
+      "fin": 19.282375
+    },
+    {
+      "texto": "durante",
+      "inicio": 19.294,
+      "fin": 19.664375
+    },
+    {
+      "texto": "unos",
+      "inicio": 19.675916,
+      "fin": 20.016840327272728
+    },
+    {
+      "texto": "3",
+      "inicio": 20.10207140909091,
+      "fin": 20.18730249090909
+    },
+    {
+      "texto": "años",
+      "inicio": 20.272533572727273,
+      "fin": 20.6134579
+    },
+    {
+      "texto": "hasta",
+      "inicio": 20.625,
+      "fin": 20.833333
+    },
+    {
+      "texto": "transformar",
+      "inicio": 20.844916,
+      "fin": 21.469916
+    },
+    {
+      "texto": "su",
+      "inicio": 21.4815,
+      "fin": 21.585666
+    },
+    {
+      "texto": "plumaje",
+      "inicio": 21.597208,
+      "fin": 22.048582999999997
+    },
+    {
+      "texto": "por",
+      "inicio": 22.060166,
+      "fin": 22.222206999999997
+    },
+    {
+      "texto": "completo.",
+      "inicio": 22.233791,
+      "fin": 22.835624
+    },
+    {
+      "texto": "Y",
+      "inicio": 23.206,
+      "fin": 23.263875
+    },
+    {
+      "texto": "lo",
+      "inicio": 23.275458,
+      "fin": 23.379624
+    },
+    {
+      "texto": "más",
+      "inicio": 23.391208,
+      "fin": 23.622708
+    },
+    {
+      "texto": "raro:",
+      "inicio": 23.63425,
+      "fin": 23.958333000000003
+    },
+    {
+      "texto": "si",
+      "inicio": 24.351833,
+      "fin": 24.479166
+    },
+    {
+      "texto": "dejan",
+      "inicio": 24.49075,
+      "fin": 24.791666
+    },
+    {
+      "texto": "de",
+      "inicio": 24.80325,
+      "fin": 24.884249999999998
+    },
+    {
+      "texto": "comer",
+      "inicio": 24.895833,
+      "fin": 25.196749
+    },
+    {
+      "texto": "este",
+      "inicio": 25.208333,
+      "fin": 25.416666
+    },
+    {
+      "texto": "alimento,",
+      "inicio": 25.42825,
+      "fin": 25.97225
+    },
+    {
+      "texto": "sus",
+      "inicio": 26.226833,
+      "fin": 26.411998999999998
+    },
+    {
+      "texto": "plumas",
+      "inicio": 26.423625,
+      "fin": 26.759291
+    },
+    {
+      "texto": "vuelven",
+      "inicio": 26.770833,
+      "fin": 27.118040999999998
+    },
+    {
+      "texto": "a",
+      "inicio": 27.129625,
+      "fin": 27.1759159
+    },
+    {
+      "texto": "desteñirse.",
+      "inicio": 27.1875,
+      "fin": 28.00925
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 28.00925,
+      "fin": 28.437499
+    },
+    {
+      "texto": "imaginabas",
+      "inicio": 28.4375,
+      "fin": 29.097208
+    },
+    {
+      "texto": "que",
+      "inicio": 29.108791,
+      "fin": 29.201374
+    },
+    {
+      "texto": "su",
+      "inicio": 29.212958,
+      "fin": 29.351833
+    },
+    {
+      "texto": "color",
+      "inicio": 29.363416,
+      "fin": 29.675916
+    },
+    {
+      "texto": "dependía",
+      "inicio": 29.6875,
+      "fin": 30.173625
+    },
+    {
+      "texto": "de",
+      "inicio": 30.185166,
+      "fin": 30.277749
+    },
+    {
+      "texto": "su",
+      "inicio": 30.289333,
+      "fin": 30.416666
+    },
+    {
+      "texto": "dieta?",
+      "inicio": 30.42825,
+      "fin": 30.879624999999997
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 30.879624999999997,
+      "fin": 31.296291
+    },
+    {
+      "texto": "comida",
+      "inicio": 31.354166,
+      "fin": 31.759249
+    },
+    {
+      "texto": "te",
+      "inicio": 31.770833,
+      "fin": 31.886582999999998
+    },
+    {
+      "texto": "haría",
+      "inicio": 31.898166,
+      "fin": 32.164374
+    },
+    {
+      "texto": "cambiar",
+      "inicio": 32.175916,
+      "fin": 32.523124
+    },
+    {
+      "texto": "a",
+      "inicio": 32.534708,
+      "fin": 32.592583000000005
+    },
+    {
+      "texto": "ti?",
+      "inicio": 32.604166,
+      "fin": 32.928249
+    }
+  ],
+  "cortes": [
+    0,
+    5.354541,
+    11.592958000000001,
+    17.437875,
+    23.086,
+    27.88925
+  ],
+  "duracion": 34.528249,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 1,
+    "fuente": 4,
+    "subtitulos": 1,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 0
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "tema": "Los flamencos son rosados por lo que comen",
+  "titulo": "¡Los flamencos no nacen rosados! 🦩 El secreto de su color",
+  "descripcion": "Los flamencos nacen con plumaje gris y obtienen su característico color rosado a través de su alimentación rica en carotenoides. Te contamos cómo las algas y camarones cambian su apariencia.",
+  "hashtags": [
+    "#curiosidades",
+    "#flamencos",
+    "#animales",
+    "#datoscuriosos"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[impressed] Los flamencos nacen grises. Lo que los vuelve totalmente rosados está en su plato.",
+      "rotulo": "NACEN GRISES 🦩",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🦩"
+    },
+    {
+      "tipo": "escena",
+      "voz": "De pequeños parecen polluelos comunes, pero ocultan un secreto químico increíble que casi nadie imagina.",
+      "rotulo": "SU SECRETO QUÍMICO 🧪",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Se alimentan de algas y diminutos camarones cargados con pigmentos naturales llamados carotenoides.",
+      "rotulo": "ALGAS Y CAMARONES 🦐",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🦐"
+    },
+    {
+      "tipo": "dato",
+      "voz": "[curious] Su hígado procesa este alimento durante unos 3 años hasta transformar su plumaje por completo.",
+      "rotulo": "TIEMPO DEL CAMBIO ⏳",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 3,
+        "unidad": "años"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Y lo más raro: si dejan de comer este alimento, sus plumas vuelven a desteñirse.",
+      "rotulo": "SE DESTEÑIRÍAN ⚪",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🦩"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[playful] ¿Te imaginabas que su color dependía de su dieta? ¿Qué comida te haría cambiar a ti?",
+      "rotulo": "¿LO SABÍAS? 🤔",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🦩"
+    }
+  ]
+}
