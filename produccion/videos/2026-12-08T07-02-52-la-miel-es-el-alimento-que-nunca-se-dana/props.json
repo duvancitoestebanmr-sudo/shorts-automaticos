@@ -1,0 +1,545 @@
+{
+  "guion": {
+    "tema": "La miel es el alimento que nunca se daña",
+    "titulo": "La miel nunca se echa a perder por este increíble secreto 🍯",
+    "descripcion": "Descubre por qué la miel pura puede durar miles de años intacta gracias al increíble trabajo bioquímico de las abejas.",
+    "hashtags": [
+      "#curiosidades",
+      "#datoscuriosos",
+      "#ciencia",
+      "#comida"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[impressed] Encontraron miel de más de tres mil años en Egipto... y todavía se podía comer.",
+        "rotulo": "MIEL DE HACE 3,000 AÑOS 🍯",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🍯"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Es el único alimento que nunca se echa a perder, pero hay un ingrediente secreto que casi nadie conoce.",
+        "rotulo": "EL INGREDIENTE SECRETO 🐝",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐝"
+      },
+      {
+        "tipo": "dato",
+        "voz": "Las abejas reducen la humedad del néctar hasta solo un 17 por ciento. Sin agua, los gérmenes no sobreviven.",
+        "rotulo": "HUMEDAD EN LA MIEL 💧",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 17,
+          "unidad": "por ciento"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Además, le añaden una enzima propia que genera agua oxigenada natural, destruyendo cualquier bacteria al instante.",
+        "rotulo": "AGUA OXIGENADA NATURAL 🧪",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Así logra durar para siempre:",
+        "rotulo": "¡POR QUÉ DURA SIEMPRE! ⏳",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [
+          "🐝 Enzimas protectoras",
+          "💧 Casi nada de agua",
+          "⏳ Cero bacterias"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🍯"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Hace cuánto tiempo tienes ese frasco de miel guardado en tu alacena?",
+        "rotulo": "¿TIENES MIEL EN CASA? 🍯",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-08T07-02-52.mp3",
+  "palabras": [
+    {
+      "texto": "Encontraron",
+      "inicio": 0.069458,
+      "fin": 0.694458
+    },
+    {
+      "texto": "miel",
+      "inicio": 0.706,
+      "fin": 0.8911659999999999
+    },
+    {
+      "texto": "de",
+      "inicio": 0.902791,
+      "fin": 0.983791
+    },
+    {
+      "texto": "más",
+      "inicio": 0.995375,
+      "fin": 1.192125
+    },
+    {
+      "texto": "de",
+      "inicio": 1.203708,
+      "fin": 1.296291
+    },
+    {
+      "texto": "tres",
+      "inicio": 1.307875,
+      "fin": 1.550916
+    },
+    {
+      "texto": "mil",
+      "inicio": 1.5625,
+      "fin": 1.7245409999999999
+    },
+    {
+      "texto": "años",
+      "inicio": 1.736125,
+      "fin": 2.037041
+    },
+    {
+      "texto": "en",
+      "inicio": 2.048625,
+      "fin": 2.141208
+    },
+    {
+      "texto": "Egipto...",
+      "inicio": 2.152791,
+      "fin": 2.6620410000000003
+    },
+    {
+      "texto": "y",
+      "inicio": 2.974541,
+      "fin": 3.032416
+    },
+    {
+      "texto": "todavía",
+      "inicio": 3.044,
+      "fin": 3.483833
+    },
+    {
+      "texto": "se",
+      "inicio": 3.495375,
+      "fin": 3.6227080000000003
+    },
+    {
+      "texto": "podía",
+      "inicio": 3.63425,
+      "fin": 3.958333
+    },
+    {
+      "texto": "comer.",
+      "inicio": 3.969916,
+      "fin": 4.444457
+    },
+    {
+      "texto": "Es",
+      "inicio": 4.80325,
+      "fin": 4.976875000000001
+    },
+    {
+      "texto": "el",
+      "inicio": 4.988416,
+      "fin": 5.104166
+    },
+    {
+      "texto": "único",
+      "inicio": 5.11575,
+      "fin": 5.393541
+    },
+    {
+      "texto": "alimento",
+      "inicio": 5.405083,
+      "fin": 5.879624000000001
+    },
+    {
+      "texto": "que",
+      "inicio": 5.891208,
+      "fin": 5.995374
+    },
+    {
+      "texto": "nunca",
+      "inicio": 6.006958,
+      "fin": 6.319458
+    },
+    {
+      "texto": "se",
+      "inicio": 6.331,
+      "fin": 6.493041000000001
+    },
+    {
+      "texto": "echa",
+      "inicio": 6.504625,
+      "fin": 6.7129579999999995
+    },
+    {
+      "texto": "a",
+      "inicio": 6.724541,
+      "fin": 6.7708319
+    },
+    {
+      "texto": "perder,",
+      "inicio": 6.782416,
+      "fin": 7.233790999999999
+    },
+    {
+      "texto": "pero",
+      "inicio": 7.604166,
+      "fin": 7.789332
+    },
+    {
+      "texto": "hay",
+      "inicio": 7.800916,
+      "fin": 7.939791
+    },
+    {
+      "texto": "un",
+      "inicio": 7.951375,
+      "fin": 8.055541
+    },
+    {
+      "texto": "ingrediente",
+      "inicio": 8.067125,
+      "fin": 8.622666
+    },
+    {
+      "texto": "secreto",
+      "inicio": 8.63425,
+      "fin": 9.074083
+    },
+    {
+      "texto": "que",
+      "inicio": 9.085666,
+      "fin": 9.201416
+    },
+    {
+      "texto": "casi",
+      "inicio": 9.212958,
+      "fin": 9.525458
+    },
+    {
+      "texto": "nadie",
+      "inicio": 9.537041,
+      "fin": 9.837957000000001
+    },
+    {
+      "texto": "conoce.",
+      "inicio": 9.849541,
+      "fin": 10.405082
+    },
+    {
+      "texto": "Las",
+      "inicio": 10.763875,
+      "fin": 10.960625
+    },
+    {
+      "texto": "abejas",
+      "inicio": 10.972208,
+      "fin": 11.388874
+    },
+    {
+      "texto": "reducen",
+      "inicio": 11.400458,
+      "fin": 11.828708
+    },
+    {
+      "texto": "la",
+      "inicio": 11.840291,
+      "fin": 11.932874
+    },
+    {
+      "texto": "humedad",
+      "inicio": 11.944458,
+      "fin": 12.280123999999999
+    },
+    {
+      "texto": "del",
+      "inicio": 12.291666,
+      "fin": 12.442124
+    },
+    {
+      "texto": "néctar",
+      "inicio": 12.453708,
+      "fin": 12.812499
+    },
+    {
+      "texto": "hasta",
+      "inicio": 12.824083,
+      "fin": 13.043999
+    },
+    {
+      "texto": "solo",
+      "inicio": 13.055541,
+      "fin": 13.321749
+    },
+    {
+      "texto": "un",
+      "inicio": 13.333333,
+      "fin": 13.437498999999999
+    },
+    {
+      "texto": "17",
+      "inicio": 13.449083,
+      "fin": 14.004624
+    },
+    {
+      "texto": "por",
+      "inicio": 14.016208,
+      "fin": 14.178249000000001
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 14.189833,
+      "fin": 14.664374
+    },
+    {
+      "texto": "Sin",
+      "inicio": 15.034708,
+      "fin": 15.300916
+    },
+    {
+      "texto": "agua,",
+      "inicio": 15.3125,
+      "fin": 15.659708
+    },
+    {
+      "texto": "los",
+      "inicio": 15.995375,
+      "fin": 16.134249999999998
+    },
+    {
+      "texto": "gérmenes",
+      "inicio": 16.145833,
+      "fin": 16.666666
+    },
+    {
+      "texto": "no",
+      "inicio": 16.67825,
+      "fin": 16.805583
+    },
+    {
+      "texto": "sobreviven.",
+      "inicio": 16.817125,
+      "fin": 17.592583
+    },
+    {
+      "texto": "Además,",
+      "inicio": 17.951375,
+      "fin": 18.553207999999998
+    },
+    {
+      "texto": "le",
+      "inicio": 18.86575,
+      "fin": 18.958333
+    },
+    {
+      "texto": "añaden",
+      "inicio": 18.969916,
+      "fin": 19.386582
+    },
+    {
+      "texto": "una",
+      "inicio": 19.398166,
+      "fin": 19.548624
+    },
+    {
+      "texto": "enzima",
+      "inicio": 19.560166,
+      "fin": 19.942124
+    },
+    {
+      "texto": "propia",
+      "inicio": 19.953708,
+      "fin": 20.324082999999998
+    },
+    {
+      "texto": "que",
+      "inicio": 20.335666,
+      "fin": 20.451416
+    },
+    {
+      "texto": "genera",
+      "inicio": 20.462958,
+      "fin": 20.879624
+    },
+    {
+      "texto": "agua",
+      "inicio": 20.891208,
+      "fin": 21.111124
+    },
+    {
+      "texto": "oxigenada",
+      "inicio": 21.122666,
+      "fin": 21.747666
+    },
+    {
+      "texto": "natural,",
+      "inicio": 21.75925,
+      "fin": 22.268500000000003
+    },
+    {
+      "texto": "destruyendo",
+      "inicio": 22.604166,
+      "fin": 23.194457
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 23.206,
+      "fin": 23.622666
+    },
+    {
+      "texto": "bacteria",
+      "inicio": 23.63425,
+      "fin": 24.0625
+    },
+    {
+      "texto": "al",
+      "inicio": 24.074083,
+      "fin": 24.166666000000003
+    },
+    {
+      "texto": "instante.",
+      "inicio": 24.17825,
+      "fin": 24.80325
+    },
+    {
+      "texto": "Así",
+      "inicio": 25.173625,
+      "fin": 25.439833
+    },
+    {
+      "texto": "logra",
+      "inicio": 25.451375,
+      "fin": 25.763875
+    },
+    {
+      "texto": "durar",
+      "inicio": 25.775458,
+      "fin": 26.087958
+    },
+    {
+      "texto": "para",
+      "inicio": 26.099541,
+      "fin": 26.284706999999997
+    },
+    {
+      "texto": "siempre:",
+      "inicio": 26.296291,
+      "fin": 26.736124
+    },
+    {
+      "texto": "¿Hace",
+      "inicio": 26.736124,
+      "fin": 27.407416
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 27.419,
+      "fin": 27.708333
+    },
+    {
+      "texto": "tiempo",
+      "inicio": 27.719916,
+      "fin": 28.043999000000003
+    },
+    {
+      "texto": "tienes",
+      "inicio": 28.055541,
+      "fin": 28.391207
+    },
+    {
+      "texto": "ese",
+      "inicio": 28.402791,
+      "fin": 28.576416000000002
+    },
+    {
+      "texto": "frasco",
+      "inicio": 28.587958,
+      "fin": 28.958333
+    },
+    {
+      "texto": "de",
+      "inicio": 28.969916,
+      "fin": 29.062499000000003
+    },
+    {
+      "texto": "miel",
+      "inicio": 29.074083,
+      "fin": 29.282416
+    },
+    {
+      "texto": "guardado",
+      "inicio": 29.294,
+      "fin": 29.733833
+    },
+    {
+      "texto": "en",
+      "inicio": 29.745375,
+      "fin": 29.837958
+    },
+    {
+      "texto": "tu",
+      "inicio": 29.849541,
+      "fin": 29.942124
+    },
+    {
+      "texto": "alacena?",
+      "inicio": 29.953708,
+      "fin": 30.543999
+    }
+  ],
+  "cortes": [
+    0,
+    4.68325,
+    10.643875000000001,
+    17.831374999999998,
+    25.053625,
+    26.616124
+  ],
+  "duracion": 32.143999,
+  "estilo": "3d",
+  "apariencia": {
+    "paleta": 0,
+    "fuente": 2,
+    "subtitulos": 0,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 2
+  }
+}

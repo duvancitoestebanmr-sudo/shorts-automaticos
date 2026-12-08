@@ -1,0 +1,92 @@
+{
+  "tema": "La miel es el alimento que nunca se daña",
+  "titulo": "La miel nunca se echa a perder por este increíble secreto 🍯",
+  "descripcion": "Descubre por qué la miel pura puede durar miles de años intacta gracias al increíble trabajo bioquímico de las abejas.",
+  "hashtags": [
+    "#curiosidades",
+    "#datoscuriosos",
+    "#ciencia",
+    "#comida"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[impressed] Encontraron miel de más de tres mil años en Egipto... y todavía se podía comer.",
+      "rotulo": "MIEL DE HACE 3,000 AÑOS 🍯",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🍯"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Es el único alimento que nunca se echa a perder, pero hay un ingrediente secreto que casi nadie conoce.",
+      "rotulo": "EL INGREDIENTE SECRETO 🐝",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐝"
+    },
+    {
+      "tipo": "dato",
+      "voz": "Las abejas reducen la humedad del néctar hasta solo un 17 por ciento. Sin agua, los gérmenes no sobreviven.",
+      "rotulo": "HUMEDAD EN LA MIEL 💧",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 17,
+        "unidad": "por ciento"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Además, le añaden una enzima propia que genera agua oxigenada natural, destruyendo cualquier bacteria al instante.",
+      "rotulo": "AGUA OXIGENADA NATURAL 🧪",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "lista",
+      "voz": "Así logra durar para siempre:",
+      "rotulo": "¡POR QUÉ DURA SIEMPRE! ⏳",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [
+        "🐝 Enzimas protectoras",
+        "💧 Casi nada de agua",
+        "⏳ Cero bacterias"
+      ],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🍯"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Hace cuánto tiempo tienes ese frasco de miel guardado en tu alacena?",
+      "rotulo": "¿TIENES MIEL EN CASA? 🍯",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}
