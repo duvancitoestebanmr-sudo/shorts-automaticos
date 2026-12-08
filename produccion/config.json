@@ -2,7 +2,7 @@
   "voiceId": "MFczlrjgpEos5t8Rwlto",
   "modeloVoz": "eleven_v4",
   "vozRespaldo": {
-    "voz": "es-CO-SalomeNeural",
+    "voz": "en-US-EmmaMultilingualNeural",
     "velocidad": "+8%"
   },
   "estilo": "3d",
