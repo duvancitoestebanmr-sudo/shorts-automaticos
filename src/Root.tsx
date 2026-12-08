@@ -1,8 +1,9 @@
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
 import { OlfatoPerro } from "./Video";
 import { FPS, TOTAL_FRAMES } from "./timeline";
 import { FPS_AUTO, VideoAuto, calcularMetadatos } from "./auto/VideoAuto";
 import { PROPS_EJEMPLO } from "./auto/ejemplo";
+import { Portada } from "./auto/Gancho";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -26,6 +27,7 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={PROPS_EJEMPLO}
         calculateMetadata={calcularMetadatos}
       />
+      <Still id="Portada" component={Portada} width={1080} height={1920} defaultProps={PROPS_EJEMPLO} />
     </>
   );
 };

@@ -5,6 +5,7 @@
 //   npm run producir -- --sin-subir          igual, pero sin subir a YouTube
 //   npm run producir -- --sin-programar      lo sube privado, sin hora de publicación
 //   npm run producir -- --tema "los gatos y el agua"
+//   npm run producir -- --ia                 fuerza el estilo de imágenes con IA
 //   npm run producir -- --solo-guion         solo escribe el guion (para revisarlo)
 //   npm run producir -- --guion ruta/guion.json   usa un guion ya escrito o editado a mano
 import { existsSync } from "node:fs";
@@ -12,8 +13,9 @@ import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { escribirGuion } from "./guion";
 import { generarVoz } from "./voz";
-import { renderizar } from "./render";
-import { subirVideo } from "./youtube";
+import { renderizar, renderizarPortada } from "./render";
+import { generarImagenes } from "./imagenes";
+import { ponerPortada, subirVideo } from "./youtube";
 import { facebookConfigurado, subirReel } from "./facebook";
 import { enHoraLocal, siguienteHorario, type ConfigPublicacion } from "./horario";
 import type { Guion, PropsVideo } from "../src/auto/tipos";
@@ -21,7 +23,7 @@ import { aparienciaDelVideo } from "../src/auto/apariencia-dia";
 
 type Registro = { fecha: string; tema: string; titulo: string; carpeta: string; youtubeId: string | null; facebookId?: string | null; publicarEn?: string | null };
 type TemaParrilla = { tema: string; gancho?: string; area?: string; fecha?: string };
-type Config = { voiceId: string; modeloVoz: string; vozRespaldo?: { voz?: string; velocidad?: string }; estilo?: "2d" | "3d" | "garabato"; estilos?: ("2d" | "3d" | "garabato")[]; publicacion?: ConfigPublicacion & { programar: boolean } };
+type Config = { voiceId: string; modeloVoz: string; vozRespaldo?: { voz?: string; velocidad?: string }; estilo?: "2d" | "3d" | "garabato" | "ia"; estilos?: ("2d" | "3d" | "garabato" | "ia")[]; publicacion?: ConfigPublicacion & { programar: boolean } };
 
 const args = process.argv.slice(2);
 const flag = (n: string) => args.includes(n);
@@ -81,14 +83,26 @@ async function main() {
   // Cada video se ve distinto: el estilo de dibujo rota entre "estilos" y los colores, la letra,
   // los subtítulos, las transiciones y la cámara cambian con el número del video.
   const n = historial.length;
-  const estilo = config.estilos?.length ? config.estilos[n % config.estilos.length] : config.estilo ?? "3d";
+  let estilo = flag("--ia") ? "ia" : config.estilos?.length ? config.estilos[n % config.estilos.length] : config.estilo ?? "3d";
+  // Estilo "ia": una imagen creada por IA por escena (Gemini, con OpenAI de respaldo). Si ninguna sale, se usa el 3D.
+  let imagenes: (string | null)[] | undefined;
+  if (estilo === "ia") {
+    console.log("   Creando imágenes con IA…");
+    imagenes = await generarImagenes(guion, "public/auto", `img-${marca}`);
+    if (!imagenes.some(Boolean)) {
+      console.log("   No se pudo crear ninguna imagen: este video va en 3D");
+      estilo = "3d";
+      imagenes = undefined;
+    }
+  }
   const apariencia = aparienciaDelVideo(n);
   console.log(`   Estilo ${estilo}, paleta ${apariencia.paleta + 1}, letra ${apariencia.fuente + 1}, subtítulos ${apariencia.subtitulos + 1}`);
-  const props: PropsVideo = { guion, audio: audioRel, ...voz, estilo, apariencia };
+  const props: PropsVideo = { guion, audio: audioRel, ...voz, estilo: estilo as PropsVideo["estilo"], apariencia, ...(imagenes ? { imagenes } : {}) };
   await writeFile(path.join(carpeta, "props.json"), JSON.stringify(props, null, 2));
   const mp4 = path.join(carpeta, "video.mp4");
   await renderizar(props, mp4);
   await rm(path.join("public", audioRel)); // ya quedó dentro del video
+  for (const img of imagenes ?? []) if (img) await rm(path.join("public", img), { force: true });
 
   // 4. YouTube
   let youtubeId: string | null = null;
@@ -107,6 +121,15 @@ async function main() {
       console.log("4/4 Subiendo a YouTube como privado");
     }
     youtubeId = await subirVideo(mp4, guion, publicarEn ?? undefined);
+    // Portada llamativa. Si falla, el video ya quedó subido y solo se avisa.
+    try {
+      const portada = path.join(carpeta, "portada.jpg");
+      await renderizarPortada(props, portada);
+      await ponerPortada(youtubeId, portada);
+      console.log("   Portada puesta");
+    } catch (e) {
+      console.error(`   AVISO portada: ${e instanceof Error ? e.message : String(e)}`);
+    }
     console.log(`   Revísalo antes de esa hora: https://studio.youtube.com/video/${youtubeId}/edit`);
 
     // Facebook: mismo video y misma hora. Si falla, YouTube ya quedó listo y solo se avisa.

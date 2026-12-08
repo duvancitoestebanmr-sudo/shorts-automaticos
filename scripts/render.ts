@@ -1,7 +1,7 @@
 // Renderiza la composición "Auto" con el guion, la voz y los tiempos como props.
 import path from "node:path";
 import { bundle } from "@remotion/bundler";
-import { renderMedia, selectComposition } from "@remotion/renderer";
+import { renderMedia, renderStill, selectComposition } from "@remotion/renderer";
 import type { PropsVideo } from "../src/auto/tipos";
 
 export async function renderizar(props: PropsVideo, salida: string) {
@@ -27,4 +27,12 @@ export async function renderizar(props: PropsVideo, salida: string) {
       }
     },
   });
+}
+
+// Imagen de portada del video (JPG de menos de 2 MB, que es el máximo de YouTube)
+export async function renderizarPortada(props: PropsVideo, salida: string) {
+  const raiz = process.cwd();
+  const serveUrl = await bundle({ entryPoint: path.join(raiz, "src", "index.ts"), publicDir: path.join(raiz, "public") });
+  const composition = await selectComposition({ serveUrl, id: "Portada", inputProps: props });
+  await renderStill({ composition, serveUrl, output: salida, inputProps: props, imageFormat: "jpeg", jpegQuality: 88 });
 }

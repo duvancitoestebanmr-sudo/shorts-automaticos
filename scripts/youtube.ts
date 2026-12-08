@@ -10,6 +10,14 @@ export function clienteOAuth() {
   return new google.auth.OAuth2(id, secreto, "http://localhost:53682/callback");
 }
 
+// Pone la portada. YouTube solo lo permite en canales verificados con teléfono.
+export async function ponerPortada(videoId: string, imagen: string) {
+  const auth = clienteOAuth();
+  auth.setCredentials({ refresh_token: process.env.YT_REFRESH_TOKEN });
+  const youtube = google.youtube({ version: "v3", auth });
+  await youtube.thumbnails.set({ videoId, media: { mimeType: "image/jpeg", body: createReadStream(imagen) } });
+}
+
 // Sin publicarEn queda privado; con publicarEn, YouTube lo hace público solo a esa hora.
 export async function subirVideo(archivo: string, guion: Guion, publicarEn?: Date): Promise<string> {
   const refresh = process.env.YT_REFRESH_TOKEN;
