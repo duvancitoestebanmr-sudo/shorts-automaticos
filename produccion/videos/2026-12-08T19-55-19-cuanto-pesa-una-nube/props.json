@@ -1,0 +1,566 @@
+{
+  "guion": {
+    "tema": "Cuánto pesa una nube",
+    "titulo": "¿Cuánto pesa una nube en realidad? ☁️",
+    "descripcion": "Aunque parezcan copos de algodón flotando en el cielo, las nubes tienen un peso descomunal. Descubre la física detrás de cómo toneladas de agua flotan sobre nuestras cabezas.",
+    "hashtags": [
+      "#curiosidades",
+      "#ciencia",
+      "#datoscuriosos",
+      "#naturaleza"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[impressed] Esa nube blanca que ves flotando en el cielo pesa lo mismo que cien elefantes.",
+        "rotulo": "PESA COMO 100 ELEFANTES ☁️",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "☁️"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Parece un simple algodón de azúcar, pero oculta un truco de la física que casi nadie conoce.",
+        "rotulo": "PARECE ALGODÓN DE AZÚCAR",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Una nube cúmulo promedio contiene cerca de quinientas toneladas de agua condensada.",
+        "rotulo": "PESO DE UNA NUBE ☁️",
+        "entorno": "calle",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 500,
+          "unidad": "toneladas"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] La gran pregunta es: ¿cómo flotan quinientas toneladas sobre tu cabeza sin caerse de golpe?",
+        "rotulo": "¿POR QUÉ NO SE CAE?",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Todo ese peso monstruoso está dividido en billones de diminutas gotas que las corrientes de aire caliente empujan hacia arriba.",
+        "rotulo": "BILLONES DE MICROGOTAS 💧",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Alguna vez te imaginaste caminando bajo cien elefantes de pura agua flotante?",
+        "rotulo": "¿TE LO IMAGINABAS? 🤔",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "☁️"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-08T19-55-19.mp3",
+  "palabras": [
+    {
+      "texto": "Esa",
+      "inicio": 0.069458,
+      "fin": 0.31249899999999997
+    },
+    {
+      "texto": "nube",
+      "inicio": 0.324083,
+      "fin": 0.590291
+    },
+    {
+      "texto": "blanca",
+      "inicio": 0.601833,
+      "fin": 0.9606239999999999
+    },
+    {
+      "texto": "que",
+      "inicio": 0.972208,
+      "fin": 1.0995409999999999
+    },
+    {
+      "texto": "ves",
+      "inicio": 1.111125,
+      "fin": 1.307875
+    },
+    {
+      "texto": "flotando",
+      "inicio": 1.319458,
+      "fin": 1.770833
+    },
+    {
+      "texto": "en",
+      "inicio": 1.782416,
+      "fin": 1.874999
+    },
+    {
+      "texto": "el",
+      "inicio": 1.886583,
+      "fin": 2.0023329999999997
+    },
+    {
+      "texto": "cielo",
+      "inicio": 2.013875,
+      "fin": 2.314791
+    },
+    {
+      "texto": "pesa",
+      "inicio": 2.326375,
+      "fin": 2.604166
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.61575,
+      "fin": 2.719916
+    },
+    {
+      "texto": "mismo",
+      "inicio": 2.7315,
+      "fin": 3.055583
+    },
+    {
+      "texto": "que",
+      "inicio": 3.067125,
+      "fin": 3.171291
+    },
+    {
+      "texto": "cien",
+      "inicio": 3.182875,
+      "fin": 3.402791
+    },
+    {
+      "texto": "elefantes.",
+      "inicio": 3.414333,
+      "fin": 4.201374
+    },
+    {
+      "texto": "Parece",
+      "inicio": 4.583333,
+      "fin": 4.942124
+    },
+    {
+      "texto": "un",
+      "inicio": 4.953708,
+      "fin": 5.081041
+    },
+    {
+      "texto": "simple",
+      "inicio": 5.092583,
+      "fin": 5.416666
+    },
+    {
+      "texto": "algodón",
+      "inicio": 5.42825,
+      "fin": 5.810208
+    },
+    {
+      "texto": "de",
+      "inicio": 5.82175,
+      "fin": 5.90275
+    },
+    {
+      "texto": "azúcar,",
+      "inicio": 5.914333,
+      "fin": 6.423583
+    },
+    {
+      "texto": "pero",
+      "inicio": 6.736125,
+      "fin": 6.921291
+    },
+    {
+      "texto": "oculta",
+      "inicio": 6.932875,
+      "fin": 7.30325
+    },
+    {
+      "texto": "un",
+      "inicio": 7.314833,
+      "fin": 7.442166
+    },
+    {
+      "texto": "truco",
+      "inicio": 7.453708,
+      "fin": 7.719916
+    },
+    {
+      "texto": "de",
+      "inicio": 7.7315,
+      "fin": 7.824083
+    },
+    {
+      "texto": "la",
+      "inicio": 7.835666,
+      "fin": 7.928249
+    },
+    {
+      "texto": "física",
+      "inicio": 7.939833,
+      "fin": 8.368083
+    },
+    {
+      "texto": "que",
+      "inicio": 8.379625,
+      "fin": 8.506958000000001
+    },
+    {
+      "texto": "casi",
+      "inicio": 8.5185,
+      "fin": 8.831
+    },
+    {
+      "texto": "nadie",
+      "inicio": 8.842583,
+      "fin": 9.155083
+    },
+    {
+      "texto": "conoce.",
+      "inicio": 9.166666,
+      "fin": 9.722207
+    },
+    {
+      "texto": "Una",
+      "inicio": 10.092583,
+      "fin": 10.289333
+    },
+    {
+      "texto": "nube",
+      "inicio": 10.300916,
+      "fin": 10.567124000000002
+    },
+    {
+      "texto": "cúmulo",
+      "inicio": 10.578708,
+      "fin": 10.949083
+    },
+    {
+      "texto": "promedio",
+      "inicio": 10.960666,
+      "fin": 11.458332
+    },
+    {
+      "texto": "contiene",
+      "inicio": 11.469916,
+      "fin": 11.921291
+    },
+    {
+      "texto": "cerca",
+      "inicio": 11.932875,
+      "fin": 12.268540999999999
+    },
+    {
+      "texto": "de",
+      "inicio": 12.280083,
+      "fin": 12.384248999999999
+    },
+    {
+      "texto": "quinientas",
+      "inicio": 12.395833,
+      "fin": 12.928249
+    },
+    {
+      "texto": "toneladas",
+      "inicio": 12.939833,
+      "fin": 13.495374
+    },
+    {
+      "texto": "de",
+      "inicio": 13.506958,
+      "fin": 13.599540999999999
+    },
+    {
+      "texto": "agua",
+      "inicio": 13.611125,
+      "fin": 13.842625
+    },
+    {
+      "texto": "condensada.",
+      "inicio": 13.854166,
+      "fin": 14.652790999999999
+    },
+    {
+      "texto": "La",
+      "inicio": 15.011583,
+      "fin": 15.115749
+    },
+    {
+      "texto": "gran",
+      "inicio": 15.127333,
+      "fin": 15.347249
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 15.358791,
+      "fin": 15.868041
+    },
+    {
+      "texto": "es:",
+      "inicio": 15.879625,
+      "fin": 16.145833
+    },
+    {
+      "texto": "¿cómo",
+      "inicio": 16.145833,
+      "fin": 16.736124
+    },
+    {
+      "texto": "flotan",
+      "inicio": 16.747666,
+      "fin": 17.129624
+    },
+    {
+      "texto": "quinientas",
+      "inicio": 17.141208,
+      "fin": 17.627333
+    },
+    {
+      "texto": "toneladas",
+      "inicio": 17.638875,
+      "fin": 18.217582999999998
+    },
+    {
+      "texto": "sobre",
+      "inicio": 18.229166,
+      "fin": 18.460666
+    },
+    {
+      "texto": "tu",
+      "inicio": 18.472208,
+      "fin": 18.564791
+    },
+    {
+      "texto": "cabeza",
+      "inicio": 18.576375,
+      "fin": 18.958333
+    },
+    {
+      "texto": "sin",
+      "inicio": 18.969916,
+      "fin": 19.143541000000003
+    },
+    {
+      "texto": "caerse",
+      "inicio": 19.155083,
+      "fin": 19.548583
+    },
+    {
+      "texto": "de",
+      "inicio": 19.560166,
+      "fin": 19.652749
+    },
+    {
+      "texto": "golpe?",
+      "inicio": 19.664333,
+      "fin": 20.150458
+    },
+    {
+      "texto": "Todo",
+      "inicio": 20.50925,
+      "fin": 20.740750000000002
+    },
+    {
+      "texto": "ese",
+      "inicio": 20.752333,
+      "fin": 20.983833
+    },
+    {
+      "texto": "peso",
+      "inicio": 20.995375,
+      "fin": 21.273166
+    },
+    {
+      "texto": "monstruoso",
+      "inicio": 21.284708,
+      "fin": 21.909708
+    },
+    {
+      "texto": "está",
+      "inicio": 21.921291,
+      "fin": 22.129624
+    },
+    {
+      "texto": "dividido",
+      "inicio": 22.141208,
+      "fin": 22.604166
+    },
+    {
+      "texto": "en",
+      "inicio": 22.61575,
+      "fin": 22.696749999999998
+    },
+    {
+      "texto": "billones",
+      "inicio": 22.708333,
+      "fin": 23.148166
+    },
+    {
+      "texto": "de",
+      "inicio": 23.159708,
+      "fin": 23.229166
+    },
+    {
+      "texto": "diminutas",
+      "inicio": 23.24075,
+      "fin": 23.807875
+    },
+    {
+      "texto": "gotas",
+      "inicio": 23.819458,
+      "fin": 24.189833
+    },
+    {
+      "texto": "que",
+      "inicio": 24.201375,
+      "fin": 24.305540999999998
+    },
+    {
+      "texto": "las",
+      "inicio": 24.317125,
+      "fin": 24.467583
+    },
+    {
+      "texto": "corrientes",
+      "inicio": 24.479166,
+      "fin": 24.999999
+    },
+    {
+      "texto": "de",
+      "inicio": 25.011583,
+      "fin": 25.104166000000003
+    },
+    {
+      "texto": "aire",
+      "inicio": 25.11575,
+      "fin": 25.335666
+    },
+    {
+      "texto": "caliente",
+      "inicio": 25.347208,
+      "fin": 25.787041
+    },
+    {
+      "texto": "empujan",
+      "inicio": 25.798625,
+      "fin": 26.25
+    },
+    {
+      "texto": "hacia",
+      "inicio": 26.261583,
+      "fin": 26.481499000000003
+    },
+    {
+      "texto": "arriba.",
+      "inicio": 26.493041,
+      "fin": 26.955999000000002
+    },
+    {
+      "texto": "¿Alguna",
+      "inicio": 26.955999000000002,
+      "fin": 27.650458
+    },
+    {
+      "texto": "vez",
+      "inicio": 27.708333,
+      "fin": 27.905083
+    },
+    {
+      "texto": "te",
+      "inicio": 27.916666,
+      "fin": 27.986124
+    },
+    {
+      "texto": "imaginaste",
+      "inicio": 27.997666,
+      "fin": 28.622666
+    },
+    {
+      "texto": "caminando",
+      "inicio": 28.63425,
+      "fin": 29.155083
+    },
+    {
+      "texto": "bajo",
+      "inicio": 29.166666,
+      "fin": 29.409707
+    },
+    {
+      "texto": "cien",
+      "inicio": 29.421291,
+      "fin": 29.641207
+    },
+    {
+      "texto": "elefantes",
+      "inicio": 29.652791,
+      "fin": 30.185207000000002
+    },
+    {
+      "texto": "de",
+      "inicio": 30.19675,
+      "fin": 30.27775
+    },
+    {
+      "texto": "pura",
+      "inicio": 30.289333,
+      "fin": 30.520833
+    },
+    {
+      "texto": "agua",
+      "inicio": 30.532416,
+      "fin": 30.763916000000002
+    },
+    {
+      "texto": "flotante?",
+      "inicio": 30.775458,
+      "fin": 31.423624
+    }
+  ],
+  "cortes": [
+    0,
+    4.4633329999999996,
+    9.972583,
+    14.891583,
+    20.38925,
+    26.835999
+  ],
+  "duracion": 33.023624,
+  "estilo": "3d",
+  "apariencia": {
+    "paleta": 2,
+    "fuente": 1,
+    "subtitulos": 2,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 1
+  }
+}

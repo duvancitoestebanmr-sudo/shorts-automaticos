@@ -1,0 +1,88 @@
+{
+  "tema": "Cuánto pesa una nube",
+  "titulo": "¿Cuánto pesa una nube en realidad? ☁️",
+  "descripcion": "Aunque parezcan copos de algodón flotando en el cielo, las nubes tienen un peso descomunal. Descubre la física detrás de cómo toneladas de agua flotan sobre nuestras cabezas.",
+  "hashtags": [
+    "#curiosidades",
+    "#ciencia",
+    "#datoscuriosos",
+    "#naturaleza"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[impressed] Esa nube blanca que ves flotando en el cielo pesa lo mismo que cien elefantes.",
+      "rotulo": "PESA COMO 100 ELEFANTES ☁️",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "☁️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Parece un simple algodón de azúcar, pero oculta un truco de la física que casi nadie conoce.",
+      "rotulo": "PARECE ALGODÓN DE AZÚCAR",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Una nube cúmulo promedio contiene cerca de quinientas toneladas de agua condensada.",
+      "rotulo": "PESO DE UNA NUBE ☁️",
+      "entorno": "calle",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 500,
+        "unidad": "toneladas"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] La gran pregunta es: ¿cómo flotan quinientas toneladas sobre tu cabeza sin caerse de golpe?",
+      "rotulo": "¿POR QUÉ NO SE CAE?",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Todo ese peso monstruoso está dividido en billones de diminutas gotas que las corrientes de aire caliente empujan hacia arriba.",
+      "rotulo": "BILLONES DE MICROGOTAS 💧",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Alguna vez te imaginaste caminando bajo cien elefantes de pura agua flotante?",
+      "rotulo": "¿TE LO IMAGINABAS? 🤔",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "☁️"
+    }
+  ]
+}
