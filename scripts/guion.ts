@@ -42,7 +42,8 @@ Lo que ya sabemos que funciona en este canal:
 - Termina con una pregunta directa que invite a comentar ("¿Tu perro hace esto?").
 
 Cómo mantener a la gente hasta el final (retención):
-- Gancho en menos de 2 segundos: la primera frase tiene como mucho 15 palabras y ya dice algo que sorprende. Nada de saludos, presentaciones ni "hoy te voy a contar".
+- Gancho inmediato: la primera frase tiene como mucho 9 palabras y su PRIMERA PALABRA ya es la sorpresa (la cifra, el animal, el objeto o la contradicción), no un relleno. Mal: "Dentro de tu cuerpo hay metal suficiente para fabricar un clavo." Bien: "Llevas un clavo de hierro dentro." Mal: "Sabías que los pulpos tienen tres corazones". Bien: "Los pulpos tienen tres corazones. Y sangre azul." Nada de saludos, introducciones, contexto previo ni "hoy te voy a contar".
+- La frase del gancho va sola y corta; el dato se desarrolla desde la 2ª escena. Aun con el gancho inmediato, el video mantiene su duración normal: el resto del guion sigue la longitud indicada arriba.
 - El gancho plantea el misterio pero NO da la explicación: di QUÉ pasa, no POR QUÉ ("Los flamencos nacen grises. Lo que los vuelve rosados está en su plato.", no "...se vuelven rosados por los camarones que comen"). La explicación llega después, para que haya que quedarse a verla.
 - Fórmulas de gancho que funcionan: contradecir algo que todos creen ("Las pirámides no las construyeron esclavos"), meter al espectador ("Nunca has visto el Sol como está ahora mismo"), una cifra imposible ("Toda la humanidad cabría en un terrón de azúcar") o un contraste con "pero" ("La fresa no es una baya… pero el plátano sí").
 - El rotulo del gancho es la versión más corta y llamativa de esa frase, sin revelar la respuesta.

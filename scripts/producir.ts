@@ -23,7 +23,7 @@ import { aparienciaDelVideo } from "../src/auto/apariencia-dia";
 
 type Registro = { fecha: string; tema: string; titulo: string; carpeta: string; youtubeId: string | null; facebookId?: string | null; publicarEn?: string | null };
 type TemaParrilla = { tema: string; gancho?: string; area?: string; fecha?: string };
-type Config = { voiceId: string; modeloVoz: string; vozRespaldo?: { voz?: string; velocidad?: string }; estilo?: "2d" | "3d" | "garabato" | "ia"; estilos?: ("2d" | "3d" | "garabato" | "ia")[]; publicacion?: ConfigPublicacion & { programar: boolean } };
+type Config = { voiceId: string; modeloVoz: string; vozRespaldo?: { voz?: string; velocidad?: string }; vozGemini?: { voz: string; modelo?: string; indicacion?: string }; estilo?: "2d" | "3d" | "garabato" | "ia"; estilos?: ("2d" | "3d" | "garabato" | "ia")[]; publicacion?: ConfigPublicacion & { programar: boolean } };
 
 const args = process.argv.slice(2);
 const flag = (n: string) => args.includes(n);
@@ -75,6 +75,7 @@ async function main() {
     voiceId: config.voiceId,
     modelo: config.modeloVoz,
     respaldo: config.vozRespaldo,
+    gemini: config.vozGemini,
   });
   console.log(`   ${voz.duracion.toFixed(1)} s de video (voz: ${motor})`);
 

@@ -47,7 +47,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install edge-tts
+      # faster-whisper calcula los tiempos de los subtítulos para la voz de Gemini
+      - run: pip install edge-tts faster-whisper
 
       - name: Navegador de Remotion
         run: npx remotion browser ensure

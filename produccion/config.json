@@ -1,13 +1,15 @@
 {
   "voiceId": "MFczlrjgpEos5t8Rwlto",
   "modeloVoz": "eleven_v4",
+  "vozGemini": {
+    "voz": "Kore"
+  },
   "vozRespaldo": {
     "voz": "en-US-EmmaMultilingualNeural",
     "velocidad": "+8%"
   },
-  "estilo": "3d",
+  "estilo": "garabato",
   "estilos": [
-    "3d",
     "garabato"
   ],
   "publicacion": {
