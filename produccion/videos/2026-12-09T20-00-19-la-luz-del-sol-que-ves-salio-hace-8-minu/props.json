@@ -1,0 +1,531 @@
+{
+  "guion": {
+    "tema": "La luz del Sol que ves salió hace 8 minutos",
+    "titulo": "¡Nunca has visto el Sol actual! ☀️",
+    "descripcion": "La luz solar tarda más de 8 minutos en llegar a la Tierra. Descubre por qué siempre estamos mirando hacia el pasado cuando vemos el cielo.",
+    "hashtags": [
+      "#curiosidades"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Nunca has visto el Sol como está ahora mismo.",
+        "rotulo": "NUNCA HAS VISTO EL SOL ☀️",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "☀️"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] La luz que toca tu piel en este instante no es del presente... viajó muchísimo para llegar a ti.",
+        "rotulo": "¿DE DÓNDE VIENE LA LUZ? ☀️",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Viaja a trescientos mil kilómetros por segundo, la velocidad más rápida de todo el universo.",
+        "rotulo": "VELOCIDAD DE LA LUZ ⚡",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 300000,
+          "unidad": "km/s"
+        },
+        "emoji": "🚀"
+      },
+      {
+        "tipo": "dato",
+        "voz": "[impressed] Aun así, el viaje tarda exactamente ocho minutos y veinte segundos en completarse.",
+        "rotulo": "TIEMPO DE VIAJE ⏱️",
+        "entorno": "noche",
+        "personaje": "ninguno",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 8,
+          "unidad": "minutos"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Eso significa que si el Sol se apagara de golpe, no te darías cuenta hasta ocho minutos después.",
+        "rotulo": "SI SE APAGARA EL SOL 😱",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Alguna vez habías pensado que siempre estamos mirando al pasado?",
+        "rotulo": "¿MIRAMOS AL PASADO? ☀️",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "☀️"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-09T20-00-19.mp3",
+  "palabras": [
+    {
+      "texto": "Nunca",
+      "inicio": 0,
+      "fin": 0.52
+    },
+    {
+      "texto": "has",
+      "inicio": 0.52,
+      "fin": 0.68
+    },
+    {
+      "texto": "visto",
+      "inicio": 0.68,
+      "fin": 0.94
+    },
+    {
+      "texto": "el",
+      "inicio": 0.94,
+      "fin": 1.16
+    },
+    {
+      "texto": "Sol",
+      "inicio": 1.16,
+      "fin": 1.36
+    },
+    {
+      "texto": "como",
+      "inicio": 1.36,
+      "fin": 1.6
+    },
+    {
+      "texto": "está",
+      "inicio": 1.6,
+      "fin": 1.84
+    },
+    {
+      "texto": "ahora",
+      "inicio": 1.84,
+      "fin": 2.08
+    },
+    {
+      "texto": "mismo.",
+      "inicio": 2.08,
+      "fin": 2.48
+    },
+    {
+      "texto": "La",
+      "inicio": 2.92,
+      "fin": 3.2
+    },
+    {
+      "texto": "luz",
+      "inicio": 3.2,
+      "fin": 3.5
+    },
+    {
+      "texto": "que",
+      "inicio": 3.5,
+      "fin": 3.72
+    },
+    {
+      "texto": "toca",
+      "inicio": 3.72,
+      "fin": 3.92
+    },
+    {
+      "texto": "tu",
+      "inicio": 3.92,
+      "fin": 4.12
+    },
+    {
+      "texto": "piel",
+      "inicio": 4.12,
+      "fin": 4.42
+    },
+    {
+      "texto": "en",
+      "inicio": 4.42,
+      "fin": 4.56
+    },
+    {
+      "texto": "este",
+      "inicio": 4.56,
+      "fin": 4.8
+    },
+    {
+      "texto": "instante",
+      "inicio": 4.8,
+      "fin": 5.38
+    },
+    {
+      "texto": "no",
+      "inicio": 5.38,
+      "fin": 5.96
+    },
+    {
+      "texto": "es",
+      "inicio": 5.96,
+      "fin": 6.14
+    },
+    {
+      "texto": "del",
+      "inicio": 6.14,
+      "fin": 6.28
+    },
+    {
+      "texto": "presente...",
+      "inicio": 6.28,
+      "fin": 6.64
+    },
+    {
+      "texto": "viajó",
+      "inicio": 7.3,
+      "fin": 7.76
+    },
+    {
+      "texto": "muchísimo",
+      "inicio": 7.76,
+      "fin": 8.42
+    },
+    {
+      "texto": "para",
+      "inicio": 8.42,
+      "fin": 8.74
+    },
+    {
+      "texto": "llegar",
+      "inicio": 8.74,
+      "fin": 8.98
+    },
+    {
+      "texto": "a",
+      "inicio": 8.98,
+      "fin": 9.18
+    },
+    {
+      "texto": "ti.",
+      "inicio": 9.18,
+      "fin": 9.34
+    },
+    {
+      "texto": "Viaja",
+      "inicio": 9.98,
+      "fin": 10.32
+    },
+    {
+      "texto": "a",
+      "inicio": 10.32,
+      "fin": 10.54
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 10.54,
+      "fin": 11.1
+    },
+    {
+      "texto": "mil",
+      "inicio": 11.1,
+      "fin": 11.66
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 11.66,
+      "fin": 12.14
+    },
+    {
+      "texto": "por",
+      "inicio": 12.14,
+      "fin": 12.42
+    },
+    {
+      "texto": "segundo,",
+      "inicio": 12.42,
+      "fin": 12.88
+    },
+    {
+      "texto": "la",
+      "inicio": 13.4,
+      "fin": 13.54
+    },
+    {
+      "texto": "velocidad",
+      "inicio": 13.54,
+      "fin": 13.98
+    },
+    {
+      "texto": "más",
+      "inicio": 13.98,
+      "fin": 14.48
+    },
+    {
+      "texto": "rápida",
+      "inicio": 14.48,
+      "fin": 15
+    },
+    {
+      "texto": "de",
+      "inicio": 15,
+      "fin": 15.18
+    },
+    {
+      "texto": "todo",
+      "inicio": 15.18,
+      "fin": 15.48
+    },
+    {
+      "texto": "el",
+      "inicio": 15.48,
+      "fin": 15.68
+    },
+    {
+      "texto": "universo.",
+      "inicio": 15.68,
+      "fin": 16.08
+    },
+    {
+      "texto": "Aun",
+      "inicio": 16.76,
+      "fin": 17.08
+    },
+    {
+      "texto": "así,",
+      "inicio": 17.08,
+      "fin": 17.44
+    },
+    {
+      "texto": "el",
+      "inicio": 17.94,
+      "fin": 18.02
+    },
+    {
+      "texto": "viaje",
+      "inicio": 18.02,
+      "fin": 18.22
+    },
+    {
+      "texto": "tarda",
+      "inicio": 18.22,
+      "fin": 18.62
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 18.62,
+      "fin": 19.24
+    },
+    {
+      "texto": "ocho",
+      "inicio": 19.24,
+      "fin": 20.02
+    },
+    {
+      "texto": "minutos",
+      "inicio": 20.02,
+      "fin": 20.38
+    },
+    {
+      "texto": "y",
+      "inicio": 20.38,
+      "fin": 20.66
+    },
+    {
+      "texto": "veinte",
+      "inicio": 20.66,
+      "fin": 20.84
+    },
+    {
+      "texto": "segundos",
+      "inicio": 20.84,
+      "fin": 21.32
+    },
+    {
+      "texto": "en",
+      "inicio": 21.32,
+      "fin": 21.52
+    },
+    {
+      "texto": "completarse.",
+      "inicio": 21.52,
+      "fin": 22.18
+    },
+    {
+      "texto": "Eso",
+      "inicio": 22.66,
+      "fin": 22.9
+    },
+    {
+      "texto": "significa",
+      "inicio": 22.9,
+      "fin": 23.3
+    },
+    {
+      "texto": "que",
+      "inicio": 23.3,
+      "fin": 24
+    },
+    {
+      "texto": "si",
+      "inicio": 24,
+      "fin": 24.14
+    },
+    {
+      "texto": "el",
+      "inicio": 24.14,
+      "fin": 24.28
+    },
+    {
+      "texto": "Sol",
+      "inicio": 24.28,
+      "fin": 24.4
+    },
+    {
+      "texto": "se",
+      "inicio": 24.4,
+      "fin": 24.58
+    },
+    {
+      "texto": "apagara",
+      "inicio": 24.58,
+      "fin": 24.98
+    },
+    {
+      "texto": "de",
+      "inicio": 24.98,
+      "fin": 25.14
+    },
+    {
+      "texto": "golpe,",
+      "inicio": 25.14,
+      "fin": 25.46
+    },
+    {
+      "texto": "no",
+      "inicio": 25.96,
+      "fin": 26.16
+    },
+    {
+      "texto": "te",
+      "inicio": 26.16,
+      "fin": 26.32
+    },
+    {
+      "texto": "darías",
+      "inicio": 26.32,
+      "fin": 26.68
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 26.68,
+      "fin": 27.04
+    },
+    {
+      "texto": "hasta",
+      "inicio": 27.04,
+      "fin": 27.42
+    },
+    {
+      "texto": "ocho",
+      "inicio": 27.42,
+      "fin": 27.84
+    },
+    {
+      "texto": "minutos",
+      "inicio": 27.84,
+      "fin": 28.2
+    },
+    {
+      "texto": "después.",
+      "inicio": 28.2,
+      "fin": 28.6
+    },
+    {
+      "texto": "¿Alguna",
+      "inicio": 28.6,
+      "fin": 29.5
+    },
+    {
+      "texto": "vez",
+      "inicio": 29.5,
+      "fin": 29.68
+    },
+    {
+      "texto": "habías",
+      "inicio": 29.68,
+      "fin": 30.06
+    },
+    {
+      "texto": "pensado",
+      "inicio": 30.06,
+      "fin": 30.6
+    },
+    {
+      "texto": "que",
+      "inicio": 30.6,
+      "fin": 30.76
+    },
+    {
+      "texto": "siempre",
+      "inicio": 30.76,
+      "fin": 31.18
+    },
+    {
+      "texto": "estamos",
+      "inicio": 31.18,
+      "fin": 31.54
+    },
+    {
+      "texto": "mirando",
+      "inicio": 31.54,
+      "fin": 32.06
+    },
+    {
+      "texto": "al",
+      "inicio": 32.06,
+      "fin": 32.16
+    },
+    {
+      "texto": "pasado?",
+      "inicio": 32.16,
+      "fin": 32.42
+    }
+  ],
+  "cortes": [
+    0,
+    2.8,
+    9.860000000000001,
+    16.64,
+    22.54,
+    28.48
+  ],
+  "duracion": 34.02,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 5,
+    "fuente": 2,
+    "subtitulos": 2,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 1
+  }
+}

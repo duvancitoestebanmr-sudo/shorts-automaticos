@@ -1,0 +1,88 @@
+{
+  "tema": "La luz del Sol que ves salió hace 8 minutos",
+  "titulo": "¡Nunca has visto el Sol actual! ☀️",
+  "descripcion": "La luz solar tarda más de 8 minutos en llegar a la Tierra. Descubre por qué siempre estamos mirando hacia el pasado cuando vemos el cielo.",
+  "hashtags": [
+    "#curiosidades"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Nunca has visto el Sol como está ahora mismo.",
+      "rotulo": "NUNCA HAS VISTO EL SOL ☀️",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "☀️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] La luz que toca tu piel en este instante no es del presente... viajó muchísimo para llegar a ti.",
+      "rotulo": "¿DE DÓNDE VIENE LA LUZ? ☀️",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Viaja a trescientos mil kilómetros por segundo, la velocidad más rápida de todo el universo.",
+      "rotulo": "VELOCIDAD DE LA LUZ ⚡",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 300000,
+        "unidad": "km/s"
+      },
+      "emoji": "🚀"
+    },
+    {
+      "tipo": "dato",
+      "voz": "[impressed] Aun así, el viaje tarda exactamente ocho minutos y veinte segundos en completarse.",
+      "rotulo": "TIEMPO DE VIAJE ⏱️",
+      "entorno": "noche",
+      "personaje": "ninguno",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 8,
+        "unidad": "minutos"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Eso significa que si el Sol se apagara de golpe, no te darías cuenta hasta ocho minutos después.",
+      "rotulo": "SI SE APAGARA EL SOL 😱",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Alguna vez habías pensado que siempre estamos mirando al pasado?",
+      "rotulo": "¿MIRAMOS AL PASADO? ☀️",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "☀️"
+    }
+  ]
+}
