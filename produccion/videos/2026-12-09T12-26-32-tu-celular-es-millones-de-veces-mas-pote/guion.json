@@ -1,0 +1,95 @@
+{
+  "tema": "Tu celular es millones de veces más potente que las computadoras que llevaron al hombre a la Luna",
+  "titulo": "¡Tu celular es más potente que la NASA en 1969! 📱🚀",
+  "descripcion": "La tecnología que llevó al ser humano a la Luna no era tan avanzada como te imaginas. Hoy llevas en tu bolsillo un poder de procesamiento millones de veces superior al del Apolo 11.",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#espacio",
+    "#datoscuriosos",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[impressed] Tienes en la mano más poder que la NASA cuando llegó a la Luna.",
+      "rotulo": "¡MÁS PODER QUE LA NASA! 🚀",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "📱"
+    },
+    {
+      "tipo": "escena",
+      "voz": "La computadora del Apolo 11 era una maravilla en 1969, pero hay un detalle que te va a volar la cabeza.",
+      "rotulo": "APOLO 11 EN 1969 🌕",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🚀"
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Aquella nave usaba cuatro kilobytes de memoria RAM. Tu teléfono actual tiene fácil cuatro millones.",
+      "rotulo": "",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "Apolo 11",
+        "valorA": 4,
+        "etiquetaB": "Tu celular",
+        "valorB": 4000000,
+        "unidad": "kb de ram"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[curious] El procesador de tu celular es más de un millón de veces más rápido que toda esa tecnología lunar.",
+      "rotulo": "MÁS RÁPIDO QUE EL APOLO ⚡",
+      "entorno": "noche",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 1000000,
+        "unidad": "veces más rápido"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Toda esa potencia que envió astronautas al espacio hoy la usas para ver videos divertidos en alta definición.",
+      "rotulo": "TECNOLOGÍA EN TU MANO 🐱",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[playful] ¿Imaginabas que tenías un súper cohete espacial guardado en tu bolsillo?",
+      "rotulo": "¿UN COHETE EN EL BOLSILLO?🚀",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "📱"
+    }
+  ]
+}

@@ -1,0 +1,608 @@
+{
+  "guion": {
+    "tema": "Tu celular es millones de veces más potente que las computadoras que llevaron al hombre a la Luna",
+    "titulo": "¡Tu celular es más potente que la NASA en 1969! 📱🚀",
+    "descripcion": "La tecnología que llevó al ser humano a la Luna no era tan avanzada como te imaginas. Hoy llevas en tu bolsillo un poder de procesamiento millones de veces superior al del Apolo 11.",
+    "hashtags": [
+      "#curiosidades",
+      "#tecnologia",
+      "#espacio",
+      "#datoscuriosos",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[impressed] Tienes en la mano más poder que la NASA cuando llegó a la Luna.",
+        "rotulo": "¡MÁS PODER QUE LA NASA! 🚀",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📱"
+      },
+      {
+        "tipo": "escena",
+        "voz": "La computadora del Apolo 11 era una maravilla en 1969, pero hay un detalle que te va a volar la cabeza.",
+        "rotulo": "APOLO 11 EN 1969 🌕",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🚀"
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Aquella nave usaba cuatro kilobytes de memoria RAM. Tu teléfono actual tiene fácil cuatro millones.",
+        "rotulo": "",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "Apolo 11",
+          "valorA": 4,
+          "etiquetaB": "Tu celular",
+          "valorB": 4000000,
+          "unidad": "kb de ram"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[curious] El procesador de tu celular es más de un millón de veces más rápido que toda esa tecnología lunar.",
+        "rotulo": "MÁS RÁPIDO QUE EL APOLO ⚡",
+        "entorno": "noche",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 1000000,
+          "unidad": "veces más rápido"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Toda esa potencia que envió astronautas al espacio hoy la usas para ver videos divertidos en alta definición.",
+        "rotulo": "TECNOLOGÍA EN TU MANO 🐱",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[playful] ¿Imaginabas que tenías un súper cohete espacial guardado en tu bolsillo?",
+        "rotulo": "¿UN COHETE EN EL BOLSILLO?🚀",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📱"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-09T12-26-32.mp3",
+  "palabras": [
+    {
+      "texto": "Tienes",
+      "inicio": 0.069458,
+      "fin": 0.39354100000000003
+    },
+    {
+      "texto": "en",
+      "inicio": 0.405083,
+      "fin": 0.5092490000000001
+    },
+    {
+      "texto": "la",
+      "inicio": 0.520833,
+      "fin": 0.613416
+    },
+    {
+      "texto": "mano",
+      "inicio": 0.625,
+      "fin": 0.902791
+    },
+    {
+      "texto": "más",
+      "inicio": 0.914333,
+      "fin": 1.168958
+    },
+    {
+      "texto": "poder",
+      "inicio": 1.180541,
+      "fin": 1.481457
+    },
+    {
+      "texto": "que",
+      "inicio": 1.493041,
+      "fin": 1.608791
+    },
+    {
+      "texto": "la",
+      "inicio": 1.620375,
+      "fin": 1.712958
+    },
+    {
+      "texto": "NASA",
+      "inicio": 1.724541,
+      "fin": 2.0486240000000002
+    },
+    {
+      "texto": "cuando",
+      "inicio": 2.060166,
+      "fin": 2.3379570000000003
+    },
+    {
+      "texto": "llegó",
+      "inicio": 2.349541,
+      "fin": 2.673624
+    },
+    {
+      "texto": "a",
+      "inicio": 2.685166,
+      "fin": 2.7198740000000003
+    },
+    {
+      "texto": "la",
+      "inicio": 2.7315,
+      "fin": 2.824083
+    },
+    {
+      "texto": "Luna.",
+      "inicio": 2.835666,
+      "fin": 3.252332
+    },
+    {
+      "texto": "La",
+      "inicio": 3.622666,
+      "fin": 3.7268320000000004
+    },
+    {
+      "texto": "computadora",
+      "inicio": 3.738416,
+      "fin": 4.351832
+    },
+    {
+      "texto": "del",
+      "inicio": 4.363416,
+      "fin": 4.525457
+    },
+    {
+      "texto": "Apolo",
+      "inicio": 4.537041,
+      "fin": 4.930541000000001
+    },
+    {
+      "texto": "11",
+      "inicio": 4.942125,
+      "fin": 5.092583
+    },
+    {
+      "texto": "era",
+      "inicio": 5.167812,
+      "fin": 5.393499
+    },
+    {
+      "texto": "una",
+      "inicio": 5.405083,
+      "fin": 5.567124000000001
+    },
+    {
+      "texto": "maravilla",
+      "inicio": 5.578708,
+      "fin": 6.064833
+    },
+    {
+      "texto": "en",
+      "inicio": 6.076375,
+      "fin": 6.145833
+    },
+    {
+      "texto": "1969,",
+      "inicio": 6.157416,
+      "fin": 7.6273329
+    },
+    {
+      "texto": "pero",
+      "inicio": 7.986125,
+      "fin": 8.171291
+    },
+    {
+      "texto": "hay",
+      "inicio": 8.182875,
+      "fin": 8.310208
+    },
+    {
+      "texto": "un",
+      "inicio": 8.32175,
+      "fin": 8.425915999999999
+    },
+    {
+      "texto": "detalle",
+      "inicio": 8.4375,
+      "fin": 8.854166
+    },
+    {
+      "texto": "que",
+      "inicio": 8.86575,
+      "fin": 8.9815
+    },
+    {
+      "texto": "te",
+      "inicio": 8.993041,
+      "fin": 9.085624
+    },
+    {
+      "texto": "va",
+      "inicio": 9.097208,
+      "fin": 9.236083
+    },
+    {
+      "texto": "a",
+      "inicio": 9.247666,
+      "fin": 9.293956900000001
+    },
+    {
+      "texto": "volar",
+      "inicio": 9.305541,
+      "fin": 9.629624
+    },
+    {
+      "texto": "la",
+      "inicio": 9.641208,
+      "fin": 9.722208
+    },
+    {
+      "texto": "cabeza.",
+      "inicio": 9.733791,
+      "fin": 10.289332
+    },
+    {
+      "texto": "Aquella",
+      "inicio": 10.648166,
+      "fin": 11.030124
+    },
+    {
+      "texto": "nave",
+      "inicio": 11.041666,
+      "fin": 11.307874
+    },
+    {
+      "texto": "usaba",
+      "inicio": 11.319458,
+      "fin": 11.689832999999998
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 11.701375,
+      "fin": 12.060166
+    },
+    {
+      "texto": "kilobytes",
+      "inicio": 12.07175,
+      "fin": 12.592583
+    },
+    {
+      "texto": "de",
+      "inicio": 12.604166,
+      "fin": 12.673623999999998
+    },
+    {
+      "texto": "memoria",
+      "inicio": 12.685166,
+      "fin": 13.124999
+    },
+    {
+      "texto": "RAM.",
+      "inicio": 13.136583,
+      "fin": 13.495374
+    },
+    {
+      "texto": "Tu",
+      "inicio": 13.86575,
+      "fin": 13.94675
+    },
+    {
+      "texto": "teléfono",
+      "inicio": 13.958333,
+      "fin": 14.432874
+    },
+    {
+      "texto": "actual",
+      "inicio": 14.444458,
+      "fin": 14.849540999999999
+    },
+    {
+      "texto": "tiene",
+      "inicio": 14.861125,
+      "fin": 15.104166
+    },
+    {
+      "texto": "fácil",
+      "inicio": 15.11575,
+      "fin": 15.520833
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 15.532416,
+      "fin": 15.844916
+    },
+    {
+      "texto": "millones.",
+      "inicio": 15.8565,
+      "fin": 16.493083000000002
+    },
+    {
+      "texto": "El",
+      "inicio": 16.863416,
+      "fin": 16.990749
+    },
+    {
+      "texto": "procesador",
+      "inicio": 17.002333,
+      "fin": 17.569458
+    },
+    {
+      "texto": "de",
+      "inicio": 17.581,
+      "fin": 17.673583
+    },
+    {
+      "texto": "tu",
+      "inicio": 17.685166,
+      "fin": 17.789331999999998
+    },
+    {
+      "texto": "celular",
+      "inicio": 17.800916,
+      "fin": 18.275457
+    },
+    {
+      "texto": "es",
+      "inicio": 18.287041,
+      "fin": 18.414374
+    },
+    {
+      "texto": "más",
+      "inicio": 18.425916,
+      "fin": 18.611082
+    },
+    {
+      "texto": "de",
+      "inicio": 18.622666,
+      "fin": 18.703666
+    },
+    {
+      "texto": "un",
+      "inicio": 18.715291,
+      "fin": 18.819457
+    },
+    {
+      "texto": "millón",
+      "inicio": 18.831,
+      "fin": 19.1435
+    },
+    {
+      "texto": "de",
+      "inicio": 19.155083,
+      "fin": 19.236083
+    },
+    {
+      "texto": "veces",
+      "inicio": 19.247666,
+      "fin": 19.594873999999997
+    },
+    {
+      "texto": "más",
+      "inicio": 19.6065,
+      "fin": 19.814833
+    },
+    {
+      "texto": "rápido",
+      "inicio": 19.826375,
+      "fin": 20.254624999999997
+    },
+    {
+      "texto": "que",
+      "inicio": 20.266208,
+      "fin": 20.405082999999998
+    },
+    {
+      "texto": "toda",
+      "inicio": 20.416666,
+      "fin": 20.717582
+    },
+    {
+      "texto": "esa",
+      "inicio": 20.729166,
+      "fin": 20.914331999999998
+    },
+    {
+      "texto": "tecnología",
+      "inicio": 20.925916,
+      "fin": 21.585624
+    },
+    {
+      "texto": "lunar.",
+      "inicio": 21.597208,
+      "fin": 22.060166
+    },
+    {
+      "texto": "Toda",
+      "inicio": 22.442125,
+      "fin": 22.719916
+    },
+    {
+      "texto": "esa",
+      "inicio": 22.7315,
+      "fin": 22.939833
+    },
+    {
+      "texto": "potencia",
+      "inicio": 22.951375,
+      "fin": 23.460625
+    },
+    {
+      "texto": "que",
+      "inicio": 23.472208,
+      "fin": 23.587957999999997
+    },
+    {
+      "texto": "envió",
+      "inicio": 23.599541,
+      "fin": 23.888873999999998
+    },
+    {
+      "texto": "astronautas",
+      "inicio": 23.900458,
+      "fin": 24.548624
+    },
+    {
+      "texto": "al",
+      "inicio": 24.560166,
+      "fin": 24.652749
+    },
+    {
+      "texto": "espacio",
+      "inicio": 24.664333,
+      "fin": 25.173583
+    },
+    {
+      "texto": "hoy",
+      "inicio": 25.185166,
+      "fin": 25.324040999999998
+    },
+    {
+      "texto": "la",
+      "inicio": 25.335666,
+      "fin": 25.462999
+    },
+    {
+      "texto": "usas",
+      "inicio": 25.474541,
+      "fin": 25.798624
+    },
+    {
+      "texto": "para",
+      "inicio": 25.810166,
+      "fin": 25.995331999999998
+    },
+    {
+      "texto": "ver",
+      "inicio": 26.006958,
+      "fin": 26.168999
+    },
+    {
+      "texto": "videos",
+      "inicio": 26.180541,
+      "fin": 26.562499000000003
+    },
+    {
+      "texto": "divertidos",
+      "inicio": 26.574083,
+      "fin": 27.210666000000003
+    },
+    {
+      "texto": "en",
+      "inicio": 27.222208,
+      "fin": 27.337957999999997
+    },
+    {
+      "texto": "alta",
+      "inicio": 27.349541,
+      "fin": 27.557873999999998
+    },
+    {
+      "texto": "definición.",
+      "inicio": 27.569458,
+      "fin": 28.344916
+    },
+    {
+      "texto": "¿Imaginabas",
+      "inicio": 28.344916,
+      "fin": 29.328708
+    },
+    {
+      "texto": "que",
+      "inicio": 29.386583,
+      "fin": 29.490749
+    },
+    {
+      "texto": "tenías",
+      "inicio": 29.502333,
+      "fin": 29.907416
+    },
+    {
+      "texto": "un",
+      "inicio": 29.919,
+      "fin": 30.023166
+    },
+    {
+      "texto": "súper",
+      "inicio": 30.034708,
+      "fin": 30.358791
+    },
+    {
+      "texto": "cohete",
+      "inicio": 30.370375,
+      "fin": 30.682875
+    },
+    {
+      "texto": "espacial",
+      "inicio": 30.694458,
+      "fin": 31.134291
+    },
+    {
+      "texto": "guardado",
+      "inicio": 31.145833,
+      "fin": 31.574082999999998
+    },
+    {
+      "texto": "en",
+      "inicio": 31.585666,
+      "fin": 31.689832
+    },
+    {
+      "texto": "tu",
+      "inicio": 31.701375,
+      "fin": 31.782375
+    },
+    {
+      "texto": "bolsillo?",
+      "inicio": 31.794,
+      "fin": 32.419
+    }
+  ],
+  "cortes": [
+    0,
+    3.502666,
+    10.528166,
+    16.743416,
+    22.322125,
+    28.224916
+  ],
+  "duracion": 34.019,
+  "estilo": "3d",
+  "apariencia": {
+    "paleta": 4,
+    "fuente": 0,
+    "subtitulos": 1,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 0
+  }
+}
