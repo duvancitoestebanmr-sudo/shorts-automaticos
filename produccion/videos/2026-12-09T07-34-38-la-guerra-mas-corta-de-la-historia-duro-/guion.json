@@ -1,0 +1,91 @@
+{
+  "tema": "La guerra más corta de la historia duró menos que un partido de fútbol",
+  "titulo": "La guerra más corta de la historia duró menos de 40 minutos ⏱️",
+  "descripcion": "En 1896, Gran Bretaña y Zanzíbar protagonizaron el conflicto bélico más breve registrado en los libros de historia. Descubre por qué terminó en cuestión de minutos.",
+  "hashtags": [
+    "#curiosidades"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[impressed] Hubo una guerra tan corta que no alcanzó a durar un partido de fútbol.",
+      "rotulo": "LA GUERRA MÁS CORTA ⏱️",
+      "entorno": "calle",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🏛️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Ocurrió en 1896 entre Gran Bretaña y Zanzíbar, y la causa te dejará sorprendido.",
+      "rotulo": "ZANZÍBAR VS GRAN BRETAÑA",
+      "entorno": "oceano",
+      "personaje": "ninguno",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Mientras un partido normal dura noventa minutos, este conflicto terminó en un abrir y cerrar de ojos.",
+      "rotulo": "",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "Guerra de Zanzíbar",
+        "valorA": 38,
+        "etiquetaB": "Partido de fútbol",
+        "valorB": 90,
+        "unidad": "minutos"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] El nuevo sultán asumió sin permiso británico y se negó a abandonar el palacio tras un ultimátum.",
+      "rotulo": "UN ULTIMÁTUM IMPOSIBLE 📜",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "👑"
+    },
+    {
+      "tipo": "dato",
+      "voz": "Los navíos ingleses bombardearon el lugar y Zanzíbar se rindió en solo treinta y ocho minutos.",
+      "rotulo": "DURACIÓN RÉCORD ⏱️",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 38,
+        "unidad": "minutos"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[playful] ¿Habías escuchado antes sobre este curioso momento de la historia?",
+      "rotulo": "¿CONOCÍAS ESTE DATO? 🤔",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🏛️"
+    }
+  ]
+}

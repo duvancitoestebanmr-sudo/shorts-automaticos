@@ -1,0 +1,554 @@
+{
+  "guion": {
+    "tema": "La guerra más corta de la historia duró menos que un partido de fútbol",
+    "titulo": "La guerra más corta de la historia duró menos de 40 minutos ⏱️",
+    "descripcion": "En 1896, Gran Bretaña y Zanzíbar protagonizaron el conflicto bélico más breve registrado en los libros de historia. Descubre por qué terminó en cuestión de minutos.",
+    "hashtags": [
+      "#curiosidades"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[impressed] Hubo una guerra tan corta que no alcanzó a durar un partido de fútbol.",
+        "rotulo": "LA GUERRA MÁS CORTA ⏱️",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏛️"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Ocurrió en 1896 entre Gran Bretaña y Zanzíbar, y la causa te dejará sorprendido.",
+        "rotulo": "ZANZÍBAR VS GRAN BRETAÑA",
+        "entorno": "oceano",
+        "personaje": "ninguno",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Mientras un partido normal dura noventa minutos, este conflicto terminó en un abrir y cerrar de ojos.",
+        "rotulo": "",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "Guerra de Zanzíbar",
+          "valorA": 38,
+          "etiquetaB": "Partido de fútbol",
+          "valorB": 90,
+          "unidad": "minutos"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] El nuevo sultán asumió sin permiso británico y se negó a abandonar el palacio tras un ultimátum.",
+        "rotulo": "UN ULTIMÁTUM IMPOSIBLE 📜",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "👑"
+      },
+      {
+        "tipo": "dato",
+        "voz": "Los navíos ingleses bombardearon el lugar y Zanzíbar se rindió en solo treinta y ocho minutos.",
+        "rotulo": "DURACIÓN RÉCORD ⏱️",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 38,
+          "unidad": "minutos"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[playful] ¿Habías escuchado antes sobre este curioso momento de la historia?",
+        "rotulo": "¿CONOCÍAS ESTE DATO? 🤔",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏛️"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-09T07-34-38.mp3",
+  "palabras": [
+    {
+      "texto": "Hubo",
+      "inicio": 0.069458,
+      "fin": 0.266208
+    },
+    {
+      "texto": "una",
+      "inicio": 0.277791,
+      "fin": 0.474541
+    },
+    {
+      "texto": "guerra",
+      "inicio": 0.486125,
+      "fin": 0.8217909999999999
+    },
+    {
+      "texto": "tan",
+      "inicio": 0.833333,
+      "fin": 1.041666
+    },
+    {
+      "texto": "corta",
+      "inicio": 1.05325,
+      "fin": 1.354166
+    },
+    {
+      "texto": "que",
+      "inicio": 1.36575,
+      "fin": 1.493083
+    },
+    {
+      "texto": "no",
+      "inicio": 1.504625,
+      "fin": 1.631958
+    },
+    {
+      "texto": "alcanzó",
+      "inicio": 1.6435,
+      "fin": 2.106458
+    },
+    {
+      "texto": "a",
+      "inicio": 2.118041,
+      "fin": 2.1643318999999996
+    },
+    {
+      "texto": "durar",
+      "inicio": 2.175916,
+      "fin": 2.465249
+    },
+    {
+      "texto": "un",
+      "inicio": 2.476833,
+      "fin": 2.569416
+    },
+    {
+      "texto": "partido",
+      "inicio": 2.581,
+      "fin": 2.9976659999999997
+    },
+    {
+      "texto": "de",
+      "inicio": 3.00925,
+      "fin": 3.101833
+    },
+    {
+      "texto": "fútbol.",
+      "inicio": 3.113416,
+      "fin": 3.657416
+    },
+    {
+      "texto": "Ocurrió",
+      "inicio": 4.016208,
+      "fin": 4.432874
+    },
+    {
+      "texto": "en",
+      "inicio": 4.444458,
+      "fin": 4.525458
+    },
+    {
+      "texto": "1896",
+      "inicio": 4.537041,
+      "fin": 6.053249
+    },
+    {
+      "texto": "entre",
+      "inicio": 6.064833,
+      "fin": 6.296333
+    },
+    {
+      "texto": "Gran",
+      "inicio": 6.307875,
+      "fin": 6.516208
+    },
+    {
+      "texto": "Bretaña",
+      "inicio": 6.527791,
+      "fin": 6.967624
+    },
+    {
+      "texto": "y",
+      "inicio": 6.979166,
+      "fin": 7.0254569
+    },
+    {
+      "texto": "Zanzíbar,",
+      "inicio": 7.037041,
+      "fin": 7.638874
+    },
+    {
+      "texto": "y",
+      "inicio": 8.055541,
+      "fin": 8.090249
+    },
+    {
+      "texto": "la",
+      "inicio": 8.101833,
+      "fin": 8.217583
+    },
+    {
+      "texto": "causa",
+      "inicio": 8.229166,
+      "fin": 8.576374
+    },
+    {
+      "texto": "te",
+      "inicio": 8.587958,
+      "fin": 8.692124
+    },
+    {
+      "texto": "dejará",
+      "inicio": 8.703708,
+      "fin": 9.062499
+    },
+    {
+      "texto": "sorprendido.",
+      "inicio": 9.074083,
+      "fin": 9.861124
+    },
+    {
+      "texto": "Mientras",
+      "inicio": 10.219916,
+      "fin": 10.601873999999999
+    },
+    {
+      "texto": "un",
+      "inicio": 10.613416,
+      "fin": 10.717582
+    },
+    {
+      "texto": "partido",
+      "inicio": 10.729166,
+      "fin": 11.145831999999999
+    },
+    {
+      "texto": "normal",
+      "inicio": 11.157416,
+      "fin": 11.550915999999999
+    },
+    {
+      "texto": "dura",
+      "inicio": 11.5625,
+      "fin": 11.75925
+    },
+    {
+      "texto": "noventa",
+      "inicio": 11.770833,
+      "fin": 12.152791
+    },
+    {
+      "texto": "minutos,",
+      "inicio": 12.164333,
+      "fin": 12.766165999999998
+    },
+    {
+      "texto": "este",
+      "inicio": 13.101833,
+      "fin": 13.333333
+    },
+    {
+      "texto": "conflicto",
+      "inicio": 13.344916,
+      "fin": 13.877332
+    },
+    {
+      "texto": "terminó",
+      "inicio": 13.888875,
+      "fin": 14.317125
+    },
+    {
+      "texto": "en",
+      "inicio": 14.328708,
+      "fin": 14.432874
+    },
+    {
+      "texto": "un",
+      "inicio": 14.444458,
+      "fin": 14.560208
+    },
+    {
+      "texto": "abrir",
+      "inicio": 14.57175,
+      "fin": 14.849541
+    },
+    {
+      "texto": "y",
+      "inicio": 14.861125,
+      "fin": 14.9074159
+    },
+    {
+      "texto": "cerrar",
+      "inicio": 14.919,
+      "fin": 15.289375
+    },
+    {
+      "texto": "de",
+      "inicio": 15.300916,
+      "fin": 15.405082
+    },
+    {
+      "texto": "ojos.",
+      "inicio": 15.416666,
+      "fin": 15.937498999999999
+    },
+    {
+      "texto": "El",
+      "inicio": 16.296291,
+      "fin": 16.435166
+    },
+    {
+      "texto": "nuevo",
+      "inicio": 16.44675,
+      "fin": 16.689791000000003
+    },
+    {
+      "texto": "sultán",
+      "inicio": 16.701375,
+      "fin": 17.106458
+    },
+    {
+      "texto": "asumió",
+      "inicio": 17.118041,
+      "fin": 17.499999000000003
+    },
+    {
+      "texto": "sin",
+      "inicio": 17.511583,
+      "fin": 17.696749
+    },
+    {
+      "texto": "permiso",
+      "inicio": 17.708333,
+      "fin": 18.113416
+    },
+    {
+      "texto": "británico",
+      "inicio": 18.125,
+      "fin": 18.75
+    },
+    {
+      "texto": "y",
+      "inicio": 18.761583,
+      "fin": 18.831041000000003
+    },
+    {
+      "texto": "se",
+      "inicio": 18.842583,
+      "fin": 18.969916
+    },
+    {
+      "texto": "negó",
+      "inicio": 18.9815,
+      "fin": 19.247708
+    },
+    {
+      "texto": "a",
+      "inicio": 19.25925,
+      "fin": 19.317125
+    },
+    {
+      "texto": "abandonar",
+      "inicio": 19.328708,
+      "fin": 19.803248999999997
+    },
+    {
+      "texto": "el",
+      "inicio": 19.814833,
+      "fin": 19.907416
+    },
+    {
+      "texto": "palacio",
+      "inicio": 19.919,
+      "fin": 20.358833
+    },
+    {
+      "texto": "tras",
+      "inicio": 20.370375,
+      "fin": 20.601875
+    },
+    {
+      "texto": "un",
+      "inicio": 20.613416,
+      "fin": 20.717582
+    },
+    {
+      "texto": "ultimátum.",
+      "inicio": 20.729166,
+      "fin": 21.446749
+    },
+    {
+      "texto": "Los",
+      "inicio": 21.805541,
+      "fin": 21.990707
+    },
+    {
+      "texto": "navíos",
+      "inicio": 22.002333,
+      "fin": 22.407416
+    },
+    {
+      "texto": "ingleses",
+      "inicio": 22.419,
+      "fin": 22.893541
+    },
+    {
+      "texto": "bombardearon",
+      "inicio": 22.905083,
+      "fin": 23.553249
+    },
+    {
+      "texto": "el",
+      "inicio": 23.564833,
+      "fin": 23.657416
+    },
+    {
+      "texto": "lugar",
+      "inicio": 23.669,
+      "fin": 23.946791
+    },
+    {
+      "texto": "y",
+      "inicio": 23.958333,
+      "fin": 24.0046239
+    },
+    {
+      "texto": "Zanzíbar",
+      "inicio": 24.016208,
+      "fin": 24.537041
+    },
+    {
+      "texto": "se",
+      "inicio": 24.548625,
+      "fin": 24.652791
+    },
+    {
+      "texto": "rindió",
+      "inicio": 24.664333,
+      "fin": 24.988416
+    },
+    {
+      "texto": "en",
+      "inicio": 25,
+      "fin": 25.104166
+    },
+    {
+      "texto": "solo",
+      "inicio": 25.11575,
+      "fin": 25.358791
+    },
+    {
+      "texto": "treinta",
+      "inicio": 25.370375,
+      "fin": 25.694458
+    },
+    {
+      "texto": "y",
+      "inicio": 25.706,
+      "fin": 25.775458
+    },
+    {
+      "texto": "ocho",
+      "inicio": 25.787041,
+      "fin": 25.983791
+    },
+    {
+      "texto": "minutos.",
+      "inicio": 25.995375,
+      "fin": 26.631958
+    },
+    {
+      "texto": "¿Habías",
+      "inicio": 26.631958,
+      "fin": 27.291666
+    },
+    {
+      "texto": "escuchado",
+      "inicio": 27.349541,
+      "fin": 27.893541
+    },
+    {
+      "texto": "antes",
+      "inicio": 27.905083,
+      "fin": 28.205999000000002
+    },
+    {
+      "texto": "sobre",
+      "inicio": 28.217583,
+      "fin": 28.460624000000003
+    },
+    {
+      "texto": "este",
+      "inicio": 28.472208,
+      "fin": 28.680540999999998
+    },
+    {
+      "texto": "curioso",
+      "inicio": 28.692125,
+      "fin": 29.108791
+    },
+    {
+      "texto": "momento",
+      "inicio": 29.120375,
+      "fin": 29.525458
+    },
+    {
+      "texto": "de",
+      "inicio": 29.537041,
+      "fin": 29.629624
+    },
+    {
+      "texto": "la",
+      "inicio": 29.641208,
+      "fin": 29.722208
+    },
+    {
+      "texto": "historia?",
+      "inicio": 29.733791,
+      "fin": 30.300916
+    }
+  ],
+  "cortes": [
+    0,
+    3.8962079999999997,
+    10.099916,
+    16.176291,
+    21.685541,
+    26.511958
+  ],
+  "duracion": 31.900916000000002,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 3,
+    "fuente": 3,
+    "subtitulos": 0,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 2
+  }
+}
