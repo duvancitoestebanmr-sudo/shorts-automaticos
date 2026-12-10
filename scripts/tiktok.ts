@@ -23,20 +23,31 @@ async function consultar<T>(query: string, variables: Record<string, unknown> = 
   return cuerpo.data;
 }
 
-/** Busca el canal de TikTok conectado en Buffer. */
+// Cuenta de TikTok a la que van los videos automáticos (parte del nombre en Buffer).
+const CUENTA = (process.env.TIKTOK_CUENTA || "curi").toLowerCase();
+
+type Canal = { id: string; service: string; name?: string; displayName?: string };
+
+/** Busca en Buffer el canal de TikTok de CUENTA. Si hay varios y ninguno coincide, no publica en otro. */
 async function canalTikTok(): Promise<{ organizacion: string; canal: string }> {
+  const tiktoks: (Canal & { organizacion: string })[] = [];
   const { account } = await consultar<{ account: { organizations: { id: string }[] } }>(
     "query { account { organizations { id } } }",
   );
   for (const { id } of account.organizations) {
-    const { channels } = await consultar<{ channels: { id: string; service: string }[] }>(
-      "query Canales($input: ChannelsInput!) { channels(input: $input) { id service } }",
+    const { channels } = await consultar<{ channels: Canal[] }>(
+      "query Canales($input: ChannelsInput!) { channels(input: $input) { id service name displayName } }",
       { input: { organizationId: id } },
     );
-    const canal = channels.find((c) => c.service === "tiktok");
-    if (canal) return { organizacion: id, canal: canal.id };
+    tiktoks.push(...channels.filter((c) => c.service === "tiktok").map((c) => ({ ...c, organizacion: id })));
   }
-  throw new Error("No hay ningún canal de TikTok conectado en Buffer.");
+  const elegido =
+    tiktoks.find((c) => `${c.name ?? ""} ${c.displayName ?? ""}`.toLowerCase().includes(CUENTA)) ??
+    (tiktoks.length === 1 ? tiktoks[0] : undefined);
+  if (!elegido) {
+    throw new Error(tiktoks.length ? `Ningún canal de TikTok en Buffer coincide con "${CUENTA}".` : "No hay ningún canal de TikTok conectado en Buffer.");
+  }
+  return { organizacion: elegido.organizacion, canal: elegido.id };
 }
 
 async function subirArchivo(archivo: string, organizacion: string): Promise<string> {
