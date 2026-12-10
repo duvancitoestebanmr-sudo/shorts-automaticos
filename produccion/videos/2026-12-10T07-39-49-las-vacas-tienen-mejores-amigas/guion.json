@@ -1,0 +1,73 @@
+{
+  "tema": "Las vacas tienen mejores amigas",
+  "titulo": "Las vacas tienen mejores amigas y sufren si las separan 🐄",
+  "descripcion": "Las vacas crean lazos afectivos muy profundos con sus compañeras de rebaño. Descubre cómo reacciona su cerebro y su corazón cuando están juntas o separadas.",
+  "hashtags": [
+    "#curiosidades"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[curious] Las vacas tienen mejores amigas. Y sufren si las separan.",
+      "rotulo": "TIENEN MEJORES AMIGAS 🐄",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐄"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Cuando dos vacas se conocen, eligen a su compañera favorita para comer y descansar siempre juntas.",
+      "rotulo": "AMISTAD PARA SIEMPRE 💚",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐄"
+    },
+    {
+      "tipo": "dato",
+      "voz": "[impressed] Si las alejan, su corazón se acelera y sus niveles de estrés se disparan en solo 5 minutos.",
+      "rotulo": "ESTRÉS INMEDIATO ⏱️",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 5,
+        "unidad": "minutos"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Pero al reunirse, su cerebro se relaja de inmediato, producen hormonas de felicidad y hasta resuelven problemas mejor.",
+      "rotulo": "MÁS INTELIGENTES JUNTAS 🧠",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Tienes una amiga inseparable que te ayude a calmar el estrés? Cuéntame en los comentarios. Sígueme para más así.",
+      "rotulo": "¿TIENES UN MEJOR AMIGO? 🐮",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐄"
+    }
+  ]
+}

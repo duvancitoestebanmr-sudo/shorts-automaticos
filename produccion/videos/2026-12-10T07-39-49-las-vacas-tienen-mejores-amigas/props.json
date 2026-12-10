@@ -1,0 +1,500 @@
+{
+  "guion": {
+    "tema": "Las vacas tienen mejores amigas",
+    "titulo": "Las vacas tienen mejores amigas y sufren si las separan 🐄",
+    "descripcion": "Las vacas crean lazos afectivos muy profundos con sus compañeras de rebaño. Descubre cómo reacciona su cerebro y su corazón cuando están juntas o separadas.",
+    "hashtags": [
+      "#curiosidades"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[curious] Las vacas tienen mejores amigas. Y sufren si las separan.",
+        "rotulo": "TIENEN MEJORES AMIGAS 🐄",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐄"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Cuando dos vacas se conocen, eligen a su compañera favorita para comer y descansar siempre juntas.",
+        "rotulo": "AMISTAD PARA SIEMPRE 💚",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐄"
+      },
+      {
+        "tipo": "dato",
+        "voz": "[impressed] Si las alejan, su corazón se acelera y sus niveles de estrés se disparan en solo 5 minutos.",
+        "rotulo": "ESTRÉS INMEDIATO ⏱️",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 5,
+          "unidad": "minutos"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Pero al reunirse, su cerebro se relaja de inmediato, producen hormonas de felicidad y hasta resuelven problemas mejor.",
+        "rotulo": "MÁS INTELIGENTES JUNTAS 🧠",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Tienes una amiga inseparable que te ayude a calmar el estrés? Cuéntame en los comentarios. Sígueme para más así.",
+        "rotulo": "¿TIENES UN MEJOR AMIGO? 🐮",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐄"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-10T07-39-49.mp3",
+  "palabras": [
+    {
+      "texto": "Las",
+      "inicio": 0,
+      "fin": 0.3
+    },
+    {
+      "texto": "vacas",
+      "inicio": 0.3,
+      "fin": 0.8
+    },
+    {
+      "texto": "tienen",
+      "inicio": 0.8,
+      "fin": 1.1
+    },
+    {
+      "texto": "mejores",
+      "inicio": 1.1,
+      "fin": 1.58
+    },
+    {
+      "texto": "amigas.",
+      "inicio": 1.58,
+      "fin": 2.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 2.24,
+      "fin": 2.68
+    },
+    {
+      "texto": "sufren",
+      "inicio": 2.68,
+      "fin": 3.18
+    },
+    {
+      "texto": "si",
+      "inicio": 3.18,
+      "fin": 3.42
+    },
+    {
+      "texto": "las",
+      "inicio": 3.42,
+      "fin": 3.52
+    },
+    {
+      "texto": "separan.",
+      "inicio": 3.52,
+      "fin": 4.04
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 4.5,
+      "fin": 4.66
+    },
+    {
+      "texto": "dos",
+      "inicio": 4.66,
+      "fin": 4.96
+    },
+    {
+      "texto": "vacas",
+      "inicio": 4.96,
+      "fin": 5.28
+    },
+    {
+      "texto": "se",
+      "inicio": 5.28,
+      "fin": 5.4
+    },
+    {
+      "texto": "conocen,",
+      "inicio": 5.4,
+      "fin": 6
+    },
+    {
+      "texto": "eligen",
+      "inicio": 6.1,
+      "fin": 6.48
+    },
+    {
+      "texto": "a",
+      "inicio": 6.48,
+      "fin": 6.62
+    },
+    {
+      "texto": "su",
+      "inicio": 6.62,
+      "fin": 6.74
+    },
+    {
+      "texto": "compañera",
+      "inicio": 6.74,
+      "fin": 7.24
+    },
+    {
+      "texto": "favorita",
+      "inicio": 7.24,
+      "fin": 7.78
+    },
+    {
+      "texto": "para",
+      "inicio": 7.78,
+      "fin": 8.04
+    },
+    {
+      "texto": "comer",
+      "inicio": 8.04,
+      "fin": 8.44
+    },
+    {
+      "texto": "y",
+      "inicio": 8.44,
+      "fin": 8.76
+    },
+    {
+      "texto": "descansar",
+      "inicio": 8.76,
+      "fin": 9.4
+    },
+    {
+      "texto": "siempre",
+      "inicio": 9.4,
+      "fin": 9.72
+    },
+    {
+      "texto": "juntas.",
+      "inicio": 9.72,
+      "fin": 10.48
+    },
+    {
+      "texto": "Si",
+      "inicio": 10.98,
+      "fin": 11.34
+    },
+    {
+      "texto": "las",
+      "inicio": 11.34,
+      "fin": 11.52
+    },
+    {
+      "texto": "alejan,",
+      "inicio": 11.52,
+      "fin": 12.02
+    },
+    {
+      "texto": "su",
+      "inicio": 12.36,
+      "fin": 12.44
+    },
+    {
+      "texto": "corazón",
+      "inicio": 12.44,
+      "fin": 12.82
+    },
+    {
+      "texto": "se",
+      "inicio": 12.82,
+      "fin": 13.08
+    },
+    {
+      "texto": "acelera",
+      "inicio": 13.08,
+      "fin": 13.52
+    },
+    {
+      "texto": "y",
+      "inicio": 13.52,
+      "fin": 14.02
+    },
+    {
+      "texto": "sus",
+      "inicio": 14.02,
+      "fin": 14.18
+    },
+    {
+      "texto": "niveles",
+      "inicio": 14.18,
+      "fin": 14.68
+    },
+    {
+      "texto": "de",
+      "inicio": 14.68,
+      "fin": 14.84
+    },
+    {
+      "texto": "estrés",
+      "inicio": 14.84,
+      "fin": 15.16
+    },
+    {
+      "texto": "se",
+      "inicio": 15.16,
+      "fin": 15.38
+    },
+    {
+      "texto": "disparan",
+      "inicio": 15.38,
+      "fin": 15.94
+    },
+    {
+      "texto": "en",
+      "inicio": 15.94,
+      "fin": 16.1
+    },
+    {
+      "texto": "solo",
+      "inicio": 16.1,
+      "fin": 16.34
+    },
+    {
+      "texto": "5",
+      "inicio": 16.34,
+      "fin": 16.8
+    },
+    {
+      "texto": "minutos.",
+      "inicio": 16.8,
+      "fin": 17.26
+    },
+    {
+      "texto": "Pero",
+      "inicio": 17.78,
+      "fin": 18.08
+    },
+    {
+      "texto": "al",
+      "inicio": 18.08,
+      "fin": 18.22
+    },
+    {
+      "texto": "reunirse,",
+      "inicio": 18.22,
+      "fin": 18.8
+    },
+    {
+      "texto": "su",
+      "inicio": 19.16,
+      "fin": 19.26
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 19.26,
+      "fin": 19.66
+    },
+    {
+      "texto": "se",
+      "inicio": 19.66,
+      "fin": 19.88
+    },
+    {
+      "texto": "relaja",
+      "inicio": 19.88,
+      "fin": 20.38
+    },
+    {
+      "texto": "de",
+      "inicio": 20.38,
+      "fin": 20.52
+    },
+    {
+      "texto": "inmediato,",
+      "inicio": 20.52,
+      "fin": 21.04
+    },
+    {
+      "texto": "producen",
+      "inicio": 21.04,
+      "fin": 21.74
+    },
+    {
+      "texto": "hormonas",
+      "inicio": 21.74,
+      "fin": 22.28
+    },
+    {
+      "texto": "de",
+      "inicio": 22.28,
+      "fin": 22.46
+    },
+    {
+      "texto": "felicidad",
+      "inicio": 22.46,
+      "fin": 23.04
+    },
+    {
+      "texto": "y",
+      "inicio": 23.04,
+      "fin": 23.48
+    },
+    {
+      "texto": "hasta",
+      "inicio": 23.48,
+      "fin": 23.72
+    },
+    {
+      "texto": "resuelven",
+      "inicio": 23.72,
+      "fin": 24.3
+    },
+    {
+      "texto": "problemas",
+      "inicio": 24.3,
+      "fin": 24.76
+    },
+    {
+      "texto": "mejor.",
+      "inicio": 24.76,
+      "fin": 25.3
+    },
+    {
+      "texto": "¿Tienes",
+      "inicio": 26.02,
+      "fin": 26.48
+    },
+    {
+      "texto": "una",
+      "inicio": 26.48,
+      "fin": 26.64
+    },
+    {
+      "texto": "amiga",
+      "inicio": 26.64,
+      "fin": 26.88
+    },
+    {
+      "texto": "inseparable",
+      "inicio": 26.88,
+      "fin": 27.4
+    },
+    {
+      "texto": "que",
+      "inicio": 27.4,
+      "fin": 27.72
+    },
+    {
+      "texto": "te",
+      "inicio": 27.72,
+      "fin": 27.84
+    },
+    {
+      "texto": "ayude",
+      "inicio": 27.84,
+      "fin": 28.1
+    },
+    {
+      "texto": "a",
+      "inicio": 28.1,
+      "fin": 28.2
+    },
+    {
+      "texto": "calmar",
+      "inicio": 28.2,
+      "fin": 28.48
+    },
+    {
+      "texto": "el",
+      "inicio": 28.48,
+      "fin": 28.64
+    },
+    {
+      "texto": "estrés?",
+      "inicio": 28.64,
+      "fin": 29
+    },
+    {
+      "texto": "Cuéntame",
+      "inicio": 29,
+      "fin": 29.82
+    },
+    {
+      "texto": "en",
+      "inicio": 29.82,
+      "fin": 29.92
+    },
+    {
+      "texto": "los",
+      "inicio": 29.92,
+      "fin": 30
+    },
+    {
+      "texto": "comentarios.",
+      "inicio": 30,
+      "fin": 30.48
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 30.9,
+      "fin": 31.28
+    },
+    {
+      "texto": "para",
+      "inicio": 31.28,
+      "fin": 31.48
+    },
+    {
+      "texto": "más",
+      "inicio": 31.48,
+      "fin": 31.7
+    },
+    {
+      "texto": "así.",
+      "inicio": 31.7,
+      "fin": 31.94
+    }
+  ],
+  "cortes": [
+    0,
+    4.38,
+    10.860000000000001,
+    17.66,
+    25.9
+  ],
+  "duracion": 33.54,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 0,
+    "fuente": 4,
+    "subtitulos": 0,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 2
+  }
+}
