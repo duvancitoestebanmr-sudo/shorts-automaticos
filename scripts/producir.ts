@@ -17,11 +17,12 @@ import { renderizar, renderizarPortada } from "./render";
 import { generarImagenes } from "./imagenes";
 import { ponerPortada, subirVideo } from "./youtube";
 import { facebookConfigurado, subirReel } from "./facebook";
+import { programarTikTok, tiktokConfigurado } from "./tiktok";
 import { enHoraLocal, siguienteHorario, type ConfigPublicacion } from "./horario";
 import type { Guion, PropsVideo } from "../src/auto/tipos";
 import { aparienciaDelVideo } from "../src/auto/apariencia-dia";
 
-type Registro = { fecha: string; tema: string; titulo: string; carpeta: string; youtubeId: string | null; facebookId?: string | null; publicarEn?: string | null };
+type Registro = { fecha: string; tema: string; titulo: string; carpeta: string; youtubeId: string | null; facebookId?: string | null; tiktokId?: string | null; publicarEn?: string | null };
 type TemaParrilla = { tema: string; gancho?: string; area?: string; fecha?: string };
 type Config = { voiceId: string; modeloVoz: string; vozRespaldo?: { voz?: string; velocidad?: string }; vozGemini?: { voz: string; modelo?: string; indicacion?: string }; estilo?: "2d" | "3d" | "garabato" | "ia"; estilos?: ("2d" | "3d" | "garabato" | "ia")[]; publicacion?: ConfigPublicacion & { programar: boolean } };
 
@@ -110,6 +111,8 @@ async function main() {
   let publicarEn: Date | null = null;
   let facebookId: string | null = null;
   let errorFacebook: string | null = null;
+  let tiktokId: string | null = null;
+  let errorTikTok: string | null = null;
   if (flag("--sin-subir")) {
     console.log("4/4 Subida omitida (--sin-subir)");
   } else {
@@ -143,6 +146,17 @@ async function main() {
         console.error(`   AVISO Facebook: ${errorFacebook}`);
       }
     }
+
+    // TikTok (por Buffer): solo con hora programada. Si falla, lo demás ya quedó listo.
+    if (tiktokConfigurado() && publicarEn && !flag("--sin-tiktok")) {
+      try {
+        tiktokId = await programarTikTok(mp4, guion, publicarEn);
+        console.log(`   TikTok: programado (id ${tiktokId})`);
+      } catch (e) {
+        errorTikTok = e instanceof Error ? e.message : String(e);
+        console.error(`   AVISO TikTok: ${errorTikTok}`);
+      }
+    }
   }
 
   historial.push({
@@ -152,6 +166,7 @@ async function main() {
     carpeta,
     youtubeId,
     facebookId,
+    tiktokId,
     publicarEn: publicarEn?.toISOString() ?? null,
   });
   await writeFile("produccion/historial.json", JSON.stringify(historial, null, 2));
@@ -160,7 +175,7 @@ async function main() {
   }
   console.log(`Video: ${mp4}`);
   // Termina con error para que GitHub lo marque en rojo y te llegue el aviso
-  if (errorFacebook) process.exit(2);
+  if (errorFacebook || errorTikTok) process.exit(2);
 }
 
 main().catch((e) => {
