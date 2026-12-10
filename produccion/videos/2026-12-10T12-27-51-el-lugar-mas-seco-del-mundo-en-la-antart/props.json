@@ -1,0 +1,599 @@
+{
+  "guion": {
+    "tema": "El lugar más seco del mundo en la Antártida",
+    "titulo": "¡El lugar más seco del planeta está en el hielo! 🧊",
+    "descripcion": "Los Valles Secos de la Antártida son el punto más árido de la Tierra. No ha llovido allí en millones de años debido a sus imponentes montañas y vientos extremos.",
+    "hashtags": [
+      "#antartida,#curiosidades,#datoscuriosos,#ciencia,#planeta"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[impressed] El desierto más seco del planeta está helado.",
+        "rotulo": "EL LUGAR MÁS SECO 🧊",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧊"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Se llama los Valles Secos de la Antártida y parecen de otro planeta, pero lo que pasa allí es casi imposible.",
+        "rotulo": "VALLES SECOS DE ANTÁRTIDA",
+        "entorno": "cielo",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Sus gigantescas montañas bloquean las nubes y no ha caído ni una gota de lluvia en este lugar.",
+        "rotulo": "TIEMPO SIN LLOVER 🌧️",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 2,
+          "unidad": "millones de años"
+        },
+        "emoji": "🌧️"
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "El viento corre tan fuerte que evapora toda la humedad al instante, superando tormentas gigantescas.",
+        "rotulo": "",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "Huracán 🌀",
+          "valorA": 250,
+          "etiquetaB": "Viento Antártico 🌪️",
+          "valorB": 320,
+          "unidad": "km/h"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[warmly] La NASA estudia esta zona porque su clima frío y sin agua es lo más parecido que existe a estar en Marte.",
+        "rotulo": "¡ES IGUAL A MARTE! 🚀",
+        "entorno": "cerebro",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🚀"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Te imaginarías vivir en un lugar donde nunca llueve? Sígueme para más así.",
+        "rotulo": "¿VIVIRÍAS AQUÍ? ❄️",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧊"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-10T12-27-51.mp3",
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0,
+      "fin": 0.26
+    },
+    {
+      "texto": "desierto",
+      "inicio": 0.26,
+      "fin": 0.86
+    },
+    {
+      "texto": "más",
+      "inicio": 0.86,
+      "fin": 1.36
+    },
+    {
+      "texto": "seco",
+      "inicio": 1.36,
+      "fin": 1.92
+    },
+    {
+      "texto": "del",
+      "inicio": 1.92,
+      "fin": 2.06
+    },
+    {
+      "texto": "planeta",
+      "inicio": 2.06,
+      "fin": 2.5
+    },
+    {
+      "texto": "está",
+      "inicio": 2.5,
+      "fin": 3.18
+    },
+    {
+      "texto": "helado.",
+      "inicio": 3.18,
+      "fin": 3.92
+    },
+    {
+      "texto": "Se",
+      "inicio": 4.52,
+      "fin": 4.82
+    },
+    {
+      "texto": "llama",
+      "inicio": 4.82,
+      "fin": 5.12
+    },
+    {
+      "texto": "los",
+      "inicio": 5.12,
+      "fin": 5.38
+    },
+    {
+      "texto": "Valles",
+      "inicio": 5.38,
+      "fin": 5.78
+    },
+    {
+      "texto": "Secos",
+      "inicio": 5.78,
+      "fin": 6.34
+    },
+    {
+      "texto": "de",
+      "inicio": 6.34,
+      "fin": 6.46
+    },
+    {
+      "texto": "la",
+      "inicio": 6.46,
+      "fin": 6.56
+    },
+    {
+      "texto": "Antártida",
+      "inicio": 6.56,
+      "fin": 7.1
+    },
+    {
+      "texto": "y",
+      "inicio": 7.1,
+      "fin": 7.64
+    },
+    {
+      "texto": "parecen",
+      "inicio": 7.64,
+      "fin": 8.1
+    },
+    {
+      "texto": "de",
+      "inicio": 8.1,
+      "fin": 8.3
+    },
+    {
+      "texto": "otro",
+      "inicio": 8.3,
+      "fin": 8.6
+    },
+    {
+      "texto": "planeta,",
+      "inicio": 8.6,
+      "fin": 9.08
+    },
+    {
+      "texto": "pero",
+      "inicio": 9.52,
+      "fin": 9.72
+    },
+    {
+      "texto": "lo",
+      "inicio": 9.72,
+      "fin": 9.9
+    },
+    {
+      "texto": "que",
+      "inicio": 9.9,
+      "fin": 10.02
+    },
+    {
+      "texto": "pasa",
+      "inicio": 10.02,
+      "fin": 10.28
+    },
+    {
+      "texto": "allí",
+      "inicio": 10.28,
+      "fin": 10.6
+    },
+    {
+      "texto": "es",
+      "inicio": 10.6,
+      "fin": 10.98
+    },
+    {
+      "texto": "casi",
+      "inicio": 10.98,
+      "fin": 11.28
+    },
+    {
+      "texto": "imposible.",
+      "inicio": 11.28,
+      "fin": 12.26
+    },
+    {
+      "texto": "Sus",
+      "inicio": 12.8,
+      "fin": 13
+    },
+    {
+      "texto": "gigantescas",
+      "inicio": 13,
+      "fin": 13.96
+    },
+    {
+      "texto": "montañas",
+      "inicio": 13.96,
+      "fin": 14.62
+    },
+    {
+      "texto": "bloquean",
+      "inicio": 14.62,
+      "fin": 15.3
+    },
+    {
+      "texto": "las",
+      "inicio": 15.3,
+      "fin": 15.52
+    },
+    {
+      "texto": "nubes",
+      "inicio": 15.52,
+      "fin": 15.96
+    },
+    {
+      "texto": "y",
+      "inicio": 15.96,
+      "fin": 16.46
+    },
+    {
+      "texto": "no",
+      "inicio": 16.46,
+      "fin": 16.62
+    },
+    {
+      "texto": "ha",
+      "inicio": 16.62,
+      "fin": 16.72
+    },
+    {
+      "texto": "caído",
+      "inicio": 16.72,
+      "fin": 17.08
+    },
+    {
+      "texto": "ni",
+      "inicio": 17.08,
+      "fin": 17.46
+    },
+    {
+      "texto": "una",
+      "inicio": 17.46,
+      "fin": 17.82
+    },
+    {
+      "texto": "gota",
+      "inicio": 17.82,
+      "fin": 18.24
+    },
+    {
+      "texto": "de",
+      "inicio": 18.24,
+      "fin": 18.36
+    },
+    {
+      "texto": "lluvia",
+      "inicio": 18.36,
+      "fin": 18.78
+    },
+    {
+      "texto": "en",
+      "inicio": 18.78,
+      "fin": 19.1
+    },
+    {
+      "texto": "este",
+      "inicio": 19.1,
+      "fin": 19.32
+    },
+    {
+      "texto": "lugar.",
+      "inicio": 19.32,
+      "fin": 19.62
+    },
+    {
+      "texto": "El",
+      "inicio": 20.24,
+      "fin": 20.44
+    },
+    {
+      "texto": "viento",
+      "inicio": 20.44,
+      "fin": 20.72
+    },
+    {
+      "texto": "corre",
+      "inicio": 20.72,
+      "fin": 21.1
+    },
+    {
+      "texto": "tan",
+      "inicio": 21.1,
+      "fin": 21.46
+    },
+    {
+      "texto": "fuerte",
+      "inicio": 21.46,
+      "fin": 21.98
+    },
+    {
+      "texto": "que",
+      "inicio": 21.98,
+      "fin": 22.56
+    },
+    {
+      "texto": "evapora",
+      "inicio": 22.56,
+      "fin": 23.02
+    },
+    {
+      "texto": "toda",
+      "inicio": 23.02,
+      "fin": 23.38
+    },
+    {
+      "texto": "la",
+      "inicio": 23.38,
+      "fin": 23.62
+    },
+    {
+      "texto": "humedad",
+      "inicio": 23.62,
+      "fin": 24
+    },
+    {
+      "texto": "al",
+      "inicio": 24,
+      "fin": 24.32
+    },
+    {
+      "texto": "instante,",
+      "inicio": 24.32,
+      "fin": 24.86
+    },
+    {
+      "texto": "superando",
+      "inicio": 25.22,
+      "fin": 25.88
+    },
+    {
+      "texto": "tormentas",
+      "inicio": 25.88,
+      "fin": 26.62
+    },
+    {
+      "texto": "gigantescas.",
+      "inicio": 26.62,
+      "fin": 27.54
+    },
+    {
+      "texto": "La",
+      "inicio": 27.54,
+      "fin": 28.36
+    },
+    {
+      "texto": "NASA",
+      "inicio": 28.36,
+      "fin": 28.64
+    },
+    {
+      "texto": "estudia",
+      "inicio": 28.64,
+      "fin": 29.2
+    },
+    {
+      "texto": "esta",
+      "inicio": 29.2,
+      "fin": 29.44
+    },
+    {
+      "texto": "zona",
+      "inicio": 29.44,
+      "fin": 29.8
+    },
+    {
+      "texto": "porque",
+      "inicio": 29.8,
+      "fin": 30.42
+    },
+    {
+      "texto": "su",
+      "inicio": 30.42,
+      "fin": 30.62
+    },
+    {
+      "texto": "clima",
+      "inicio": 30.62,
+      "fin": 30.96
+    },
+    {
+      "texto": "frío",
+      "inicio": 30.96,
+      "fin": 31.42
+    },
+    {
+      "texto": "y",
+      "inicio": 31.42,
+      "fin": 31.6
+    },
+    {
+      "texto": "sin",
+      "inicio": 31.6,
+      "fin": 31.82
+    },
+    {
+      "texto": "agua",
+      "inicio": 31.82,
+      "fin": 32.06
+    },
+    {
+      "texto": "es",
+      "inicio": 32.06,
+      "fin": 32.62
+    },
+    {
+      "texto": "lo",
+      "inicio": 32.62,
+      "fin": 32.82
+    },
+    {
+      "texto": "más",
+      "inicio": 32.82,
+      "fin": 33.16
+    },
+    {
+      "texto": "parecido",
+      "inicio": 33.16,
+      "fin": 33.64
+    },
+    {
+      "texto": "que",
+      "inicio": 33.64,
+      "fin": 33.84
+    },
+    {
+      "texto": "existe",
+      "inicio": 33.84,
+      "fin": 34.26
+    },
+    {
+      "texto": "a",
+      "inicio": 34.26,
+      "fin": 34.64
+    },
+    {
+      "texto": "estar",
+      "inicio": 34.64,
+      "fin": 34.92
+    },
+    {
+      "texto": "en",
+      "inicio": 34.92,
+      "fin": 35.1
+    },
+    {
+      "texto": "Marte.",
+      "inicio": 35.1,
+      "fin": 35.48
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 36.1,
+      "fin": 36.14
+    },
+    {
+      "texto": "imaginarías",
+      "inicio": 36.14,
+      "fin": 36.96
+    },
+    {
+      "texto": "vivir",
+      "inicio": 36.96,
+      "fin": 37.24
+    },
+    {
+      "texto": "en",
+      "inicio": 37.24,
+      "fin": 37.48
+    },
+    {
+      "texto": "un",
+      "inicio": 37.48,
+      "fin": 37.58
+    },
+    {
+      "texto": "lugar",
+      "inicio": 37.58,
+      "fin": 37.88
+    },
+    {
+      "texto": "donde",
+      "inicio": 37.88,
+      "fin": 38.18
+    },
+    {
+      "texto": "nunca",
+      "inicio": 38.18,
+      "fin": 38.7
+    },
+    {
+      "texto": "llueve?",
+      "inicio": 38.7,
+      "fin": 39.2
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 39.7,
+      "fin": 40.24
+    },
+    {
+      "texto": "para",
+      "inicio": 40.24,
+      "fin": 40.56
+    },
+    {
+      "texto": "más",
+      "inicio": 40.56,
+      "fin": 40.82
+    },
+    {
+      "texto": "así.",
+      "inicio": 40.82,
+      "fin": 41.12
+    }
+  ],
+  "cortes": [
+    0,
+    4.3999999999999995,
+    12.680000000000001,
+    20.119999999999997,
+    27.419999999999998,
+    35.980000000000004
+  ],
+  "duracion": 42.72,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 1,
+    "fuente": 1,
+    "subtitulos": 1,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 0
+  }
+}

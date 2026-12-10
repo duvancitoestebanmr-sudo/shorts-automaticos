@@ -1,0 +1,91 @@
+{
+  "tema": "El lugar más seco del mundo en la Antártida",
+  "titulo": "¡El lugar más seco del planeta está en el hielo! 🧊",
+  "descripcion": "Los Valles Secos de la Antártida son el punto más árido de la Tierra. No ha llovido allí en millones de años debido a sus imponentes montañas y vientos extremos.",
+  "hashtags": [
+    "#antartida,#curiosidades,#datoscuriosos,#ciencia,#planeta"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[impressed] El desierto más seco del planeta está helado.",
+      "rotulo": "EL LUGAR MÁS SECO 🧊",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🧊"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Se llama los Valles Secos de la Antártida y parecen de otro planeta, pero lo que pasa allí es casi imposible.",
+      "rotulo": "VALLES SECOS DE ANTÁRTIDA",
+      "entorno": "cielo",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Sus gigantescas montañas bloquean las nubes y no ha caído ni una gota de lluvia en este lugar.",
+      "rotulo": "TIEMPO SIN LLOVER 🌧️",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 2,
+        "unidad": "millones de años"
+      },
+      "emoji": "🌧️"
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "El viento corre tan fuerte que evapora toda la humedad al instante, superando tormentas gigantescas.",
+      "rotulo": "",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "Huracán 🌀",
+        "valorA": 250,
+        "etiquetaB": "Viento Antártico 🌪️",
+        "valorB": 320,
+        "unidad": "km/h"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[warmly] La NASA estudia esta zona porque su clima frío y sin agua es lo más parecido que existe a estar en Marte.",
+      "rotulo": "¡ES IGUAL A MARTE! 🚀",
+      "entorno": "cerebro",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🚀"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Te imaginarías vivir en un lugar donde nunca llueve? Sígueme para más así.",
+      "rotulo": "¿VIVIRÍAS AQUÍ? ❄️",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🧊"
+    }
+  ]
+}
