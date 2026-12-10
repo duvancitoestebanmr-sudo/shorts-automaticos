@@ -1,0 +1,88 @@
+{
+  "tema": "Por qué las letras del teclado no están en orden alfabético",
+  "titulo": "¿Por qué el teclado no está en orden alfabético? ⌨️",
+  "descripcion": "Las letras de tu teclado no están colocadas al azar. El diseño QWERTY se creó en el siglo XIX para evitar que las máquinas de escribir mecánicas se trabaran al redactar rápido.",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#historia",
+    "#datoscuriosos"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Las letras de tu teclado están desordenadas a propósito.",
+      "rotulo": "TECLADO DESORDENADO ⌨️",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "⌨️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] En las primeras máquinas de escribir el alfabeto sí estaba en orden, pero había un fallo fatal.",
+      "rotulo": "EL DISEÑO ORIGINAL 🔤",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "En 1873 crearon el diseño QWERTY para distanciar las letras más usadas de la época.",
+      "rotulo": "EL NACIMIENTO DE QWERTY 💡",
+      "entorno": "parque",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 1873,
+        "unidad": "año"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Al escribir rápido, las palancas de metal se enganchaban entre sí y frenaban todo el trabajo.",
+      "rotulo": "MÁQUINAS TRABADAS ⚙️",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Hoy tu celular jamás se va a trabar, pero usas una distribución hecha para hacerte escribir más lento.",
+      "rotulo": "DISEÑADO PARA FRENARTE 📱",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[playful] ¿Puedes escribir sin mirar el teclado? Sígueme para más así.",
+      "rotulo": "¿ESCRIBES SIN MIRAR? ⌨️",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "⌨️"
+    }
+  ]
+}

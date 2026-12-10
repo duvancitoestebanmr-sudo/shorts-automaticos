@@ -1,0 +1,536 @@
+{
+  "guion": {
+    "tema": "Por qué las letras del teclado no están en orden alfabético",
+    "titulo": "¿Por qué el teclado no está en orden alfabético? ⌨️",
+    "descripcion": "Las letras de tu teclado no están colocadas al azar. El diseño QWERTY se creó en el siglo XIX para evitar que las máquinas de escribir mecánicas se trabaran al redactar rápido.",
+    "hashtags": [
+      "#curiosidades",
+      "#tecnologia",
+      "#historia",
+      "#datoscuriosos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Las letras de tu teclado están desordenadas a propósito.",
+        "rotulo": "TECLADO DESORDENADO ⌨️",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⌨️"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] En las primeras máquinas de escribir el alfabeto sí estaba en orden, pero había un fallo fatal.",
+        "rotulo": "EL DISEÑO ORIGINAL 🔤",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "En 1873 crearon el diseño QWERTY para distanciar las letras más usadas de la época.",
+        "rotulo": "EL NACIMIENTO DE QWERTY 💡",
+        "entorno": "parque",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 1873,
+          "unidad": "año"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Al escribir rápido, las palancas de metal se enganchaban entre sí y frenaban todo el trabajo.",
+        "rotulo": "MÁQUINAS TRABADAS ⚙️",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Hoy tu celular jamás se va a trabar, pero usas una distribución hecha para hacerte escribir más lento.",
+        "rotulo": "DISEÑADO PARA FRENARTE 📱",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[playful] ¿Puedes escribir sin mirar el teclado? Sígueme para más así.",
+        "rotulo": "¿ESCRIBES SIN MIRAR? ⌨️",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⌨️"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-10T20-16-46.mp3",
+  "palabras": [
+    {
+      "texto": "Las",
+      "inicio": 0,
+      "fin": 0.44
+    },
+    {
+      "texto": "letras",
+      "inicio": 0.44,
+      "fin": 0.8
+    },
+    {
+      "texto": "de",
+      "inicio": 0.8,
+      "fin": 0.96
+    },
+    {
+      "texto": "tu",
+      "inicio": 0.96,
+      "fin": 1.06
+    },
+    {
+      "texto": "teclado",
+      "inicio": 1.06,
+      "fin": 1.44
+    },
+    {
+      "texto": "están",
+      "inicio": 1.44,
+      "fin": 1.74
+    },
+    {
+      "texto": "desordenadas",
+      "inicio": 1.74,
+      "fin": 2.4
+    },
+    {
+      "texto": "a",
+      "inicio": 2.4,
+      "fin": 2.58
+    },
+    {
+      "texto": "propósito.",
+      "inicio": 2.58,
+      "fin": 3.16
+    },
+    {
+      "texto": "En",
+      "inicio": 3.66,
+      "fin": 3.84
+    },
+    {
+      "texto": "las",
+      "inicio": 3.84,
+      "fin": 3.98
+    },
+    {
+      "texto": "primeras",
+      "inicio": 3.98,
+      "fin": 4.36
+    },
+    {
+      "texto": "máquinas",
+      "inicio": 4.36,
+      "fin": 4.76
+    },
+    {
+      "texto": "de",
+      "inicio": 4.76,
+      "fin": 4.92
+    },
+    {
+      "texto": "escribir",
+      "inicio": 4.92,
+      "fin": 5.32
+    },
+    {
+      "texto": "el",
+      "inicio": 5.5,
+      "fin": 5.72
+    },
+    {
+      "texto": "alfabeto",
+      "inicio": 5.72,
+      "fin": 6.26
+    },
+    {
+      "texto": "sí",
+      "inicio": 6.26,
+      "fin": 6.48
+    },
+    {
+      "texto": "estaba",
+      "inicio": 6.48,
+      "fin": 6.78
+    },
+    {
+      "texto": "en",
+      "inicio": 6.78,
+      "fin": 6.94
+    },
+    {
+      "texto": "orden,",
+      "inicio": 6.94,
+      "fin": 7.18
+    },
+    {
+      "texto": "pero",
+      "inicio": 7.48,
+      "fin": 7.8
+    },
+    {
+      "texto": "había",
+      "inicio": 7.8,
+      "fin": 8.06
+    },
+    {
+      "texto": "un",
+      "inicio": 8.06,
+      "fin": 8.24
+    },
+    {
+      "texto": "fallo",
+      "inicio": 8.24,
+      "fin": 8.68
+    },
+    {
+      "texto": "fatal.",
+      "inicio": 8.68,
+      "fin": 9.02
+    },
+    {
+      "texto": "En",
+      "inicio": 9.7,
+      "fin": 9.88
+    },
+    {
+      "texto": "1873",
+      "inicio": 9.88,
+      "fin": 10.94
+    },
+    {
+      "texto": "crearon",
+      "inicio": 10.94,
+      "fin": 11.78
+    },
+    {
+      "texto": "el",
+      "inicio": 11.78,
+      "fin": 11.96
+    },
+    {
+      "texto": "diseño",
+      "inicio": 11.96,
+      "fin": 12.34
+    },
+    {
+      "texto": "QWERTY",
+      "inicio": 12.34,
+      "fin": 12.82
+    },
+    {
+      "texto": "para",
+      "inicio": 12.82,
+      "fin": 13.38
+    },
+    {
+      "texto": "distanciar",
+      "inicio": 13.38,
+      "fin": 13.96
+    },
+    {
+      "texto": "las",
+      "inicio": 13.96,
+      "fin": 14.12
+    },
+    {
+      "texto": "letras",
+      "inicio": 14.12,
+      "fin": 14.46
+    },
+    {
+      "texto": "más",
+      "inicio": 14.46,
+      "fin": 14.76
+    },
+    {
+      "texto": "usadas",
+      "inicio": 14.76,
+      "fin": 15.16
+    },
+    {
+      "texto": "de",
+      "inicio": 15.16,
+      "fin": 15.34
+    },
+    {
+      "texto": "la",
+      "inicio": 15.34,
+      "fin": 15.42
+    },
+    {
+      "texto": "época.",
+      "inicio": 15.42,
+      "fin": 15.72
+    },
+    {
+      "texto": "Al",
+      "inicio": 16.3,
+      "fin": 16.42
+    },
+    {
+      "texto": "escribir",
+      "inicio": 16.42,
+      "fin": 16.8
+    },
+    {
+      "texto": "rápido,",
+      "inicio": 16.8,
+      "fin": 17.12
+    },
+    {
+      "texto": "las",
+      "inicio": 17.54,
+      "fin": 17.64
+    },
+    {
+      "texto": "palancas",
+      "inicio": 17.64,
+      "fin": 18.1
+    },
+    {
+      "texto": "de",
+      "inicio": 18.1,
+      "fin": 18.24
+    },
+    {
+      "texto": "metal",
+      "inicio": 18.24,
+      "fin": 18.46
+    },
+    {
+      "texto": "se",
+      "inicio": 18.46,
+      "fin": 18.64
+    },
+    {
+      "texto": "enganchaban",
+      "inicio": 18.64,
+      "fin": 19.14
+    },
+    {
+      "texto": "entre",
+      "inicio": 19.14,
+      "fin": 19.42
+    },
+    {
+      "texto": "sí",
+      "inicio": 19.42,
+      "fin": 19.66
+    },
+    {
+      "texto": "y",
+      "inicio": 19.66,
+      "fin": 20.02
+    },
+    {
+      "texto": "frenaban",
+      "inicio": 20.02,
+      "fin": 20.48
+    },
+    {
+      "texto": "todo",
+      "inicio": 20.48,
+      "fin": 20.9
+    },
+    {
+      "texto": "el",
+      "inicio": 20.9,
+      "fin": 21.1
+    },
+    {
+      "texto": "trabajo.",
+      "inicio": 21.1,
+      "fin": 21.48
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 22.02,
+      "fin": 22.26
+    },
+    {
+      "texto": "tu",
+      "inicio": 22.26,
+      "fin": 22.36
+    },
+    {
+      "texto": "celular",
+      "inicio": 22.36,
+      "fin": 22.7
+    },
+    {
+      "texto": "jamás",
+      "inicio": 22.7,
+      "fin": 23.2
+    },
+    {
+      "texto": "se",
+      "inicio": 23.2,
+      "fin": 23.3
+    },
+    {
+      "texto": "va",
+      "inicio": 23.3,
+      "fin": 23.4
+    },
+    {
+      "texto": "a",
+      "inicio": 23.4,
+      "fin": 23.46
+    },
+    {
+      "texto": "trabar,",
+      "inicio": 23.46,
+      "fin": 23.74
+    },
+    {
+      "texto": "pero",
+      "inicio": 24.02,
+      "fin": 24.3
+    },
+    {
+      "texto": "usas",
+      "inicio": 24.3,
+      "fin": 24.64
+    },
+    {
+      "texto": "una",
+      "inicio": 24.64,
+      "fin": 24.8
+    },
+    {
+      "texto": "distribución",
+      "inicio": 24.8,
+      "fin": 25.42
+    },
+    {
+      "texto": "hecha",
+      "inicio": 25.42,
+      "fin": 25.74
+    },
+    {
+      "texto": "para",
+      "inicio": 25.74,
+      "fin": 26
+    },
+    {
+      "texto": "hacerte",
+      "inicio": 26,
+      "fin": 26.4
+    },
+    {
+      "texto": "escribir",
+      "inicio": 26.4,
+      "fin": 26.9
+    },
+    {
+      "texto": "más",
+      "inicio": 26.9,
+      "fin": 27.28
+    },
+    {
+      "texto": "lento.",
+      "inicio": 27.28,
+      "fin": 27.66
+    },
+    {
+      "texto": "¿Puedes",
+      "inicio": 27.66,
+      "fin": 28.54
+    },
+    {
+      "texto": "escribir",
+      "inicio": 28.54,
+      "fin": 29
+    },
+    {
+      "texto": "sin",
+      "inicio": 29,
+      "fin": 29.12
+    },
+    {
+      "texto": "mirar",
+      "inicio": 29.12,
+      "fin": 29.42
+    },
+    {
+      "texto": "el",
+      "inicio": 29.42,
+      "fin": 29.5
+    },
+    {
+      "texto": "teclado?",
+      "inicio": 29.5,
+      "fin": 29.94
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 30.2,
+      "fin": 30.64
+    },
+    {
+      "texto": "para",
+      "inicio": 30.64,
+      "fin": 30.82
+    },
+    {
+      "texto": "más",
+      "inicio": 30.82,
+      "fin": 31
+    },
+    {
+      "texto": "así.",
+      "inicio": 31,
+      "fin": 31.24
+    }
+  ],
+  "cortes": [
+    0,
+    3.54,
+    9.58,
+    16.18,
+    21.9,
+    27.54
+  ],
+  "duracion": 32.839999999999996,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 2,
+    "fuente": 3,
+    "subtitulos": 2,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 1
+  }
+}
