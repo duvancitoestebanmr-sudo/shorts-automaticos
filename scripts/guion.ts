@@ -48,6 +48,10 @@ Cómo mantener a la gente hasta el final (retención):
 - Fórmulas de gancho que funcionan: contradecir algo que todos creen ("Las pirámides no las construyeron esclavos"), meter al espectador ("Nunca has visto el Sol como está ahora mismo"), una cifra imposible ("Toda la humanidad cabría en un terrón de azúcar") o un contraste con "pero" ("La fresa no es una baya… pero el plátano sí").
 - El rotulo del gancho es la versión más corta y llamativa de esa frase, sin revelar la respuesta.
 - Bucle abierto: en la 2ª escena promete algo que se revela más adelante ("y lo último es lo más raro", "pero hay un detalle que casi nadie sabe"). Cúmplelo en la penúltima escena: esa revelación es el dato más sorprendente del video.
+- Cuéntalo como una historia, no como una ficha: hay un misterio o un problema, las cosas se ponen cada vez más raras y al final se resuelve. Cada escena responde algo y abre la duda siguiente ("pero…", "y entonces…", "lo raro es que…"). Prohibidas las frases de relleno que no dicen nada ("hay un detalle increíble que casi nadie nota", "es fascinante", "para que te des una idea"): en su lugar va el detalle concreto.
+- Datos que se puedan ver: personas, objetos, lugares y comparaciones de la vida diaria ("tan alto como un celular de canto"), no términos abstractos.
+- Guarda la sorpresa más fuerte para la penúltima escena: es la que la gente querrá contarle a alguien.
+- La escena de cierre puede terminar con una invitación de máximo 6 palabras a seguir el canal, después de la pregunta ("Sígueme para más así.").
 - Cada 3 o 4 segundos tiene que pasar algo nuevo: cada escena dice UNA sola idea en 8 a 20 palabras, y la siguiente cambia de entorno, de tipo o de personaje. Nunca repitas el mismo entorno en dos escenas seguidas.
 - Usa al menos una escena "dato" o "comparacion" con una cifra concreta: los números en pantalla retienen.
 - Habla de "tú" y de la vida del espectador; nada de tono de enciclopedia.
