@@ -14,7 +14,7 @@ const T = [
 ];
 const E = (tipo, voz, rotulo, entorno, emoji) => ({ tipo, voz, rotulo, entorno, personaje: "emoji", accion: "quieto", items: [], comparacion: null, cifra: null, emoji, dibujo: null });
 const horas = ["08:00", "12:00", "19:00"];
-const dia0 = new Date("2026-12-13T12:00:00Z");
+const dia0 = new Date("2026-12-12T12:00:00Z");
 const out = T.map(([tema, emoji, ent, gancho, esc, dato, fuente, tags], i) => ({
   fecha: new Date(dia0.getTime() + Math.floor(i / 3) * 86400000).toISOString().slice(0, 10), hora: horas[i % 3], tema,
   titulo: `${tema}, explicado fácil ${emoji}`,
