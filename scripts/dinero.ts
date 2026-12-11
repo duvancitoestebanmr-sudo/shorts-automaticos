@@ -50,7 +50,7 @@ async function main() {
         gemini: config.vozGemini,
       });
       console.log(`${marca} "${g.tema}": ${voz.duracion.toFixed(1)} s (voz: ${motor})`);
-      const props: PropsVideo = { guion, audio: audioRel, ...voz, estilo: "garabato", apariencia: aparienciaDelVideo(guiones.indexOf(g)) };
+      const props: PropsVideo = { guion, audio: audioRel, ...voz, estilo: "dinero", apariencia: aparienciaDelVideo(guiones.indexOf(g)) };
       const mp4 = path.join(carpeta, "video.mp4");
       await renderizar(props, mp4);
       await rm(path.join("public", audioRel));

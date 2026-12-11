@@ -7,6 +7,7 @@ import { Gancho } from "./Gancho";
 import { Escena2D } from "../auto2d/Escena2D";
 import { EscenaIA } from "../ia/EscenaIA";
 import { EscenaGarabato } from "../garabato/EscenaGarabato";
+import { EscenaDinero } from "../dinero/EscenaDinero";
 import type { Palabra, PropsVideo } from "./tipos";
 
 export const FPS_AUTO = 30;
@@ -206,7 +207,7 @@ const BarraProgreso: React.FC<{ total: number }> = ({ total }) => {
 
 export const VideoAuto: React.FC<PropsVideo> = ({ guion, audio, palabras, cortes, duracion, estilo, apariencia, imagenes }) => {
   const total = Math.round(duracion * FPS_AUTO);
-  const Escena = estilo === "garabato" ? EscenaGarabato : estilo === "2d" ? Escena2D : EscenaAuto; // "ia" y "3d": las escenas sin imagen usan el dibujo 3D
+  const Escena = estilo === "dinero" ? EscenaDinero : estilo === "garabato" ? EscenaGarabato : estilo === "2d" ? Escena2D : EscenaAuto; // "ia" y "3d": las escenas sin imagen usan el dibujo 3D
   return (
     <AparienciaCtx.Provider value={apariencia ?? null}>
     <AbsoluteFill style={{ backgroundColor: "#000", overflow: "hidden" }}>
@@ -218,7 +219,7 @@ export const VideoAuto: React.FC<PropsVideo> = ({ guion, audio, palabras, cortes
             {i > 0 ? <Html5Audio src={staticFile("sfx/whoosh.mp3")} volume={0.35} /> : null}
             <DuracionEscena.Provider value={Math.max(1, hasta - desde)}>
               <Transicion indice={i}>
-                {i === 0 && escena.tipo === "gancho" && !(estilo === "ia" && imagenes?.[i]) && !escena.dibujo ? (
+                {i === 0 && escena.tipo === "gancho" && estilo !== "dinero" && !(estilo === "ia" && imagenes?.[i]) && !escena.dibujo ? (
                   <Gancho escena={escena} titulo={guion.titulo} />
                 ) : escena.dibujo ? (
                   <EscenaGarabato escena={escena} primera={i === 0} indice={i} />

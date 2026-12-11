@@ -736,5 +736,1779 @@
         "dibujo": null
       }
     ]
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "08:00",
+    "tema": "Qué es el IVA",
+    "titulo": "Dinero fácil #10: Qué es el IVA 🧾",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: DIAN: Impuesto sobre las ventas (IVA).",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#iva",
+      "#impuestos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Cada vez que compras algo, ya pagaste un impuesto sin darte cuenta.",
+        "rotulo": "EL IMPUESTO INVISIBLE",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧾",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Se llama IVA: impuesto al valor agregado, y va incluido en el precio de muchos productos y servicios.",
+        "rotulo": "DINERO FÁCIL #10",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧾",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Lo paga el consumidor final, o sea tú, y el vendedor lo entrega a la DIAN.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧾",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "La tarifa general del IVA en Colombia es del 19 %, aunque algunos productos tienen otra tarifa o están excluidos.",
+        "rotulo": "EL DATO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 19,
+          "unidad": "% de IVA"
+        },
+        "emoji": "🧾",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧾",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "12:00",
+    "tema": "Cuenta de ahorros o cuenta corriente",
+    "titulo": "Dinero fácil #11: Cuenta de ahorros o cuenta corriente 🏦",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Superintendencia Financiera de Colombia: productos de depósito.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#cuentadeahorros",
+      "#banco"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Hay dos cuentas que parecen iguales, pero no sirven para lo mismo.",
+        "rotulo": "¿CUÁL ELEGIR?",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏦",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La cuenta de ahorros es para guardar dinero y normalmente reconoce intereses.",
+        "rotulo": "DINERO FÁCIL #11",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏦",
+        "dibujo": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "La cuenta corriente es para mover mucho dinero y pagar con cheques, y normalmente no paga intereses.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [
+          "💰 Ahorros: guardar",
+          "🧾 Corriente: mover plata"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏦",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Antes de abrir cualquiera, pregunta cuánto cobran de cuota de manejo.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏦",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏦",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "19:00",
+    "tema": "Tasa efectiva anual y tasa nominal",
+    "titulo": "Dinero fácil #12: Tasa efectiva anual y tasa nominal 🔎",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Superintendencia Financiera de Colombia: tasas de interés.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#tasadeinteres",
+      "#ahorro"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Dos bancos te ofrecen 12 %, pero uno puede pagarte más que el otro.",
+        "rotulo": "LA LETRA CHIQUITA",
+        "entorno": "cielo",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔎",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La tasa nominal no incluye cada cuánto se suman los intereses.",
+        "rotulo": "DINERO FÁCIL #12",
+        "entorno": "cielo",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔎",
+        "dibujo": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "La tasa efectiva anual sí lo incluye, por eso sirve para comparar.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "cielo",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "❌ Nominal: no cuenta todo",
+          "✅ Efectiva anual: para comparar"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔎",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Para comparar un CDT o un crédito, mira siempre la tasa efectiva anual.",
+        "rotulo": "EL DATO",
+        "entorno": "cielo",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔎",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔎",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-16",
+    "hora": "08:00",
+    "tema": "La prima de servicios",
+    "titulo": "Dinero fácil #13: La prima de servicios 🎁",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Código Sustantivo del Trabajo, artículo 306.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#prima",
+      "#derechoslaborales"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Si trabajas con contrato, diciembre trae un pago extra que te corresponde por ley.",
+        "rotulo": "TU PLATA DE DICIEMBRE",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎁",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Se llama prima de servicios y equivale a un mes de salario por año trabajado.",
+        "rotulo": "DINERO FÁCIL #13",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎁",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Se paga en dos partes: una a mitad de año y otra en diciembre.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎁",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "La de diciembre se debe pagar a más tardar el 20 de diciembre.",
+        "rotulo": "EL DATO",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 20,
+          "unidad": "de diciembre, fecha límite"
+        },
+        "emoji": "🎁",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎁",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-16",
+    "hora": "12:00",
+    "tema": "Las cesantías",
+    "titulo": "Dinero fácil #14: Las cesantías 🏛️",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Código Sustantivo del Trabajo y Ley 52 de 1975.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#cesantias",
+      "#derechoslaborales"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Cada año que trabajas, tu empleador guarda dinero a tu nombre sin que lo sientas.",
+        "rotulo": "AHORRO FORZOSO",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏛️",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Son las cesantías: un mes de salario por cada año trabajado.",
+        "rotulo": "DINERO FÁCIL #14",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏛️",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Se consignan en un fondo, que debe hacerse antes del 14 de febrero de cada año.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏛️",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Además te corresponden intereses sobre las cesantías, del 12 % anual.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 12,
+          "unidad": "% anual de intereses"
+        },
+        "emoji": "🏛️",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏛️",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-16",
+    "hora": "19:00",
+    "tema": "Págate primero a ti",
+    "titulo": "Dinero fácil #15: Págate primero a ti 🐷",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Educación financiera: recomendación general.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#ahorro",
+      "#finanzaspersonales"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "El error de casi todos: ahorrar lo que sobra a fin de mes.",
+        "rotulo": "ANTES DE GASTAR",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐷",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Casi siempre no sobra nada, porque los gastos se estiran para llenar todo el sueldo.",
+        "rotulo": "DINERO FÁCIL #15",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐷",
+        "dibujo": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Mejor aparta tu ahorro apenas recibes el pago, y gasta lo que quede.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [
+          "1️⃣ Primero: tu ahorro",
+          "2️⃣ Después: tus gastos"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐷",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Si puedes, programa una transferencia automática el mismo día que te pagan.",
+        "rotulo": "EL DATO",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐷",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐷",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-17",
+    "hora": "08:00",
+    "tema": "Cómo hacer tu primer presupuesto",
+    "titulo": "Dinero fácil #16: Cómo hacer tu primer presupuesto 📒",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Educación financiera: recomendación general.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#presupuesto",
+      "#finanzaspersonales"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Sabes en qué se te va la plata cada mes?",
+        "rotulo": "SABER A DÓNDE VA TU PLATA",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📒",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Anota tus ingresos y todos tus gastos durante un mes.",
+        "rotulo": "DINERO FÁCIL #16",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📒",
+        "dibujo": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Sepáralos entre gastos fijos, como arriendo, y gastos variables, como salidas.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "🏠 Fijos: arriendo, servicios",
+          "🎉 Variables: salidas, antojos"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📒",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Casi siempre se descubre un gasto que no sabías que tenías.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📒",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📒",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-17",
+    "hora": "12:00",
+    "tema": "Los gastos hormiga",
+    "titulo": "Dinero fácil #17: Los gastos hormiga 🐜",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Cálculo: 5.000 por 30 días.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#gastoshormiga",
+      "#ahorro"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Hay gastos tan pequeños que no los notas, pero se comen tu sueldo.",
+        "rotulo": "PEQUEÑOS GASTOS, GRAN HUECO",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐜",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Son los gastos hormiga: un café, un dulce, una propina, todos los días.",
+        "rotulo": "DINERO FÁCIL #17",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐜",
+        "dibujo": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Parecen poco, pero se repiten y se suman.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "Por día",
+          "valorA": 5000,
+          "etiquetaB": "Al mes",
+          "valorB": 150000,
+          "unidad": "pesos"
+        },
+        "cifra": null,
+        "emoji": "🐜",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Cinco mil pesos diarios son 150.000 pesos al mes.",
+        "rotulo": "EL DATO",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐜",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐜",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-17",
+    "hora": "19:00",
+    "tema": "Bola de nieve o avalancha",
+    "titulo": "Dinero fácil #18: Bola de nieve o avalancha ⛄",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Educación financiera: métodos de pago de deudas.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#deudas",
+      "#finanzaspersonales"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Si tienes varias deudas, el orden en que las pagas cambia todo.",
+        "rotulo": "PAGAR DEUDAS CON ESTRATEGIA",
+        "entorno": "navidad",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⛄",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "En el método bola de nieve pagas primero la deuda más pequeña, para ganar motivación.",
+        "rotulo": "DINERO FÁCIL #18",
+        "entorno": "navidad",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⛄",
+        "dibujo": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "En el método avalancha pagas primero la de mayor tasa de interés, para pagar menos intereses.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "navidad",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [
+          "⛄ Bola de nieve: la más pequeña",
+          "🏔️ Avalancha: la de más interés"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⛄",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Mientras tanto, sigue pagando el mínimo de todas las demás.",
+        "rotulo": "EL DATO",
+        "entorno": "navidad",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⛄",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⛄",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-18",
+    "hora": "08:00",
+    "tema": "El crédito de libranza",
+    "titulo": "Dinero fácil #19: El crédito de libranza 💼",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Ley 1527 de 2012 (libranza).",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#libranza",
+      "#credito"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Hay un préstamo donde la cuota se descuenta antes de que te llegue el sueldo.",
+        "rotulo": "CUOTA DESDE LA NÓMINA",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💼",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Se llama libranza: autorizas que descuenten la cuota directamente de tu nómina o pensión.",
+        "rotulo": "DINERO FÁCIL #19",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💼",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Como el pago es más seguro para el prestamista, suele tener una tasa menor.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💼",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Pero tu sueldo neto baja cada mes, así que revisa cuánto te queda libre.",
+        "rotulo": "EL DATO",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💼",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💼",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-18",
+    "hora": "12:00",
+    "tema": "El gota a gota",
+    "titulo": "Dinero fácil #20: El gota a gota ⚠️",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Código Penal colombiano, artículo 305 (usura).",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#gotaagota",
+      "#seguridad"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Un préstamo rápido, sin papeles y sin preguntas. Ahí está la trampa.",
+        "rotulo": "CUIDADO CON ESTE PRÉSTAMO",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚠️",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Es el gota a gota: dinero prestado por fuera del sistema financiero, con cobros diarios.",
+        "rotulo": "DINERO FÁCIL #20",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚠️",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Suele cobrar intereses altísimos y presionar con amenazas.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚠️",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Cobrar intereses por encima de la tasa de usura es un delito en Colombia.",
+        "rotulo": "EL DATO",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚠️",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚠️",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-18",
+    "hora": "19:00",
+    "tema": "Cómo saber si una entidad está vigilada",
+    "titulo": "Dinero fácil #21: Cómo saber si una entidad está vigilada 🔍",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Superintendencia Financiera de Colombia: entidades vigiladas.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#fraude",
+      "#seguridad"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Antes de entregar tu plata a alguien, verifica una cosa.",
+        "rotulo": "ANTES DE DAR TU PLATA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔍",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Las entidades financieras legales están vigiladas por la Superintendencia Financiera.",
+        "rotulo": "DINERO FÁCIL #21",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔍",
+        "dibujo": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "En su página web puedes consultar si una entidad está autorizada.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [
+          "🔍 Busca en la Superfinanciera",
+          "🚫 Si no aparece, no le des plata"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔍",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Si no aparece, no le des tu dinero.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔍",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔍",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-19",
+    "hora": "08:00",
+    "tema": "El banco nunca te pide tu clave",
+    "titulo": "Dinero fácil #22: El banco nunca te pide tu clave 🔐",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Superintendencia Financiera de Colombia: recomendaciones contra fraudes.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#fraude",
+      "#seguridad"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Te llaman diciendo que son del banco. Casi siempre es una estafa.",
+        "rotulo": "ESTAFA POR LLAMADA",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔐",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "El banco no te pide tu clave, el código que llega a tu celular ni la tarjeta completa.",
+        "rotulo": "DINERO FÁCIL #22",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔐",
+        "dibujo": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Los estafadores crean urgencia para que actúes sin pensar.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [
+          "🚫 Tu clave",
+          "🚫 El código del celular",
+          "🚫 La tarjeta completa"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔐",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Si dudas, cuelga y llama tú al número oficial que sale en tu tarjeta.",
+        "rotulo": "EL DATO",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔐",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔐",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-19",
+    "hora": "12:00",
+    "tema": "Cómo mejorar tu historial crediticio",
+    "titulo": "Dinero fácil #23: Cómo mejorar tu historial crediticio 📈",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Ley 1266 de 2008 (habeas data financiero).",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#historialcrediticio",
+      "#credito"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Hay hábitos sencillos que mejoran tu historial de crédito.",
+        "rotulo": "SUBIR TU PUNTAJE",
+        "entorno": "cielo",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📈",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Paga tus cuotas a tiempo, siempre que puedas.",
+        "rotulo": "DINERO FÁCIL #23",
+        "entorno": "cielo",
+        "personaje": "persona",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📈",
+        "dibujo": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Evita usar todo el cupo de tu tarjeta de crédito.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "cielo",
+        "personaje": "persona",
+        "accion": "saltar",
+        "items": [
+          "✅ Paga a tiempo",
+          "✅ No uses todo el cupo"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📈",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Una deuda pagada a tiempo suma, y una en mora puede perjudicarte por años.",
+        "rotulo": "EL DATO",
+        "entorno": "cielo",
+        "personaje": "persona",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📈",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📈",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-19",
+    "hora": "19:00",
+    "tema": "El deducible de un seguro",
+    "titulo": "Dinero fácil #24: El deducible de un seguro 🛡️",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Superintendencia Financiera de Colombia: seguros.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#seguros",
+      "#finanzaspersonales"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Tienes seguro y aun así tuviste que pagar algo. Eso se llama deducible.",
+        "rotulo": "LO QUE PAGAS TÚ",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛡️",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "El deducible es la parte del daño que pagas tú antes de que el seguro cubra el resto.",
+        "rotulo": "DINERO FÁCIL #24",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛡️",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Un deducible alto suele significar una prima más barata.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛡️",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Antes de contratar, pregunta qué cubre, qué excluye y cuánto es el deducible.",
+        "rotulo": "EL DATO",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛡️",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛡️",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-20",
+    "hora": "08:00",
+    "tema": "Qué hacer con tu prima",
+    "titulo": "Dinero fácil #25: Qué hacer con tu prima 💡",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Educación financiera: recomendación general.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#prima",
+      "#ahorro"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Te llegó la prima. Antes de gastarla, piensa en esto.",
+        "rotulo": "NO LA GASTES SIN PENSAR",
+        "entorno": "navidad",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💡",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Una idea es pagar primero las deudas más caras, como tarjetas con intereses altos.",
+        "rotulo": "DINERO FÁCIL #25",
+        "entorno": "navidad",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💡",
+        "dibujo": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Otra es completar tu fondo de emergencia y dejar una parte para tus gustos.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "navidad",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "💳 Deudas caras primero",
+          "🚨 Tu fondo de emergencia",
+          "🎁 Un gusto al final"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💡",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Repartirla en lugar de gastarla toda evita sorpresas en enero.",
+        "rotulo": "EL DATO",
+        "entorno": "navidad",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💡",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💡",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-20",
+    "hora": "12:00",
+    "tema": "Compras a cuotas",
+    "titulo": "Dinero fácil #26: Compras a cuotas 🛍️",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Superintendencia Financiera de Colombia: crédito de consumo.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#cuotas",
+      "#deudas"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Esa cuota de 50 mil se ve barata. Pero mira el total.",
+        "rotulo": "¿CUÁNTO PAGAS EN TOTAL?",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛍️",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Pregunta si la compra a cuotas tiene intereses y cuántos meses son.",
+        "rotulo": "DINERO FÁCIL #26",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛍️",
+        "dibujo": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Multiplica la cuota por el número de meses para ver cuánto pagarás en total.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [
+          "❓ ¿Hay intereses?",
+          "📅 ¿Cuántos meses?",
+          "🧮 ¿Cuánto es el total?"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛍️",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Si el total es mucho mayor que el precio de contado, esperas o buscas otra opción.",
+        "rotulo": "EL DATO",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛍️",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛍️",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-20",
+    "hora": "19:00",
+    "tema": "El presupuesto de regalos",
+    "titulo": "Dinero fácil #27: El presupuesto de regalos 🎄",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Educación financiera: recomendación general.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#navidad",
+      "#presupuesto"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "La Navidad se acaba, pero las deudas de enero pueden quedarse.",
+        "rotulo": "NAVIDAD SIN SUSTO",
+        "entorno": "navidad",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎄",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Define cuánto puedes gastar en total en regalos y no te pases de ahí.",
+        "rotulo": "DINERO FÁCIL #27",
+        "entorno": "navidad",
+        "personaje": "persona",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎄",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Divide ese tope entre las personas, y usa una lista para no comprar por impulso.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "navidad",
+        "personaje": "persona",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎄",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Un regalo con cariño vale más que uno que te endeuda.",
+        "rotulo": "EL DATO",
+        "entorno": "navidad",
+        "personaje": "persona",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎄",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎄",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-21",
+    "hora": "08:00",
+    "tema": "Qué es una acción",
+    "titulo": "Dinero fácil #28: Qué es una acción 📊",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Bolsa de Valores de Colombia: acciones.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#acciones",
+      "#inversion"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Puedes ser dueño de un pedacito de una empresa grande.",
+        "rotulo": "SER DUEÑO DE UN PEDACITO",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📊",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Eso es una acción: una pequeña parte de la propiedad de una empresa.",
+        "rotulo": "DINERO FÁCIL #28",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📊",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Se compran y se venden en una bolsa de valores, como la de Colombia.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📊",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Su precio puede subir o bajar: puedes ganar, pero también perder dinero.",
+        "rotulo": "EL DATO",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📊",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📊",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-21",
+    "hora": "12:00",
+    "tema": "Qué es un fondo de inversión colectiva",
+    "titulo": "Dinero fácil #29: Qué es un fondo de inversión colectiva 🤝",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Superintendencia Financiera de Colombia: fondos de inversión colectiva.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#fondosdeinversion",
+      "#inversion"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Hay una forma de invertir juntando tu dinero con el de otras personas.",
+        "rotulo": "INVERTIR ENTRE VARIOS",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🤝",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Es un fondo de inversión colectiva: una sociedad administra el dinero de muchos inversionistas.",
+        "rotulo": "DINERO FÁCIL #29",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🤝",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Estos fondos están vigilados por la Superintendencia Financiera.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🤝",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "No te garantizan una rentabilidad: lee el reglamento y los riesgos antes de entrar.",
+        "rotulo": "EL DATO",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🤝",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🤝",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-21",
+    "hora": "19:00",
+    "tema": "Diversificar tu dinero",
+    "titulo": "Dinero fácil #30: Diversificar tu dinero 🧺",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Educación financiera: principio general de inversión.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#diversificar",
+      "#inversion"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Un dicho viejo que también sirve para tu plata.",
+        "rotulo": "NO TODOS LOS HUEVOS EN UNA CANASTA",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧺",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Diversificar es repartir tu dinero en distintas opciones, no ponerlo todo en una sola.",
+        "rotulo": "DINERO FÁCIL #30",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧺",
+        "dibujo": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Así, si una baja, no pierdes todo.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [
+          "🏦 Un poco en CDT",
+          "📊 Un poco en acciones",
+          "🚨 Un poco de reserva"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧺",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Diversificar reduce el riesgo, pero no lo elimina.",
+        "rotulo": "EL DATO",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧺",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧺",
+        "dibujo": null
+      }
+    ]
   }
 ]
