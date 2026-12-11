@@ -307,8 +307,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿Te negaron un derecho fundamental? Existe la tutela.",
-        "rotulo": "¿QUÉ ES LA TUTELA?",
+        "voz": "Te negaron un derecho. Un juez tiene diez días para responderte.",
+        "rotulo": "RESPUESTA EN 10 DÍAS",
         "entorno": "calle",
         "personaje": "persona",
         "accion": "esperar",
@@ -397,8 +397,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿Una entidad no te responde? Usa este derecho.",
-        "rotulo": "¿NO TE RESPONDEN?",
+        "voz": "Una entidad te ignora. La ley la obliga a responderte.",
+        "rotulo": "TE DEBEN RESPUESTA",
         "entorno": "calle",
         "personaje": "persona",
         "accion": "esperar",
@@ -487,8 +487,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿Qué pasa si detienen a alguien ilegalmente?",
-        "rotulo": "¿DETENCIÓN ILEGAL?",
+        "voz": "Si detienen a alguien ilegalmente, un juez debe decidir en 36 horas.",
+        "rotulo": "36 HORAS",
         "entorno": "calle",
         "personaje": "persona",
         "accion": "esperar",
@@ -577,8 +577,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿Sabes qué datos tienen sobre ti?",
-        "rotulo": "¿Y TUS DATOS?",
+        "voz": "Hay empresas con tus datos. Y tienes derecho a corregirlos.",
+        "rotulo": "TUS DATOS, TU DERECHO",
         "entorno": "calle",
         "personaje": "persona",
         "accion": "esperar",
@@ -667,8 +667,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿Por qué en Colombia el poder está repartido?",
-        "rotulo": "EL PODER SE REPARTE",
+        "voz": "En Colombia nadie tiene todo el poder. Y esto lo evita.",
+        "rotulo": "NADIE MANDA SOLO",
         "entorno": "calle",
         "personaje": "persona",
         "accion": "esperar",
@@ -753,8 +753,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿Desde qué edad se puede votar en Colombia?",
-        "rotulo": "¿DESDE QUÉ EDAD?",
+        "voz": "A los dieciocho ya puedes decidir quién gobierna. ¿Lo sabías?",
+        "rotulo": "A LOS 18 DECIDES",
         "entorno": "calle",
         "personaje": "persona",
         "accion": "esperar",
@@ -841,8 +841,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿El voto en blanco sirve para algo?",
-        "rotulo": "¿SIRVE VOTAR EN BLANCO?",
+        "voz": "Tu voto en blanco puede, a veces, repetir una elección.",
+        "rotulo": "EL VOTO QUE REPITE",
         "entorno": "calle",
         "personaje": "persona",
         "accion": "esperar",
@@ -929,8 +929,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿Crees que solo participas cuando votas?",
-        "rotulo": "¿SOLO VOTAR?",
+        "voz": "Votar es lo mínimo. Tienes más poder del que crees.",
+        "rotulo": "MÁS PODER QUE VOTAR",
         "entorno": "calle",
         "personaje": "persona",
         "accion": "esperar",
@@ -1030,8 +1030,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿Se puede sacar a un alcalde antes de tiempo?",
-        "rotulo": "¿SE PUEDE SACAR?",
+        "voz": "Un alcalde no es dueño del puesto. Los ciudadanos pueden sacarlo.",
+        "rotulo": "SACAR AL ALCALDE",
         "entorno": "calle",
         "personaje": "persona",
         "accion": "esperar",
@@ -1118,8 +1118,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿Qué hace de verdad el alcalde de tu municipio?",
-        "rotulo": "¿QUÉ HACE EL ALCALDE?",
+        "voz": "Tu alcalde tiene cuatro años y mucho poder. Mira qué hace de verdad.",
+        "rotulo": "LO QUE HACE TU ALCALDE",
         "entorno": "calle",
         "personaje": "persona",
         "accion": "esperar",
@@ -1223,8 +1223,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿Sabes quién vigila al alcalde?",
-        "rotulo": "¿QUIÉN LO VIGILA?",
+        "voz": "El alcalde no manda solo. Alguien aprueba sus gastos.",
+        "rotulo": "QUIÉN LO VIGILA",
         "entorno": "calle",
         "personaje": "persona",
         "accion": "esperar",
@@ -1311,8 +1311,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿Para qué sirve un gobernador?",
-        "rotulo": "¿QUÉ HACE EL GOBERNADOR?",
+        "voz": "Un gobernador dirige todo un departamento. ¿Y tú sabes quién es el tuyo?",
+        "rotulo": "EL JEFE DEL DEPARTAMENTO",
         "entorno": "calle",
         "personaje": "persona",
         "accion": "esperar",
@@ -1399,8 +1399,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿Has oído hablar de los diputados en Colombia?",
-        "rotulo": "¿DIPUTADOS?",
+        "voz": "Hay diputados en Colombia y casi nadie sabe qué hacen.",
+        "rotulo": "LOS DIPUTADOS",
         "entorno": "calle",
         "personaje": "persona",
         "accion": "esperar",
@@ -1487,8 +1487,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿La Fiscalía puede condenar a alguien?",
-        "rotulo": "¿LA FISCALÍA CONDENA?",
+        "voz": "La Fiscalía acusa, pero no condena. Esta es la diferencia.",
+        "rotulo": "ACUSA, NO CONDENA",
         "entorno": "calle",
         "personaje": "persona",
         "accion": "esperar",
@@ -1577,8 +1577,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿Quién vigila a los funcionarios públicos?",
-        "rotulo": "¿QUIÉN LOS VIGILA?",
+        "voz": "Si un funcionario falla, alguien puede sancionarlo. Ojo: no es la Fiscalía.",
+        "rotulo": "NO ES LA FISCALÍA",
         "entorno": "calle",
         "personaje": "persona",
         "accion": "esperar",
@@ -1665,8 +1665,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿Quién vigila la plata de todos?",
-        "rotulo": "¿Y LA PLATA PÚBLICA?",
+        "voz": "Alguien revisa en qué se gasta la plata pública. ¿Quién?",
+        "rotulo": "LA PLATA DE TODOS",
         "entorno": "calle",
         "personaje": "persona",
         "accion": "esperar",
@@ -1755,8 +1755,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿Quién te orienta si vulneran tus derechos?",
-        "rotulo": "¿QUIÉN TE ORIENTA?",
+        "voz": "Si te vulneran tus derechos, hay una entidad que te orienta.",
+        "rotulo": "AYUDA PARA TUS DERECHOS",
         "entorno": "calle",
         "personaje": "persona",
         "accion": "esperar",
@@ -1845,8 +1845,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿Qué pasa si falta el presidente?",
-        "rotulo": "¿Y SI FALTA?",
+        "voz": "Si el presidente falta, alguien lo reemplaza de inmediato. ¿Quién?",
+        "rotulo": "SI FALTA EL PRESIDENTE",
         "entorno": "calle",
         "personaje": "persona",
         "accion": "esperar",
