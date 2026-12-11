@@ -1,9 +1,57 @@
 [
   {
+    "area": "Animales",
+    "tema": "Los delfines duermen con medio cerebro despierto",
+    "gancho": "Los delfines duermen… pero solo con la mitad del cerebro.",
+    "fecha": "2026-12-11 12:00"
+  },
+  {
+    "area": "Cuerpo humano",
+    "tema": "Por qué se arrugan los dedos en el agua",
+    "gancho": "Tus dedos no se arrugan porque se llenen de agua.",
+    "fecha": "2026-12-11 19:00"
+  },
+  {
+    "area": "Espacio",
+    "tema": "En el espacio los astronautas crecen unos centímetros",
+    "gancho": "En el espacio te volverías más alto.",
+    "fecha": "2026-12-12 08:00"
+  },
+  {
+    "area": "Animales",
+    "tema": "Las jirafas casi no duermen",
+    "gancho": "Hay un animal que vive durmiendo apenas un ratico.",
+    "fecha": "2026-12-12 12:00"
+  },
+  {
+    "area": "Comida",
+    "tema": "Por qué el picante quema si no está caliente",
+    "gancho": "El ají no está caliente, pero tu cerebro cree que sí.",
+    "fecha": "2026-12-12 19:00"
+  },
+  {
+    "area": "Mente",
+    "tema": "Por qué sientes que ya viviste un momento",
+    "gancho": "¿Te ha pasado que esto ya lo viviste?",
+    "fecha": "2026-12-13 08:00"
+  },
+  {
+    "area": "Océano",
+    "tema": "El caballito de mar: el papá es el que queda embarazado",
+    "gancho": "En el mar hay un papá que da a luz.",
+    "fecha": "2026-12-13 12:00"
+  },
+  {
     "fecha": "2026-12-13 19:00",
     "area": "Mente",
     "tema": "Qué pasa en tu cerebro cuando suena tu canción favorita",
     "gancho": "Tu canción favorita le hace a tu cerebro lo mismo que un premio."
+  },
+  {
+    "area": "Cuerpo humano",
+    "tema": "Por qué se te eriza la piel",
+    "gancho": "Tu piel de gallina es un recuerdo de tus antepasados peludos.",
+    "fecha": "2026-12-14 08:00"
   },
   {
     "fecha": "2026-12-14 12:00",
@@ -18,6 +66,12 @@
     "gancho": "Ahora mismo, sin moverte, vas a más de 1.500 kilómetros por hora."
   },
   {
+    "area": "Animales",
+    "tema": "Las huellas del koala se parecen a las humanas",
+    "gancho": "Un koala podría confundir a un detective.",
+    "fecha": "2026-12-15 08:00"
+  },
+  {
     "fecha": "2026-12-15 12:00",
     "area": "Animales",
     "tema": "Los tiburones existen desde antes que los árboles",
@@ -28,6 +82,12 @@
     "area": "Cuerpo humano",
     "tema": "Eres más alto por la mañana que por la noche",
     "gancho": "En la mañana eres más alto que en la noche. Y puedes comprobarlo."
+  },
+  {
+    "area": "Planeta Tierra",
+    "tema": "Colombia tiene miles de especies de orquídeas",
+    "gancho": "Colombia es el país de las orquídeas.",
+    "fecha": "2026-12-16 08:00"
   },
   {
     "fecha": "2026-12-16 12:00",
@@ -42,6 +102,12 @@
     "gancho": "Las pirámides no las construyeron esclavos, como nos contaron en el colegio."
   },
   {
+    "area": "Inventos",
+    "tema": "La nota adhesiva nació de un pegamento que falló",
+    "gancho": "El pegamento era un fracaso… y se volvió famoso.",
+    "fecha": "2026-12-17 08:00"
+  },
+  {
     "fecha": "2026-12-17 12:00",
     "area": "Planeta Tierra",
     "tema": "Por qué el olor a lluvia es tan rico",
@@ -52,6 +118,12 @@
     "area": "Ciencia",
     "tema": "Los átomos están casi vacíos",
     "gancho": "Toda la humanidad cabría en un terrón de azúcar. Y no es broma."
+  },
+  {
+    "area": "Cuerpo humano",
+    "tema": "Por qué te da hipo",
+    "gancho": "El hipo es un error de un músculo que no ves.",
+    "fecha": "2026-12-18 08:00"
   },
   {
     "fecha": "2026-12-18 12:00",
@@ -66,6 +138,12 @@
     "gancho": "En la ciudad te estás perdiendo unas 2.500 estrellas cada noche."
   },
   {
+    "area": "Animales",
+    "tema": "Los elefantes se reconocen en un espejo",
+    "gancho": "Un elefante sabe que el del espejo es él.",
+    "fecha": "2026-12-19 08:00"
+  },
+  {
     "fecha": "2026-12-19 12:00",
     "area": "Inventos",
     "tema": "El velcro se inventó mirando unas semillas pegadas a la ropa",
@@ -76,6 +154,12 @@
     "area": "Mente",
     "tema": "Por qué sueñas cosas que no tienen ningún sentido",
     "gancho": "Tus sueños no tienen sentido porque una parte de tu cerebro se apaga."
+  },
+  {
+    "area": "Mente",
+    "tema": "Por qué una canción se te queda pegada",
+    "gancho": "Esa canción que no sales de repetir tiene explicación.",
+    "fecha": "2026-12-20 08:00"
   },
   {
     "fecha": "2026-12-20 12:00",
@@ -90,6 +174,12 @@
     "gancho": "Cerca de la mitad del oxígeno que respiras no viene de los árboles."
   },
   {
+    "area": "Espacio",
+    "tema": "En Marte el atardecer es azul",
+    "gancho": "En Marte el atardecer es al revés.",
+    "fecha": "2026-12-21 08:00"
+  },
+  {
     "fecha": "2026-12-21 12:00",
     "area": "Espacio",
     "tema": "Hoy es el día más corto del año (pero en Colombia casi no se nota)",
@@ -100,6 +190,12 @@
     "area": "Mente",
     "tema": "Por qué sentimos nostalgia en diciembre",
     "gancho": "Esa nostalgia que sientes en diciembre tiene una explicación."
+  },
+  {
+    "area": "Comida",
+    "tema": "Por qué el pan huele tan bien al hornearse",
+    "gancho": "El olor del pan caliente es pura química.",
+    "fecha": "2026-12-22 08:00"
   },
   {
     "fecha": "2026-12-22 12:00",
@@ -114,6 +210,12 @@
     "gancho": "Para repartir todo en una noche, Papá Noel iría más rápido que un cohete."
   },
   {
+    "area": "Cuerpo humano",
+    "tema": "Tu estómago renueva su capa protectora todo el tiempo",
+    "gancho": "Tu estómago tiene ácido… ¿por qué no se come a sí mismo?",
+    "fecha": "2026-12-23 08:00"
+  },
+  {
     "fecha": "2026-12-23 12:00",
     "area": "Tecnología",
     "tema": "Cómo sabe tu celular dónde estás",
@@ -124,6 +226,12 @@
     "area": "Historia",
     "tema": "Los vikingos llegaron a América siglos antes que Colón",
     "gancho": "Colón no fue el primer europeo en llegar a América."
+  },
+  {
+    "area": "Animales",
+    "tema": "Los gatos no sienten el sabor dulce",
+    "gancho": "Tu gato no sabe a qué sabe un postre.",
+    "fecha": "2026-12-24 08:00"
   },
   {
     "fecha": "2026-12-24 12:00",
@@ -138,6 +246,12 @@
     "gancho": "Cada color de los fuegos artificiales es un metal distinto quemándose."
   },
   {
+    "area": "Planeta Tierra",
+    "tema": "El monte Everest sigue creciendo",
+    "gancho": "La montaña más alta del mundo todavía crece.",
+    "fecha": "2026-12-25 08:00"
+  },
+  {
     "fecha": "2026-12-25 12:00",
     "area": "Cuerpo humano",
     "tema": "Por qué después de comer mucho te da tanto sueño",
@@ -148,6 +262,12 @@
     "area": "Animales",
     "tema": "Los pingüinos le regalan piedras a su pareja",
     "gancho": "Hay pingüinos que conquistan a su pareja con un regalo… una piedra."
+  },
+  {
+    "area": "Historia",
+    "tema": "Oxford enseñaba antes de que existieran los aztecas",
+    "gancho": "Una universidad es más vieja que el imperio azteca.",
+    "fecha": "2026-12-26 08:00"
   },
   {
     "fecha": "2026-12-26 12:00",
@@ -162,6 +282,12 @@
     "gancho": "Uno de los ríos más grandes del mundo no tiene ni un solo puente."
   },
   {
+    "area": "Animales",
+    "tema": "Las abejas bailan para avisar dónde hay flores",
+    "gancho": "Las abejas se dan direcciones bailando.",
+    "fecha": "2026-12-27 08:00"
+  },
+  {
     "fecha": "2026-12-27 12:00",
     "area": "Comida",
     "tema": "Por qué el chocolate te pone de buen humor",
@@ -172,6 +298,12 @@
     "area": "Mente",
     "tema": "Por qué recuerdas canciones de la infancia y no lo que comiste ayer",
     "gancho": "Te sabes canciones de cuando eras niño… pero no qué almorzaste ayer."
+  },
+  {
+    "area": "Tecnología",
+    "tema": "Cómo funciona un código QR",
+    "gancho": "Ese cuadrado raro guarda mucha información.",
+    "fecha": "2026-12-28 08:00"
   },
   {
     "fecha": "2026-12-28 12:00",
@@ -186,6 +318,12 @@
     "gancho": "Hoy vas a caer en una broma… aunque sepas qué día es."
   },
   {
+    "area": "Mente",
+    "tema": "Por qué cuesta tanto levantarse temprano",
+    "gancho": "Tu cuerpo tiene su propio reloj, y no usa alarma.",
+    "fecha": "2026-12-29 08:00"
+  },
+  {
     "fecha": "2026-12-29 12:00",
     "area": "Océano",
     "tema": "En el fondo del mar hay lagos y ríos",
@@ -196,6 +334,12 @@
     "area": "Historia",
     "tema": "Por qué el año empieza el 1 de enero",
     "gancho": "El año no siempre empezó el 1 de enero."
+  },
+  {
+    "area": "Espacio",
+    "tema": "La huella en la Luna puede durar millones de años",
+    "gancho": "En la Luna tus pisadas casi no se borran.",
+    "fecha": "2026-12-30 08:00"
   },
   {
     "fecha": "2026-12-30 12:00",
@@ -210,6 +354,12 @@
     "gancho": "La mayoría abandona sus propósitos antes de febrero. ¿Tú también?"
   },
   {
+    "area": "Cuerpo humano",
+    "tema": "Por qué lloramos de felicidad",
+    "gancho": "Lloras cuando estás feliz… y no es raro.",
+    "fecha": "2026-12-31 08:00"
+  },
+  {
     "fecha": "2026-12-31 12:00",
     "area": "Tradiciones",
     "tema": "Por qué comemos 12 uvas a la medianoche",
@@ -220,5 +370,167 @@
     "area": "Espacio",
     "tema": "Cuánto viajaste alrededor del Sol este año sin moverte",
     "gancho": "Este año viajaste 940 millones de kilómetros sin salir de casa."
+  },
+  {
+    "area": "Navidad",
+    "tema": "El origen de la Novena de Aguinaldos",
+    "gancho": "La novena que rezas tiene siglos de historia.",
+    "fecha": "2027-01-01 08:00"
+  },
+  {
+    "area": "Animales",
+    "tema": "El perezoso nada mejor de lo que camina",
+    "gancho": "El animal más lento tiene un talento escondido.",
+    "fecha": "2027-01-01 12:00"
+  },
+  {
+    "area": "Mente",
+    "tema": "Empezar el año: el efecto del nuevo comienzo",
+    "gancho": "El primero de enero tu cerebro se siente nuevo.",
+    "fecha": "2027-01-01 19:00"
+  },
+  {
+    "area": "Planeta Tierra",
+    "tema": "En enero la Tierra está más cerca del Sol",
+    "gancho": "En enero estamos más cerca del Sol, y no hace más calor.",
+    "fecha": "2027-01-02 08:00"
+  },
+  {
+    "area": "Cuerpo humano",
+    "tema": "Cuántas veces late tu corazón en un día",
+    "gancho": "Tu corazón trabajó muchísimo mientras dormías.",
+    "fecha": "2027-01-02 12:00"
+  },
+  {
+    "area": "Animales",
+    "tema": "Los cuervos usan herramientas",
+    "gancho": "Este pájaro fabrica sus propias herramientas.",
+    "fecha": "2027-01-02 19:00"
+  },
+  {
+    "area": "Comida",
+    "tema": "Por qué el café quita el sueño",
+    "gancho": "El café no te da energía: engaña a tu cerebro.",
+    "fecha": "2027-01-03 08:00"
+  },
+  {
+    "area": "Espacio",
+    "tema": "Por qué las estrellas titilan y los planetas casi no",
+    "gancho": "Así puedes saber si es estrella o planeta.",
+    "fecha": "2027-01-03 12:00"
+  },
+  {
+    "area": "Historia",
+    "tema": "De dónde vienen los nombres de los meses",
+    "gancho": "Septiembre significa siete, pero es el mes nueve.",
+    "fecha": "2027-01-03 19:00"
+  },
+  {
+    "area": "Océano",
+    "tema": "La medusa que puede volver a ser joven",
+    "gancho": "Hay un animal que puede devolver su reloj.",
+    "fecha": "2027-01-04 08:00"
+  },
+  {
+    "area": "Cuerpo humano",
+    "tema": "Por qué estornudas al mirar el sol",
+    "gancho": "Hay gente que estornuda por culpa de la luz.",
+    "fecha": "2027-01-04 12:00"
+  },
+  {
+    "area": "Animales",
+    "tema": "Las ranas que se congelan y reviven",
+    "gancho": "Se congela en invierno y después sigue saltando.",
+    "fecha": "2027-01-04 19:00"
+  },
+  {
+    "area": "Inventos",
+    "tema": "El inventor de las papitas y la leyenda del cliente quejón",
+    "gancho": "Dicen que nacieron por un cliente molesto… ¿será verdad?",
+    "fecha": "2027-01-05 08:00"
+  },
+  {
+    "area": "Mente",
+    "tema": "Por qué procrastinamos",
+    "gancho": "No es pereza: es tu cerebro evitando sentirse mal.",
+    "fecha": "2027-01-05 12:00"
+  },
+  {
+    "area": "Planeta Tierra",
+    "tema": "Caño Cristales: el río de cinco colores",
+    "gancho": "Colombia tiene un río que parece pintado.",
+    "fecha": "2027-01-05 19:00"
+  },
+  {
+    "area": "Tradiciones",
+    "tema": "El Carnaval de Negros y Blancos de Pasto",
+    "gancho": "En enero hay una ciudad donde todos se pintan.",
+    "fecha": "2027-01-06 08:00"
+  },
+  {
+    "area": "Tradiciones",
+    "tema": "De dónde viene la fiesta de Reyes",
+    "gancho": "¿De verdad eran tres reyes?",
+    "fecha": "2027-01-06 12:00"
+  },
+  {
+    "area": "Animales",
+    "tema": "La mariposa saborea con las patas",
+    "gancho": "Hay un animal que prueba la comida pisándola.",
+    "fecha": "2027-01-06 19:00"
+  },
+  {
+    "area": "Cuerpo humano",
+    "tema": "Tienes más bacterias que células tuyas, o casi",
+    "gancho": "Casi la mitad de las células que cargas no son tuyas.",
+    "fecha": "2027-01-07 08:00"
+  },
+  {
+    "area": "Espacio",
+    "tema": "Júpiter es el escudo y también el gigante del sistema solar",
+    "gancho": "En Júpiter caben más de mil Tierras.",
+    "fecha": "2027-01-07 12:00"
+  },
+  {
+    "area": "Comida",
+    "tema": "Por qué las palomitas explotan",
+    "gancho": "Dentro de cada maíz hay una olla a presión.",
+    "fecha": "2027-01-07 19:00"
+  },
+  {
+    "area": "Animales",
+    "tema": "El camaleón no cambia de color solo para esconderse",
+    "gancho": "Te contaron mal por qué cambia de color.",
+    "fecha": "2027-01-08 08:00"
+  },
+  {
+    "area": "Mente",
+    "tema": "Por qué olvidas los nombres",
+    "gancho": "No es mala memoria: es que los nombres no dicen nada.",
+    "fecha": "2027-01-08 12:00"
+  },
+  {
+    "area": "Planeta Tierra",
+    "tema": "Los árboles se avisan cuando hay peligro",
+    "gancho": "Las plantas también mandan alertas.",
+    "fecha": "2027-01-08 19:00"
+  },
+  {
+    "area": "Tecnología",
+    "tema": "Cómo reconoce tu cara el celular",
+    "gancho": "Tu celular te mide la cara.",
+    "fecha": "2027-01-09 08:00"
+  },
+  {
+    "area": "Historia",
+    "tema": "El reloj de arena y cómo se medía el tiempo antes",
+    "gancho": "Antes del reloj, la gente miraba sombras.",
+    "fecha": "2027-01-09 12:00"
+  },
+  {
+    "area": "Cuerpo humano",
+    "tema": "Por qué parpadeas sin darte cuenta",
+    "gancho": "Pasas buena parte del día con los ojos cerrados.",
+    "fecha": "2027-01-09 19:00"
   }
 ]

@@ -23,7 +23,11 @@ export type EscenaGuion = {
   cifra?: { valor: number; unidad: string } | null;
   // con personaje "emoji": el protagonista es este emoji (animales salvajes 🐙🦈🐧 u objetos 🍯🛰️)
   emoji?: string | null;
+  // videos de política: dibujo propio que reemplaza el fondo y el monito
+  dibujo?: DibujoPolitico | null;
 };
+
+export type DibujoPolitico = "congreso" | "publicar" | "debate" | "camaras" | "presidente" | "hundido" | "dosCamaras" | "ley" | "constitucion" | "control" | "votar" | "icono";
 
 export type Guion = {
   tema: string;

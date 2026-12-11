@@ -43,7 +43,7 @@ async function canalTikTok(): Promise<{ organizacion: string; canal: string }> {
   }
   const elegido =
     tiktoks.find((c) => `${c.name ?? ""} ${c.displayName ?? ""}`.toLowerCase().includes(CUENTA)) ??
-    (tiktoks.length === 1 ? tiktoks[0] : undefined);
+    (CUENTA === "curi" && tiktoks.length === 1 ? tiktoks[0] : undefined);
   if (!elegido) {
     throw new Error(tiktoks.length ? `Ningún canal de TikTok en Buffer coincide con "${CUENTA}".` : "No hay ningún canal de TikTok conectado en Buffer.");
   }

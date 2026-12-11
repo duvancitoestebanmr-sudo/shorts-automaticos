@@ -1,0 +1,1919 @@
+[
+  {
+    "fecha": "2026-12-11",
+    "hora": "08:00",
+    "tema": "Qué hace el Congreso",
+    "titulo": "¿Qué hace el Congreso? 🏛️",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 114, 132 y 135.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Sabes qué hace realmente el Congreso?",
+        "rotulo": "¿QUÉ HACE EL CONGRESO?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "congreso"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Está formado por dos cámaras: el Senado y la Cámara de Representantes.",
+        "rotulo": "2 CÁMARAS",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "dosCamaras"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Primero: hace las leyes.",
+        "rotulo": "LEYES",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "ley"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Segundo: puede reformar la Constitución.",
+        "rotulo": "CONSTITUCIÓN",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "constitucion"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Tercero: vigila al Gobierno. Por ejemplo, puede citar a los ministros para que respondan.",
+        "rotulo": "VIGILA AL GOBIERNO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "control"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Y a sus miembros los eliges tú, cada cuatro años. ¿Sabías esto?",
+        "rotulo": "TÚ LOS ELIGES",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "votar"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-11",
+    "hora": "12:00",
+    "tema": "Qué hace el presidente",
+    "titulo": "¿Qué hace el presidente? 🇨🇴",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 115, 189, 190 y 197.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Qué puede hacer un presidente en Colombia?",
+        "rotulo": "¿QUÉ HACE EL PRESIDENTE?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "presidente"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Es jefe de Estado y jefe de Gobierno.",
+        "rotulo": "JEFE DEL PAÍS",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "JEFE DE ESTADO"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🇨🇴",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Dirige las relaciones con otros países.",
+        "rotulo": "OTROS PAÍSES",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "RELACIONES"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌎",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y es el comandante supremo de las Fuerzas Armadas.",
+        "rotulo": "FUERZA PÚBLICA",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "COMANDANTE"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎖️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Gobierna cuatro años, y no hay reelección.",
+        "rotulo": "SIN REELECCIÓN",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "4 AÑOS"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📅",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Qué más quieres saber del presidente?",
+        "rotulo": "TE LEO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "votar"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-11",
+    "hora": "19:00",
+    "tema": "Qué es la Corte Constitucional",
+    "titulo": "¿Qué es la Corte Constitucional? ⚖️",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 239 y 241.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Quién puede tumbar una ley en Colombia?",
+        "rotulo": "¿QUIÉN TUMBA UNA LEY?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "ley"
+      },
+      {
+        "tipo": "escena",
+        "voz": "La Corte Constitucional cuida que se respete la Constitución.",
+        "rotulo": "LA GUARDIANA",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "constitucion"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Si una ley va en contra de ella, la puede dejar sin efecto.",
+        "rotulo": "SIN EFECTO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "LA CORTE DECIDE"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚖️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y cualquier ciudadano puede demandar una ley.",
+        "rotulo": "TÚ PUEDES",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "DEMANDAR"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🙋",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Sus magistrados los elige el Senado, por ocho años.",
+        "rotulo": "8 AÑOS",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "MAGISTRADOS"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧑‍⚖️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Conocías esta Corte?",
+        "rotulo": "¿LA CONOCÍAS?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "congreso"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-12",
+    "hora": "08:00",
+    "tema": "Qué es la tutela",
+    "titulo": "¿Qué es la tutela? 🛡️",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 86.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Te negaron un derecho fundamental? Existe la tutela.",
+        "rotulo": "¿QUÉ ES LA TUTELA?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "TUTELA"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛡️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Sirve para proteger tus derechos fundamentales cuando están en riesgo.",
+        "rotulo": "PROTEGE TUS DERECHOS",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "DERECHOS"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "❤️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "La presentas ante un juez, y no necesitas abogado.",
+        "rotulo": "ANTE UN JUEZ",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "SIN ABOGADO"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧑‍⚖️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "El juez tiene máximo diez días para decidir.",
+        "rotulo": "MÁXIMO 10 DÍAS",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "10 DÍAS"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⏱️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Sabías que podías hacerlo tú?",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "TÚ PUEDES"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🙋",
+        "dibujo": "icono"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-12",
+    "hora": "12:00",
+    "tema": "Derecho de petición",
+    "titulo": "Derecho de petición: úsalo 📝",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 23 (y Ley 1755 de 2015).",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Una entidad no te responde? Usa este derecho.",
+        "rotulo": "¿NO TE RESPONDEN?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "SILENCIO"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🤐",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Se llama derecho de petición.",
+        "rotulo": "DERECHO DE PETICIÓN",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "PETICIÓN"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📝",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Puedes pedir información o soluciones, siempre con respeto.",
+        "rotulo": "PIDE CON RESPETO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "ESCRIBE"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "✉️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Por regla general, tienen quince días hábiles para responder.",
+        "rotulo": "15 DÍAS HÁBILES",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "15 DÍAS"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📅",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿A qué entidad le escribirías?",
+        "rotulo": "TE LEO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "¿A QUIÉN?"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🙋",
+        "dibujo": "icono"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-12",
+    "hora": "19:00",
+    "tema": "Hábeas corpus",
+    "titulo": "¿Qué es el hábeas corpus? 🔓",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 30.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Qué pasa si detienen a alguien ilegalmente?",
+        "rotulo": "¿DETENCIÓN ILEGAL?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "DETENIDO"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🚔",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Existe un recurso llamado hábeas corpus.",
+        "rotulo": "HÁBEAS CORPUS",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "LIBERTAD"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔓",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Se pide ante cualquier juez, y otra persona puede pedirlo por ti.",
+        "rotulo": "ANTE UN JUEZ",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "CUALQUIER JUEZ"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧑‍⚖️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y debe resolverse en máximo treinta y seis horas.",
+        "rotulo": "36 HORAS",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "36 HORAS"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⏱️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guarda este video, puede servirte.",
+        "rotulo": "GUÁRDALO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "GUARDAR"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📌",
+        "dibujo": "icono"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-13",
+    "hora": "08:00",
+    "tema": "Hábeas data",
+    "titulo": "Tus datos son tuyos: hábeas data 🔐",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 15.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Sabes qué datos tienen sobre ti?",
+        "rotulo": "¿Y TUS DATOS?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "TUS DATOS"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🗂️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "El hábeas data es tu derecho a conocerlos.",
+        "rotulo": "HÁBEAS DATA",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "CONOCER"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔍",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "También puedes actualizarlos.",
+        "rotulo": "ACTUALIZAR",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "ACTUALIZAR"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔄",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y corregirlos si están mal, por ejemplo en una central de riesgo.",
+        "rotulo": "CORREGIR",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "CORREGIR"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "✏️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Alguna vez revisaste tus datos?",
+        "rotulo": "TE LEO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "¿YA REVISASTE?"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📱",
+        "dibujo": "icono"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-13",
+    "hora": "12:00",
+    "tema": "Las tres ramas del poder",
+    "titulo": "Las 3 ramas del poder 🌳",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 113.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Por qué en Colombia el poder está repartido?",
+        "rotulo": "EL PODER SE REPARTE",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "3 RAMAS"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌳",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "La rama legislativa hace las leyes.",
+        "rotulo": "LEGISLATIVA",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "dosCamaras"
+      },
+      {
+        "tipo": "escena",
+        "voz": "La rama ejecutiva gobierna.",
+        "rotulo": "EJECUTIVA",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "presidente"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y la rama judicial imparte justicia.",
+        "rotulo": "JUDICIAL",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "JUSTICIA"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚖️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Trabajan separadas, pero colaboran entre sí. ¿Lo sabías?",
+        "rotulo": "SEPARADAS PERO UNIDAS",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "COLABORAN"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🤝",
+        "dibujo": "icono"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-13",
+    "hora": "19:00",
+    "tema": "Quién puede votar",
+    "titulo": "¿Quién puede votar? 🗳️",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 98, 99 y 258.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Desde qué edad se puede votar en Colombia?",
+        "rotulo": "¿DESDE QUÉ EDAD?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "votar"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Desde los dieciocho años, si eres ciudadano colombiano.",
+        "rotulo": "18 AÑOS",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "18"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎂",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Votar es un derecho y también un deber.",
+        "rotulo": "DERECHO Y DEBER",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "TU DEBER"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🤝",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "El voto es secreto: marcas a solas en un cubículo.",
+        "rotulo": "VOTO SECRETO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "SECRETO"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🤫",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya votaste alguna vez?",
+        "rotulo": "TE LEO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "¿YA VOTASTE?"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🙋",
+        "dibujo": "icono"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-14",
+    "hora": "08:00",
+    "tema": "El voto en blanco",
+    "titulo": "¿Para qué sirve el voto en blanco? ⬜",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 258.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿El voto en blanco sirve para algo?",
+        "rotulo": "¿SIRVE VOTAR EN BLANCO?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "EN BLANCO"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⬜",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Sirve para decir que ninguna opción te convence.",
+        "rotulo": "NINGUNO ME CONVENCE",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "NINGUNO"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🤔",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y en algunas elecciones, si es mayoría de los votos válidos, se repiten.",
+        "rotulo": "SE REPITEN",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "OTRA VEZ"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔁",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Pero solo se repiten una vez.",
+        "rotulo": "UNA SOLA VEZ",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "UNA VEZ"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "1️⃣",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Sabías que tenía este poder?",
+        "rotulo": "¿LO SABÍAS?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "votar"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-14",
+    "hora": "12:00",
+    "tema": "Mecanismos de participación",
+    "titulo": "Así puedes participar, además de votar ✋",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 103.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Crees que solo participas cuando votas?",
+        "rotulo": "¿SOLO VOTAR?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "votar"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Con el referendo se aprueban o rechazan normas.",
+        "rotulo": "REFERENDO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "SÍ O NO"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📜",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Con la consulta popular te preguntan sobre un tema importante.",
+        "rotulo": "CONSULTA POPULAR",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "TE PREGUNTAN"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "❓",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "En el cabildo abierto hablas directamente con tus autoridades locales.",
+        "rotulo": "CABILDO ABIERTO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "HABLAS TÚ"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🗣️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y los ciudadanos también pueden proponer leyes.",
+        "rotulo": "PROPONER LEYES",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "ley"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Cuál no conocías?",
+        "rotulo": "TE LEO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "¿CUÁL?"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🙋",
+        "dibujo": "icono"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-14",
+    "hora": "19:00",
+    "tema": "La revocatoria del mandato",
+    "titulo": "¿Se puede sacar a un alcalde? 🗳️",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 103 y 259.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Se puede sacar a un alcalde antes de tiempo?",
+        "rotulo": "¿SE PUEDE SACAR?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "ALCALDÍA"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏙️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Sí. Se llama revocatoria del mandato.",
+        "rotulo": "REVOCATORIA",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "REVOCATORIA"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔚",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "También aplica para los gobernadores.",
+        "rotulo": "Y GOBERNADORES",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "DEPARTAMENTO"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🗺️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Quien los elige les impone el programa que presentaron.",
+        "rotulo": "SU PROGRAMA",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "CUMPLIR"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📋",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "La deciden los ciudadanos en las urnas. ¿Lo sabías?",
+        "rotulo": "DECIDEN LOS CIUDADANOS",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "votar"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "08:00",
+    "tema": "Qué hace un alcalde",
+    "titulo": "¿Qué hace un alcalde? 🏙️",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 314 y 315.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Qué hace de verdad el alcalde de tu municipio?",
+        "rotulo": "¿QUÉ HACE EL ALCALDE?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "MUNICIPIO"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏙️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Dirige la administración y representa al municipio.",
+        "rotulo": "DIRIGE",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "ADMINISTRA"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧭",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Es la primera autoridad de policía del municipio.",
+        "rotulo": "ORDEN PÚBLICO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "ORDEN"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🚓",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y presenta proyectos al concejo municipal.",
+        "rotulo": "PRESENTA PROYECTOS",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "PROYECTOS"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📋",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Gobierna cuatro años, sin reelección inmediata.",
+        "rotulo": "4 AÑOS",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "4 AÑOS"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📅",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Qué le pedirías al tuyo?",
+        "rotulo": "TE LEO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "¿QUÉ PIDES?"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🙋",
+        "dibujo": "icono"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "12:00",
+    "tema": "Qué hace el concejo municipal",
+    "titulo": "¿Qué hace el concejo municipal? 🏢",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 312 y 313.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Sabes quién vigila al alcalde?",
+        "rotulo": "¿QUIÉN LO VIGILA?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "CONTROL"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔍",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "El concejo municipal, elegido por votación popular.",
+        "rotulo": "CONCEJO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "CONCEJO"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏢",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Tiene entre siete y veintiún integrantes, según la población.",
+        "rotulo": "DE 7 A 21",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "CONCEJALES"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "👥",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Aprueba el plan de desarrollo, los impuestos y los gastos locales.",
+        "rotulo": "PLAN E IMPUESTOS",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "APRUEBA"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💰",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Conoces a algún concejal?",
+        "rotulo": "¿CONOCES UNO?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "votar"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "19:00",
+    "tema": "Qué hace un gobernador",
+    "titulo": "¿Qué hace un gobernador? 🗺️",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 303 y 305.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Para qué sirve un gobernador?",
+        "rotulo": "¿QUÉ HACE EL GOBERNADOR?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "DEPARTAMENTO"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🗺️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Dirige la administración de todo el departamento.",
+        "rotulo": "DIRIGE",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "ADMINISTRA"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧭",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Representa al presidente en temas de orden público.",
+        "rotulo": "ORDEN PÚBLICO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "ORDEN"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🚓",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "E impulsa el desarrollo de su territorio.",
+        "rotulo": "DESARROLLO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "OBRAS"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛣️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Lo eliges por cuatro años. ¿Sabes quién es el tuyo?",
+        "rotulo": "¿QUIÉN ES EL TUYO?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "votar"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-16",
+    "hora": "08:00",
+    "tema": "Qué es la asamblea departamental",
+    "titulo": "¿Qué es la asamblea departamental? 👥",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 299 y 300.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Has oído hablar de los diputados en Colombia?",
+        "rotulo": "¿DIPUTADOS?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "DIPUTADOS"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "👥",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Forman la asamblea de cada departamento.",
+        "rotulo": "LA ASAMBLEA",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "ASAMBLEA"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏢",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Aprueban normas llamadas ordenanzas.",
+        "rotulo": "ORDENANZAS",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "NORMAS"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📜",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "También hacen control político a la gobernación.",
+        "rotulo": "CONTROL",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "VIGILAN"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔍",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Son entre once y treinta y uno. ¿Lo sabías?",
+        "rotulo": "DE 11 A 31",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "votar"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-16",
+    "hora": "12:00",
+    "tema": "Qué hace la Fiscalía",
+    "titulo": "¿Qué hace la Fiscalía? 🔎",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 249 y 250.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿La Fiscalía puede condenar a alguien?",
+        "rotulo": "¿LA FISCALÍA CONDENA?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "FISCALÍA"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔎",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "No. Su trabajo es investigar los delitos.",
+        "rotulo": "INVESTIGA",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "INVESTIGAR"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🕵️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Lleva los casos ante los jueces, y ellos deciden.",
+        "rotulo": "DECIDEN LOS JUECES",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "EL JUEZ"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧑‍⚖️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Al Fiscal General lo elige la Corte Suprema, por cuatro años.",
+        "rotulo": "4 AÑOS",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "FISCAL"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📅",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tenías clara la diferencia?",
+        "rotulo": "¿LO SABÍAS?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "JUSTICIA"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚖️",
+        "dibujo": "icono"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-16",
+    "hora": "19:00",
+    "tema": "Qué hace la Procuraduría",
+    "titulo": "¿Qué hace la Procuraduría? 👀",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 275 y 277.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Quién vigila a los funcionarios públicos?",
+        "rotulo": "¿QUIÉN LOS VIGILA?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "VIGILAR"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "👀",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "La Procuraduría vigila que cumplan la Constitución y las leyes.",
+        "rotulo": "PROCURADURÍA",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "constitucion"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Puede investigarlos y sancionarlos por faltas disciplinarias.",
+        "rotulo": "SANCIONES",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "DISCIPLINA"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📋",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y defiende los intereses de la sociedad.",
+        "rotulo": "LA SOCIEDAD",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "TODOS"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "👥",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿La confundías con la Fiscalía?",
+        "rotulo": "NO ES LA FISCALÍA",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "¿CUÁL ES?"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🤔",
+        "dibujo": "icono"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-17",
+    "hora": "08:00",
+    "tema": "Qué hace la Contraloría",
+    "titulo": "¿Qué hace la Contraloría? 💰",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 267.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Quién vigila la plata de todos?",
+        "rotulo": "¿Y LA PLATA PÚBLICA?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "DINERO"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💰",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "La Contraloría General de la República.",
+        "rotulo": "CONTRALORÍA",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "CONTRALORÍA"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏢",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Revisa cómo se manejan los recursos y bienes públicos.",
+        "rotulo": "REVISA LAS CUENTAS",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "CUENTAS"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧾",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "También a los particulares que manejan dinero público.",
+        "rotulo": "PRIVADOS TAMBIÉN",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "CONTROL"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔍",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿En qué quisieras que se invirtiera mejor?",
+        "rotulo": "TE LEO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "¿EN QUÉ?"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🙋",
+        "dibujo": "icono"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-17",
+    "hora": "12:00",
+    "tema": "Qué hace el Defensor del Pueblo",
+    "titulo": "¿Qué hace el Defensor del Pueblo? 🤝",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 281 y 282.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Quién te orienta si vulneran tus derechos?",
+        "rotulo": "¿QUIÉN TE ORIENTA?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "DEFENSOR"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🤝",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "El Defensor del Pueblo promueve los derechos humanos.",
+        "rotulo": "DERECHOS HUMANOS",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "DERECHOS"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "❤️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Orienta a las personas sobre cómo defenderlos.",
+        "rotulo": "ORIENTA",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "ORIENTA"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧭",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y puede presentar tutelas y hábeas corpus.",
+        "rotulo": "PUEDE ACTUAR",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "TUTELAS"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛡️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Sabías que podías acudir a la Defensoría?",
+        "rotulo": "¿LO SABÍAS?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "ACUDE"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🙋",
+        "dibujo": "icono"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-17",
+    "hora": "19:00",
+    "tema": "Para qué sirve el vicepresidente",
+    "titulo": "¿Para qué sirve el vicepresidente? 🔄",
+    "descripcion": "Explicado fácil. Fuente: Constitución Política de Colombia, artículos 202.",
+    "hashtags": [
+      "#colombia",
+      "#politica",
+      "#explicadofacil",
+      "#aprende"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Qué pasa si falta el presidente?",
+        "rotulo": "¿Y SI FALTA?",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "presidente"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Lo reemplaza el vicepresidente.",
+        "rotulo": "VICEPRESIDENTE",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "REEMPLAZO"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔄",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Se elige el mismo día y en la misma fórmula que el presidente.",
+        "rotulo": "MISMA FÓRMULA",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null,
+        "dibujo": "votar"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Lo reemplaza en faltas temporales o definitivas.",
+        "rotulo": "TEMPORAL O DEFINITIVA",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "CUANDO FALTE"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⏱️",
+        "dibujo": "icono"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Y su periodo es el mismo. ¿Lo sabías?",
+        "rotulo": "MISMO PERIODO",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "4 AÑOS"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📅",
+        "dibujo": "icono"
+      }
+    ]
+  }
+]

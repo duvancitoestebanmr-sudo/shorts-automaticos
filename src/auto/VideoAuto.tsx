@@ -218,8 +218,10 @@ export const VideoAuto: React.FC<PropsVideo> = ({ guion, audio, palabras, cortes
             {i > 0 ? <Html5Audio src={staticFile("sfx/whoosh.mp3")} volume={0.35} /> : null}
             <DuracionEscena.Provider value={Math.max(1, hasta - desde)}>
               <Transicion indice={i}>
-                {i === 0 && escena.tipo === "gancho" && !(estilo === "ia" && imagenes?.[i]) ? (
+                {i === 0 && escena.tipo === "gancho" && !(estilo === "ia" && imagenes?.[i]) && !escena.dibujo ? (
                   <Gancho escena={escena} titulo={guion.titulo} />
+                ) : escena.dibujo ? (
+                  <EscenaGarabato escena={escena} primera={i === 0} indice={i} />
                 ) : estilo === "ia" && imagenes?.[i] ? (
                   <EscenaIA escena={escena} imagen={imagenes[i]!} primera={i === 0} indice={i} />
                 ) : (

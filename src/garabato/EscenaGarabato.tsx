@@ -9,6 +9,7 @@ import { Chispas, Comparacion2D, ROTACION, camara } from "../auto2d/Escena2D";
 import type { EscenaGuion } from "../auto/tipos";
 import { Dibujo, PAPEL, PISO_G } from "./Dibujos";
 import { Mascotita, Monito } from "./Monitos";
+import { Politica } from "./Politica";
 import { EmojiProtagonista } from "../auto/EmojiProtagonista";
 
 export const EscenaGarabato: React.FC<{ escena: EscenaGuion; primera: boolean; indice?: number }> = ({ escena, primera, indice = 0 }) => {
@@ -51,8 +52,10 @@ export const EscenaGarabato: React.FC<{ escena: EscenaGuion; primera: boolean; i
             </filter>
           </defs>
           <g filter={`url(#${id})`}>
-            <Dibujo entorno={escena.entorno} t={t} />
-            {cierre ? (
+            {escena.dibujo ? null : <Dibujo entorno={escena.entorno} t={t} />}
+            {escena.dibujo ? (
+              <Politica dibujo={escena.dibujo} t={t} emoji={escena.emoji} texto={escena.items[0]} />
+            ) : cierre ? (
               <>
                 <g transform={`translate(330 ${PISO_G}) scale(1.05)`}>
                   <Monito t={t} accion="quieto" entorno={escena.entorno} ola />
@@ -78,14 +81,14 @@ export const EscenaGarabato: React.FC<{ escena: EscenaGuion; primera: boolean; i
               </g>
             ) : null}
           </g>
-          {escena.tipo === "lista" || dato ? <Chispas t={t} /> : null}
+          {!escena.dibujo && (escena.tipo === "lista" || dato) ? <Chispas t={t} /> : null}
         </svg>
-        {escena.personaje === "emoji" && escena.emoji ? (
+        {!escena.dibujo && escena.personaje === "emoji" && escena.emoji ? (
           <EmojiProtagonista emoji={escena.emoji} t={t} accion={cierre ? "saltar" : escena.accion} avance={k} x={cierre ? 800 : apartado ? 800 : 540} piso={PISO_G} tam={cierre ? 280 : apartado ? 240 : 400} />
         ) : null}
       </AbsoluteFill>
       {escena.rotulo ? <Sticker text={escena.rotulo} top={210} size={escena.rotulo.length > 26 ? 88 : 104} instant={primera} delay={primera ? 0 : 6} /> : null}
-      {dato ? <Cifra valor={escena.cifra!.valor} unidad={escena.cifra!.unidad} /> : null}
+      {dato && !escena.dibujo ? <Cifra valor={escena.cifra!.valor} unidad={escena.cifra!.unidad} /> : null}
       {escena.tipo === "lista"
         ? escena.items.slice(0, 4).map((item, i, arr) => (
             <Pill key={item} text={item} x={540} y={560 + i * 140} delay={Math.round(((i + 0.5) / arr.length) * durationInFrames * 0.85)} color="acento" />
@@ -93,7 +96,7 @@ export const EscenaGarabato: React.FC<{ escena: EscenaGuion; primera: boolean; i
         : null}
       {cierre ? (
         <>
-          <Corazones />
+          {escena.dibujo ? null : <Corazones />}
           <Sticker text="Cuéntamelo en los comentarios 👇" top={1720} delay={Math.round(durationInFrames * 0.4)} size={58} color="#ffffff" rotate={0} />
         </>
       ) : null}
