@@ -16,7 +16,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Hay una forma de que el banco te pague por prestarle tu plata: el CDT.",
+        "voz": "El banco te puede pagar por prestarle tu plata. Se llama CDT.",
         "rotulo": "BANCO QUE TE PAGA",
         "entorno": "casa",
         "personaje": "emoji",
@@ -98,7 +98,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿Qué pasa con tu plata si el banco quiebra?",
+        "voz": "Si tu banco quiebra mañana, ¿pierdes tu plata? Un seguro te protege hasta cierto monto.",
         "rotulo": "¿Y SI QUIEBRA EL BANCO?",
         "entorno": "casa",
         "personaje": "emoji",
@@ -180,7 +180,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "¿Por qué con la misma plata cada año te alcanza para menos?",
+        "voz": "Tu plata quieta pierde valor cada año, y casi no lo notas.",
         "rotulo": "¿TE ALCANZA MENOS?",
         "entorno": "calle",
         "personaje": "emoji",
@@ -262,7 +262,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "La tarjeta de crédito no es tu plata: es un préstamo.",
+        "voz": "Con la tarjeta de crédito no gastas tu plata: gastas la del banco.",
         "rotulo": "NO ES TU PLATA",
         "entorno": "casa",
         "personaje": "emoji",
@@ -344,7 +344,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Antes de invertir, casi todos los expertos recomiendan primero esto.",
+        "voz": "Antes de invertir un solo peso, haz esto primero.",
         "rotulo": "ANTES DE INVERTIR",
         "entorno": "casa",
         "personaje": "emoji",
@@ -426,7 +426,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Hay una fuerza que hace crecer el dinero casi sola: el interés compuesto.",
+        "voz": "Un millón al 10 % anual se vuelve casi 2,6 millones en diez años. ¿Cómo?",
         "rotulo": "LA FUERZA DEL DINERO",
         "entorno": "casa",
         "personaje": "emoji",
@@ -508,7 +508,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Una regla sencilla para repartir tu sueldo: 50, 30 y 20.",
+        "voz": "Si no sabes en qué se va tu sueldo, usa esta regla.",
         "rotulo": "REPARTE TU SUELDO",
         "entorno": "casa",
         "personaje": "emoji",
@@ -590,7 +590,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Cada vez que mueves tu plata en el banco, te cobran un impuesto: el 4x1000.",
+        "voz": "Cada vez que mueves tu plata, te cobran un impuesto. En una cuenta puedes evitarlo.",
         "rotulo": "TE COBRAN SIN AVISAR",
         "entorno": "calle",
         "personaje": "emoji",
@@ -672,7 +672,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Los bancos revisan algo antes de prestarte: tu historial de crédito.",
+        "voz": "Antes de prestarte, el banco te revisa. Esto es lo que mira.",
         "rotulo": "LO QUE REVISA EL BANCO",
         "entorno": "casa",
         "personaje": "emoji",

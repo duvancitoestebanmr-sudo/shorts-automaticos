@@ -15,7 +15,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Todos creen que solo usamos el 10 % del cerebro. Pero es mentira.",
+        "voz": "Llevas años creyendo que solo usas el 10 % de tu cerebro. Mira esto.",
         "rotulo": "¿10 % DEL CEREBRO?",
         "entorno": "cerebro",
         "personaje": "emoji",
@@ -83,7 +83,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Dicen que el rojo enfurece a los toros. Pero es mentira.",
+        "voz": "Te enseñaron que el rojo enfurece a los toros. Mira lo que de verdad los provoca.",
         "rotulo": "¿EL ROJO ENFURECE?",
         "entorno": "parque",
         "personaje": "emoji",
@@ -151,7 +151,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Dicen que un pez dorado solo recuerda tres segundos. Pero es falso.",
+        "voz": "Seguro te dijeron que un pez dorado olvida todo en tres segundos. Esto lo desmiente.",
         "rotulo": "¿3 SEGUNDOS DE MEMORIA?",
         "entorno": "oceano",
         "personaje": "emoji",
@@ -219,7 +219,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te dijeron que tronarte los dedos te da artritis. Pero no es cierto.",
+        "voz": "Te dijeron que tronarte los dedos da artritis. Un médico lo puso a prueba durante años.",
         "rotulo": "¿TRONAR LOS DEDOS?",
         "entorno": "casa",
         "personaje": "emoji",
@@ -303,7 +303,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Seguro te prohibieron nadar justo después de comer. Pero no hay evidencia.",
+        "voz": "Te prohibieron nadar justo después de comer. ¿Era en serio?",
         "rotulo": "¿ESPERAR 30 MINUTOS?",
         "entorno": "oceano",
         "personaje": "emoji",
@@ -387,7 +387,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te dijeron que afeitarte hace crecer el vello más grueso. Pero es falso.",
+        "voz": "Te dijeron que afeitarte engruesa el vello. Esto es lo que pasa de verdad.",
         "rotulo": "¿AFEITAR ENGRUESA?",
         "entorno": "casa",
         "personaje": "emoji",
@@ -455,7 +455,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Seguro creíste que los murciélagos son ciegos. Pero es mentira.",
+        "voz": "Llevas años creyendo que los murciélagos son ciegos. Mira cómo se orientan de noche.",
         "rotulo": "¿MURCIÉLAGOS CIEGOS?",
         "entorno": "noche",
         "personaje": "emoji",
@@ -523,7 +523,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Dicen que la Gran Muralla se ve desde el espacio. Pero es falso.",
+        "voz": "Todos dicen que la Gran Muralla se ve desde el espacio. Veamos si es cierto.",
         "rotulo": "¿SE VE DESDE EL ESPACIO?",
         "entorno": "espacio",
         "personaje": "emoji",
@@ -591,7 +591,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Dicen que un rayo nunca cae dos veces en el mismo lugar. Pero es mentira.",
+        "voz": "Dicen que un rayo nunca cae dos veces en el mismo sitio. Un edificio famoso lo desmiente.",
         "rotulo": "¿UN RAYO NO REPITE?",
         "entorno": "cielo",
         "personaje": "emoji",
@@ -675,7 +675,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Todos creen que los camellos guardan agua en la joroba. Pero es falso.",
+        "voz": "Todos creen que los camellos guardan agua en la joroba. ¿Y si fuera otra cosa?",
         "rotulo": "¿AGUA EN LA JOROBA?",
         "entorno": "parque",
         "personaje": "emoji",
@@ -743,7 +743,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Dicen que las vacas tienen cuatro estómagos. Pero eso no es exacto.",
+        "voz": "Dicen que las vacas tienen cuatro estómagos. La verdad es distinta.",
         "rotulo": "¿4 ESTÓMAGOS?",
         "entorno": "parque",
         "personaje": "emoji",
@@ -827,7 +827,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te dijeron que dormir con el pelo mojado te da gripa. Pero es falso.",
+        "voz": "Te dijeron que dormir con el pelo mojado te da gripa. Esto es lo que la causa de verdad.",
         "rotulo": "¿PELO MOJADO = GRIPA?",
         "entorno": "casa",
         "personaje": "emoji",
@@ -895,7 +895,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Dicen que el azúcar vuelve hiperactivos a los niños. Pero la ciencia dice que no.",
+        "voz": "Dicen que el azúcar vuelve hiperactivos a los niños. Los estudios dicen otra cosa.",
         "rotulo": "¿AZÚCAR = HIPERACTIVIDAD?",
         "entorno": "cocina",
         "personaje": "emoji",
@@ -963,7 +963,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Todos creen que los perros ven en blanco y negro. Pero es falso.",
+        "voz": "Todos creen que los perros ven en blanco y negro. Mira cómo ven en realidad.",
         "rotulo": "¿PERROS EN BLANCO Y NEGRO?",
         "entorno": "parque",
         "personaje": "emoji",
@@ -1031,7 +1031,7 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te enseñaron que Colón demostró que la Tierra es redonda. Pero es falso.",
+        "voz": "Te enseñaron que Colón demostró que la Tierra es redonda. Pero alguien lo calculó hace más de dos mil años.",
         "rotulo": "¿COLÓN Y LA TIERRA?",
         "entorno": "espacio",
         "personaje": "emoji",
