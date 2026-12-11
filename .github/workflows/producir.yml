@@ -83,6 +83,7 @@ jobs:
           if-no-files-found: ignore
 
       - name: Guardar historial
+        if: always()
         run: |
           git config user.name "produccion-automatica"
           git config user.email "produccion-automatica@users.noreply.github.com"
