@@ -7,6 +7,8 @@ import path from "node:path";
 import { generarVoz } from "./voz";
 import { renderizar } from "./render";
 import { programarTikTok } from "./tiktok";
+import { asegurarGuiones } from "./serie";
+import { DINERO } from "./series";
 import type { Guion, PropsVideo } from "../src/auto/tipos";
 import { aparienciaDelVideo } from "../src/auto/apariencia-dia";
 
@@ -19,6 +21,7 @@ const cuando = (g: Programado) => new Date(`${g.fecha}T${g.hora}:00-05:00`);
 async function main() {
   if (process.env.TIKTOK_CUENTA !== "sofichar") throw new Error('Falta TIKTOK_CUENTA="sofichar": no se publica en otra cuenta.');
   const config = JSON.parse(await readFile("produccion/config.json", "utf8"));
+  if (!process.argv.includes("--probar")) await asegurarGuiones(DINERO);
   const guiones = await leer<Programado[]>("dinero/guiones.json", []);
   const historial = await leer<Registro[]>("dinero/historial.json", []);
   const probar = process.argv.indexOf("--probar");

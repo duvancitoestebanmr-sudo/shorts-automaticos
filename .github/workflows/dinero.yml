@@ -38,6 +38,7 @@ jobs:
       - name: Crear y programar
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           TIKTOK_CUENTA: sofichar
@@ -53,9 +54,9 @@ jobs:
       - name: Guardar historial
         if: always()
         run: |
-          [ -f dinero/historial.json ] || exit 0
+          [ -f dinero/historial.json ] || [ -f dinero/guiones.json ] || exit 0
           git config user.name "produccion-automatica"
           git config user.email "produccion-automatica@users.noreply.github.com"
-          git add dinero/historial.json
+          git add dinero/*.json
           git diff --cached --quiet || git commit -m "Dinero programado: $(date -u +%Y-%m-%d\ %H:%M)"
           git pull --rebase --autostash && git push
