@@ -13,18 +13,19 @@ const T = [
  ["Tu historial crediticio", "📋", "casa", "Los bancos revisan algo antes de prestarte: tu historial de crédito.", ["Registra si pagas a tiempo tus deudas.", "Se guarda en centrales de riesgo, como Datacrédito y TransUnion."], "Tienes derecho a consultar tu historial y a pedir que corrijan errores.", "Ley 1266 de 2008 (habeas data financiero)", ["#datacredito", "#credito"]],
 ];
 const E = (tipo, voz, rotulo, entorno, emoji) => ({ tipo, voz, rotulo, entorno, personaje: "emoji", accion: "quieto", items: [], comparacion: null, cifra: null, emoji, dibujo: null });
+const ROT = ["BANCO QUE TE PAGA","¿Y SI QUIEBRA EL BANCO?","¿TE ALCANZA MENOS?","NO ES TU PLATA","ANTES DE INVERTIR","LA FUERZA DEL DINERO","REPARTE TU SUELDO","TE COBRAN SIN AVISAR","LO QUE REVISA EL BANCO"];
 const horas = ["08:00", "12:00", "19:00"];
 const dia0 = new Date("2026-12-12T12:00:00Z");
 const out = T.map(([tema, emoji, ent, gancho, esc, dato, fuente, tags], i) => ({
   fecha: new Date(dia0.getTime() + Math.floor(i / 3) * 86400000).toISOString().slice(0, 10), hora: horas[i % 3], tema,
-  titulo: `${tema}, explicado fácil ${emoji}`,
+  titulo: `Dinero fácil #${i + 1}: ${tema} ${emoji}`,
   descripcion: `Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: ${fuente}.`,
   hashtags: ["#dineroparaprincipiantes", "#finanzas", "#colombia", "#aprende", ...tags],
   escenas: [
-    E("gancho", gancho, tema.toUpperCase(), ent, emoji),
-    ...esc.map((v, k) => E("escena", v, k === 0 ? "ASÍ FUNCIONA" : "A TENER EN CUENTA", ent, emoji)),
+    E("gancho", gancho, ROT[i], ent, emoji),
+    ...esc.map((v, k) => E("escena", v, k === 0 ? `DINERO FÁCIL #${i + 1}` : "A TENER EN CUENTA", ent, emoji)),
     E("dato", dato, "EL DATO", ent, emoji),
-    E("cierre", "Guárdalo y compártelo con alguien que lo necesite.", "COMPÁRTELO", ent, emoji),
+    E("cierre", "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.", "¿YA LO SABÍAS?", ent, emoji),
   ],
 }));
 writeFileSync(new URL("./guiones.json", import.meta.url), JSON.stringify(out, null, 2));

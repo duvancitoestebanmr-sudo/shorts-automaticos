@@ -3,7 +3,7 @@
     "fecha": "2026-12-12",
     "hora": "08:00",
     "tema": "Qué es un CDT",
-    "titulo": "Qué es un CDT, explicado fácil 🏦",
+    "titulo": "Dinero fácil #1: Qué es un CDT 🏦",
     "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Superintendencia Financiera de Colombia: CDT.",
     "hashtags": [
       "#dineroparaprincipiantes",
@@ -17,7 +17,7 @@
       {
         "tipo": "gancho",
         "voz": "Hay una forma de que el banco te pague por prestarle tu plata: el CDT.",
-        "rotulo": "QUÉ ES UN CDT",
+        "rotulo": "BANCO QUE TE PAGA",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -30,7 +30,7 @@
       {
         "tipo": "escena",
         "voz": "Es un certificado de depósito a término: dejas tu dinero quieto por un plazo fijo.",
-        "rotulo": "ASÍ FUNCIONA",
+        "rotulo": "DINERO FÁCIL #1",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -68,8 +68,8 @@
       },
       {
         "tipo": "cierre",
-        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
-        "rotulo": "COMPÁRTELO",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -85,7 +85,7 @@
     "fecha": "2026-12-12",
     "hora": "12:00",
     "tema": "Cómo te protege Fogafín",
-    "titulo": "Cómo te protege Fogafín, explicado fácil 🛡️",
+    "titulo": "Dinero fácil #2: Cómo te protege Fogafín 🛡️",
     "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Fogafín: seguro de depósitos.",
     "hashtags": [
       "#dineroparaprincipiantes",
@@ -99,7 +99,7 @@
       {
         "tipo": "gancho",
         "voz": "¿Qué pasa con tu plata si el banco quiebra?",
-        "rotulo": "CÓMO TE PROTEGE FOGAFÍN",
+        "rotulo": "¿Y SI QUIEBRA EL BANCO?",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -112,7 +112,7 @@
       {
         "tipo": "escena",
         "voz": "En Colombia existe un seguro de depósitos que administra Fogafín.",
-        "rotulo": "ASÍ FUNCIONA",
+        "rotulo": "DINERO FÁCIL #2",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -150,8 +150,8 @@
       },
       {
         "tipo": "cierre",
-        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
-        "rotulo": "COMPÁRTELO",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -167,7 +167,7 @@
     "fecha": "2026-12-12",
     "hora": "19:00",
     "tema": "Qué es la inflación",
-    "titulo": "Qué es la inflación, explicado fácil 📈",
+    "titulo": "Dinero fácil #3: Qué es la inflación 📈",
     "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: DANE: IPC y inflación anual.",
     "hashtags": [
       "#dineroparaprincipiantes",
@@ -181,7 +181,7 @@
       {
         "tipo": "gancho",
         "voz": "¿Por qué con la misma plata cada año te alcanza para menos?",
-        "rotulo": "QUÉ ES LA INFLACIÓN",
+        "rotulo": "¿TE ALCANZA MENOS?",
         "entorno": "calle",
         "personaje": "emoji",
         "accion": "quieto",
@@ -194,7 +194,7 @@
       {
         "tipo": "escena",
         "voz": "Se llama inflación: los precios suben con el tiempo.",
-        "rotulo": "ASÍ FUNCIONA",
+        "rotulo": "DINERO FÁCIL #3",
         "entorno": "calle",
         "personaje": "emoji",
         "accion": "quieto",
@@ -232,8 +232,8 @@
       },
       {
         "tipo": "cierre",
-        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
-        "rotulo": "COMPÁRTELO",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
         "entorno": "calle",
         "personaje": "emoji",
         "accion": "quieto",
@@ -249,7 +249,7 @@
     "fecha": "2026-12-13",
     "hora": "08:00",
     "tema": "La tarjeta de crédito",
-    "titulo": "La tarjeta de crédito, explicado fácil 💳",
+    "titulo": "Dinero fácil #4: La tarjeta de crédito 💳",
     "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Superintendencia Financiera: tasa de usura.",
     "hashtags": [
       "#dineroparaprincipiantes",
@@ -263,7 +263,7 @@
       {
         "tipo": "gancho",
         "voz": "La tarjeta de crédito no es tu plata: es un préstamo.",
-        "rotulo": "LA TARJETA DE CRÉDITO",
+        "rotulo": "NO ES TU PLATA",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -276,7 +276,7 @@
       {
         "tipo": "escena",
         "voz": "Si pagas todo antes de la fecha límite, normalmente no pagas intereses.",
-        "rotulo": "ASÍ FUNCIONA",
+        "rotulo": "DINERO FÁCIL #4",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -314,8 +314,8 @@
       },
       {
         "tipo": "cierre",
-        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
-        "rotulo": "COMPÁRTELO",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -331,7 +331,7 @@
     "fecha": "2026-12-13",
     "hora": "12:00",
     "tema": "El fondo de emergencia",
-    "titulo": "El fondo de emergencia, explicado fácil 🚨",
+    "titulo": "Dinero fácil #5: El fondo de emergencia 🚨",
     "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Educación financiera: recomendación general.",
     "hashtags": [
       "#dineroparaprincipiantes",
@@ -345,7 +345,7 @@
       {
         "tipo": "gancho",
         "voz": "Antes de invertir, casi todos los expertos recomiendan primero esto.",
-        "rotulo": "EL FONDO DE EMERGENCIA",
+        "rotulo": "ANTES DE INVERTIR",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -358,7 +358,7 @@
       {
         "tipo": "escena",
         "voz": "Un fondo de emergencia: dinero guardado para imprevistos.",
-        "rotulo": "ASÍ FUNCIONA",
+        "rotulo": "DINERO FÁCIL #5",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -396,8 +396,8 @@
       },
       {
         "tipo": "cierre",
-        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
-        "rotulo": "COMPÁRTELO",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -413,7 +413,7 @@
     "fecha": "2026-12-13",
     "hora": "19:00",
     "tema": "El interés compuesto",
-    "titulo": "El interés compuesto, explicado fácil 🌱",
+    "titulo": "Dinero fácil #6: El interés compuesto 🌱",
     "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Cálculo: 1.000.000 por 1,1 elevado a la 10.",
     "hashtags": [
       "#dineroparaprincipiantes",
@@ -427,7 +427,7 @@
       {
         "tipo": "gancho",
         "voz": "Hay una fuerza que hace crecer el dinero casi sola: el interés compuesto.",
-        "rotulo": "EL INTERÉS COMPUESTO",
+        "rotulo": "LA FUERZA DEL DINERO",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -440,7 +440,7 @@
       {
         "tipo": "escena",
         "voz": "Ganas intereses sobre tu dinero y también sobre los intereses que ya ganaste.",
-        "rotulo": "ASÍ FUNCIONA",
+        "rotulo": "DINERO FÁCIL #6",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -478,8 +478,8 @@
       },
       {
         "tipo": "cierre",
-        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
-        "rotulo": "COMPÁRTELO",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -495,7 +495,7 @@
     "fecha": "2026-12-14",
     "hora": "08:00",
     "tema": "La regla 50/30/20",
-    "titulo": "La regla 50/30/20, explicado fácil 🧮",
+    "titulo": "Dinero fácil #7: La regla 50/30/20 🧮",
     "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Elizabeth Warren y Amelia Warren Tyagi, All Your Worth (2005).",
     "hashtags": [
       "#dineroparaprincipiantes",
@@ -509,7 +509,7 @@
       {
         "tipo": "gancho",
         "voz": "Una regla sencilla para repartir tu sueldo: 50, 30 y 20.",
-        "rotulo": "LA REGLA 50/30/20",
+        "rotulo": "REPARTE TU SUELDO",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -522,7 +522,7 @@
       {
         "tipo": "escena",
         "voz": "El 50 % para lo necesario, como arriendo, comida y transporte.",
-        "rotulo": "ASÍ FUNCIONA",
+        "rotulo": "DINERO FÁCIL #7",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -560,8 +560,8 @@
       },
       {
         "tipo": "cierre",
-        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
-        "rotulo": "COMPÁRTELO",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -577,7 +577,7 @@
     "fecha": "2026-12-14",
     "hora": "12:00",
     "tema": "El 4x1000",
-    "titulo": "El 4x1000, explicado fácil 🏧",
+    "titulo": "Dinero fácil #8: El 4x1000 🏧",
     "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Estatuto Tributario: Gravamen a los Movimientos Financieros.",
     "hashtags": [
       "#dineroparaprincipiantes",
@@ -591,7 +591,7 @@
       {
         "tipo": "gancho",
         "voz": "Cada vez que mueves tu plata en el banco, te cobran un impuesto: el 4x1000.",
-        "rotulo": "EL 4X1000",
+        "rotulo": "TE COBRAN SIN AVISAR",
         "entorno": "calle",
         "personaje": "emoji",
         "accion": "quieto",
@@ -604,7 +604,7 @@
       {
         "tipo": "escena",
         "voz": "Es el 0,4 % de cada retiro o transferencia.",
-        "rotulo": "ASÍ FUNCIONA",
+        "rotulo": "DINERO FÁCIL #8",
         "entorno": "calle",
         "personaje": "emoji",
         "accion": "quieto",
@@ -642,8 +642,8 @@
       },
       {
         "tipo": "cierre",
-        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
-        "rotulo": "COMPÁRTELO",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
         "entorno": "calle",
         "personaje": "emoji",
         "accion": "quieto",
@@ -659,7 +659,7 @@
     "fecha": "2026-12-14",
     "hora": "19:00",
     "tema": "Tu historial crediticio",
-    "titulo": "Tu historial crediticio, explicado fácil 📋",
+    "titulo": "Dinero fácil #9: Tu historial crediticio 📋",
     "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Ley 1266 de 2008 (habeas data financiero).",
     "hashtags": [
       "#dineroparaprincipiantes",
@@ -673,7 +673,7 @@
       {
         "tipo": "gancho",
         "voz": "Los bancos revisan algo antes de prestarte: tu historial de crédito.",
-        "rotulo": "TU HISTORIAL CREDITICIO",
+        "rotulo": "LO QUE REVISA EL BANCO",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -686,7 +686,7 @@
       {
         "tipo": "escena",
         "voz": "Registra si pagas a tiempo tus deudas.",
-        "rotulo": "ASÍ FUNCIONA",
+        "rotulo": "DINERO FÁCIL #9",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -724,8 +724,8 @@
       },
       {
         "tipo": "cierre",
-        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
-        "rotulo": "COMPÁRTELO",
+        "voz": "¿Ya lo sabías? Comenta SÍ o NO y guárdalo para no olvidarlo. Mañana, otro dato que te ahorra plata.",
+        "rotulo": "¿YA LO SABÍAS?",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",

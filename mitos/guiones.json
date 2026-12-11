@@ -3,8 +3,8 @@
     "fecha": "2026-12-12",
     "hora": "09:00",
     "tema": "Mito: Solo usamos el 10 % del cerebro",
-    "titulo": "Mito o realidad: solo usamos el 10 % del cerebro 🧠",
-    "descripcion": "Mitos vs. realidad. Usamos todo el cerebro, solo que no todas las zonas a la vez. Fuente: Neurociencia: estudios de imágenes cerebrales.",
+    "titulo": "Mito #1: solo usamos el 10 % del cerebro, ¿cierto o falso? 🧠",
+    "descripcion": "Mitos vs. realidad #1. Usamos todo el cerebro, no solo una parte. Fuente: Neurociencia: estudios de imágenes cerebrales.",
     "hashtags": [
       "#mitos",
       "#mitosvsrealidad",
@@ -15,8 +15,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te mintieron toda la vida: solo usamos el 10 % del cerebro.",
-        "rotulo": "MITO",
+        "voz": "Todos creen que solo usamos el 10 % del cerebro. Pero es mentira.",
+        "rotulo": "¿10 % DEL CEREBRO?",
         "entorno": "cerebro",
         "personaje": "emoji",
         "accion": "quieto",
@@ -28,8 +28,8 @@
       },
       {
         "tipo": "escena",
-        "voz": "La verdad: Usamos todo el cerebro, solo que no todas las zonas a la vez.",
-        "rotulo": "REALIDAD",
+        "voz": "Usamos todo el cerebro, no solo una parte.",
+        "rotulo": "MITO #1: FALSO",
         "entorno": "cerebro",
         "personaje": "emoji",
         "accion": "quieto",
@@ -40,9 +40,9 @@
         "dibujo": null
       },
       {
-        "tipo": "dato",
-        "voz": "Incluso dormido, tu cerebro sigue trabajando en casi todas sus áreas.",
-        "rotulo": "EL DATO",
+        "tipo": "escena",
+        "voz": "Incluso mientras duermes, casi todas sus zonas siguen trabajando.",
+        "rotulo": "¿POR QUÉ?",
         "entorno": "cerebro",
         "personaje": "emoji",
         "accion": "quieto",
@@ -54,7 +54,7 @@
       },
       {
         "tipo": "cierre",
-        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "voz": "¿Tú lo creías? Comenta SÍ o NO, y quédate para el siguiente mito.",
         "rotulo": "¿LO CREÍAS?",
         "entorno": "cerebro",
         "personaje": "emoji",
@@ -71,8 +71,8 @@
     "fecha": "2026-12-12",
     "hora": "14:00",
     "tema": "Mito: Los toros se enfurecen con el color rojo",
-    "titulo": "Mito o realidad: los toros se enfurecen con el color rojo 🐂",
-    "descripcion": "Mitos vs. realidad. Los toros no distinguen bien el rojo. Fuente: Biología: visión de los bovinos.",
+    "titulo": "Mito #2: los toros se enfurecen con el color rojo, ¿cierto o falso? 🐂",
+    "descripcion": "Mitos vs. realidad #2. Los toros no distinguen bien el rojo. Fuente: Biología: visión de los bovinos.",
     "hashtags": [
       "#mitos",
       "#mitosvsrealidad",
@@ -83,8 +83,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te mintieron toda la vida: los toros se enfurecen con el color rojo.",
-        "rotulo": "MITO",
+        "voz": "Dicen que el rojo enfurece a los toros. Pero es mentira.",
+        "rotulo": "¿EL ROJO ENFURECE?",
         "entorno": "parque",
         "personaje": "emoji",
         "accion": "quieto",
@@ -96,8 +96,8 @@
       },
       {
         "tipo": "escena",
-        "voz": "La verdad: Los toros no distinguen bien el rojo.",
-        "rotulo": "REALIDAD",
+        "voz": "Los toros no distinguen bien el rojo.",
+        "rotulo": "MITO #2: FALSO",
         "entorno": "parque",
         "personaje": "emoji",
         "accion": "quieto",
@@ -108,9 +108,9 @@
         "dibujo": null
       },
       {
-        "tipo": "dato",
-        "voz": "Lo que los provoca es el movimiento de la capa, no su color.",
-        "rotulo": "EL DATO",
+        "tipo": "escena",
+        "voz": "Lo que los provoca es el movimiento de la capa.",
+        "rotulo": "¿POR QUÉ?",
         "entorno": "parque",
         "personaje": "emoji",
         "accion": "quieto",
@@ -122,7 +122,7 @@
       },
       {
         "tipo": "cierre",
-        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "voz": "¿Tú lo creías? Comenta SÍ o NO, y quédate para el siguiente mito.",
         "rotulo": "¿LO CREÍAS?",
         "entorno": "parque",
         "personaje": "emoji",
@@ -139,8 +139,8 @@
     "fecha": "2026-12-12",
     "hora": "20:00",
     "tema": "Mito: Los peces dorados tienen memoria de tres segundos",
-    "titulo": "Mito o realidad: los peces dorados tienen memoria de tres segundos 🐠",
-    "descripcion": "Mitos vs. realidad. Pueden recordar cosas durante meses. Fuente: Estudios de aprendizaje en peces.",
+    "titulo": "Mito #3: los peces dorados tienen memoria de tres segundos, ¿cierto o falso? 🐠",
+    "descripcion": "Mitos vs. realidad #3. Pueden recordar cosas durante meses. Fuente: Estudios de aprendizaje en peces.",
     "hashtags": [
       "#mitos",
       "#mitosvsrealidad",
@@ -151,8 +151,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te mintieron toda la vida: los peces dorados tienen memoria de tres segundos.",
-        "rotulo": "MITO",
+        "voz": "Dicen que un pez dorado solo recuerda tres segundos. Pero es falso.",
+        "rotulo": "¿3 SEGUNDOS DE MEMORIA?",
         "entorno": "oceano",
         "personaje": "emoji",
         "accion": "quieto",
@@ -164,8 +164,8 @@
       },
       {
         "tipo": "escena",
-        "voz": "La verdad: Pueden recordar cosas durante meses.",
-        "rotulo": "REALIDAD",
+        "voz": "Pueden recordar cosas durante meses.",
+        "rotulo": "MITO #3: FALSO",
         "entorno": "oceano",
         "personaje": "emoji",
         "accion": "quieto",
@@ -176,9 +176,9 @@
         "dibujo": null
       },
       {
-        "tipo": "dato",
-        "voz": "Hay estudios donde aprendieron horarios de comida y a pasar por laberintos.",
-        "rotulo": "EL DATO",
+        "tipo": "escena",
+        "voz": "En estudios aprendieron horarios de comida y hasta a pasar por laberintos.",
+        "rotulo": "¿POR QUÉ?",
         "entorno": "oceano",
         "personaje": "emoji",
         "accion": "quieto",
@@ -190,7 +190,7 @@
       },
       {
         "tipo": "cierre",
-        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "voz": "¿Tú lo creías? Comenta SÍ o NO, y quédate para el siguiente mito.",
         "rotulo": "¿LO CREÍAS?",
         "entorno": "oceano",
         "personaje": "emoji",
@@ -207,8 +207,8 @@
     "fecha": "2026-12-13",
     "hora": "09:00",
     "tema": "Mito: Tronarte los dedos causa artritis",
-    "titulo": "Mito o realidad: tronarte los dedos causa artritis 🖐️",
-    "descripcion": "Mitos vs. realidad. No hay pruebas de que cause artritis. Fuente: Estudio del Dr. Donald Unger.",
+    "titulo": "Mito #4: tronarte los dedos causa artritis, ¿cierto o falso? 🖐️",
+    "descripcion": "Mitos vs. realidad #4. No hay pruebas de que cause artritis. Fuente: Estudio del Dr. Donald Unger.",
     "hashtags": [
       "#mitos",
       "#mitosvsrealidad",
@@ -219,8 +219,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te mintieron toda la vida: tronarte los dedos causa artritis.",
-        "rotulo": "MITO",
+        "voz": "Te dijeron que tronarte los dedos te da artritis. Pero no es cierto.",
+        "rotulo": "¿TRONAR LOS DEDOS?",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -232,8 +232,21 @@
       },
       {
         "tipo": "escena",
-        "voz": "La verdad: No hay pruebas de que cause artritis.",
-        "rotulo": "REALIDAD",
+        "voz": "No hay pruebas de que cause artritis.",
+        "rotulo": "MITO #4: FALSO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🖐️",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Un médico se tronó los dedos de una sola mano durante años para comprobarlo.",
+        "rotulo": "¿POR QUÉ?",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -245,20 +258,23 @@
       },
       {
         "tipo": "dato",
-        "voz": "Un médico se tronó los dedos de una sola mano durante más de 60 años y no tuvo artritis en ninguna.",
+        "voz": "Mira este número.",
         "rotulo": "EL DATO",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
         "items": [],
         "comparacion": null,
-        "cifra": null,
+        "cifra": {
+          "valor": 60,
+          "unidad": "años tronándose una mano"
+        },
         "emoji": "🖐️",
         "dibujo": null
       },
       {
         "tipo": "cierre",
-        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "voz": "¿Tú lo creías? Comenta SÍ o NO, y quédate para el siguiente mito.",
         "rotulo": "¿LO CREÍAS?",
         "entorno": "casa",
         "personaje": "emoji",
@@ -275,8 +291,8 @@
     "fecha": "2026-12-13",
     "hora": "14:00",
     "tema": "Mito: Hay que esperar 30 minutos después de comer para nadar",
-    "titulo": "Mito o realidad: hay que esperar 30 minutos después de comer para nadar 🏊",
-    "descripcion": "Mitos vs. realidad. No hay evidencia de que sea peligroso. Fuente: Cruz Roja: recomendaciones de natación.",
+    "titulo": "Mito #5: hay que esperar 30 minutos después de comer para nadar, ¿cierto o falso? 🏊",
+    "descripcion": "Mitos vs. realidad #5. No hay evidencia de que sea peligroso. Fuente: Cruz Roja: recomendaciones de natación.",
     "hashtags": [
       "#mitos",
       "#mitosvsrealidad",
@@ -287,8 +303,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te mintieron toda la vida: hay que esperar 30 minutos después de comer para nadar.",
-        "rotulo": "MITO",
+        "voz": "Seguro te prohibieron nadar justo después de comer. Pero no hay evidencia.",
+        "rotulo": "¿ESPERAR 30 MINUTOS?",
         "entorno": "oceano",
         "personaje": "emoji",
         "accion": "quieto",
@@ -300,8 +316,21 @@
       },
       {
         "tipo": "escena",
-        "voz": "La verdad: No hay evidencia de que sea peligroso.",
-        "rotulo": "REALIDAD",
+        "voz": "No hay evidencia de que sea peligroso.",
+        "rotulo": "MITO #5: FALSO",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏊",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Lo importante es no nadar con malestar o cansancio extremo.",
+        "rotulo": "¿POR QUÉ?",
         "entorno": "oceano",
         "personaje": "emoji",
         "accion": "quieto",
@@ -313,20 +342,23 @@
       },
       {
         "tipo": "dato",
-        "voz": "Lo importante es no nadar con malestar o cansancio extremo.",
+        "voz": "Mira este número.",
         "rotulo": "EL DATO",
         "entorno": "oceano",
         "personaje": "emoji",
         "accion": "quieto",
         "items": [],
         "comparacion": null,
-        "cifra": null,
+        "cifra": {
+          "valor": 30,
+          "unidad": "minutos que nadie necesita esperar"
+        },
         "emoji": "🏊",
         "dibujo": null
       },
       {
         "tipo": "cierre",
-        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "voz": "¿Tú lo creías? Comenta SÍ o NO, y quédate para el siguiente mito.",
         "rotulo": "¿LO CREÍAS?",
         "entorno": "oceano",
         "personaje": "emoji",
@@ -343,8 +375,8 @@
     "fecha": "2026-12-13",
     "hora": "20:00",
     "tema": "Mito: Afeitarse hace que el vello salga más grueso",
-    "titulo": "Mito o realidad: afeitarse hace que el vello salga más grueso 🪒",
-    "descripcion": "Mitos vs. realidad. El vello no cambia al afeitarlo. Fuente: Dermatología: estudios sobre el vello.",
+    "titulo": "Mito #6: afeitarse hace que el vello salga más grueso, ¿cierto o falso? 🪒",
+    "descripcion": "Mitos vs. realidad #6. El vello no cambia al afeitarlo. Fuente: Dermatología: estudios sobre el vello.",
     "hashtags": [
       "#mitos",
       "#mitosvsrealidad",
@@ -355,8 +387,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te mintieron toda la vida: afeitarse hace que el vello salga más grueso.",
-        "rotulo": "MITO",
+        "voz": "Te dijeron que afeitarte hace crecer el vello más grueso. Pero es falso.",
+        "rotulo": "¿AFEITAR ENGRUESA?",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -368,8 +400,8 @@
       },
       {
         "tipo": "escena",
-        "voz": "La verdad: El vello no cambia al afeitarlo.",
-        "rotulo": "REALIDAD",
+        "voz": "El vello no cambia al afeitarlo.",
+        "rotulo": "MITO #6: FALSO",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -380,9 +412,9 @@
         "dibujo": null
       },
       {
-        "tipo": "dato",
+        "tipo": "escena",
         "voz": "Solo parece más grueso porque la punta queda cortada y sin la parte fina.",
-        "rotulo": "EL DATO",
+        "rotulo": "¿POR QUÉ?",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -394,7 +426,7 @@
       },
       {
         "tipo": "cierre",
-        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "voz": "¿Tú lo creías? Comenta SÍ o NO, y quédate para el siguiente mito.",
         "rotulo": "¿LO CREÍAS?",
         "entorno": "casa",
         "personaje": "emoji",
@@ -411,8 +443,8 @@
     "fecha": "2026-12-14",
     "hora": "09:00",
     "tema": "Mito: Los murciélagos son ciegos",
-    "titulo": "Mito o realidad: los murciélagos son ciegos 🦇",
-    "descripcion": "Mitos vs. realidad. Los murciélagos sí ven. Fuente: Zoología: murciélagos y ecolocalización.",
+    "titulo": "Mito #7: los murciélagos son ciegos, ¿cierto o falso? 🦇",
+    "descripcion": "Mitos vs. realidad #7. Los murciélagos sí ven. Fuente: Zoología: murciélagos y ecolocalización.",
     "hashtags": [
       "#mitos",
       "#mitosvsrealidad",
@@ -423,8 +455,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te mintieron toda la vida: los murciélagos son ciegos.",
-        "rotulo": "MITO",
+        "voz": "Seguro creíste que los murciélagos son ciegos. Pero es mentira.",
+        "rotulo": "¿MURCIÉLAGOS CIEGOS?",
         "entorno": "noche",
         "personaje": "emoji",
         "accion": "quieto",
@@ -436,8 +468,8 @@
       },
       {
         "tipo": "escena",
-        "voz": "La verdad: Los murciélagos sí ven.",
-        "rotulo": "REALIDAD",
+        "voz": "Los murciélagos sí ven.",
+        "rotulo": "MITO #7: FALSO",
         "entorno": "noche",
         "personaje": "emoji",
         "accion": "quieto",
@@ -448,9 +480,9 @@
         "dibujo": null
       },
       {
-        "tipo": "dato",
+        "tipo": "escena",
         "voz": "Además usan el sonido para orientarse de noche, y algunos ven muy bien.",
-        "rotulo": "EL DATO",
+        "rotulo": "¿POR QUÉ?",
         "entorno": "noche",
         "personaje": "emoji",
         "accion": "quieto",
@@ -462,7 +494,7 @@
       },
       {
         "tipo": "cierre",
-        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "voz": "¿Tú lo creías? Comenta SÍ o NO, y quédate para el siguiente mito.",
         "rotulo": "¿LO CREÍAS?",
         "entorno": "noche",
         "personaje": "emoji",
@@ -479,8 +511,8 @@
     "fecha": "2026-12-14",
     "hora": "14:00",
     "tema": "Mito: La Gran Muralla China se ve desde el espacio a simple vista",
-    "titulo": "Mito o realidad: la gran muralla china se ve desde el espacio a simple vista 🧱",
-    "descripcion": "Mitos vs. realidad. Desde el espacio no se ve a simple vista. Fuente: NASA: observaciones desde la órbita.",
+    "titulo": "Mito #8: la gran muralla china se ve desde el espacio a simple vista, ¿cierto o falso? 🧱",
+    "descripcion": "Mitos vs. realidad #8. Desde el espacio no se ve a simple vista. Fuente: NASA: observaciones desde la órbita.",
     "hashtags": [
       "#mitos",
       "#mitosvsrealidad",
@@ -491,8 +523,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te mintieron toda la vida: la gran muralla china se ve desde el espacio a simple vista.",
-        "rotulo": "MITO",
+        "voz": "Dicen que la Gran Muralla se ve desde el espacio. Pero es falso.",
+        "rotulo": "¿SE VE DESDE EL ESPACIO?",
         "entorno": "espacio",
         "personaje": "emoji",
         "accion": "quieto",
@@ -504,8 +536,8 @@
       },
       {
         "tipo": "escena",
-        "voz": "La verdad: Desde el espacio no se ve a simple vista.",
-        "rotulo": "REALIDAD",
+        "voz": "Desde el espacio no se ve a simple vista.",
+        "rotulo": "MITO #8: FALSO",
         "entorno": "espacio",
         "personaje": "emoji",
         "accion": "quieto",
@@ -516,9 +548,9 @@
         "dibujo": null
       },
       {
-        "tipo": "dato",
+        "tipo": "escena",
         "voz": "Es larguísima, pero muy angosta, y su color se confunde con el terreno.",
-        "rotulo": "EL DATO",
+        "rotulo": "¿POR QUÉ?",
         "entorno": "espacio",
         "personaje": "emoji",
         "accion": "quieto",
@@ -530,7 +562,7 @@
       },
       {
         "tipo": "cierre",
-        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "voz": "¿Tú lo creías? Comenta SÍ o NO, y quédate para el siguiente mito.",
         "rotulo": "¿LO CREÍAS?",
         "entorno": "espacio",
         "personaje": "emoji",
@@ -547,8 +579,8 @@
     "fecha": "2026-12-14",
     "hora": "20:00",
     "tema": "Mito: Un rayo nunca cae dos veces en el mismo lugar",
-    "titulo": "Mito o realidad: un rayo nunca cae dos veces en el mismo lugar ⚡",
-    "descripcion": "Mitos vs. realidad. Sí cae varias veces en el mismo lugar. Fuente: Servicio Nacional de Meteorología de EE. UU..",
+    "titulo": "Mito #9: un rayo nunca cae dos veces en el mismo lugar, ¿cierto o falso? ⚡",
+    "descripcion": "Mitos vs. realidad #9. Sí cae varias veces en el mismo lugar. Fuente: Servicio Nacional de Meteorología de EE. UU..",
     "hashtags": [
       "#mitos",
       "#mitosvsrealidad",
@@ -559,8 +591,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te mintieron toda la vida: un rayo nunca cae dos veces en el mismo lugar.",
-        "rotulo": "MITO",
+        "voz": "Dicen que un rayo nunca cae dos veces en el mismo lugar. Pero es mentira.",
+        "rotulo": "¿UN RAYO NO REPITE?",
         "entorno": "cielo",
         "personaje": "emoji",
         "accion": "quieto",
@@ -572,8 +604,21 @@
       },
       {
         "tipo": "escena",
-        "voz": "La verdad: Sí cae varias veces en el mismo lugar.",
-        "rotulo": "REALIDAD",
+        "voz": "Sí cae varias veces en el mismo lugar.",
+        "rotulo": "MITO #9: FALSO",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚡",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "El Empire State recibe rayos todos los años.",
+        "rotulo": "¿POR QUÉ?",
         "entorno": "cielo",
         "personaje": "emoji",
         "accion": "quieto",
@@ -585,20 +630,23 @@
       },
       {
         "tipo": "dato",
-        "voz": "El Empire State recibe unos veinte rayos cada año.",
+        "voz": "Mira este número.",
         "rotulo": "EL DATO",
         "entorno": "cielo",
         "personaje": "emoji",
         "accion": "quieto",
         "items": [],
         "comparacion": null,
-        "cifra": null,
+        "cifra": {
+          "valor": 20,
+          "unidad": "rayos al año en el Empire State"
+        },
         "emoji": "⚡",
         "dibujo": null
       },
       {
         "tipo": "cierre",
-        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "voz": "¿Tú lo creías? Comenta SÍ o NO, y quédate para el siguiente mito.",
         "rotulo": "¿LO CREÍAS?",
         "entorno": "cielo",
         "personaje": "emoji",
@@ -615,8 +663,8 @@
     "fecha": "2026-12-15",
     "hora": "09:00",
     "tema": "Mito: Los camellos guardan agua en la joroba",
-    "titulo": "Mito o realidad: los camellos guardan agua en la joroba 🐪",
-    "descripcion": "Mitos vs. realidad. En la joroba guardan grasa, no agua. Fuente: Biología de los camélidos.",
+    "titulo": "Mito #10: los camellos guardan agua en la joroba, ¿cierto o falso? 🐪",
+    "descripcion": "Mitos vs. realidad #10. En la joroba guardan grasa, no agua. Fuente: Biología de los camélidos.",
     "hashtags": [
       "#mitos",
       "#mitosvsrealidad",
@@ -627,8 +675,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te mintieron toda la vida: los camellos guardan agua en la joroba.",
-        "rotulo": "MITO",
+        "voz": "Todos creen que los camellos guardan agua en la joroba. Pero es falso.",
+        "rotulo": "¿AGUA EN LA JOROBA?",
         "entorno": "parque",
         "personaje": "emoji",
         "accion": "quieto",
@@ -640,8 +688,8 @@
       },
       {
         "tipo": "escena",
-        "voz": "La verdad: En la joroba guardan grasa, no agua.",
-        "rotulo": "REALIDAD",
+        "voz": "En la joroba guardan grasa, no agua.",
+        "rotulo": "MITO #10: FALSO",
         "entorno": "parque",
         "personaje": "emoji",
         "accion": "quieto",
@@ -652,9 +700,9 @@
         "dibujo": null
       },
       {
-        "tipo": "dato",
+        "tipo": "escena",
         "voz": "Esa grasa les da energía cuando no hay comida.",
-        "rotulo": "EL DATO",
+        "rotulo": "¿POR QUÉ?",
         "entorno": "parque",
         "personaje": "emoji",
         "accion": "quieto",
@@ -666,7 +714,7 @@
       },
       {
         "tipo": "cierre",
-        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "voz": "¿Tú lo creías? Comenta SÍ o NO, y quédate para el siguiente mito.",
         "rotulo": "¿LO CREÍAS?",
         "entorno": "parque",
         "personaje": "emoji",
@@ -683,8 +731,8 @@
     "fecha": "2026-12-15",
     "hora": "14:00",
     "tema": "Mito: Las vacas tienen cuatro estómagos",
-    "titulo": "Mito o realidad: las vacas tienen cuatro estómagos 🐄",
-    "descripcion": "Mitos vs. realidad. Tienen un solo estómago con cuatro compartimentos. Fuente: Zoología de los rumiantes.",
+    "titulo": "Mito #11: las vacas tienen cuatro estómagos, ¿cierto o falso? 🐄",
+    "descripcion": "Mitos vs. realidad #11. Tienen un solo estómago con cuatro compartimentos. Fuente: Zoología de los rumiantes.",
     "hashtags": [
       "#mitos",
       "#mitosvsrealidad",
@@ -695,8 +743,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te mintieron toda la vida: las vacas tienen cuatro estómagos.",
-        "rotulo": "MITO",
+        "voz": "Dicen que las vacas tienen cuatro estómagos. Pero eso no es exacto.",
+        "rotulo": "¿4 ESTÓMAGOS?",
         "entorno": "parque",
         "personaje": "emoji",
         "accion": "quieto",
@@ -708,8 +756,21 @@
       },
       {
         "tipo": "escena",
-        "voz": "La verdad: Tienen un solo estómago con cuatro compartimentos.",
-        "rotulo": "REALIDAD",
+        "voz": "Tienen un solo estómago con cuatro compartimentos.",
+        "rotulo": "MITO #11: FALSO",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐄",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Por eso pueden digerir el pasto y rumiarlo.",
+        "rotulo": "¿POR QUÉ?",
         "entorno": "parque",
         "personaje": "emoji",
         "accion": "quieto",
@@ -721,20 +782,23 @@
       },
       {
         "tipo": "dato",
-        "voz": "Por eso pueden digerir el pasto y rumiarlo.",
+        "voz": "Mira este número.",
         "rotulo": "EL DATO",
         "entorno": "parque",
         "personaje": "emoji",
         "accion": "quieto",
         "items": [],
         "comparacion": null,
-        "cifra": null,
+        "cifra": {
+          "valor": 4,
+          "unidad": "compartimentos, no 4 estómagos"
+        },
         "emoji": "🐄",
         "dibujo": null
       },
       {
         "tipo": "cierre",
-        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "voz": "¿Tú lo creías? Comenta SÍ o NO, y quédate para el siguiente mito.",
         "rotulo": "¿LO CREÍAS?",
         "entorno": "parque",
         "personaje": "emoji",
@@ -751,8 +815,8 @@
     "fecha": "2026-12-15",
     "hora": "20:00",
     "tema": "Mito: Dormir con el pelo mojado te da gripa",
-    "titulo": "Mito o realidad: dormir con el pelo mojado te da gripa 🤧",
-    "descripcion": "Mitos vs. realidad. La gripa la causan los virus, no el pelo mojado. Fuente: Medicina: causas del resfriado.",
+    "titulo": "Mito #12: dormir con el pelo mojado te da gripa, ¿cierto o falso? 🤧",
+    "descripcion": "Mitos vs. realidad #12. La gripa la causan los virus, no el pelo mojado. Fuente: Medicina: causas del resfriado.",
     "hashtags": [
       "#mitos",
       "#mitosvsrealidad",
@@ -763,8 +827,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te mintieron toda la vida: dormir con el pelo mojado te da gripa.",
-        "rotulo": "MITO",
+        "voz": "Te dijeron que dormir con el pelo mojado te da gripa. Pero es falso.",
+        "rotulo": "¿PELO MOJADO = GRIPA?",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -776,8 +840,8 @@
       },
       {
         "tipo": "escena",
-        "voz": "La verdad: La gripa la causan los virus, no el pelo mojado.",
-        "rotulo": "REALIDAD",
+        "voz": "La gripa la causan los virus, no el pelo mojado.",
+        "rotulo": "MITO #12: FALSO",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -788,9 +852,9 @@
         "dibujo": null
       },
       {
-        "tipo": "dato",
+        "tipo": "escena",
         "voz": "El frío solo te incomoda, pero no te contagia.",
-        "rotulo": "EL DATO",
+        "rotulo": "¿POR QUÉ?",
         "entorno": "casa",
         "personaje": "emoji",
         "accion": "quieto",
@@ -802,7 +866,7 @@
       },
       {
         "tipo": "cierre",
-        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "voz": "¿Tú lo creías? Comenta SÍ o NO, y quédate para el siguiente mito.",
         "rotulo": "¿LO CREÍAS?",
         "entorno": "casa",
         "personaje": "emoji",
@@ -819,8 +883,8 @@
     "fecha": "2026-12-16",
     "hora": "09:00",
     "tema": "Mito: El azúcar vuelve hiperactivos a los niños",
-    "titulo": "Mito o realidad: el azúcar vuelve hiperactivos a los niños 🍬",
-    "descripcion": "Mitos vs. realidad. Los estudios controlados no encuentran ese efecto. Fuente: Revisión científica publicada en JAMA, 1995.",
+    "titulo": "Mito #13: el azúcar vuelve hiperactivos a los niños, ¿cierto o falso? 🍬",
+    "descripcion": "Mitos vs. realidad #13. Los estudios controlados no encuentran ese efecto. Fuente: Revisión científica publicada en JAMA, 1995.",
     "hashtags": [
       "#mitos",
       "#mitosvsrealidad",
@@ -831,8 +895,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te mintieron toda la vida: el azúcar vuelve hiperactivos a los niños.",
-        "rotulo": "MITO",
+        "voz": "Dicen que el azúcar vuelve hiperactivos a los niños. Pero la ciencia dice que no.",
+        "rotulo": "¿AZÚCAR = HIPERACTIVIDAD?",
         "entorno": "cocina",
         "personaje": "emoji",
         "accion": "quieto",
@@ -844,8 +908,8 @@
       },
       {
         "tipo": "escena",
-        "voz": "La verdad: Los estudios controlados no encuentran ese efecto.",
-        "rotulo": "REALIDAD",
+        "voz": "Los estudios controlados no encuentran ese efecto.",
+        "rotulo": "MITO #13: FALSO",
         "entorno": "cocina",
         "personaje": "emoji",
         "accion": "quieto",
@@ -856,9 +920,9 @@
         "dibujo": null
       },
       {
-        "tipo": "dato",
-        "voz": "Casi siempre influye la fiesta, la emoción y lo que los padres esperan ver.",
-        "rotulo": "EL DATO",
+        "tipo": "escena",
+        "voz": "Casi siempre influyen la fiesta, la emoción y lo que los adultos esperan ver.",
+        "rotulo": "¿POR QUÉ?",
         "entorno": "cocina",
         "personaje": "emoji",
         "accion": "quieto",
@@ -870,7 +934,7 @@
       },
       {
         "tipo": "cierre",
-        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "voz": "¿Tú lo creías? Comenta SÍ o NO, y quédate para el siguiente mito.",
         "rotulo": "¿LO CREÍAS?",
         "entorno": "cocina",
         "personaje": "emoji",
@@ -887,8 +951,8 @@
     "fecha": "2026-12-16",
     "hora": "14:00",
     "tema": "Mito: Los perros ven en blanco y negro",
-    "titulo": "Mito o realidad: los perros ven en blanco y negro 🐶",
-    "descripcion": "Mitos vs. realidad. Los perros sí ven colores, pero menos que tú. Fuente: Oftalmología veterinaria.",
+    "titulo": "Mito #14: los perros ven en blanco y negro, ¿cierto o falso? 🐶",
+    "descripcion": "Mitos vs. realidad #14. Los perros sí ven colores, pero menos que tú. Fuente: Oftalmología veterinaria.",
     "hashtags": [
       "#mitos",
       "#mitosvsrealidad",
@@ -899,8 +963,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te mintieron toda la vida: los perros ven en blanco y negro.",
-        "rotulo": "MITO",
+        "voz": "Todos creen que los perros ven en blanco y negro. Pero es falso.",
+        "rotulo": "¿PERROS EN BLANCO Y NEGRO?",
         "entorno": "parque",
         "personaje": "emoji",
         "accion": "quieto",
@@ -912,8 +976,8 @@
       },
       {
         "tipo": "escena",
-        "voz": "La verdad: Los perros sí ven colores, pero menos que tú.",
-        "rotulo": "REALIDAD",
+        "voz": "Los perros sí ven colores, pero menos que tú.",
+        "rotulo": "MITO #14: FALSO",
         "entorno": "parque",
         "personaje": "emoji",
         "accion": "quieto",
@@ -924,9 +988,9 @@
         "dibujo": null
       },
       {
-        "tipo": "dato",
+        "tipo": "escena",
         "voz": "Distinguen sobre todo azules y amarillos, y confunden el rojo y el verde.",
-        "rotulo": "EL DATO",
+        "rotulo": "¿POR QUÉ?",
         "entorno": "parque",
         "personaje": "emoji",
         "accion": "quieto",
@@ -938,7 +1002,7 @@
       },
       {
         "tipo": "cierre",
-        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "voz": "¿Tú lo creías? Comenta SÍ o NO, y quédate para el siguiente mito.",
         "rotulo": "¿LO CREÍAS?",
         "entorno": "parque",
         "personaje": "emoji",
@@ -955,8 +1019,8 @@
     "fecha": "2026-12-16",
     "hora": "20:00",
     "tema": "Mito: Colón demostró que la Tierra era redonda",
-    "titulo": "Mito o realidad: colón demostró que la tierra era redonda 🌍",
-    "descripcion": "Mitos vs. realidad. Ya se sabía desde hace más de dos mil años. Fuente: Historia de la ciencia: Eratóstenes.",
+    "titulo": "Mito #15: colón demostró que la tierra era redonda, ¿cierto o falso? 🌍",
+    "descripcion": "Mitos vs. realidad #15. Ya se sabía desde hace más de dos mil años. Fuente: Historia de la ciencia: Eratóstenes.",
     "hashtags": [
       "#mitos",
       "#mitosvsrealidad",
@@ -967,8 +1031,8 @@
     "escenas": [
       {
         "tipo": "gancho",
-        "voz": "Te mintieron toda la vida: colón demostró que la tierra era redonda.",
-        "rotulo": "MITO",
+        "voz": "Te enseñaron que Colón demostró que la Tierra es redonda. Pero es falso.",
+        "rotulo": "¿COLÓN Y LA TIERRA?",
         "entorno": "espacio",
         "personaje": "emoji",
         "accion": "quieto",
@@ -980,8 +1044,21 @@
       },
       {
         "tipo": "escena",
-        "voz": "La verdad: Ya se sabía desde hace más de dos mil años.",
-        "rotulo": "REALIDAD",
+        "voz": "Ya se sabía desde hace más de dos mil años.",
+        "rotulo": "MITO #15: FALSO",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌍",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "El griego Eratóstenes calculó el tamaño de la Tierra hacia el año 240 antes de Cristo.",
+        "rotulo": "¿POR QUÉ?",
         "entorno": "espacio",
         "personaje": "emoji",
         "accion": "quieto",
@@ -993,20 +1070,23 @@
       },
       {
         "tipo": "dato",
-        "voz": "El griego Eratóstenes calculó el tamaño de la Tierra hacia el año 240 antes de Cristo.",
+        "voz": "Mira este número.",
         "rotulo": "EL DATO",
         "entorno": "espacio",
         "personaje": "emoji",
         "accion": "quieto",
         "items": [],
         "comparacion": null,
-        "cifra": null,
+        "cifra": {
+          "valor": 240,
+          "unidad": "años antes de Cristo: Eratóstenes la midió"
+        },
         "emoji": "🌍",
         "dibujo": null
       },
       {
         "tipo": "cierre",
-        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "voz": "¿Tú lo creías? Comenta SÍ o NO, y quédate para el siguiente mito.",
         "rotulo": "¿LO CREÍAS?",
         "entorno": "espacio",
         "personaje": "emoji",
