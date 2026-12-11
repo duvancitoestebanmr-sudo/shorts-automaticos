@@ -1,0 +1,739 @@
+[
+  {
+    "fecha": "2026-12-13",
+    "hora": "08:00",
+    "tema": "Derecho de petición",
+    "titulo": "Derecho de petición: lo que debes saber 📝",
+    "descripcion": "Tus derechos, explicados fácil. Información general, no es asesoría legal. Fuente: Constitución Política, art. 23; Ley 1755 de 2015.",
+    "hashtags": [
+      "#tusderechos",
+      "#colombia",
+      "#explicadofacil",
+      "#aprende",
+      "#derechos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Puedes pedirle una respuesta por escrito a cualquier entidad, y están obligadas a contestarte.",
+        "rotulo": "DERECHO DE PETICIÓN",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📝",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Se llama derecho de petición y está en el artículo 23 de la Constitución.",
+        "rotulo": "ASÍ FUNCIONA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📝",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "No necesitas abogado y no cuesta nada.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📝",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Por regla general, la entidad tiene 15 días hábiles para responderte.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📝",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📝",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-13",
+    "hora": "12:00",
+    "tema": "La tutela",
+    "titulo": "La tutela: lo que debes saber ⚖️",
+    "descripcion": "Tus derechos, explicados fácil. Información general, no es asesoría legal. Fuente: Constitución Política, art. 86; Decreto 2591 de 1991.",
+    "hashtags": [
+      "#tusderechos",
+      "#colombia",
+      "#explicadofacil",
+      "#aprende",
+      "#derechos",
+      "#tutela"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Si te violan un derecho fundamental, puedes pedir ayuda a un juez sin abogado.",
+        "rotulo": "LA TUTELA",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚖️",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Se llama tutela y la puedes presentar ante cualquier juez del país.",
+        "rotulo": "ASÍ FUNCIONA",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚖️",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Sirve, por ejemplo, cuando te niegan un servicio de salud.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚖️",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "El juez tiene un máximo de 10 días para decidir.",
+        "rotulo": "EL DATO",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚖️",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚖️",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-13",
+    "hora": "19:00",
+    "tema": "Despido sin justa causa",
+    "titulo": "Despido sin justa causa: lo que debes saber 💼",
+    "descripcion": "Tus derechos, explicados fácil. Información general, no es asesoría legal. Fuente: Código Sustantivo del Trabajo, art. 64.",
+    "hashtags": [
+      "#tusderechos",
+      "#colombia",
+      "#explicadofacil",
+      "#aprende",
+      "#trabajo",
+      "#derechoslaborales"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Si te despiden sin justa causa, tienes derecho a una indemnización.",
+        "rotulo": "DESPIDO SIN JUSTA CAUSA",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💼",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Si tu contrato es a término indefinido, el cálculo depende de cuánto llevabas trabajando.",
+        "rotulo": "ASÍ FUNCIONA",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💼",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Además te deben pagar todo lo que te debieran: prima, cesantías y vacaciones.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💼",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Con un salario de menos de 10 mínimos, son 30 días por el primer año y 20 por cada año adicional.",
+        "rotulo": "EL DATO",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💼",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💼",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-14",
+    "hora": "08:00",
+    "tema": "El arriendo y el IPC",
+    "titulo": "El arriendo y el IPC: lo que debes saber 🏠",
+    "descripcion": "Tus derechos, explicados fácil. Información general, no es asesoría legal. Fuente: Ley 820 de 2003.",
+    "hashtags": [
+      "#tusderechos",
+      "#colombia",
+      "#explicadofacil",
+      "#aprende",
+      "#arriendo",
+      "#derechos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Tu arrendador no puede subirte el arriendo como quiera.",
+        "rotulo": "EL ARRIENDO Y EL IPC",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏠",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Una vez al año puede ajustarlo, pero no más que el aumento del IPC del año anterior.",
+        "rotulo": "ASÍ FUNCIONA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏠",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Si te cobra más, no tienes que aceptarlo.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏠",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "La regla está en la ley de arrendamiento de vivienda urbana.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏠",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏠",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-14",
+    "hora": "12:00",
+    "tema": "Retracto en compras por internet",
+    "titulo": "Retracto en compras por internet: lo que debes saber 🛒",
+    "descripcion": "Tus derechos, explicados fácil. Información general, no es asesoría legal. Fuente: Ley 1480 de 2011 (Estatuto del Consumidor), art. 47.",
+    "hashtags": [
+      "#tusderechos",
+      "#colombia",
+      "#explicadofacil",
+      "#aprende",
+      "#consumidor",
+      "#comprasonline"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Compraste algo por internet y te arrepentiste? Tienes derecho a devolverlo.",
+        "rotulo": "RETRACTO EN COMPRAS POR INTERNET",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛒",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Se llama derecho de retracto y aplica a compras a distancia.",
+        "rotulo": "ASÍ FUNCIONA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛒",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Tienes 5 días hábiles desde que te llega el producto.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛒",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "La empresa debe devolverte el dinero. Hay excepciones, como productos hechos a medida.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛒",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛒",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-14",
+    "hora": "19:00",
+    "tema": "La prima de servicios",
+    "titulo": "La prima de servicios: lo que debes saber 🎁",
+    "descripcion": "Tus derechos, explicados fácil. Información general, no es asesoría legal. Fuente: Código Sustantivo del Trabajo, arts. 306 y 307.",
+    "hashtags": [
+      "#tusderechos",
+      "#colombia",
+      "#explicadofacil",
+      "#aprende",
+      "#prima",
+      "#trabajo"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Si trabajas con contrato, a final de año tienes derecho a la prima.",
+        "rotulo": "LA PRIMA DE SERVICIOS",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎁",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Equivale a 30 días de salario por cada año trabajado.",
+        "rotulo": "ASÍ FUNCIONA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎁",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Se paga en dos partes: la mitad antes del 30 de junio y la otra mitad antes del 20 de diciembre.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎁",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Si trabajaste menos de un año, se paga proporcional al tiempo.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎁",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎁",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "08:00",
+    "tema": "Las cesantías",
+    "titulo": "Las cesantías: lo que debes saber 💰",
+    "descripcion": "Tus derechos, explicados fácil. Información general, no es asesoría legal. Fuente: Código Sustantivo del Trabajo, arts. 249 y 253; Ley 50 de 1990.",
+    "hashtags": [
+      "#tusderechos",
+      "#colombia",
+      "#explicadofacil",
+      "#aprende",
+      "#cesantias",
+      "#trabajo"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Tu empleador debe ahorrar un dinero para ti cada año: las cesantías.",
+        "rotulo": "LAS CESANTÍAS",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💰",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Equivalen a un mes de salario por cada año trabajado.",
+        "rotulo": "ASÍ FUNCIONA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💰",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Se consignan en un fondo antes del 14 de febrero.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💰",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Sirven para vivienda, educación o si quedas sin empleo.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💰",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💰",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "12:00",
+    "tema": "Garantía de lo que compras",
+    "titulo": "Garantía de lo que compras: lo que debes saber 🔧",
+    "descripcion": "Tus derechos, explicados fácil. Información general, no es asesoría legal. Fuente: Ley 1480 de 2011 (Estatuto del Consumidor).",
+    "hashtags": [
+      "#tusderechos",
+      "#colombia",
+      "#explicadofacil",
+      "#aprende",
+      "#consumidor",
+      "#garantia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Si lo que compraste sale defectuoso, el vendedor debe responder.",
+        "rotulo": "GARANTÍA DE LO QUE COMPRAS",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔧",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La ley te da una garantía mínima, aunque el vendedor diga que no.",
+        "rotulo": "ASÍ FUNCIONA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔧",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Puedes pedir que lo reparen, que lo cambien o que te devuelvan el dinero.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔧",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "El vendedor no puede cobrarte por una reparación cubierta por la garantía.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔧",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔧",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "19:00",
+    "tema": "Licencia de maternidad",
+    "titulo": "Licencia de maternidad: lo que debes saber 👶",
+    "descripcion": "Tus derechos, explicados fácil. Información general, no es asesoría legal. Fuente: Ley 1822 de 2017; Código Sustantivo del Trabajo, art. 239.",
+    "hashtags": [
+      "#tusderechos",
+      "#colombia",
+      "#explicadofacil",
+      "#aprende",
+      "#maternidad",
+      "#derechos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Si eres mamá trabajadora, tienes derecho a una licencia de maternidad pagada.",
+        "rotulo": "LICENCIA DE MATERNIDAD",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "👶",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Son 18 semanas con tu salario.",
+        "rotulo": "ASÍ FUNCIONA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "👶",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Tu empleador no puede despedirte por estar embarazada.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "👶",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Esa protección se llama fuero de maternidad.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "👶",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "👶",
+        "dibujo": null
+      }
+    ]
+  }
+]

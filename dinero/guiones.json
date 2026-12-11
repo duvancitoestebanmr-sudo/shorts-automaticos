@@ -1,0 +1,740 @@
+[
+  {
+    "fecha": "2026-12-13",
+    "hora": "08:00",
+    "tema": "Qué es un CDT",
+    "titulo": "Qué es un CDT, explicado fácil 🏦",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Superintendencia Financiera de Colombia: CDT.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#cdt",
+      "#ahorro"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Hay una forma de que el banco te pague por prestarle tu plata: el CDT.",
+        "rotulo": "QUÉ ES UN CDT",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏦",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Es un certificado de depósito a término: dejas tu dinero quieto por un plazo fijo.",
+        "rotulo": "ASÍ FUNCIONA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏦",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Al final, el banco te devuelve tu dinero con intereses.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏦",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Si lo sacas antes de tiempo, normalmente pierdes parte de los intereses o debes venderlo.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏦",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏦",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-13",
+    "hora": "12:00",
+    "tema": "Cómo te protege Fogafín",
+    "titulo": "Cómo te protege Fogafín, explicado fácil 🛡️",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Fogafín: seguro de depósitos.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#fogafin",
+      "#ahorro"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Qué pasa con tu plata si el banco quiebra?",
+        "rotulo": "CÓMO TE PROTEGE FOGAFÍN",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛡️",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "En Colombia existe un seguro de depósitos que administra Fogafín.",
+        "rotulo": "ASÍ FUNCIONA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛡️",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Protege tus ahorros en cuentas, CDT y otros depósitos de entidades vigiladas.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛡️",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Cubre hasta 50 millones de pesos por persona en cada entidad.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛡️",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛡️",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-13",
+    "hora": "19:00",
+    "tema": "Qué es la inflación",
+    "titulo": "Qué es la inflación, explicado fácil 📈",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: DANE: IPC y inflación anual.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#inflacion",
+      "#economia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "¿Por qué con la misma plata cada año te alcanza para menos?",
+        "rotulo": "QUÉ ES LA INFLACIÓN",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📈",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Se llama inflación: los precios suben con el tiempo.",
+        "rotulo": "ASÍ FUNCIONA",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📈",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Si tu dinero está quieto y los precios suben, cada peso compra menos.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📈",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "En 2022 la inflación anual en Colombia superó el 13 %, la más alta en más de 20 años.",
+        "rotulo": "EL DATO",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📈",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📈",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-14",
+    "hora": "08:00",
+    "tema": "La tarjeta de crédito",
+    "titulo": "La tarjeta de crédito, explicado fácil 💳",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Superintendencia Financiera: tasa de usura.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#tarjetadecredito",
+      "#deudas"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "La tarjeta de crédito no es tu plata: es un préstamo.",
+        "rotulo": "LA TARJETA DE CRÉDITO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💳",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Si pagas todo antes de la fecha límite, normalmente no pagas intereses.",
+        "rotulo": "ASÍ FUNCIONA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💳",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Si pagas solo el mínimo, el saldo que queda genera intereses.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💳",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "La ley fija un tope máximo a las tasas, la tasa de usura, que certifica la Superintendencia Financiera.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💳",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💳",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-14",
+    "hora": "12:00",
+    "tema": "El fondo de emergencia",
+    "titulo": "El fondo de emergencia, explicado fácil 🚨",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Educación financiera: recomendación general.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#ahorro",
+      "#finanzaspersonales"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Antes de invertir, casi todos los expertos recomiendan primero esto.",
+        "rotulo": "EL FONDO DE EMERGENCIA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🚨",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Un fondo de emergencia: dinero guardado para imprevistos.",
+        "rotulo": "ASÍ FUNCIONA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🚨",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Una guía común es juntar entre 3 y 6 meses de tus gastos básicos.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🚨",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Así, si pierdes el empleo o se daña algo, no tienes que endeudarte.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🚨",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🚨",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-14",
+    "hora": "19:00",
+    "tema": "El interés compuesto",
+    "titulo": "El interés compuesto, explicado fácil 🌱",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Cálculo: 1.000.000 por 1,1 elevado a la 10.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#interescompuesto",
+      "#ahorro"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Hay una fuerza que hace crecer el dinero casi sola: el interés compuesto.",
+        "rotulo": "EL INTERÉS COMPUESTO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌱",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Ganas intereses sobre tu dinero y también sobre los intereses que ya ganaste.",
+        "rotulo": "ASÍ FUNCIONA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌱",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Con el tiempo, el crecimiento se acelera.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌱",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Un millón de pesos al 10 % anual se convierte en cerca de 2,6 millones en 10 años.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌱",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌱",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "08:00",
+    "tema": "La regla 50/30/20",
+    "titulo": "La regla 50/30/20, explicado fácil 🧮",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Elizabeth Warren y Amelia Warren Tyagi, All Your Worth (2005).",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#presupuesto",
+      "#finanzaspersonales"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Una regla sencilla para repartir tu sueldo: 50, 30 y 20.",
+        "rotulo": "LA REGLA 50/30/20",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧮",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "El 50 % para lo necesario, como arriendo, comida y transporte.",
+        "rotulo": "ASÍ FUNCIONA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧮",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "El 30 % para gustos y el 20 % para ahorrar o pagar deudas.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧮",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Es solo una guía: cada persona la ajusta a sus ingresos.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧮",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧮",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "12:00",
+    "tema": "El 4x1000",
+    "titulo": "El 4x1000, explicado fácil 🏧",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Estatuto Tributario: Gravamen a los Movimientos Financieros.",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#4x1000",
+      "#impuestos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Cada vez que mueves tu plata en el banco, te cobran un impuesto: el 4x1000.",
+        "rotulo": "EL 4X1000",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏧",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Es el 0,4 % de cada retiro o transferencia.",
+        "rotulo": "ASÍ FUNCIONA",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏧",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Puedes marcar una cuenta de ahorros como exenta.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏧",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "La exención aplica hasta cierto monto mensual y solo en una cuenta por persona.",
+        "rotulo": "EL DATO",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏧",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏧",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "19:00",
+    "tema": "Tu historial crediticio",
+    "titulo": "Tu historial crediticio, explicado fácil 📋",
+    "descripcion": "Dinero para principiantes. Información educativa, no es asesoría financiera. Fuente: Ley 1266 de 2008 (habeas data financiero).",
+    "hashtags": [
+      "#dineroparaprincipiantes",
+      "#finanzas",
+      "#colombia",
+      "#aprende",
+      "#datacredito",
+      "#credito"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Los bancos revisan algo antes de prestarte: tu historial de crédito.",
+        "rotulo": "TU HISTORIAL CREDITICIO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📋",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Registra si pagas a tiempo tus deudas.",
+        "rotulo": "ASÍ FUNCIONA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📋",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Se guarda en centrales de riesgo, como Datacrédito y TransUnion.",
+        "rotulo": "A TENER EN CUENTA",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📋",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Tienes derecho a consultar tu historial y a pedir que corrijan errores.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📋",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "Guárdalo y compártelo con alguien que lo necesite.",
+        "rotulo": "COMPÁRTELO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📋",
+        "dibujo": null
+      }
+    ]
+  }
+]
