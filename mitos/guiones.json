@@ -1,0 +1,1022 @@
+[
+  {
+    "fecha": "2026-12-12",
+    "hora": "09:00",
+    "tema": "Mito: Solo usamos el 10 % del cerebro",
+    "titulo": "Mito o realidad: solo usamos el 10 % del cerebro 🧠",
+    "descripcion": "Mitos vs. realidad. Usamos todo el cerebro, solo que no todas las zonas a la vez. Fuente: Neurociencia: estudios de imágenes cerebrales.",
+    "hashtags": [
+      "#mitos",
+      "#mitosvsrealidad",
+      "#sabiasque",
+      "#aprende",
+      "#cerebro"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Te mintieron toda la vida: solo usamos el 10 % del cerebro.",
+        "rotulo": "MITO",
+        "entorno": "cerebro",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧠",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La verdad: Usamos todo el cerebro, solo que no todas las zonas a la vez.",
+        "rotulo": "REALIDAD",
+        "entorno": "cerebro",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧠",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Incluso dormido, tu cerebro sigue trabajando en casi todas sus áreas.",
+        "rotulo": "EL DATO",
+        "entorno": "cerebro",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧠",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "rotulo": "¿LO CREÍAS?",
+        "entorno": "cerebro",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧠",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-12",
+    "hora": "14:00",
+    "tema": "Mito: Los toros se enfurecen con el color rojo",
+    "titulo": "Mito o realidad: los toros se enfurecen con el color rojo 🐂",
+    "descripcion": "Mitos vs. realidad. Los toros no distinguen bien el rojo. Fuente: Biología: visión de los bovinos.",
+    "hashtags": [
+      "#mitos",
+      "#mitosvsrealidad",
+      "#sabiasque",
+      "#aprende",
+      "#animales"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Te mintieron toda la vida: los toros se enfurecen con el color rojo.",
+        "rotulo": "MITO",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐂",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La verdad: Los toros no distinguen bien el rojo.",
+        "rotulo": "REALIDAD",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐂",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Lo que los provoca es el movimiento de la capa, no su color.",
+        "rotulo": "EL DATO",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐂",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "rotulo": "¿LO CREÍAS?",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐂",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-12",
+    "hora": "20:00",
+    "tema": "Mito: Los peces dorados tienen memoria de tres segundos",
+    "titulo": "Mito o realidad: los peces dorados tienen memoria de tres segundos 🐠",
+    "descripcion": "Mitos vs. realidad. Pueden recordar cosas durante meses. Fuente: Estudios de aprendizaje en peces.",
+    "hashtags": [
+      "#mitos",
+      "#mitosvsrealidad",
+      "#sabiasque",
+      "#aprende",
+      "#animales"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Te mintieron toda la vida: los peces dorados tienen memoria de tres segundos.",
+        "rotulo": "MITO",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐠",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La verdad: Pueden recordar cosas durante meses.",
+        "rotulo": "REALIDAD",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐠",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Hay estudios donde aprendieron horarios de comida y a pasar por laberintos.",
+        "rotulo": "EL DATO",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐠",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "rotulo": "¿LO CREÍAS?",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐠",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-13",
+    "hora": "09:00",
+    "tema": "Mito: Tronarte los dedos causa artritis",
+    "titulo": "Mito o realidad: tronarte los dedos causa artritis 🖐️",
+    "descripcion": "Mitos vs. realidad. No hay pruebas de que cause artritis. Fuente: Estudio del Dr. Donald Unger.",
+    "hashtags": [
+      "#mitos",
+      "#mitosvsrealidad",
+      "#sabiasque",
+      "#aprende",
+      "#salud"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Te mintieron toda la vida: tronarte los dedos causa artritis.",
+        "rotulo": "MITO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🖐️",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La verdad: No hay pruebas de que cause artritis.",
+        "rotulo": "REALIDAD",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🖐️",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Un médico se tronó los dedos de una sola mano durante más de 60 años y no tuvo artritis en ninguna.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🖐️",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "rotulo": "¿LO CREÍAS?",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🖐️",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-13",
+    "hora": "14:00",
+    "tema": "Mito: Hay que esperar 30 minutos después de comer para nadar",
+    "titulo": "Mito o realidad: hay que esperar 30 minutos después de comer para nadar 🏊",
+    "descripcion": "Mitos vs. realidad. No hay evidencia de que sea peligroso. Fuente: Cruz Roja: recomendaciones de natación.",
+    "hashtags": [
+      "#mitos",
+      "#mitosvsrealidad",
+      "#sabiasque",
+      "#aprende",
+      "#salud"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Te mintieron toda la vida: hay que esperar 30 minutos después de comer para nadar.",
+        "rotulo": "MITO",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏊",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La verdad: No hay evidencia de que sea peligroso.",
+        "rotulo": "REALIDAD",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏊",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Lo importante es no nadar con malestar o cansancio extremo.",
+        "rotulo": "EL DATO",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏊",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "rotulo": "¿LO CREÍAS?",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏊",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-13",
+    "hora": "20:00",
+    "tema": "Mito: Afeitarse hace que el vello salga más grueso",
+    "titulo": "Mito o realidad: afeitarse hace que el vello salga más grueso 🪒",
+    "descripcion": "Mitos vs. realidad. El vello no cambia al afeitarlo. Fuente: Dermatología: estudios sobre el vello.",
+    "hashtags": [
+      "#mitos",
+      "#mitosvsrealidad",
+      "#sabiasque",
+      "#aprende",
+      "#cuerpohumano"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Te mintieron toda la vida: afeitarse hace que el vello salga más grueso.",
+        "rotulo": "MITO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🪒",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La verdad: El vello no cambia al afeitarlo.",
+        "rotulo": "REALIDAD",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🪒",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Solo parece más grueso porque la punta queda cortada y sin la parte fina.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🪒",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "rotulo": "¿LO CREÍAS?",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🪒",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-14",
+    "hora": "09:00",
+    "tema": "Mito: Los murciélagos son ciegos",
+    "titulo": "Mito o realidad: los murciélagos son ciegos 🦇",
+    "descripcion": "Mitos vs. realidad. Los murciélagos sí ven. Fuente: Zoología: murciélagos y ecolocalización.",
+    "hashtags": [
+      "#mitos",
+      "#mitosvsrealidad",
+      "#sabiasque",
+      "#aprende",
+      "#animales"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Te mintieron toda la vida: los murciélagos son ciegos.",
+        "rotulo": "MITO",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦇",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La verdad: Los murciélagos sí ven.",
+        "rotulo": "REALIDAD",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦇",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Además usan el sonido para orientarse de noche, y algunos ven muy bien.",
+        "rotulo": "EL DATO",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦇",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "rotulo": "¿LO CREÍAS?",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦇",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-14",
+    "hora": "14:00",
+    "tema": "Mito: La Gran Muralla China se ve desde el espacio a simple vista",
+    "titulo": "Mito o realidad: la gran muralla china se ve desde el espacio a simple vista 🧱",
+    "descripcion": "Mitos vs. realidad. Desde el espacio no se ve a simple vista. Fuente: NASA: observaciones desde la órbita.",
+    "hashtags": [
+      "#mitos",
+      "#mitosvsrealidad",
+      "#sabiasque",
+      "#aprende",
+      "#curiosidades"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Te mintieron toda la vida: la gran muralla china se ve desde el espacio a simple vista.",
+        "rotulo": "MITO",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧱",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La verdad: Desde el espacio no se ve a simple vista.",
+        "rotulo": "REALIDAD",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧱",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Es larguísima, pero muy angosta, y su color se confunde con el terreno.",
+        "rotulo": "EL DATO",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧱",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "rotulo": "¿LO CREÍAS?",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧱",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-14",
+    "hora": "20:00",
+    "tema": "Mito: Un rayo nunca cae dos veces en el mismo lugar",
+    "titulo": "Mito o realidad: un rayo nunca cae dos veces en el mismo lugar ⚡",
+    "descripcion": "Mitos vs. realidad. Sí cae varias veces en el mismo lugar. Fuente: Servicio Nacional de Meteorología de EE. UU..",
+    "hashtags": [
+      "#mitos",
+      "#mitosvsrealidad",
+      "#sabiasque",
+      "#aprende",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Te mintieron toda la vida: un rayo nunca cae dos veces en el mismo lugar.",
+        "rotulo": "MITO",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚡",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La verdad: Sí cae varias veces en el mismo lugar.",
+        "rotulo": "REALIDAD",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚡",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "El Empire State recibe unos veinte rayos cada año.",
+        "rotulo": "EL DATO",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚡",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "rotulo": "¿LO CREÍAS?",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚡",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "09:00",
+    "tema": "Mito: Los camellos guardan agua en la joroba",
+    "titulo": "Mito o realidad: los camellos guardan agua en la joroba 🐪",
+    "descripcion": "Mitos vs. realidad. En la joroba guardan grasa, no agua. Fuente: Biología de los camélidos.",
+    "hashtags": [
+      "#mitos",
+      "#mitosvsrealidad",
+      "#sabiasque",
+      "#aprende",
+      "#animales"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Te mintieron toda la vida: los camellos guardan agua en la joroba.",
+        "rotulo": "MITO",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐪",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La verdad: En la joroba guardan grasa, no agua.",
+        "rotulo": "REALIDAD",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐪",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Esa grasa les da energía cuando no hay comida.",
+        "rotulo": "EL DATO",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐪",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "rotulo": "¿LO CREÍAS?",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐪",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "14:00",
+    "tema": "Mito: Las vacas tienen cuatro estómagos",
+    "titulo": "Mito o realidad: las vacas tienen cuatro estómagos 🐄",
+    "descripcion": "Mitos vs. realidad. Tienen un solo estómago con cuatro compartimentos. Fuente: Zoología de los rumiantes.",
+    "hashtags": [
+      "#mitos",
+      "#mitosvsrealidad",
+      "#sabiasque",
+      "#aprende",
+      "#animales"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Te mintieron toda la vida: las vacas tienen cuatro estómagos.",
+        "rotulo": "MITO",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐄",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La verdad: Tienen un solo estómago con cuatro compartimentos.",
+        "rotulo": "REALIDAD",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐄",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Por eso pueden digerir el pasto y rumiarlo.",
+        "rotulo": "EL DATO",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐄",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "rotulo": "¿LO CREÍAS?",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐄",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "20:00",
+    "tema": "Mito: Dormir con el pelo mojado te da gripa",
+    "titulo": "Mito o realidad: dormir con el pelo mojado te da gripa 🤧",
+    "descripcion": "Mitos vs. realidad. La gripa la causan los virus, no el pelo mojado. Fuente: Medicina: causas del resfriado.",
+    "hashtags": [
+      "#mitos",
+      "#mitosvsrealidad",
+      "#sabiasque",
+      "#aprende",
+      "#salud"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Te mintieron toda la vida: dormir con el pelo mojado te da gripa.",
+        "rotulo": "MITO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🤧",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La verdad: La gripa la causan los virus, no el pelo mojado.",
+        "rotulo": "REALIDAD",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🤧",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "El frío solo te incomoda, pero no te contagia.",
+        "rotulo": "EL DATO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🤧",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "rotulo": "¿LO CREÍAS?",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🤧",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-16",
+    "hora": "09:00",
+    "tema": "Mito: El azúcar vuelve hiperactivos a los niños",
+    "titulo": "Mito o realidad: el azúcar vuelve hiperactivos a los niños 🍬",
+    "descripcion": "Mitos vs. realidad. Los estudios controlados no encuentran ese efecto. Fuente: Revisión científica publicada en JAMA, 1995.",
+    "hashtags": [
+      "#mitos",
+      "#mitosvsrealidad",
+      "#sabiasque",
+      "#aprende",
+      "#salud"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Te mintieron toda la vida: el azúcar vuelve hiperactivos a los niños.",
+        "rotulo": "MITO",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🍬",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La verdad: Los estudios controlados no encuentran ese efecto.",
+        "rotulo": "REALIDAD",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🍬",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Casi siempre influye la fiesta, la emoción y lo que los padres esperan ver.",
+        "rotulo": "EL DATO",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🍬",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "rotulo": "¿LO CREÍAS?",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🍬",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-16",
+    "hora": "14:00",
+    "tema": "Mito: Los perros ven en blanco y negro",
+    "titulo": "Mito o realidad: los perros ven en blanco y negro 🐶",
+    "descripcion": "Mitos vs. realidad. Los perros sí ven colores, pero menos que tú. Fuente: Oftalmología veterinaria.",
+    "hashtags": [
+      "#mitos",
+      "#mitosvsrealidad",
+      "#sabiasque",
+      "#aprende",
+      "#animales"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Te mintieron toda la vida: los perros ven en blanco y negro.",
+        "rotulo": "MITO",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐶",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La verdad: Los perros sí ven colores, pero menos que tú.",
+        "rotulo": "REALIDAD",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐶",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Distinguen sobre todo azules y amarillos, y confunden el rojo y el verde.",
+        "rotulo": "EL DATO",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐶",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "rotulo": "¿LO CREÍAS?",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐶",
+        "dibujo": null
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-16",
+    "hora": "20:00",
+    "tema": "Mito: Colón demostró que la Tierra era redonda",
+    "titulo": "Mito o realidad: colón demostró que la tierra era redonda 🌍",
+    "descripcion": "Mitos vs. realidad. Ya se sabía desde hace más de dos mil años. Fuente: Historia de la ciencia: Eratóstenes.",
+    "hashtags": [
+      "#mitos",
+      "#mitosvsrealidad",
+      "#sabiasque",
+      "#aprende",
+      "#historia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Te mintieron toda la vida: colón demostró que la tierra era redonda.",
+        "rotulo": "MITO",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌍",
+        "dibujo": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La verdad: Ya se sabía desde hace más de dos mil años.",
+        "rotulo": "REALIDAD",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌍",
+        "dibujo": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "El griego Eratóstenes calculó el tamaño de la Tierra hacia el año 240 antes de Cristo.",
+        "rotulo": "EL DATO",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌍",
+        "dibujo": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú también lo creías? Cuéntamelo en los comentarios.",
+        "rotulo": "¿LO CREÍAS?",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌍",
+        "dibujo": null
+      }
+    ]
+  }
+]

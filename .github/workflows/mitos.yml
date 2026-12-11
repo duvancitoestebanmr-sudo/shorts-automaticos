@@ -1,0 +1,61 @@
+name: Mitos vs. realidad (Curi Col)
+
+on:
+  schedule:
+    # 07:00 UTC = 2:00 a. m. en Colombia: crea y programa los 3 del día (9:00, 14:00 y 20:00).
+    # 14:00 UTC = 9:00 a. m.: segundo intento por si algo falló (no repite los ya programados).
+    - cron: "20 7 * * *"
+    - cron: "20 14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: producir
+  cancel-in-progress: false
+
+jobs:
+  mitos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Librerías del sistema (navegador y emojis)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-color-emoji libnss3 libgbm1 libasound2t64 libxkbcommon0 libatk-bridge2.0-0 libcups2 libxcomposite1 libxdamage1 libxrandr2 libpango-1.0-0 libcairo2
+      - run: npm ci
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install edge-tts faster-whisper
+      - run: npx remotion browser ensure
+      - name: Crear y programar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          TIKTOK_CUENTA: curi
+        run: node --import tsx scripts/mitos.ts
+      - name: Guardar los videos (7 días)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mitos-${{ github.run_id }}
+          path: mitos/videos/**/video.mp4
+          retention-days: 7
+          if-no-files-found: ignore
+      - name: Guardar historial
+        if: always()
+        run: |
+          [ -f mitos/historial.json ] || exit 0
+          git config user.name "produccion-automatica"
+          git config user.email "produccion-automatica@users.noreply.github.com"
+          git add mitos/historial.json
+          git diff --cached --quiet || git commit -m "Mitos programados: $(date -u +%Y-%m-%d\ %H:%M)"
+          git pull --rebase --autostash && git push
