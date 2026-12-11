@@ -1,11 +1,5 @@
 [
   {
-    "area": "Animales",
-    "tema": "Los delfines duermen con medio cerebro despierto",
-    "gancho": "Los delfines duermen… pero solo con la mitad del cerebro.",
-    "fecha": "2026-12-11 12:00"
-  },
-  {
     "area": "Cuerpo humano",
     "tema": "Por qué se arrugan los dedos en el agua",
     "gancho": "Tus dedos no se arrugan porque se llenen de agua.",
@@ -40,12 +34,6 @@
     "tema": "El caballito de mar: el papá es el que queda embarazado",
     "gancho": "En el mar hay un papá que da a luz.",
     "fecha": "2026-12-13 12:00"
-  },
-  {
-    "fecha": "2026-12-13 19:00",
-    "area": "Mente",
-    "tema": "Qué pasa en tu cerebro cuando suena tu canción favorita",
-    "gancho": "Tu canción favorita le hace a tu cerebro lo mismo que un premio."
   },
   {
     "area": "Cuerpo humano",
