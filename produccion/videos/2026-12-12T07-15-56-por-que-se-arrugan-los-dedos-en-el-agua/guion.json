@@ -1,0 +1,95 @@
+{
+  "tema": "Por qué se arrugan los dedos en el agua",
+  "titulo": "Tus dedos no se arrugan por el agua 💧 ¡Es un superpoder!",
+  "descripcion": "Descubre por qué la piel de tus dedos se arruga al mojarte. No es absorción de agua, sino una respuesta inteligente de tu cuerpo.",
+  "hashtags": [
+    "#curiosidades",
+    "#cuerpohumano",
+    "#datoscuriosos",
+    "#ciencia",
+    "#estebanchar"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Tus dedos no se arrugan por absorber agua.",
+      "rotulo": "NO ES POR EL AGUA 💧",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] En realidad, tu cerebro provoca esto a propósito y hay un detalle increíble si pierdes la sensibilidad.",
+      "rotulo": "REACCIÓN DEL CEREBRO 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Tras 5 minutos bajo el agua, tus vasos sanguíneos se contraen y encogen la piel.",
+      "rotulo": "TIEMPO EN EL AGUA ⏱️",
+      "entorno": "oceano",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 5,
+        "unidad": "minutos"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Estas arrugas funcionan igual que las llantas de un auto, expulsando el agua para darte mejor agarre.",
+      "rotulo": "",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "AGARRE SECO 🖐️",
+        "valorA": 1,
+        "etiquetaB": "AGARRE ARRUGA 🚗",
+        "valorB": 4,
+        "unidad": "veces más"
+      },
+      "cifra": null,
+      "emoji": "🚗"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Pero lo más raro es que si un nervio del dedo se corta, jamás se volverá a arrugar.",
+      "rotulo": "SIN NERVIOS NO HAY ARRUGA ⚡",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Habías notado este superpoder en tus manos? Sígueme para más curiosidades.",
+      "rotulo": "¿TE HABÍAS FIJADO? 🏊‍♀️",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}
