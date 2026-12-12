@@ -1,0 +1,95 @@
+{
+  "tema": "Las jirafas casi no duermen",
+  "titulo": "Las jirafas duermen solo 30 minutos al día 🦒",
+  "descripcion": "Descubre cómo las jirafas sobreviven en la naturaleza durmiendo apenas unos minutos de pie. Su increíble adaptación les permite mantenerse alerta frente a los depredadores mientras descansan.",
+  "hashtags": [
+    "#curiosidades",
+    "#animales",
+    "#datoscuriosos",
+    "#jirafas",
+    "#naturaleza"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Las jirafas duermen solo treinta minutos al día.",
+      "rotulo": "SOLO 30 MINUTOS DE SUEÑO 🦒",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🦒"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Mientras tú necesitas ocho horas, a ellas les alcanza con breves siestas de dos minutos.",
+      "rotulo": "SIESTAS DE 2 MINUTOS ⏱️",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Y lo hacen casi siempre de pie para reaccionar rápido ante cualquier ataque de un león.",
+      "rotulo": "DURMIENDO DE PIE 🦁",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 30,
+        "unidad": "minutos"
+      },
+      "emoji": "🦁"
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Un humano pasa un tercio de su vida durmiendo, pero la jirafa apenas el dos por ciento.",
+      "rotulo": "",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "Jirafa 🦒",
+        "valorA": 2,
+        "etiquetaB": "Humano 👤",
+        "valorB": 33,
+        "unidad": "% de su vida"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Solo cuando se sienten totalmente seguras se doblan como un acordeón, pero ese sueño profundo apenas dura cinco minutos.",
+      "rotulo": "EL SUEÑO MÁS CORTO 💤",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🦒"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Podrías aguantar el día con una siesta tan corta? Sígueme para más así.",
+      "rotulo": "¿AGUANTARÍAS EL DÍA? 🤔",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}
