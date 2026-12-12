@@ -1,0 +1,597 @@
+{
+  "guion": {
+    "tema": "En el espacio los astronautas crecen unos centímetros",
+    "titulo": "¡En el espacio te volverías más alto! 🚀",
+    "descripcion": "Descubre por qué el cuerpo humano se estira al viajar al espacio exterior y la impactante consecuencia que sufren los astronautas al regresar a la Tierra. Te contamos la ciencia detrás de este curioso fenómeno.",
+    "hashtags": [
+      "#curiosidades",
+      "#espacio",
+      "#ciencia",
+      "#datoscuriosos",
+      "#astronautas"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "En el espacio te volverías más alto.",
+        "rotulo": "¡CRECERÍAS EN EL ESPACIO! 🚀",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🚀"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Aquí en la Tierra, la gravedad comprime tu cuerpo todo el día. Pero flotando sin peso, tu columna se estira.",
+        "rotulo": "TU COLUMNA SE ESTIRA 🦴",
+        "entorno": "cielo",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Un astronauta en la estación espacial puede ganar hasta siete centímetros de estatura en unos pocos meses.",
+        "rotulo": "LO QUE CRECES ARRIBA 📏",
+        "entorno": "espacio",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 7,
+          "unidad": "centímetros"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Imagina estirarte casi lo mismo que el alto de una tarjeta de crédito sin hacer ningún esfuerzo.",
+        "rotulo": "ESTIRAMIENTO REAL 💳",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Pero la sorpresa real llega al aterrizar: la fuerza de la Tierra vuelve a aplastarte y causa un dolor insoportable.",
+        "rotulo": "EL REGRESO DUELE 🌍",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[playful] ¿Te gustaría ser más alto aunque al volver te doliera la espalda? Sígueme para más así.",
+        "rotulo": "¿TE ARRIESGARÍAS? 👨‍🚀",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "👨‍🚀"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-12T11-58-01.mp3",
+  "palabras": [
+    {
+      "texto": "En",
+      "inicio": 0,
+      "fin": 0.28
+    },
+    {
+      "texto": "el",
+      "inicio": 0.28,
+      "fin": 0.44
+    },
+    {
+      "texto": "espacio",
+      "inicio": 0.44,
+      "fin": 0.96
+    },
+    {
+      "texto": "te",
+      "inicio": 0.96,
+      "fin": 1.22
+    },
+    {
+      "texto": "volverías",
+      "inicio": 1.22,
+      "fin": 1.72
+    },
+    {
+      "texto": "más",
+      "inicio": 1.72,
+      "fin": 2
+    },
+    {
+      "texto": "alto.",
+      "inicio": 2,
+      "fin": 2.52
+    },
+    {
+      "texto": "Aquí",
+      "inicio": 2.98,
+      "fin": 3.36
+    },
+    {
+      "texto": "en",
+      "inicio": 3.36,
+      "fin": 3.46
+    },
+    {
+      "texto": "la",
+      "inicio": 3.46,
+      "fin": 3.56
+    },
+    {
+      "texto": "Tierra,",
+      "inicio": 3.56,
+      "fin": 3.9
+    },
+    {
+      "texto": "la",
+      "inicio": 4.14,
+      "fin": 4.24
+    },
+    {
+      "texto": "gravedad",
+      "inicio": 4.24,
+      "fin": 4.68
+    },
+    {
+      "texto": "comprime",
+      "inicio": 4.68,
+      "fin": 5.12
+    },
+    {
+      "texto": "tu",
+      "inicio": 5.12,
+      "fin": 5.3
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 5.3,
+      "fin": 5.62
+    },
+    {
+      "texto": "todo",
+      "inicio": 5.62,
+      "fin": 6.06
+    },
+    {
+      "texto": "el",
+      "inicio": 6.06,
+      "fin": 6.36
+    },
+    {
+      "texto": "día.",
+      "inicio": 6.36,
+      "fin": 6.62
+    },
+    {
+      "texto": "Pero",
+      "inicio": 6.96,
+      "fin": 7.24
+    },
+    {
+      "texto": "flotando",
+      "inicio": 7.24,
+      "fin": 7.78
+    },
+    {
+      "texto": "sin",
+      "inicio": 7.78,
+      "fin": 7.96
+    },
+    {
+      "texto": "peso,",
+      "inicio": 7.96,
+      "fin": 8.34
+    },
+    {
+      "texto": "tu",
+      "inicio": 8.6,
+      "fin": 8.66
+    },
+    {
+      "texto": "columna",
+      "inicio": 8.66,
+      "fin": 9.08
+    },
+    {
+      "texto": "se",
+      "inicio": 9.08,
+      "fin": 9.24
+    },
+    {
+      "texto": "estira.",
+      "inicio": 9.24,
+      "fin": 9.62
+    },
+    {
+      "texto": "Un",
+      "inicio": 10.22,
+      "fin": 10.4
+    },
+    {
+      "texto": "astronauta",
+      "inicio": 10.4,
+      "fin": 11.02
+    },
+    {
+      "texto": "en",
+      "inicio": 11.02,
+      "fin": 11.08
+    },
+    {
+      "texto": "la",
+      "inicio": 11.08,
+      "fin": 11.16
+    },
+    {
+      "texto": "estación",
+      "inicio": 11.16,
+      "fin": 11.5
+    },
+    {
+      "texto": "espacial",
+      "inicio": 11.5,
+      "fin": 12.04
+    },
+    {
+      "texto": "puede",
+      "inicio": 12.04,
+      "fin": 12.42
+    },
+    {
+      "texto": "ganar",
+      "inicio": 12.42,
+      "fin": 12.76
+    },
+    {
+      "texto": "hasta",
+      "inicio": 12.76,
+      "fin": 13
+    },
+    {
+      "texto": "siete",
+      "inicio": 13,
+      "fin": 13.52
+    },
+    {
+      "texto": "centímetros",
+      "inicio": 13.52,
+      "fin": 14.2
+    },
+    {
+      "texto": "de",
+      "inicio": 14.2,
+      "fin": 14.48
+    },
+    {
+      "texto": "estatura",
+      "inicio": 14.48,
+      "fin": 14.94
+    },
+    {
+      "texto": "en",
+      "inicio": 14.94,
+      "fin": 15.28
+    },
+    {
+      "texto": "unos",
+      "inicio": 15.28,
+      "fin": 15.46
+    },
+    {
+      "texto": "pocos",
+      "inicio": 15.46,
+      "fin": 15.88
+    },
+    {
+      "texto": "meses.",
+      "inicio": 15.88,
+      "fin": 16.2
+    },
+    {
+      "texto": "Imagina",
+      "inicio": 16.88,
+      "fin": 17.38
+    },
+    {
+      "texto": "estirarte",
+      "inicio": 17.38,
+      "fin": 17.94
+    },
+    {
+      "texto": "casi",
+      "inicio": 17.94,
+      "fin": 18.28
+    },
+    {
+      "texto": "lo",
+      "inicio": 18.28,
+      "fin": 18.54
+    },
+    {
+      "texto": "mismo",
+      "inicio": 18.54,
+      "fin": 18.84
+    },
+    {
+      "texto": "que",
+      "inicio": 18.84,
+      "fin": 19.1
+    },
+    {
+      "texto": "el",
+      "inicio": 19.1,
+      "fin": 19.26
+    },
+    {
+      "texto": "alto",
+      "inicio": 19.26,
+      "fin": 19.46
+    },
+    {
+      "texto": "de",
+      "inicio": 19.46,
+      "fin": 19.62
+    },
+    {
+      "texto": "una",
+      "inicio": 19.62,
+      "fin": 19.78
+    },
+    {
+      "texto": "tarjeta",
+      "inicio": 19.78,
+      "fin": 20.24
+    },
+    {
+      "texto": "de",
+      "inicio": 20.24,
+      "fin": 20.36
+    },
+    {
+      "texto": "crédito",
+      "inicio": 20.36,
+      "fin": 20.82
+    },
+    {
+      "texto": "sin",
+      "inicio": 20.9,
+      "fin": 21.08
+    },
+    {
+      "texto": "hacer",
+      "inicio": 21.08,
+      "fin": 21.4
+    },
+    {
+      "texto": "ningún",
+      "inicio": 21.4,
+      "fin": 21.78
+    },
+    {
+      "texto": "esfuerzo.",
+      "inicio": 21.78,
+      "fin": 22.32
+    },
+    {
+      "texto": "Pero",
+      "inicio": 22.78,
+      "fin": 23.06
+    },
+    {
+      "texto": "la",
+      "inicio": 23.06,
+      "fin": 23.2
+    },
+    {
+      "texto": "sorpresa",
+      "inicio": 23.2,
+      "fin": 23.58
+    },
+    {
+      "texto": "real",
+      "inicio": 23.58,
+      "fin": 24.04
+    },
+    {
+      "texto": "llega",
+      "inicio": 24.04,
+      "fin": 24.46
+    },
+    {
+      "texto": "al",
+      "inicio": 24.46,
+      "fin": 24.68
+    },
+    {
+      "texto": "aterrizar:",
+      "inicio": 24.68,
+      "fin": 25.22
+    },
+    {
+      "texto": "la",
+      "inicio": 25.22,
+      "fin": 25.84
+    },
+    {
+      "texto": "fuerza",
+      "inicio": 25.84,
+      "fin": 26.2
+    },
+    {
+      "texto": "de",
+      "inicio": 26.2,
+      "fin": 26.38
+    },
+    {
+      "texto": "la",
+      "inicio": 26.38,
+      "fin": 26.5
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 26.5,
+      "fin": 26.88
+    },
+    {
+      "texto": "vuelve",
+      "inicio": 26.88,
+      "fin": 27.44
+    },
+    {
+      "texto": "a",
+      "inicio": 27.44,
+      "fin": 27.52
+    },
+    {
+      "texto": "aplastarte",
+      "inicio": 27.52,
+      "fin": 28.26
+    },
+    {
+      "texto": "y",
+      "inicio": 28.26,
+      "fin": 28.72
+    },
+    {
+      "texto": "causa",
+      "inicio": 28.72,
+      "fin": 29
+    },
+    {
+      "texto": "un",
+      "inicio": 29,
+      "fin": 29.18
+    },
+    {
+      "texto": "dolor",
+      "inicio": 29.18,
+      "fin": 29.38
+    },
+    {
+      "texto": "insoportable.",
+      "inicio": 29.38,
+      "fin": 30.2
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 30.76,
+      "fin": 30.94
+    },
+    {
+      "texto": "gustaría",
+      "inicio": 30.94,
+      "fin": 31.34
+    },
+    {
+      "texto": "ser",
+      "inicio": 31.34,
+      "fin": 31.62
+    },
+    {
+      "texto": "más",
+      "inicio": 31.62,
+      "fin": 31.8
+    },
+    {
+      "texto": "alto",
+      "inicio": 31.8,
+      "fin": 32.1
+    },
+    {
+      "texto": "aunque",
+      "inicio": 32.28,
+      "fin": 32.46
+    },
+    {
+      "texto": "al",
+      "inicio": 32.46,
+      "fin": 32.62
+    },
+    {
+      "texto": "volver",
+      "inicio": 32.62,
+      "fin": 32.879999999999995
+    },
+    {
+      "texto": "te",
+      "inicio": 32.879999999999995,
+      "fin": 33.14
+    },
+    {
+      "texto": "doliera",
+      "inicio": 33.14,
+      "fin": 33.4
+    },
+    {
+      "texto": "la",
+      "inicio": 33.4,
+      "fin": 33.46
+    },
+    {
+      "texto": "espalda?",
+      "inicio": 33.46,
+      "fin": 33.86
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 34.3,
+      "fin": 34.7
+    },
+    {
+      "texto": "para",
+      "inicio": 34.7,
+      "fin": 34.9
+    },
+    {
+      "texto": "más",
+      "inicio": 34.9,
+      "fin": 35.12
+    },
+    {
+      "texto": "así.",
+      "inicio": 35.12,
+      "fin": 35.38
+    }
+  ],
+  "cortes": [
+    0,
+    2.86,
+    10.100000000000001,
+    16.759999999999998,
+    22.66,
+    30.64
+  ],
+  "duracion": 36.980000000000004,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 4,
+    "fuente": 2,
+    "subtitulos": 1,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 0
+  }
+}

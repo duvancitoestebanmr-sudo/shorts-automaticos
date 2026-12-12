@@ -1,0 +1,89 @@
+{
+  "tema": "En el espacio los astronautas crecen unos centímetros",
+  "titulo": "¡En el espacio te volverías más alto! 🚀",
+  "descripcion": "Descubre por qué el cuerpo humano se estira al viajar al espacio exterior y la impactante consecuencia que sufren los astronautas al regresar a la Tierra. Te contamos la ciencia detrás de este curioso fenómeno.",
+  "hashtags": [
+    "#curiosidades",
+    "#espacio",
+    "#ciencia",
+    "#datoscuriosos",
+    "#astronautas"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "En el espacio te volverías más alto.",
+      "rotulo": "¡CRECERÍAS EN EL ESPACIO! 🚀",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🚀"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Aquí en la Tierra, la gravedad comprime tu cuerpo todo el día. Pero flotando sin peso, tu columna se estira.",
+      "rotulo": "TU COLUMNA SE ESTIRA 🦴",
+      "entorno": "cielo",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Un astronauta en la estación espacial puede ganar hasta siete centímetros de estatura en unos pocos meses.",
+      "rotulo": "LO QUE CRECES ARRIBA 📏",
+      "entorno": "espacio",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 7,
+        "unidad": "centímetros"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Imagina estirarte casi lo mismo que el alto de una tarjeta de crédito sin hacer ningún esfuerzo.",
+      "rotulo": "ESTIRAMIENTO REAL 💳",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Pero la sorpresa real llega al aterrizar: la fuerza de la Tierra vuelve a aplastarte y causa un dolor insoportable.",
+      "rotulo": "EL REGRESO DUELE 🌍",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[playful] ¿Te gustaría ser más alto aunque al volver te doliera la espalda? Sígueme para más así.",
+      "rotulo": "¿TE ARRIESGARÍAS? 👨‍🚀",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "👨‍🚀"
+    }
+  ]
+}
