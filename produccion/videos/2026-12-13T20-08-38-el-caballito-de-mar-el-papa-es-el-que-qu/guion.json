@@ -1,0 +1,85 @@
+{
+  "tema": "El caballito de mar: el papá es el que queda embarazado",
+  "titulo": "¡El único PAPÁ del mundo que da a LUZ! 🌊",
+  "descripcion": "El caballito de mar macho es el encargado de gestar y dar a luz a cientos de crías. Durante semanas las cuida en su bolsa ventral y sufre contracciones reales para parir.",
+  "hashtags": [
+    "#curiosidades"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "En el mar hay un papá que da a luz.",
+      "rotulo": "UN PAPÁ QUE DA A LUZ 🌊",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐠"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] El caballito de mar macho guarda los huevos en su panza, pero el proceso es bastante impactante.",
+      "rotulo": "EL EMBARAZO MASCULINO 🤰",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "La hembra deposita en él hasta dos mil huevos en un solo abrazo.",
+      "rotulo": "DOS MIL HUEVOS 🥚",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 2000,
+        "unidad": "huevos"
+      },
+      "emoji": "🌊"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Durante semanas los nutre con oxígeno y sufre verdaderas contracciones para expulsarlos a todos.",
+      "rotulo": "CONTRACCIONES REALES 💥",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Y lo más asombroso es que, horas después de parir, ya puede volver a quedar embarazada.",
+      "rotulo": "¡LISTO DE NUEVO! 🔄",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐠"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Te imaginas a tu papá cuidando dos mil bebés juntos? Sígueme para más así.",
+      "rotulo": "¿TU PAPÁ PODRÍA? 🤔",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐠"
+    }
+  ]
+}

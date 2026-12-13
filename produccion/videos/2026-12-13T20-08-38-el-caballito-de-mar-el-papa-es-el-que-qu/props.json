@@ -1,0 +1,528 @@
+{
+  "guion": {
+    "tema": "El caballito de mar: el papá es el que queda embarazado",
+    "titulo": "¡El único PAPÁ del mundo que da a LUZ! 🌊",
+    "descripcion": "El caballito de mar macho es el encargado de gestar y dar a luz a cientos de crías. Durante semanas las cuida en su bolsa ventral y sufre contracciones reales para parir.",
+    "hashtags": [
+      "#curiosidades"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "En el mar hay un papá que da a luz.",
+        "rotulo": "UN PAPÁ QUE DA A LUZ 🌊",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐠"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] El caballito de mar macho guarda los huevos en su panza, pero el proceso es bastante impactante.",
+        "rotulo": "EL EMBARAZO MASCULINO 🤰",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "La hembra deposita en él hasta dos mil huevos en un solo abrazo.",
+        "rotulo": "DOS MIL HUEVOS 🥚",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 2000,
+          "unidad": "huevos"
+        },
+        "emoji": "🌊"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Durante semanas los nutre con oxígeno y sufre verdaderas contracciones para expulsarlos a todos.",
+        "rotulo": "CONTRACCIONES REALES 💥",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Y lo más asombroso es que, horas después de parir, ya puede volver a quedar embarazada.",
+        "rotulo": "¡LISTO DE NUEVO! 🔄",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐠"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Te imaginas a tu papá cuidando dos mil bebés juntos? Sígueme para más así.",
+        "rotulo": "¿TU PAPÁ PODRÍA? 🤔",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐠"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-13T20-08-38.mp3",
+  "palabras": [
+    {
+      "texto": "En",
+      "inicio": 0,
+      "fin": 0.26
+    },
+    {
+      "texto": "el",
+      "inicio": 0.26,
+      "fin": 0.42
+    },
+    {
+      "texto": "mar",
+      "inicio": 0.42,
+      "fin": 0.7
+    },
+    {
+      "texto": "hay",
+      "inicio": 0.7,
+      "fin": 1.06
+    },
+    {
+      "texto": "un",
+      "inicio": 1.06,
+      "fin": 1.26
+    },
+    {
+      "texto": "papá",
+      "inicio": 1.26,
+      "fin": 1.72
+    },
+    {
+      "texto": "que",
+      "inicio": 1.72,
+      "fin": 1.9
+    },
+    {
+      "texto": "da",
+      "inicio": 1.9,
+      "fin": 2.1
+    },
+    {
+      "texto": "a",
+      "inicio": 2.1,
+      "fin": 2.1
+    },
+    {
+      "texto": "luz.",
+      "inicio": 2.1,
+      "fin": 2.38
+    },
+    {
+      "texto": "El",
+      "inicio": 2.92,
+      "fin": 3.08
+    },
+    {
+      "texto": "caballito",
+      "inicio": 3.08,
+      "fin": 3.56
+    },
+    {
+      "texto": "de",
+      "inicio": 3.56,
+      "fin": 3.68
+    },
+    {
+      "texto": "mar",
+      "inicio": 3.68,
+      "fin": 3.84
+    },
+    {
+      "texto": "macho",
+      "inicio": 3.84,
+      "fin": 4.3
+    },
+    {
+      "texto": "guarda",
+      "inicio": 4.3,
+      "fin": 4.7
+    },
+    {
+      "texto": "los",
+      "inicio": 4.7,
+      "fin": 4.82
+    },
+    {
+      "texto": "huevos",
+      "inicio": 4.82,
+      "fin": 5.08
+    },
+    {
+      "texto": "en",
+      "inicio": 5.08,
+      "fin": 5.24
+    },
+    {
+      "texto": "su",
+      "inicio": 5.24,
+      "fin": 5.36
+    },
+    {
+      "texto": "panza,",
+      "inicio": 5.36,
+      "fin": 5.74
+    },
+    {
+      "texto": "pero",
+      "inicio": 6.02,
+      "fin": 6.2
+    },
+    {
+      "texto": "el",
+      "inicio": 6.2,
+      "fin": 6.3
+    },
+    {
+      "texto": "proceso",
+      "inicio": 6.3,
+      "fin": 6.54
+    },
+    {
+      "texto": "es",
+      "inicio": 6.54,
+      "fin": 6.8
+    },
+    {
+      "texto": "bastante",
+      "inicio": 6.8,
+      "fin": 7.2
+    },
+    {
+      "texto": "impactante.",
+      "inicio": 7.2,
+      "fin": 7.9
+    },
+    {
+      "texto": "La",
+      "inicio": 8.32,
+      "fin": 8.52
+    },
+    {
+      "texto": "hembra",
+      "inicio": 8.52,
+      "fin": 8.82
+    },
+    {
+      "texto": "deposita",
+      "inicio": 8.82,
+      "fin": 9.34
+    },
+    {
+      "texto": "en",
+      "inicio": 9.34,
+      "fin": 9.46
+    },
+    {
+      "texto": "él",
+      "inicio": 9.46,
+      "fin": 9.6
+    },
+    {
+      "texto": "hasta",
+      "inicio": 9.6,
+      "fin": 9.84
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.84,
+      "fin": 10.18
+    },
+    {
+      "texto": "mil",
+      "inicio": 10.18,
+      "fin": 10.52
+    },
+    {
+      "texto": "huevos",
+      "inicio": 10.52,
+      "fin": 11.04
+    },
+    {
+      "texto": "en",
+      "inicio": 11.04,
+      "fin": 11.32
+    },
+    {
+      "texto": "un",
+      "inicio": 11.32,
+      "fin": 11.52
+    },
+    {
+      "texto": "solo",
+      "inicio": 11.52,
+      "fin": 11.74
+    },
+    {
+      "texto": "abrazo.",
+      "inicio": 11.74,
+      "fin": 12.22
+    },
+    {
+      "texto": "Durante",
+      "inicio": 12.62,
+      "fin": 12.98
+    },
+    {
+      "texto": "semanas",
+      "inicio": 12.98,
+      "fin": 13.34
+    },
+    {
+      "texto": "los",
+      "inicio": 13.34,
+      "fin": 13.9
+    },
+    {
+      "texto": "nutre",
+      "inicio": 13.9,
+      "fin": 14.26
+    },
+    {
+      "texto": "con",
+      "inicio": 14.26,
+      "fin": 14.42
+    },
+    {
+      "texto": "oxígeno",
+      "inicio": 14.42,
+      "fin": 15.1
+    },
+    {
+      "texto": "y",
+      "inicio": 15.1,
+      "fin": 15.24
+    },
+    {
+      "texto": "sufre",
+      "inicio": 15.24,
+      "fin": 15.7
+    },
+    {
+      "texto": "verdaderas",
+      "inicio": 15.7,
+      "fin": 16.46
+    },
+    {
+      "texto": "contracciones",
+      "inicio": 16.46,
+      "fin": 17.12
+    },
+    {
+      "texto": "para",
+      "inicio": 17.12,
+      "fin": 17.38
+    },
+    {
+      "texto": "expulsarlos",
+      "inicio": 17.38,
+      "fin": 17.94
+    },
+    {
+      "texto": "a",
+      "inicio": 17.94,
+      "fin": 18.1
+    },
+    {
+      "texto": "todos.",
+      "inicio": 18.1,
+      "fin": 18.36
+    },
+    {
+      "texto": "Y",
+      "inicio": 18.94,
+      "fin": 19.1
+    },
+    {
+      "texto": "lo",
+      "inicio": 19.1,
+      "fin": 19.22
+    },
+    {
+      "texto": "más",
+      "inicio": 19.22,
+      "fin": 19.44
+    },
+    {
+      "texto": "asombroso",
+      "inicio": 19.44,
+      "fin": 19.9
+    },
+    {
+      "texto": "es",
+      "inicio": 19.9,
+      "fin": 20.22
+    },
+    {
+      "texto": "que,",
+      "inicio": 20.22,
+      "fin": 20.36
+    },
+    {
+      "texto": "horas",
+      "inicio": 20.36,
+      "fin": 20.74
+    },
+    {
+      "texto": "después",
+      "inicio": 20.74,
+      "fin": 21.06
+    },
+    {
+      "texto": "de",
+      "inicio": 21.06,
+      "fin": 21.3
+    },
+    {
+      "texto": "parir,",
+      "inicio": 21.3,
+      "fin": 21.62
+    },
+    {
+      "texto": "ya",
+      "inicio": 21.94,
+      "fin": 22.04
+    },
+    {
+      "texto": "puede",
+      "inicio": 22.04,
+      "fin": 22.34
+    },
+    {
+      "texto": "volver",
+      "inicio": 22.34,
+      "fin": 22.66
+    },
+    {
+      "texto": "a",
+      "inicio": 22.66,
+      "fin": 22.8
+    },
+    {
+      "texto": "quedar",
+      "inicio": 22.8,
+      "fin": 22.98
+    },
+    {
+      "texto": "embarazada.",
+      "inicio": 22.98,
+      "fin": 23.62
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 24.14,
+      "fin": 24.22
+    },
+    {
+      "texto": "imaginas",
+      "inicio": 24.22,
+      "fin": 24.62
+    },
+    {
+      "texto": "a",
+      "inicio": 24.62,
+      "fin": 24.8
+    },
+    {
+      "texto": "tu",
+      "inicio": 24.8,
+      "fin": 24.9
+    },
+    {
+      "texto": "papá",
+      "inicio": 24.9,
+      "fin": 25.26
+    },
+    {
+      "texto": "cuidando",
+      "inicio": 25.26,
+      "fin": 25.7
+    },
+    {
+      "texto": "dos",
+      "inicio": 25.7,
+      "fin": 26.02
+    },
+    {
+      "texto": "mil",
+      "inicio": 26.02,
+      "fin": 26.34
+    },
+    {
+      "texto": "bebés",
+      "inicio": 26.34,
+      "fin": 26.64
+    },
+    {
+      "texto": "juntos?",
+      "inicio": 26.64,
+      "fin": 26.9
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 27.42,
+      "fin": 27.7
+    },
+    {
+      "texto": "para",
+      "inicio": 27.7,
+      "fin": 27.92
+    },
+    {
+      "texto": "más",
+      "inicio": 27.92,
+      "fin": 28.12
+    },
+    {
+      "texto": "así.",
+      "inicio": 28.12,
+      "fin": 28.34
+    }
+  ],
+  "cortes": [
+    0,
+    2.8,
+    8.200000000000001,
+    12.5,
+    18.82,
+    24.02
+  ],
+  "duracion": 29.94,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 2,
+    "fuente": 0,
+    "subtitulos": 2,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 1
+  }
+}
