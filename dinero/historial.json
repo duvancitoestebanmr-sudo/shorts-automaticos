@@ -16,5 +16,23 @@
     "hora": "19:00",
     "tema": "Qué es la inflación",
     "tiktokId": "6b1d18f8669944ad5fc6c96f"
+  },
+  {
+    "fecha": "2026-12-13",
+    "hora": "08:00",
+    "tema": "La tarjeta de crédito",
+    "tiktokId": "6b1e67eacc218f1d979769a6"
+  },
+  {
+    "fecha": "2026-12-13",
+    "hora": "12:00",
+    "tema": "El fondo de emergencia",
+    "tiktokId": "6b1e692674fb13340943b162"
+  },
+  {
+    "fecha": "2026-12-13",
+    "hora": "19:00",
+    "tema": "El interés compuesto",
+    "tiktokId": "6b1e6a674e5641fbccb37e74"
   }
 ]
