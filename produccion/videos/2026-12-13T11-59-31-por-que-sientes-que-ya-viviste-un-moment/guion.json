@@ -1,0 +1,94 @@
+{
+  "tema": "Por qué sientes que ya viviste un momento (Déjà vu)",
+  "titulo": "Por qué sientes que ya viviste este momento 🧠✨",
+  "descripcion": "El déjà vu no es magia ni una vida pasada: es solo un pequeño retraso en la forma en que tu cerebro procesa la memoria.",
+  "hashtags": [
+    "#dejavu",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#cerebro"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Tu cerebro guardó este segundo antes de vivirlo.",
+      "rotulo": "DÉJÀ VU EN TU MENTE 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Estás caminando en tu casa y de pronto sientes que esa escena ya ocurrió exactamente igual.",
+      "rotulo": "SENSACIÓN DE REPETICIÓN 🔄",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Hasta el ochenta por ciento de la gente experimenta este curioso cortocircuito en su mente.",
+      "rotulo": "GENTE QUE LO SIENTE 🧠",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 80,
+        "unidad": "por ciento"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "En lugar de enviar lo que ves al presente, tu mente lo desvía directo a los recuerdos.",
+      "rotulo": "",
+      "entorno": "noche",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "TIEMPO REAL ⏱️",
+        "valorA": 1,
+        "etiquetaB": "RETRASO MENTAL 🧠",
+        "valorB": 2,
+        "unidad": "milisegundos"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Por eso sientes que estás recordando el pasado, cuando solo estás viviendo el presente con un milisegundo de retraso.",
+      "rotulo": "RECUERDO CON RETRASO ⚡",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Te ha pasado esto esta semana? Sígueme para más así.",
+      "rotulo": "¿TE PASÓ ESTA SEMANA? 🤔",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}

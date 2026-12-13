@@ -1,0 +1,542 @@
+{
+  "guion": {
+    "tema": "Por qué sientes que ya viviste un momento (Déjà vu)",
+    "titulo": "Por qué sientes que ya viviste este momento 🧠✨",
+    "descripcion": "El déjà vu no es magia ni una vida pasada: es solo un pequeño retraso en la forma en que tu cerebro procesa la memoria.",
+    "hashtags": [
+      "#dejavu",
+      "#curiosidades",
+      "#datoscuriosos",
+      "#cerebro"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Tu cerebro guardó este segundo antes de vivirlo.",
+        "rotulo": "DÉJÀ VU EN TU MENTE 🧠",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Estás caminando en tu casa y de pronto sientes que esa escena ya ocurrió exactamente igual.",
+        "rotulo": "SENSACIÓN DE REPETICIÓN 🔄",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Hasta el ochenta por ciento de la gente experimenta este curioso cortocircuito en su mente.",
+        "rotulo": "GENTE QUE LO SIENTE 🧠",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 80,
+          "unidad": "por ciento"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "En lugar de enviar lo que ves al presente, tu mente lo desvía directo a los recuerdos.",
+        "rotulo": "",
+        "entorno": "noche",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "TIEMPO REAL ⏱️",
+          "valorA": 1,
+          "etiquetaB": "RETRASO MENTAL 🧠",
+          "valorB": 2,
+          "unidad": "milisegundos"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Por eso sientes que estás recordando el pasado, cuando solo estás viviendo el presente con un milisegundo de retraso.",
+        "rotulo": "RECUERDO CON RETRASO ⚡",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Te ha pasado esto esta semana? Sígueme para más así.",
+        "rotulo": "¿TE PASÓ ESTA SEMANA? 🤔",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-13T11-59-31.mp3",
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0,
+      "fin": 0.34
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 0.34,
+      "fin": 0.84
+    },
+    {
+      "texto": "guardó",
+      "inicio": 0.84,
+      "fin": 1.36
+    },
+    {
+      "texto": "este",
+      "inicio": 1.36,
+      "fin": 1.58
+    },
+    {
+      "texto": "segundo",
+      "inicio": 1.58,
+      "fin": 2.02
+    },
+    {
+      "texto": "antes",
+      "inicio": 2.02,
+      "fin": 2.56
+    },
+    {
+      "texto": "de",
+      "inicio": 2.56,
+      "fin": 2.76
+    },
+    {
+      "texto": "vivirlo.",
+      "inicio": 2.76,
+      "fin": 3.28
+    },
+    {
+      "texto": "Estás",
+      "inicio": 3.72,
+      "fin": 4.1
+    },
+    {
+      "texto": "caminando",
+      "inicio": 4.1,
+      "fin": 4.58
+    },
+    {
+      "texto": "en",
+      "inicio": 4.58,
+      "fin": 4.7
+    },
+    {
+      "texto": "tu",
+      "inicio": 4.7,
+      "fin": 4.8
+    },
+    {
+      "texto": "casa",
+      "inicio": 4.8,
+      "fin": 5.08
+    },
+    {
+      "texto": "y",
+      "inicio": 5.08,
+      "fin": 5.64
+    },
+    {
+      "texto": "de",
+      "inicio": 5.7,
+      "fin": 5.8
+    },
+    {
+      "texto": "pronto",
+      "inicio": 5.8,
+      "fin": 6.16
+    },
+    {
+      "texto": "sientes",
+      "inicio": 6.6,
+      "fin": 6.9
+    },
+    {
+      "texto": "que",
+      "inicio": 6.9,
+      "fin": 7.16
+    },
+    {
+      "texto": "esa",
+      "inicio": 7.16,
+      "fin": 7.38
+    },
+    {
+      "texto": "escena",
+      "inicio": 7.38,
+      "fin": 7.68
+    },
+    {
+      "texto": "ya",
+      "inicio": 7.68,
+      "fin": 8.04
+    },
+    {
+      "texto": "ocurrió",
+      "inicio": 8.04,
+      "fin": 8.52
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 8.52,
+      "fin": 9.3
+    },
+    {
+      "texto": "igual.",
+      "inicio": 9.3,
+      "fin": 9.86
+    },
+    {
+      "texto": "Hasta",
+      "inicio": 10.5,
+      "fin": 10.8
+    },
+    {
+      "texto": "el",
+      "inicio": 10.8,
+      "fin": 10.94
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 10.94,
+      "fin": 11.126666666666667
+    },
+    {
+      "texto": "por",
+      "inicio": 11.126666666666667,
+      "fin": 11.313333333333333
+    },
+    {
+      "texto": "ciento",
+      "inicio": 11.313333333333333,
+      "fin": 11.5
+    },
+    {
+      "texto": "de",
+      "inicio": 11.5,
+      "fin": 11.84
+    },
+    {
+      "texto": "la",
+      "inicio": 11.84,
+      "fin": 11.94
+    },
+    {
+      "texto": "gente",
+      "inicio": 11.94,
+      "fin": 12.2
+    },
+    {
+      "texto": "experimenta",
+      "inicio": 12.2,
+      "fin": 13.04
+    },
+    {
+      "texto": "este",
+      "inicio": 13.04,
+      "fin": 13.22
+    },
+    {
+      "texto": "curioso",
+      "inicio": 13.22,
+      "fin": 13.72
+    },
+    {
+      "texto": "cortocircuito",
+      "inicio": 13.72,
+      "fin": 14.38
+    },
+    {
+      "texto": "en",
+      "inicio": 14.38,
+      "fin": 14.54
+    },
+    {
+      "texto": "su",
+      "inicio": 14.54,
+      "fin": 14.64
+    },
+    {
+      "texto": "mente.",
+      "inicio": 14.64,
+      "fin": 14.94
+    },
+    {
+      "texto": "En",
+      "inicio": 15.52,
+      "fin": 15.76
+    },
+    {
+      "texto": "lugar",
+      "inicio": 15.76,
+      "fin": 15.96
+    },
+    {
+      "texto": "de",
+      "inicio": 15.96,
+      "fin": 16.2
+    },
+    {
+      "texto": "enviar",
+      "inicio": 16.2,
+      "fin": 16.5
+    },
+    {
+      "texto": "lo",
+      "inicio": 16.5,
+      "fin": 16.64
+    },
+    {
+      "texto": "que",
+      "inicio": 16.64,
+      "fin": 16.78
+    },
+    {
+      "texto": "ves",
+      "inicio": 16.78,
+      "fin": 16.98
+    },
+    {
+      "texto": "al",
+      "inicio": 16.98,
+      "fin": 17.26
+    },
+    {
+      "texto": "presente,",
+      "inicio": 17.26,
+      "fin": 17.56
+    },
+    {
+      "texto": "tu",
+      "inicio": 18.2,
+      "fin": 18.3
+    },
+    {
+      "texto": "mente",
+      "inicio": 18.3,
+      "fin": 18.52
+    },
+    {
+      "texto": "lo",
+      "inicio": 18.52,
+      "fin": 18.74
+    },
+    {
+      "texto": "desvía",
+      "inicio": 18.74,
+      "fin": 19.14
+    },
+    {
+      "texto": "directo",
+      "inicio": 19.14,
+      "fin": 19.84
+    },
+    {
+      "texto": "a",
+      "inicio": 19.84,
+      "fin": 19.92
+    },
+    {
+      "texto": "los",
+      "inicio": 19.92,
+      "fin": 20.04
+    },
+    {
+      "texto": "recuerdos.",
+      "inicio": 20.04,
+      "fin": 20.56
+    },
+    {
+      "texto": "Por",
+      "inicio": 21.04,
+      "fin": 21.3
+    },
+    {
+      "texto": "eso",
+      "inicio": 21.3,
+      "fin": 21.54
+    },
+    {
+      "texto": "sientes",
+      "inicio": 21.54,
+      "fin": 21.98
+    },
+    {
+      "texto": "que",
+      "inicio": 21.98,
+      "fin": 22.18
+    },
+    {
+      "texto": "estás",
+      "inicio": 22.18,
+      "fin": 22.4
+    },
+    {
+      "texto": "recordando",
+      "inicio": 22.4,
+      "fin": 23.08
+    },
+    {
+      "texto": "el",
+      "inicio": 23.08,
+      "fin": 23.2
+    },
+    {
+      "texto": "pasado,",
+      "inicio": 23.2,
+      "fin": 23.52
+    },
+    {
+      "texto": "cuando",
+      "inicio": 23.52,
+      "fin": 24.1
+    },
+    {
+      "texto": "solo",
+      "inicio": 24.1,
+      "fin": 24.4
+    },
+    {
+      "texto": "estás",
+      "inicio": 24.4,
+      "fin": 24.66
+    },
+    {
+      "texto": "viviendo",
+      "inicio": 24.66,
+      "fin": 25.04
+    },
+    {
+      "texto": "el",
+      "inicio": 25.04,
+      "fin": 25.18
+    },
+    {
+      "texto": "presente",
+      "inicio": 25.18,
+      "fin": 25.56
+    },
+    {
+      "texto": "con",
+      "inicio": 25.56,
+      "fin": 25.98
+    },
+    {
+      "texto": "un",
+      "inicio": 25.98,
+      "fin": 26.12
+    },
+    {
+      "texto": "milisegundo",
+      "inicio": 26.12,
+      "fin": 26.64
+    },
+    {
+      "texto": "de",
+      "inicio": 26.64,
+      "fin": 26.84
+    },
+    {
+      "texto": "retraso.",
+      "inicio": 26.84,
+      "fin": 27.3
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 27.76,
+      "fin": 27.98
+    },
+    {
+      "texto": "ha",
+      "inicio": 27.98,
+      "fin": 28.1
+    },
+    {
+      "texto": "pasado",
+      "inicio": 28.1,
+      "fin": 28.38
+    },
+    {
+      "texto": "esto",
+      "inicio": 28.38,
+      "fin": 28.76
+    },
+    {
+      "texto": "esta",
+      "inicio": 28.76,
+      "fin": 29
+    },
+    {
+      "texto": "semana?",
+      "inicio": 29,
+      "fin": 29.32
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 29.32,
+      "fin": 30.12
+    },
+    {
+      "texto": "para",
+      "inicio": 30.12,
+      "fin": 30.38
+    },
+    {
+      "texto": "más",
+      "inicio": 30.38,
+      "fin": 30.54
+    },
+    {
+      "texto": "así.",
+      "inicio": 30.54,
+      "fin": 30.76
+    }
+  ],
+  "cortes": [
+    0,
+    3.6,
+    10.38,
+    15.4,
+    20.919999999999998,
+    27.64
+  ],
+  "duracion": 32.36,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 1,
+    "fuente": 3,
+    "subtitulos": 1,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 0
+  }
+}
