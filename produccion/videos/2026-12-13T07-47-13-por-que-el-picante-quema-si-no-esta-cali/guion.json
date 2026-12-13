@@ -1,0 +1,89 @@
+{
+  "tema": "Por qué el picante quema si no está caliente",
+  "titulo": "El ají no está caliente: ¿por qué sientes fuego en la boca? 🌶️",
+  "descripcion": "Descubre cómo la capsaicina engaña a los sensores de calor de tu lengua haciéndote creer que te quemas. Un falso dolor que termina generando placer en tu cerebro.",
+  "hashtags": [
+    "#curiosidades",
+    "#picante",
+    "#datoscuriosos",
+    "#ciencia",
+    "#cuerpohumano"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "El ají no quema, pero tu mente siente fuego.",
+      "rotulo": "EL AJÍ NO ESTÁ CALIENTE 🔥",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌶️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Cuando muerdes picante, un compuesto llamado capsaicina engaña a los sensores de dolor de tu lengua.",
+      "rotulo": "EL TRUCO DE LA CAPSAICINA 🌶️",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Esos sensores normalmente reaccionan solo al superar los cuarenta y tres grados para evitar que te quemes.",
+      "rotulo": "TEMPERATURA DE ALARMA 🌡️",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 43,
+        "unidad": "grados"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "La capsaicina los activa en frío. Tu cuerpo cree que hay fuego, sudas y tu corazón se acelera.",
+      "rotulo": "¡TU CUERPO ENTRA EN PÁNICO! 💦",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Y lo más raro: para calmar ese dolor falso, tu cerebro libera endorfinas que producen placer.",
+      "rotulo": "¡POR ESO RESULTA ADICTIVO! 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Aguantas mucho el picante en tu comida? Sígueme para más así.",
+      "rotulo": "¿TE GUSTA EL PICANTE? 🌶️",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌶️"
+    }
+  ]
+}

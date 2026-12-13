@@ -1,0 +1,547 @@
+{
+  "guion": {
+    "tema": "Por qué el picante quema si no está caliente",
+    "titulo": "El ají no está caliente: ¿por qué sientes fuego en la boca? 🌶️",
+    "descripcion": "Descubre cómo la capsaicina engaña a los sensores de calor de tu lengua haciéndote creer que te quemas. Un falso dolor que termina generando placer en tu cerebro.",
+    "hashtags": [
+      "#curiosidades",
+      "#picante",
+      "#datoscuriosos",
+      "#ciencia",
+      "#cuerpohumano"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "El ají no quema, pero tu mente siente fuego.",
+        "rotulo": "EL AJÍ NO ESTÁ CALIENTE 🔥",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌶️"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Cuando muerdes picante, un compuesto llamado capsaicina engaña a los sensores de dolor de tu lengua.",
+        "rotulo": "EL TRUCO DE LA CAPSAICINA 🌶️",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Esos sensores normalmente reaccionan solo al superar los cuarenta y tres grados para evitar que te quemes.",
+        "rotulo": "TEMPERATURA DE ALARMA 🌡️",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 43,
+          "unidad": "grados"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La capsaicina los activa en frío. Tu cuerpo cree que hay fuego, sudas y tu corazón se acelera.",
+        "rotulo": "¡TU CUERPO ENTRA EN PÁNICO! 💦",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Y lo más raro: para calmar ese dolor falso, tu cerebro libera endorfinas que producen placer.",
+        "rotulo": "¡POR ESO RESULTA ADICTIVO! 🧠",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Aguantas mucho el picante en tu comida? Sígueme para más así.",
+        "rotulo": "¿TE GUSTA EL PICANTE? 🌶️",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌶️"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-13T07-47-13.mp3",
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0,
+      "fin": 0.42
+    },
+    {
+      "texto": "ají",
+      "inicio": 0.42,
+      "fin": 0.61
+    },
+    {
+      "texto": "no",
+      "inicio": 0.61,
+      "fin": 0.8
+    },
+    {
+      "texto": "quema,",
+      "inicio": 0.8,
+      "fin": 1.3
+    },
+    {
+      "texto": "pero",
+      "inicio": 1.56,
+      "fin": 1.76
+    },
+    {
+      "texto": "tu",
+      "inicio": 1.76,
+      "fin": 1.98
+    },
+    {
+      "texto": "mente",
+      "inicio": 1.98,
+      "fin": 2.3
+    },
+    {
+      "texto": "siente",
+      "inicio": 2.3,
+      "fin": 2.78
+    },
+    {
+      "texto": "fuego.",
+      "inicio": 2.78,
+      "fin": 3.32
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 3.92,
+      "fin": 4.2
+    },
+    {
+      "texto": "muerdes",
+      "inicio": 4.2,
+      "fin": 4.66
+    },
+    {
+      "texto": "picante,",
+      "inicio": 4.66,
+      "fin": 5.18
+    },
+    {
+      "texto": "un",
+      "inicio": 5.64,
+      "fin": 5.76
+    },
+    {
+      "texto": "compuesto",
+      "inicio": 5.76,
+      "fin": 6.22
+    },
+    {
+      "texto": "llamado",
+      "inicio": 6.22,
+      "fin": 6.66
+    },
+    {
+      "texto": "capsaicina",
+      "inicio": 6.66,
+      "fin": 7.54
+    },
+    {
+      "texto": "engaña",
+      "inicio": 7.54,
+      "fin": 8.44
+    },
+    {
+      "texto": "a",
+      "inicio": 8.44,
+      "fin": 8.58
+    },
+    {
+      "texto": "los",
+      "inicio": 8.58,
+      "fin": 8.66
+    },
+    {
+      "texto": "sensores",
+      "inicio": 8.66,
+      "fin": 9.1
+    },
+    {
+      "texto": "de",
+      "inicio": 9.1,
+      "fin": 9.3
+    },
+    {
+      "texto": "dolor",
+      "inicio": 9.3,
+      "fin": 9.56
+    },
+    {
+      "texto": "de",
+      "inicio": 9.56,
+      "fin": 9.74
+    },
+    {
+      "texto": "tu",
+      "inicio": 9.74,
+      "fin": 9.86
+    },
+    {
+      "texto": "lengua.",
+      "inicio": 9.86,
+      "fin": 10.22
+    },
+    {
+      "texto": "Esos",
+      "inicio": 10.78,
+      "fin": 11.04
+    },
+    {
+      "texto": "sensores",
+      "inicio": 11.04,
+      "fin": 11.5
+    },
+    {
+      "texto": "normalmente",
+      "inicio": 11.5,
+      "fin": 12.14
+    },
+    {
+      "texto": "reaccionan",
+      "inicio": 12.14,
+      "fin": 12.98
+    },
+    {
+      "texto": "solo",
+      "inicio": 12.98,
+      "fin": 13.46
+    },
+    {
+      "texto": "al",
+      "inicio": 13.46,
+      "fin": 13.62
+    },
+    {
+      "texto": "superar",
+      "inicio": 13.62,
+      "fin": 14.08
+    },
+    {
+      "texto": "los",
+      "inicio": 14.08,
+      "fin": 14.2
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 14.2,
+      "fin": 14.42
+    },
+    {
+      "texto": "y",
+      "inicio": 14.42,
+      "fin": 14.639999999999999
+    },
+    {
+      "texto": "tres",
+      "inicio": 14.639999999999999,
+      "fin": 14.86
+    },
+    {
+      "texto": "grados",
+      "inicio": 14.86,
+      "fin": 15.44
+    },
+    {
+      "texto": "para",
+      "inicio": 15.44,
+      "fin": 15.74
+    },
+    {
+      "texto": "evitar",
+      "inicio": 15.74,
+      "fin": 16.02
+    },
+    {
+      "texto": "que",
+      "inicio": 16.02,
+      "fin": 16.22
+    },
+    {
+      "texto": "te",
+      "inicio": 16.22,
+      "fin": 16.36
+    },
+    {
+      "texto": "quemes.",
+      "inicio": 16.36,
+      "fin": 16.72
+    },
+    {
+      "texto": "La",
+      "inicio": 17.24,
+      "fin": 17.48
+    },
+    {
+      "texto": "capsaicina",
+      "inicio": 17.48,
+      "fin": 18.2
+    },
+    {
+      "texto": "los",
+      "inicio": 18.2,
+      "fin": 18.5
+    },
+    {
+      "texto": "activa",
+      "inicio": 18.5,
+      "fin": 19.02
+    },
+    {
+      "texto": "en",
+      "inicio": 19.02,
+      "fin": 19.14
+    },
+    {
+      "texto": "frío.",
+      "inicio": 19.14,
+      "fin": 19.48
+    },
+    {
+      "texto": "Tu",
+      "inicio": 20.06,
+      "fin": 20.14
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 20.14,
+      "fin": 20.42
+    },
+    {
+      "texto": "cree",
+      "inicio": 20.42,
+      "fin": 20.76
+    },
+    {
+      "texto": "que",
+      "inicio": 20.76,
+      "fin": 20.92
+    },
+    {
+      "texto": "hay",
+      "inicio": 20.92,
+      "fin": 21.02
+    },
+    {
+      "texto": "fuego,",
+      "inicio": 21.02,
+      "fin": 21.34
+    },
+    {
+      "texto": "sudas",
+      "inicio": 21.78,
+      "fin": 22.4
+    },
+    {
+      "texto": "y",
+      "inicio": 22.4,
+      "fin": 22.6
+    },
+    {
+      "texto": "tu",
+      "inicio": 22.6,
+      "fin": 22.72
+    },
+    {
+      "texto": "corazón",
+      "inicio": 22.72,
+      "fin": 23.1
+    },
+    {
+      "texto": "se",
+      "inicio": 23.1,
+      "fin": 23.34
+    },
+    {
+      "texto": "acelera.",
+      "inicio": 23.34,
+      "fin": 23.78
+    },
+    {
+      "texto": "Y",
+      "inicio": 24.22,
+      "fin": 24.48
+    },
+    {
+      "texto": "lo",
+      "inicio": 24.48,
+      "fin": 24.58
+    },
+    {
+      "texto": "más",
+      "inicio": 24.58,
+      "fin": 24.82
+    },
+    {
+      "texto": "raro:",
+      "inicio": 24.82,
+      "fin": 25.2
+    },
+    {
+      "texto": "para",
+      "inicio": 25.68,
+      "fin": 25.76
+    },
+    {
+      "texto": "calmar",
+      "inicio": 25.76,
+      "fin": 26.14
+    },
+    {
+      "texto": "ese",
+      "inicio": 26.14,
+      "fin": 26.36
+    },
+    {
+      "texto": "dolor",
+      "inicio": 26.36,
+      "fin": 26.62
+    },
+    {
+      "texto": "falso,",
+      "inicio": 26.62,
+      "fin": 27.26
+    },
+    {
+      "texto": "tu",
+      "inicio": 27.64,
+      "fin": 27.72
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 27.72,
+      "fin": 28.18
+    },
+    {
+      "texto": "libera",
+      "inicio": 28.18,
+      "fin": 28.58
+    },
+    {
+      "texto": "endorfinas",
+      "inicio": 28.58,
+      "fin": 29.28
+    },
+    {
+      "texto": "que",
+      "inicio": 29.28,
+      "fin": 29.44
+    },
+    {
+      "texto": "producen",
+      "inicio": 29.44,
+      "fin": 30
+    },
+    {
+      "texto": "placer.",
+      "inicio": 30,
+      "fin": 30.54
+    },
+    {
+      "texto": "¿Aguantas",
+      "inicio": 31.2,
+      "fin": 31.62
+    },
+    {
+      "texto": "mucho",
+      "inicio": 31.62,
+      "fin": 31.9
+    },
+    {
+      "texto": "el",
+      "inicio": 31.9,
+      "fin": 32.04
+    },
+    {
+      "texto": "picante",
+      "inicio": 32.04,
+      "fin": 32.4
+    },
+    {
+      "texto": "en",
+      "inicio": 32.4,
+      "fin": 32.52
+    },
+    {
+      "texto": "tu",
+      "inicio": 32.52,
+      "fin": 32.6
+    },
+    {
+      "texto": "comida?",
+      "inicio": 32.6,
+      "fin": 32.9
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 33.44,
+      "fin": 33.84
+    },
+    {
+      "texto": "para",
+      "inicio": 33.84,
+      "fin": 34.08
+    },
+    {
+      "texto": "más",
+      "inicio": 34.08,
+      "fin": 34.3
+    },
+    {
+      "texto": "así.",
+      "inicio": 34.3,
+      "fin": 34.58
+    }
+  ],
+  "cortes": [
+    0,
+    3.8,
+    10.66,
+    17.119999999999997,
+    24.099999999999998,
+    31.08
+  ],
+  "duracion": 36.18,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 0,
+    "fuente": 1,
+    "subtitulos": 0,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 2
+  }
+}
