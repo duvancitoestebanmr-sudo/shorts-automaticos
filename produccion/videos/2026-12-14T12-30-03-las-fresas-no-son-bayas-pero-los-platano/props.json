@@ -1,0 +1,557 @@
+{
+  "guion": {
+    "tema": "Las fresas no son bayas, pero los plátanos sí",
+    "titulo": "¡La fresa NO es una baya! 🍓🍌 #curiosidades",
+    "descripcion": "¿Sabías que la botánica califica a las frutas de forma muy distinta a como las compramos? Descubre por qué la fresa nos engañó a todos y qué frutas sí son bayas reales.",
+    "hashtags": [
+      "#curiosidades",
+      "#datoscuriosos",
+      "#ciencia",
+      "#frutas",
+      "#aprender"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "La fresa no es una baya… pero el plátano sí.",
+        "rotulo": "LA FRESA NO ES UNA BAYA 🍓",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🍓"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Botánicamente hablando, casi todo lo que nos enseñaron sobre las frutas en la escuela es una mentira.",
+        "rotulo": "TODO ES UN ENGAÑO 🍌",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Para ser una baya real, la flor debe tener un solo ovario y llevar sus semillas por dentro.",
+        "rotulo": "¿QUÉ ES UNA BAYA? 🌸",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🍌"
+      },
+      {
+        "tipo": "dato",
+        "voz": "Por eso una fresa tiene hasta 200 frutos diminutos pegados por fuera, llamados aquenios.",
+        "rotulo": "200 FRUTOS POR FUERA 🍓",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 200,
+          "unidad": "aquenios"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Esto significa que la sandía, el jitomate y el aguacate sí son bayas verdaderas, pero la frambuesa tampoco.",
+        "rotulo": "¡LA SANDÍA TAMBIÉN! 🍉",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🍉"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[playful] ¿Qué otra fruta creías que era una baya? Sígueme para más así.",
+        "rotulo": "¿CUÁL OTRA ES FALSA? 🤔",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-14T12-30-03.mp3",
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0,
+      "fin": 0.36
+    },
+    {
+      "texto": "fresa",
+      "inicio": 0.36,
+      "fin": 0.82
+    },
+    {
+      "texto": "no",
+      "inicio": 0.82,
+      "fin": 1.2
+    },
+    {
+      "texto": "es",
+      "inicio": 1.2,
+      "fin": 1.48
+    },
+    {
+      "texto": "una",
+      "inicio": 1.48,
+      "fin": 1.66
+    },
+    {
+      "texto": "baya…",
+      "inicio": 1.66,
+      "fin": 2.2
+    },
+    {
+      "texto": "pero",
+      "inicio": 2.2,
+      "fin": 2.4
+    },
+    {
+      "texto": "el",
+      "inicio": 2.4,
+      "fin": 2.52
+    },
+    {
+      "texto": "plátano",
+      "inicio": 2.52,
+      "fin": 2.88
+    },
+    {
+      "texto": "sí.",
+      "inicio": 2.88,
+      "fin": 3.24
+    },
+    {
+      "texto": "Botánicamente",
+      "inicio": 3.68,
+      "fin": 4.24
+    },
+    {
+      "texto": "hablando,",
+      "inicio": 4.24,
+      "fin": 4.62
+    },
+    {
+      "texto": "casi",
+      "inicio": 5.08,
+      "fin": 5.24
+    },
+    {
+      "texto": "todo",
+      "inicio": 5.24,
+      "fin": 5.64
+    },
+    {
+      "texto": "lo",
+      "inicio": 5.64,
+      "fin": 5.84
+    },
+    {
+      "texto": "que",
+      "inicio": 5.84,
+      "fin": 5.96
+    },
+    {
+      "texto": "nos",
+      "inicio": 5.96,
+      "fin": 6.1
+    },
+    {
+      "texto": "enseñaron",
+      "inicio": 6.1,
+      "fin": 6.62
+    },
+    {
+      "texto": "sobre",
+      "inicio": 6.62,
+      "fin": 6.84
+    },
+    {
+      "texto": "las",
+      "inicio": 6.84,
+      "fin": 7.06
+    },
+    {
+      "texto": "frutas",
+      "inicio": 7.06,
+      "fin": 7.4
+    },
+    {
+      "texto": "en",
+      "inicio": 7.4,
+      "fin": 7.52
+    },
+    {
+      "texto": "la",
+      "inicio": 7.52,
+      "fin": 7.6
+    },
+    {
+      "texto": "escuela",
+      "inicio": 7.6,
+      "fin": 7.84
+    },
+    {
+      "texto": "es",
+      "inicio": 7.84,
+      "fin": 8.28
+    },
+    {
+      "texto": "una",
+      "inicio": 8.28,
+      "fin": 8.46
+    },
+    {
+      "texto": "mentira.",
+      "inicio": 8.46,
+      "fin": 8.86
+    },
+    {
+      "texto": "Para",
+      "inicio": 9.34,
+      "fin": 9.52
+    },
+    {
+      "texto": "ser",
+      "inicio": 9.52,
+      "fin": 9.7
+    },
+    {
+      "texto": "una",
+      "inicio": 9.7,
+      "fin": 9.88
+    },
+    {
+      "texto": "baya",
+      "inicio": 9.88,
+      "fin": 10.14
+    },
+    {
+      "texto": "real,",
+      "inicio": 10.14,
+      "fin": 10.52
+    },
+    {
+      "texto": "la",
+      "inicio": 10.94,
+      "fin": 11.02
+    },
+    {
+      "texto": "flor",
+      "inicio": 11.02,
+      "fin": 11.22
+    },
+    {
+      "texto": "debe",
+      "inicio": 11.22,
+      "fin": 11.44
+    },
+    {
+      "texto": "tener",
+      "inicio": 11.44,
+      "fin": 11.74
+    },
+    {
+      "texto": "un",
+      "inicio": 11.74,
+      "fin": 12.08
+    },
+    {
+      "texto": "solo",
+      "inicio": 12.08,
+      "fin": 12.4
+    },
+    {
+      "texto": "ovario",
+      "inicio": 12.4,
+      "fin": 12.84
+    },
+    {
+      "texto": "y",
+      "inicio": 12.84,
+      "fin": 13.3
+    },
+    {
+      "texto": "llevar",
+      "inicio": 13.3,
+      "fin": 13.56
+    },
+    {
+      "texto": "sus",
+      "inicio": 13.56,
+      "fin": 13.74
+    },
+    {
+      "texto": "semillas",
+      "inicio": 13.74,
+      "fin": 14.08
+    },
+    {
+      "texto": "por",
+      "inicio": 14.08,
+      "fin": 14.36
+    },
+    {
+      "texto": "dentro.",
+      "inicio": 14.36,
+      "fin": 14.64
+    },
+    {
+      "texto": "Por",
+      "inicio": 15.08,
+      "fin": 15.26
+    },
+    {
+      "texto": "eso",
+      "inicio": 15.26,
+      "fin": 15.52
+    },
+    {
+      "texto": "una",
+      "inicio": 15.74,
+      "fin": 15.86
+    },
+    {
+      "texto": "fresa",
+      "inicio": 15.86,
+      "fin": 16.22
+    },
+    {
+      "texto": "tiene",
+      "inicio": 16.22,
+      "fin": 16.42
+    },
+    {
+      "texto": "hasta",
+      "inicio": 16.42,
+      "fin": 16.64
+    },
+    {
+      "texto": "200",
+      "inicio": 16.64,
+      "fin": 17.02
+    },
+    {
+      "texto": "frutos",
+      "inicio": 17.02,
+      "fin": 17.64
+    },
+    {
+      "texto": "diminutos",
+      "inicio": 17.64,
+      "fin": 18.16
+    },
+    {
+      "texto": "pegados",
+      "inicio": 18.16,
+      "fin": 18.6
+    },
+    {
+      "texto": "por",
+      "inicio": 18.6,
+      "fin": 18.82
+    },
+    {
+      "texto": "fuera,",
+      "inicio": 18.82,
+      "fin": 19.1
+    },
+    {
+      "texto": "llamados",
+      "inicio": 19.34,
+      "fin": 19.8
+    },
+    {
+      "texto": "aquenios.",
+      "inicio": 19.8,
+      "fin": 20.259999999999998
+    },
+    {
+      "texto": "Esto",
+      "inicio": 20.72,
+      "fin": 21.1
+    },
+    {
+      "texto": "significa",
+      "inicio": 21.1,
+      "fin": 21.48
+    },
+    {
+      "texto": "que",
+      "inicio": 21.48,
+      "fin": 21.86
+    },
+    {
+      "texto": "la",
+      "inicio": 21.86,
+      "fin": 22
+    },
+    {
+      "texto": "sandía,",
+      "inicio": 22,
+      "fin": 22.54
+    },
+    {
+      "texto": "el",
+      "inicio": 22.8,
+      "fin": 22.88
+    },
+    {
+      "texto": "jitomate",
+      "inicio": 22.88,
+      "fin": 23.5
+    },
+    {
+      "texto": "y",
+      "inicio": 23.5,
+      "fin": 23.66
+    },
+    {
+      "texto": "el",
+      "inicio": 23.66,
+      "fin": 23.8
+    },
+    {
+      "texto": "aguacate",
+      "inicio": 23.8,
+      "fin": 24.28
+    },
+    {
+      "texto": "sí",
+      "inicio": 24.28,
+      "fin": 24.7
+    },
+    {
+      "texto": "son",
+      "inicio": 24.7,
+      "fin": 24.92
+    },
+    {
+      "texto": "bayas",
+      "inicio": 24.92,
+      "fin": 25.18
+    },
+    {
+      "texto": "verdaderas,",
+      "inicio": 25.18,
+      "fin": 25.86
+    },
+    {
+      "texto": "pero",
+      "inicio": 25.96,
+      "fin": 26.24
+    },
+    {
+      "texto": "la",
+      "inicio": 26.24,
+      "fin": 26.38
+    },
+    {
+      "texto": "frambuesa",
+      "inicio": 26.38,
+      "fin": 26.9
+    },
+    {
+      "texto": "tampoco.",
+      "inicio": 26.9,
+      "fin": 27.18
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 27.72,
+      "fin": 27.82
+    },
+    {
+      "texto": "otra",
+      "inicio": 27.82,
+      "fin": 28
+    },
+    {
+      "texto": "fruta",
+      "inicio": 28,
+      "fin": 28.32
+    },
+    {
+      "texto": "creías",
+      "inicio": 28.32,
+      "fin": 28.72
+    },
+    {
+      "texto": "que",
+      "inicio": 28.72,
+      "fin": 28.88
+    },
+    {
+      "texto": "era",
+      "inicio": 28.88,
+      "fin": 28.96
+    },
+    {
+      "texto": "una",
+      "inicio": 28.96,
+      "fin": 29.1
+    },
+    {
+      "texto": "baya?",
+      "inicio": 29.1,
+      "fin": 29.78
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 29.78,
+      "fin": 30.12
+    },
+    {
+      "texto": "para",
+      "inicio": 30.12,
+      "fin": 30.3
+    },
+    {
+      "texto": "más",
+      "inicio": 30.3,
+      "fin": 30.5
+    },
+    {
+      "texto": "así.",
+      "inicio": 30.5,
+      "fin": 30.72
+    }
+  ],
+  "cortes": [
+    0,
+    3.56,
+    9.22,
+    14.96,
+    20.599999999999998,
+    27.599999999999998
+  ],
+  "duracion": 32.32,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 4,
+    "fuente": 4,
+    "subtitulos": 1,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 0
+  }
+}

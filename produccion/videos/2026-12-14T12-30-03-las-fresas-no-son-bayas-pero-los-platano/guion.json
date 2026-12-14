@@ -1,0 +1,89 @@
+{
+  "tema": "Las fresas no son bayas, pero los plátanos sí",
+  "titulo": "¡La fresa NO es una baya! 🍓🍌 #curiosidades",
+  "descripcion": "¿Sabías que la botánica califica a las frutas de forma muy distinta a como las compramos? Descubre por qué la fresa nos engañó a todos y qué frutas sí son bayas reales.",
+  "hashtags": [
+    "#curiosidades",
+    "#datoscuriosos",
+    "#ciencia",
+    "#frutas",
+    "#aprender"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "La fresa no es una baya… pero el plátano sí.",
+      "rotulo": "LA FRESA NO ES UNA BAYA 🍓",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🍓"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Botánicamente hablando, casi todo lo que nos enseñaron sobre las frutas en la escuela es una mentira.",
+      "rotulo": "TODO ES UN ENGAÑO 🍌",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Para ser una baya real, la flor debe tener un solo ovario y llevar sus semillas por dentro.",
+      "rotulo": "¿QUÉ ES UNA BAYA? 🌸",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🍌"
+    },
+    {
+      "tipo": "dato",
+      "voz": "Por eso una fresa tiene hasta 200 frutos diminutos pegados por fuera, llamados aquenios.",
+      "rotulo": "200 FRUTOS POR FUERA 🍓",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 200,
+        "unidad": "aquenios"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Esto significa que la sandía, el jitomate y el aguacate sí son bayas verdaderas, pero la frambuesa tampoco.",
+      "rotulo": "¡LA SANDÍA TAMBIÉN! 🍉",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🍉"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[playful] ¿Qué otra fruta creías que era una baya? Sígueme para más así.",
+      "rotulo": "¿CUÁL OTRA ES FALSA? 🤔",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}
