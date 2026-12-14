@@ -1,0 +1,531 @@
+{
+  "guion": {
+    "tema": "Por qué se te eriza la piel",
+    "titulo": "El secreto detrás de tu piel de gallina 🥶",
+    "descripcion": "Descubre por qué se te pone la piel de gallina cuando tienes frío, sientes miedo o escuchas una canción que te conmueve. Un reflejo heredado de nuestros ancestros.",
+    "hashtags": [
+      "#curiosidades",
+      "#cuerpohumano",
+      "#datoscuriosos",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[curious] Tu piel de gallina viene de antepasados peludos.",
+        "rotulo": "PIEL DE GALLINA 🥶",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🥶"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Cuando sientes frío o miedo, tu cuerpo activa una vieja alarma que casi nadie entiende.",
+        "rotulo": "¿POR QUÉ OCURRE?",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Debajo de tu piel hay diminutos músculos jalando cada uno de tus vellos.",
+        "rotulo": "VELLOS EN TU CUERPO 👤",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 5,
+          "unidad": "millones"
+        },
+        "emoji": "⚡"
+      },
+      {
+        "tipo": "escena",
+        "voz": "En animales con pelo grueso, esto atrapa calor o los hace ver gigantes frente a depredadores.",
+        "rotulo": "ESCUDO ANCESTRAL 🦁",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐱"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Pero lo más loco es que una simple canción bonita libera dopamina y activa el mismo reflejo.",
+        "rotulo": "MÚSICA Y CEREBRO 🎶",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Qué canción te eriza la piel cada vez que la escuchas? Sígueme para más curiosidades.",
+        "rotulo": "¿CUÁL ES TU CANCIÓN? 🎧",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎧"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-14T08-00-46.mp3",
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0,
+      "fin": 0.36
+    },
+    {
+      "texto": "piel",
+      "inicio": 0.36,
+      "fin": 0.66
+    },
+    {
+      "texto": "de",
+      "inicio": 0.66,
+      "fin": 0.82
+    },
+    {
+      "texto": "gallina",
+      "inicio": 0.82,
+      "fin": 1.26
+    },
+    {
+      "texto": "viene",
+      "inicio": 1.26,
+      "fin": 1.68
+    },
+    {
+      "texto": "de",
+      "inicio": 1.68,
+      "fin": 1.88
+    },
+    {
+      "texto": "antepasados",
+      "inicio": 1.88,
+      "fin": 2.54
+    },
+    {
+      "texto": "peludos.",
+      "inicio": 2.54,
+      "fin": 3.1
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 3.58,
+      "fin": 3.84
+    },
+    {
+      "texto": "sientes",
+      "inicio": 3.84,
+      "fin": 4.2
+    },
+    {
+      "texto": "frío",
+      "inicio": 4.2,
+      "fin": 4.7
+    },
+    {
+      "texto": "o",
+      "inicio": 4.7,
+      "fin": 4.96
+    },
+    {
+      "texto": "miedo,",
+      "inicio": 4.96,
+      "fin": 5.3
+    },
+    {
+      "texto": "tu",
+      "inicio": 5.62,
+      "fin": 5.8
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 5.8,
+      "fin": 6.02
+    },
+    {
+      "texto": "activa",
+      "inicio": 6.02,
+      "fin": 6.42
+    },
+    {
+      "texto": "una",
+      "inicio": 6.42,
+      "fin": 6.56
+    },
+    {
+      "texto": "vieja",
+      "inicio": 6.56,
+      "fin": 6.86
+    },
+    {
+      "texto": "alarma",
+      "inicio": 6.86,
+      "fin": 7.24
+    },
+    {
+      "texto": "que",
+      "inicio": 7.24,
+      "fin": 7.42
+    },
+    {
+      "texto": "casi",
+      "inicio": 7.42,
+      "fin": 7.64
+    },
+    {
+      "texto": "nadie",
+      "inicio": 7.64,
+      "fin": 7.86
+    },
+    {
+      "texto": "entiende.",
+      "inicio": 7.86,
+      "fin": 8.32
+    },
+    {
+      "texto": "Debajo",
+      "inicio": 8.9,
+      "fin": 9.26
+    },
+    {
+      "texto": "de",
+      "inicio": 9.26,
+      "fin": 9.38
+    },
+    {
+      "texto": "tu",
+      "inicio": 9.38,
+      "fin": 9.48
+    },
+    {
+      "texto": "piel",
+      "inicio": 9.48,
+      "fin": 9.76
+    },
+    {
+      "texto": "hay",
+      "inicio": 10.22,
+      "fin": 10.24
+    },
+    {
+      "texto": "diminutos",
+      "inicio": 10.24,
+      "fin": 10.76
+    },
+    {
+      "texto": "músculos",
+      "inicio": 10.76,
+      "fin": 11.3
+    },
+    {
+      "texto": "jalando",
+      "inicio": 11.3,
+      "fin": 11.82
+    },
+    {
+      "texto": "cada",
+      "inicio": 11.82,
+      "fin": 12.18
+    },
+    {
+      "texto": "uno",
+      "inicio": 12.18,
+      "fin": 12.48
+    },
+    {
+      "texto": "de",
+      "inicio": 12.48,
+      "fin": 12.64
+    },
+    {
+      "texto": "tus",
+      "inicio": 12.64,
+      "fin": 12.78
+    },
+    {
+      "texto": "vellos.",
+      "inicio": 12.78,
+      "fin": 13.72
+    },
+    {
+      "texto": "En",
+      "inicio": 13.72,
+      "fin": 13.94
+    },
+    {
+      "texto": "animales",
+      "inicio": 13.94,
+      "fin": 14.22
+    },
+    {
+      "texto": "con",
+      "inicio": 14.22,
+      "fin": 14.56
+    },
+    {
+      "texto": "pelo",
+      "inicio": 14.56,
+      "fin": 14.72
+    },
+    {
+      "texto": "grueso,",
+      "inicio": 14.72,
+      "fin": 15.2
+    },
+    {
+      "texto": "esto",
+      "inicio": 15.44,
+      "fin": 15.68
+    },
+    {
+      "texto": "atrapa",
+      "inicio": 15.68,
+      "fin": 16.12
+    },
+    {
+      "texto": "calor",
+      "inicio": 16.12,
+      "fin": 16.46
+    },
+    {
+      "texto": "o",
+      "inicio": 16.46,
+      "fin": 16.88
+    },
+    {
+      "texto": "los",
+      "inicio": 16.88,
+      "fin": 17.02
+    },
+    {
+      "texto": "hace",
+      "inicio": 17.02,
+      "fin": 17.18
+    },
+    {
+      "texto": "ver",
+      "inicio": 17.18,
+      "fin": 17.38
+    },
+    {
+      "texto": "gigantes",
+      "inicio": 17.38,
+      "fin": 17.98
+    },
+    {
+      "texto": "frente",
+      "inicio": 17.98,
+      "fin": 18.22
+    },
+    {
+      "texto": "a",
+      "inicio": 18.22,
+      "fin": 18.42
+    },
+    {
+      "texto": "depredadores.",
+      "inicio": 18.42,
+      "fin": 18.96
+    },
+    {
+      "texto": "Pero",
+      "inicio": 19.6,
+      "fin": 19.92
+    },
+    {
+      "texto": "lo",
+      "inicio": 19.92,
+      "fin": 20.06
+    },
+    {
+      "texto": "más",
+      "inicio": 20.06,
+      "fin": 20.26
+    },
+    {
+      "texto": "loco",
+      "inicio": 20.26,
+      "fin": 20.62
+    },
+    {
+      "texto": "es",
+      "inicio": 20.62,
+      "fin": 21.08
+    },
+    {
+      "texto": "que",
+      "inicio": 21.08,
+      "fin": 21.22
+    },
+    {
+      "texto": "una",
+      "inicio": 21.22,
+      "fin": 21.36
+    },
+    {
+      "texto": "simple",
+      "inicio": 21.36,
+      "fin": 21.84
+    },
+    {
+      "texto": "canción",
+      "inicio": 21.84,
+      "fin": 22.16
+    },
+    {
+      "texto": "bonita",
+      "inicio": 22.16,
+      "fin": 22.68
+    },
+    {
+      "texto": "libera",
+      "inicio": 22.68,
+      "fin": 23.26
+    },
+    {
+      "texto": "dopamina",
+      "inicio": 23.26,
+      "fin": 23.82
+    },
+    {
+      "texto": "y",
+      "inicio": 23.82,
+      "fin": 24.02
+    },
+    {
+      "texto": "activa",
+      "inicio": 24.02,
+      "fin": 24.38
+    },
+    {
+      "texto": "el",
+      "inicio": 24.38,
+      "fin": 24.48
+    },
+    {
+      "texto": "mismo",
+      "inicio": 24.48,
+      "fin": 24.72
+    },
+    {
+      "texto": "reflejo.",
+      "inicio": 24.72,
+      "fin": 25.22
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 25.8,
+      "fin": 26
+    },
+    {
+      "texto": "canción",
+      "inicio": 26,
+      "fin": 26.32
+    },
+    {
+      "texto": "te",
+      "inicio": 26.32,
+      "fin": 26.52
+    },
+    {
+      "texto": "eriza",
+      "inicio": 26.52,
+      "fin": 26.66
+    },
+    {
+      "texto": "la",
+      "inicio": 26.66,
+      "fin": 26.86
+    },
+    {
+      "texto": "piel",
+      "inicio": 26.86,
+      "fin": 27
+    },
+    {
+      "texto": "cada",
+      "inicio": 27,
+      "fin": 27.24
+    },
+    {
+      "texto": "vez",
+      "inicio": 27.24,
+      "fin": 27.44
+    },
+    {
+      "texto": "que",
+      "inicio": 27.44,
+      "fin": 27.54
+    },
+    {
+      "texto": "la",
+      "inicio": 27.54,
+      "fin": 27.66
+    },
+    {
+      "texto": "escuchas?",
+      "inicio": 27.66,
+      "fin": 28.12
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 28.12,
+      "fin": 28.9
+    },
+    {
+      "texto": "para",
+      "inicio": 28.9,
+      "fin": 29.06
+    },
+    {
+      "texto": "más",
+      "inicio": 29.06,
+      "fin": 29.24
+    },
+    {
+      "texto": "curiosidades.",
+      "inicio": 29.24,
+      "fin": 29.82
+    }
+  ],
+  "cortes": [
+    0,
+    3.46,
+    8.780000000000001,
+    13.600000000000001,
+    19.48,
+    25.68
+  ],
+  "duracion": 31.42,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 3,
+    "fuente": 2,
+    "subtitulos": 0,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 2
+  }
+}

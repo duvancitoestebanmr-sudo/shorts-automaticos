@@ -1,0 +1,88 @@
+{
+  "tema": "Por qué se te eriza la piel",
+  "titulo": "El secreto detrás de tu piel de gallina 🥶",
+  "descripcion": "Descubre por qué se te pone la piel de gallina cuando tienes frío, sientes miedo o escuchas una canción que te conmueve. Un reflejo heredado de nuestros ancestros.",
+  "hashtags": [
+    "#curiosidades",
+    "#cuerpohumano",
+    "#datoscuriosos",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[curious] Tu piel de gallina viene de antepasados peludos.",
+      "rotulo": "PIEL DE GALLINA 🥶",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🥶"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Cuando sientes frío o miedo, tu cuerpo activa una vieja alarma que casi nadie entiende.",
+      "rotulo": "¿POR QUÉ OCURRE?",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Debajo de tu piel hay diminutos músculos jalando cada uno de tus vellos.",
+      "rotulo": "VELLOS EN TU CUERPO 👤",
+      "entorno": "calle",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 5,
+        "unidad": "millones"
+      },
+      "emoji": "⚡"
+    },
+    {
+      "tipo": "escena",
+      "voz": "En animales con pelo grueso, esto atrapa calor o los hace ver gigantes frente a depredadores.",
+      "rotulo": "ESCUDO ANCESTRAL 🦁",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐱"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Pero lo más loco es que una simple canción bonita libera dopamina y activa el mismo reflejo.",
+      "rotulo": "MÚSICA Y CEREBRO 🎶",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Qué canción te eriza la piel cada vez que la escuchas? Sígueme para más curiosidades.",
+      "rotulo": "¿CUÁL ES TU CANCIÓN? 🎧",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🎧"
+    }
+  ]
+}
