@@ -1,0 +1,94 @@
+{
+  "tema": "A qué velocidad giras ahora mismo sin darte cuenta",
+  "titulo": "GIRAS a 1.500 km/h sin DARTE CUENTA 🌍",
+  "descripcion": "Aunque sientes que estás totalmente quieto, la Tierra gira a una velocidad increíble. Descubre por qué no salimos volando al espacio.",
+  "hashtags": [
+    "#curiosidades",
+    "#datoscuriosos",
+    "#espacio",
+    "#planeta"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[impressed] Giras a mil quinientos kilómetros por hora sin moverte.",
+      "rotulo": "VELOCIDAD INVISIBLE 🌍",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌍"
+    },
+    {
+      "tipo": "escena",
+      "voz": "La Tierra gira sin parar, pero no sientes el movimiento porque todo viaja contigo, y lo último te sorprenderá.",
+      "rotulo": "SIN SENTIR NADA",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "En la parte central del planeta, la velocidad supera los mil seiscientos setenta kilómetros por hora.",
+      "rotulo": "VELOCIDAD PLANETARIA ⚡",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 1670,
+        "unidad": "km/h"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Eso es casi el doble de la velocidad de un avión comercial en pleno vuelo.",
+      "rotulo": "",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "✈️ Avión",
+        "valorA": 900,
+        "etiquetaB": "🌍 Rotación",
+        "valorB": 1670,
+        "unidad": "km/h"
+      },
+      "cifra": null,
+      "emoji": "✈️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] La razón por la que no salimos volando es que la atmósfera gira exactamente a tu mismo ritmo.",
+      "rotulo": "TODO GIRA CONTIGO 🌀",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[playful] ¿Te imaginabas que te movías tan rápido en este preciso instante? Sígueme para más así.",
+      "rotulo": "¿LO IMAGINABAS? 🚀",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌍"
+    }
+  ]
+}

@@ -1,0 +1,577 @@
+{
+  "guion": {
+    "tema": "A qué velocidad giras ahora mismo sin darte cuenta",
+    "titulo": "GIRAS a 1.500 km/h sin DARTE CUENTA 🌍",
+    "descripcion": "Aunque sientes que estás totalmente quieto, la Tierra gira a una velocidad increíble. Descubre por qué no salimos volando al espacio.",
+    "hashtags": [
+      "#curiosidades",
+      "#datoscuriosos",
+      "#espacio",
+      "#planeta"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[impressed] Giras a mil quinientos kilómetros por hora sin moverte.",
+        "rotulo": "VELOCIDAD INVISIBLE 🌍",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌍"
+      },
+      {
+        "tipo": "escena",
+        "voz": "La Tierra gira sin parar, pero no sientes el movimiento porque todo viaja contigo, y lo último te sorprenderá.",
+        "rotulo": "SIN SENTIR NADA",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "En la parte central del planeta, la velocidad supera los mil seiscientos setenta kilómetros por hora.",
+        "rotulo": "VELOCIDAD PLANETARIA ⚡",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 1670,
+          "unidad": "km/h"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Eso es casi el doble de la velocidad de un avión comercial en pleno vuelo.",
+        "rotulo": "",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "✈️ Avión",
+          "valorA": 900,
+          "etiquetaB": "🌍 Rotación",
+          "valorB": 1670,
+          "unidad": "km/h"
+        },
+        "cifra": null,
+        "emoji": "✈️"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] La razón por la que no salimos volando es que la atmósfera gira exactamente a tu mismo ritmo.",
+        "rotulo": "TODO GIRA CONTIGO 🌀",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[playful] ¿Te imaginabas que te movías tan rápido en este preciso instante? Sígueme para más así.",
+        "rotulo": "¿LO IMAGINABAS? 🚀",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌍"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-14T20-04-41.mp3",
+  "palabras": [
+    {
+      "texto": "Giras",
+      "inicio": 0,
+      "fin": 0.56
+    },
+    {
+      "texto": "a",
+      "inicio": 0.56,
+      "fin": 0.68
+    },
+    {
+      "texto": "mil",
+      "inicio": 0.68,
+      "fin": 1.02
+    },
+    {
+      "texto": "quinientos",
+      "inicio": 1.02,
+      "fin": 1.36
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 1.36,
+      "fin": 1.7000000000000002
+    },
+    {
+      "texto": "por",
+      "inicio": 1.7,
+      "fin": 2.28
+    },
+    {
+      "texto": "hora",
+      "inicio": 2.28,
+      "fin": 2.48
+    },
+    {
+      "texto": "sin",
+      "inicio": 2.62,
+      "fin": 2.88
+    },
+    {
+      "texto": "moverte.",
+      "inicio": 2.88,
+      "fin": 3.56
+    },
+    {
+      "texto": "La",
+      "inicio": 4.06,
+      "fin": 4.28
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 4.28,
+      "fin": 4.56
+    },
+    {
+      "texto": "gira",
+      "inicio": 4.56,
+      "fin": 4.86
+    },
+    {
+      "texto": "sin",
+      "inicio": 4.86,
+      "fin": 5.04
+    },
+    {
+      "texto": "parar,",
+      "inicio": 5.04,
+      "fin": 5.32
+    },
+    {
+      "texto": "pero",
+      "inicio": 5.8,
+      "fin": 6
+    },
+    {
+      "texto": "no",
+      "inicio": 6,
+      "fin": 6.24
+    },
+    {
+      "texto": "sientes",
+      "inicio": 6.24,
+      "fin": 6.56
+    },
+    {
+      "texto": "el",
+      "inicio": 6.56,
+      "fin": 6.78
+    },
+    {
+      "texto": "movimiento",
+      "inicio": 6.78,
+      "fin": 7.18
+    },
+    {
+      "texto": "porque",
+      "inicio": 7.18,
+      "fin": 7.78
+    },
+    {
+      "texto": "todo",
+      "inicio": 7.78,
+      "fin": 8.18
+    },
+    {
+      "texto": "viaja",
+      "inicio": 8.18,
+      "fin": 8.56
+    },
+    {
+      "texto": "contigo,",
+      "inicio": 8.56,
+      "fin": 9.1
+    },
+    {
+      "texto": "y",
+      "inicio": 9.42,
+      "fin": 9.66
+    },
+    {
+      "texto": "lo",
+      "inicio": 9.66,
+      "fin": 9.78
+    },
+    {
+      "texto": "último",
+      "inicio": 9.78,
+      "fin": 10.12
+    },
+    {
+      "texto": "te",
+      "inicio": 10.12,
+      "fin": 10.38
+    },
+    {
+      "texto": "sorprenderá.",
+      "inicio": 10.38,
+      "fin": 11.02
+    },
+    {
+      "texto": "En",
+      "inicio": 11.54,
+      "fin": 11.7
+    },
+    {
+      "texto": "la",
+      "inicio": 11.7,
+      "fin": 11.84
+    },
+    {
+      "texto": "parte",
+      "inicio": 11.84,
+      "fin": 12.08
+    },
+    {
+      "texto": "central",
+      "inicio": 12.08,
+      "fin": 12.4
+    },
+    {
+      "texto": "del",
+      "inicio": 12.4,
+      "fin": 12.66
+    },
+    {
+      "texto": "planeta,",
+      "inicio": 12.66,
+      "fin": 13.04
+    },
+    {
+      "texto": "la",
+      "inicio": 13.4,
+      "fin": 13.44
+    },
+    {
+      "texto": "velocidad",
+      "inicio": 13.44,
+      "fin": 13.88
+    },
+    {
+      "texto": "supera",
+      "inicio": 13.88,
+      "fin": 14.62
+    },
+    {
+      "texto": "los",
+      "inicio": 14.62,
+      "fin": 14.82
+    },
+    {
+      "texto": "mil",
+      "inicio": 14.82,
+      "fin": 15.195
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 15.195,
+      "fin": 15.57
+    },
+    {
+      "texto": "setenta",
+      "inicio": 15.57,
+      "fin": 15.945
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 15.945,
+      "fin": 16.32
+    },
+    {
+      "texto": "por",
+      "inicio": 16.32,
+      "fin": 16.86
+    },
+    {
+      "texto": "hora.",
+      "inicio": 16.86,
+      "fin": 17.08
+    },
+    {
+      "texto": "Eso",
+      "inicio": 17.52,
+      "fin": 17.76
+    },
+    {
+      "texto": "es",
+      "inicio": 17.76,
+      "fin": 17.92
+    },
+    {
+      "texto": "casi",
+      "inicio": 17.92,
+      "fin": 18.06
+    },
+    {
+      "texto": "el",
+      "inicio": 18.06,
+      "fin": 18.3
+    },
+    {
+      "texto": "doble",
+      "inicio": 18.3,
+      "fin": 18.62
+    },
+    {
+      "texto": "de",
+      "inicio": 18.62,
+      "fin": 18.76
+    },
+    {
+      "texto": "la",
+      "inicio": 18.76,
+      "fin": 18.88
+    },
+    {
+      "texto": "velocidad",
+      "inicio": 18.88,
+      "fin": 19.28
+    },
+    {
+      "texto": "de",
+      "inicio": 19.28,
+      "fin": 19.54
+    },
+    {
+      "texto": "un",
+      "inicio": 19.54,
+      "fin": 19.74
+    },
+    {
+      "texto": "avión",
+      "inicio": 19.74,
+      "fin": 19.96
+    },
+    {
+      "texto": "comercial",
+      "inicio": 19.96,
+      "fin": 20.48
+    },
+    {
+      "texto": "en",
+      "inicio": 20.48,
+      "fin": 20.84
+    },
+    {
+      "texto": "pleno",
+      "inicio": 20.84,
+      "fin": 21.18
+    },
+    {
+      "texto": "vuelo.",
+      "inicio": 21.18,
+      "fin": 21.58
+    },
+    {
+      "texto": "La",
+      "inicio": 22.22,
+      "fin": 22.42
+    },
+    {
+      "texto": "razón",
+      "inicio": 22.42,
+      "fin": 22.68
+    },
+    {
+      "texto": "por",
+      "inicio": 22.68,
+      "fin": 22.86
+    },
+    {
+      "texto": "la",
+      "inicio": 22.86,
+      "fin": 22.98
+    },
+    {
+      "texto": "que",
+      "inicio": 22.98,
+      "fin": 23.1
+    },
+    {
+      "texto": "no",
+      "inicio": 23.1,
+      "fin": 23.24
+    },
+    {
+      "texto": "salimos",
+      "inicio": 23.24,
+      "fin": 23.54
+    },
+    {
+      "texto": "volando",
+      "inicio": 23.54,
+      "fin": 24.04
+    },
+    {
+      "texto": "es",
+      "inicio": 24.04,
+      "fin": 24.3
+    },
+    {
+      "texto": "que",
+      "inicio": 24.3,
+      "fin": 24.42
+    },
+    {
+      "texto": "la",
+      "inicio": 24.42,
+      "fin": 24.54
+    },
+    {
+      "texto": "atmósfera",
+      "inicio": 24.54,
+      "fin": 25.02
+    },
+    {
+      "texto": "gira",
+      "inicio": 25.02,
+      "fin": 25.34
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 25.34,
+      "fin": 25.82
+    },
+    {
+      "texto": "a",
+      "inicio": 25.82,
+      "fin": 26.3
+    },
+    {
+      "texto": "tu",
+      "inicio": 26.3,
+      "fin": 26.4
+    },
+    {
+      "texto": "mismo",
+      "inicio": 26.4,
+      "fin": 26.64
+    },
+    {
+      "texto": "ritmo.",
+      "inicio": 26.64,
+      "fin": 27.1
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 27.58,
+      "fin": 27.78
+    },
+    {
+      "texto": "imaginabas",
+      "inicio": 27.78,
+      "fin": 28.32
+    },
+    {
+      "texto": "que",
+      "inicio": 28.32,
+      "fin": 28.44
+    },
+    {
+      "texto": "te",
+      "inicio": 28.44,
+      "fin": 28.56
+    },
+    {
+      "texto": "movías",
+      "inicio": 28.56,
+      "fin": 28.9
+    },
+    {
+      "texto": "tan",
+      "inicio": 28.9,
+      "fin": 29.08
+    },
+    {
+      "texto": "rápido",
+      "inicio": 29.08,
+      "fin": 29.42
+    },
+    {
+      "texto": "en",
+      "inicio": 29.42,
+      "fin": 29.58
+    },
+    {
+      "texto": "este",
+      "inicio": 29.58,
+      "fin": 29.74
+    },
+    {
+      "texto": "preciso",
+      "inicio": 29.74,
+      "fin": 30.08
+    },
+    {
+      "texto": "instante?",
+      "inicio": 30.08,
+      "fin": 30.54
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 30.92,
+      "fin": 31.4
+    },
+    {
+      "texto": "para",
+      "inicio": 31.4,
+      "fin": 31.64
+    },
+    {
+      "texto": "más",
+      "inicio": 31.64,
+      "fin": 31.84
+    },
+    {
+      "texto": "así.",
+      "inicio": 31.84,
+      "fin": 32.12
+    }
+  ],
+  "cortes": [
+    0,
+    3.9399999999999995,
+    11.42,
+    17.4,
+    22.099999999999998,
+    27.459999999999997
+  ],
+  "duracion": 33.72,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 5,
+    "fuente": 1,
+    "subtitulos": 2,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 1
+  }
+}
