@@ -1,0 +1,107 @@
+{
+  "tema": "Los tiburones existen desde antes que los árboles",
+  "titulo": "Los tiburones son más antiguos que los árboles 🦈🌲",
+  "descripcion": "Los tiburones han habitado la Tierra por cientos de millones de años. Aparecieron mucho antes que los primeros árboles e incluso sobrevivieron a extinciones masivas.",
+  "hashtags": [
+    "#curiosidades",
+    "#tiburones",
+    "#datoscuriosos",
+    "#ciencia",
+    "#planeta"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Los tiburones son más antiguos que los árboles.",
+      "rotulo": "¡MÁS VIEJOS QUE ÁRBOLES! 🦈",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🦈"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Cuando estos depredadores ya nadaban en los mares, la Tierra no tenía ni una sola planta verde en tierra firme.",
+      "rotulo": "ANTES DE LOS BOSQUES 🌲",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Los primeros rastros de tiburones tienen hasta cuatrocientos cincuenta millones de años.",
+      "rotulo": "EDAD DE LOS TIBURONES 🦈",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 450,
+        "unidad": "millones de años"
+      },
+      "emoji": "🦈"
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Mientras que las primeras plantas con tronco aparecieron unos cincuenta millones de años después.",
+      "rotulo": "",
+      "entorno": "espacio",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "🌲 Árboles",
+        "valorA": 400,
+        "etiquetaB": "🦈 Tiburones",
+        "valorB": 450,
+        "unidad": "millones de años"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Han sobrevivido a cuatro extinciones masivas, incluidos los grandes meteoritos.",
+      "rotulo": "SOBREVIVIERON A TODO 💥",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Pero lo más raro es que son más viejos incluso que los anillos de Saturno.",
+      "rotulo": "¡ANTES QUE SATURNO! 🪐",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🪐"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Imaginabas que los tiburones eran tan viejos? Sígueme para más así.",
+      "rotulo": "¿LO SABÍAS? 🦈",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🦈"
+    }
+  ]
+}

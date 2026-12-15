@@ -1,0 +1,581 @@
+{
+  "guion": {
+    "tema": "Los tiburones existen desde antes que los árboles",
+    "titulo": "Los tiburones son más antiguos que los árboles 🦈🌲",
+    "descripcion": "Los tiburones han habitado la Tierra por cientos de millones de años. Aparecieron mucho antes que los primeros árboles e incluso sobrevivieron a extinciones masivas.",
+    "hashtags": [
+      "#curiosidades",
+      "#tiburones",
+      "#datoscuriosos",
+      "#ciencia",
+      "#planeta"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Los tiburones son más antiguos que los árboles.",
+        "rotulo": "¡MÁS VIEJOS QUE ÁRBOLES! 🦈",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦈"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Cuando estos depredadores ya nadaban en los mares, la Tierra no tenía ni una sola planta verde en tierra firme.",
+        "rotulo": "ANTES DE LOS BOSQUES 🌲",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Los primeros rastros de tiburones tienen hasta cuatrocientos cincuenta millones de años.",
+        "rotulo": "EDAD DE LOS TIBURONES 🦈",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 450,
+          "unidad": "millones de años"
+        },
+        "emoji": "🦈"
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Mientras que las primeras plantas con tronco aparecieron unos cincuenta millones de años después.",
+        "rotulo": "",
+        "entorno": "espacio",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "🌲 Árboles",
+          "valorA": 400,
+          "etiquetaB": "🦈 Tiburones",
+          "valorB": 450,
+          "unidad": "millones de años"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Han sobrevivido a cuatro extinciones masivas, incluidos los grandes meteoritos.",
+        "rotulo": "SOBREVIVIERON A TODO 💥",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Pero lo más raro es que son más viejos incluso que los anillos de Saturno.",
+        "rotulo": "¡ANTES QUE SATURNO! 🪐",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🪐"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Imaginabas que los tiburones eran tan viejos? Sígueme para más así.",
+        "rotulo": "¿LO SABÍAS? 🦈",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦈"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-15T12-19-29.mp3",
+  "palabras": [
+    {
+      "texto": "Los",
+      "inicio": 0,
+      "fin": 0.42
+    },
+    {
+      "texto": "tiburones",
+      "inicio": 0.42,
+      "fin": 1
+    },
+    {
+      "texto": "son",
+      "inicio": 1,
+      "fin": 1.24
+    },
+    {
+      "texto": "más",
+      "inicio": 1.24,
+      "fin": 1.6
+    },
+    {
+      "texto": "antiguos",
+      "inicio": 1.6,
+      "fin": 2.2
+    },
+    {
+      "texto": "que",
+      "inicio": 2.2,
+      "fin": 2.3
+    },
+    {
+      "texto": "los",
+      "inicio": 2.3,
+      "fin": 2.46
+    },
+    {
+      "texto": "árboles.",
+      "inicio": 2.46,
+      "fin": 2.9
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 3.32,
+      "fin": 3.7
+    },
+    {
+      "texto": "estos",
+      "inicio": 3.7,
+      "fin": 4.02
+    },
+    {
+      "texto": "depredadores",
+      "inicio": 4.02,
+      "fin": 4.7
+    },
+    {
+      "texto": "ya",
+      "inicio": 4.7,
+      "fin": 5.08
+    },
+    {
+      "texto": "nadaban",
+      "inicio": 5.08,
+      "fin": 5.48
+    },
+    {
+      "texto": "en",
+      "inicio": 5.48,
+      "fin": 5.64
+    },
+    {
+      "texto": "los",
+      "inicio": 5.64,
+      "fin": 5.76
+    },
+    {
+      "texto": "mares,",
+      "inicio": 5.76,
+      "fin": 6.12
+    },
+    {
+      "texto": "la",
+      "inicio": 6.52,
+      "fin": 6.66
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 6.66,
+      "fin": 6.96
+    },
+    {
+      "texto": "no",
+      "inicio": 6.96,
+      "fin": 7.26
+    },
+    {
+      "texto": "tenía",
+      "inicio": 7.26,
+      "fin": 7.58
+    },
+    {
+      "texto": "ni",
+      "inicio": 7.58,
+      "fin": 8
+    },
+    {
+      "texto": "una",
+      "inicio": 8,
+      "fin": 8.3
+    },
+    {
+      "texto": "sola",
+      "inicio": 8.3,
+      "fin": 8.58
+    },
+    {
+      "texto": "planta",
+      "inicio": 8.58,
+      "fin": 9
+    },
+    {
+      "texto": "verde",
+      "inicio": 9,
+      "fin": 9.28
+    },
+    {
+      "texto": "en",
+      "inicio": 9.28,
+      "fin": 9.52
+    },
+    {
+      "texto": "tierra",
+      "inicio": 9.52,
+      "fin": 9.72
+    },
+    {
+      "texto": "firme.",
+      "inicio": 9.72,
+      "fin": 10.1
+    },
+    {
+      "texto": "Los",
+      "inicio": 10.6,
+      "fin": 10.82
+    },
+    {
+      "texto": "primeros",
+      "inicio": 10.82,
+      "fin": 11.3
+    },
+    {
+      "texto": "rastros",
+      "inicio": 11.3,
+      "fin": 11.7
+    },
+    {
+      "texto": "de",
+      "inicio": 11.7,
+      "fin": 11.84
+    },
+    {
+      "texto": "tiburones",
+      "inicio": 11.84,
+      "fin": 12.34
+    },
+    {
+      "texto": "tienen",
+      "inicio": 12.34,
+      "fin": 12.9
+    },
+    {
+      "texto": "hasta",
+      "inicio": 12.9,
+      "fin": 13.18
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 13.18,
+      "fin": 13.51
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 13.51,
+      "fin": 13.84
+    },
+    {
+      "texto": "millones",
+      "inicio": 13.84,
+      "fin": 14.66
+    },
+    {
+      "texto": "de",
+      "inicio": 14.66,
+      "fin": 14.98
+    },
+    {
+      "texto": "años.",
+      "inicio": 14.98,
+      "fin": 15.26
+    },
+    {
+      "texto": "Mientras",
+      "inicio": 15.72,
+      "fin": 16.08
+    },
+    {
+      "texto": "que",
+      "inicio": 16.08,
+      "fin": 16.32
+    },
+    {
+      "texto": "las",
+      "inicio": 16.32,
+      "fin": 16.46
+    },
+    {
+      "texto": "primeras",
+      "inicio": 16.46,
+      "fin": 16.84
+    },
+    {
+      "texto": "plantas",
+      "inicio": 16.84,
+      "fin": 17.24
+    },
+    {
+      "texto": "con",
+      "inicio": 17.24,
+      "fin": 17.42
+    },
+    {
+      "texto": "tronco",
+      "inicio": 17.42,
+      "fin": 17.74
+    },
+    {
+      "texto": "aparecieron",
+      "inicio": 17.74,
+      "fin": 18.66
+    },
+    {
+      "texto": "unos",
+      "inicio": 18.66,
+      "fin": 18.86
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 18.86,
+      "fin": 19.3
+    },
+    {
+      "texto": "millones",
+      "inicio": 19.3,
+      "fin": 19.74
+    },
+    {
+      "texto": "de",
+      "inicio": 19.74,
+      "fin": 20.04
+    },
+    {
+      "texto": "años",
+      "inicio": 20.04,
+      "fin": 20.28
+    },
+    {
+      "texto": "después.",
+      "inicio": 20.28,
+      "fin": 20.58
+    },
+    {
+      "texto": "Han",
+      "inicio": 21.16,
+      "fin": 21.54
+    },
+    {
+      "texto": "sobrevivido",
+      "inicio": 21.54,
+      "fin": 22.22
+    },
+    {
+      "texto": "a",
+      "inicio": 22.22,
+      "fin": 22.32
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 22.32,
+      "fin": 22.66
+    },
+    {
+      "texto": "extinciones",
+      "inicio": 22.66,
+      "fin": 23.28
+    },
+    {
+      "texto": "masivas,",
+      "inicio": 23.28,
+      "fin": 23.76
+    },
+    {
+      "texto": "incluidos",
+      "inicio": 24.2,
+      "fin": 24.82
+    },
+    {
+      "texto": "los",
+      "inicio": 24.82,
+      "fin": 25.06
+    },
+    {
+      "texto": "grandes",
+      "inicio": 25.06,
+      "fin": 25.46
+    },
+    {
+      "texto": "meteoritos.",
+      "inicio": 25.46,
+      "fin": 26.18
+    },
+    {
+      "texto": "Pero",
+      "inicio": 26.68,
+      "fin": 26.94
+    },
+    {
+      "texto": "lo",
+      "inicio": 26.94,
+      "fin": 27.14
+    },
+    {
+      "texto": "más",
+      "inicio": 27.14,
+      "fin": 27.48
+    },
+    {
+      "texto": "raro",
+      "inicio": 27.48,
+      "fin": 27.86
+    },
+    {
+      "texto": "es",
+      "inicio": 27.86,
+      "fin": 28.32
+    },
+    {
+      "texto": "que",
+      "inicio": 28.32,
+      "fin": 28.44
+    },
+    {
+      "texto": "son",
+      "inicio": 28.44,
+      "fin": 28.64
+    },
+    {
+      "texto": "más",
+      "inicio": 28.64,
+      "fin": 28.96
+    },
+    {
+      "texto": "viejos",
+      "inicio": 28.96,
+      "fin": 29.32
+    },
+    {
+      "texto": "incluso",
+      "inicio": 29.32,
+      "fin": 29.74
+    },
+    {
+      "texto": "que",
+      "inicio": 29.74,
+      "fin": 29.98
+    },
+    {
+      "texto": "los",
+      "inicio": 29.98,
+      "fin": 30.12
+    },
+    {
+      "texto": "anillos",
+      "inicio": 30.12,
+      "fin": 30.48
+    },
+    {
+      "texto": "de",
+      "inicio": 30.48,
+      "fin": 30.64
+    },
+    {
+      "texto": "Saturno.",
+      "inicio": 30.64,
+      "fin": 31.44
+    },
+    {
+      "texto": "¿Imaginabas",
+      "inicio": 32.040000000000006,
+      "fin": 32.56
+    },
+    {
+      "texto": "que",
+      "inicio": 32.56,
+      "fin": 32.66
+    },
+    {
+      "texto": "los",
+      "inicio": 32.66,
+      "fin": 32.8
+    },
+    {
+      "texto": "tiburones",
+      "inicio": 32.8,
+      "fin": 33.26
+    },
+    {
+      "texto": "eran",
+      "inicio": 33.26,
+      "fin": 33.46
+    },
+    {
+      "texto": "tan",
+      "inicio": 33.46,
+      "fin": 33.66
+    },
+    {
+      "texto": "viejos?",
+      "inicio": 33.66,
+      "fin": 34.08
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 34.52,
+      "fin": 34.92
+    },
+    {
+      "texto": "para",
+      "inicio": 34.92,
+      "fin": 35.12
+    },
+    {
+      "texto": "más",
+      "inicio": 35.12,
+      "fin": 35.34
+    },
+    {
+      "texto": "así.",
+      "inicio": 35.34,
+      "fin": 35.6
+    }
+  ],
+  "cortes": [
+    0,
+    3.1999999999999997,
+    10.48,
+    15.600000000000001,
+    21.04,
+    26.56,
+    31.920000000000005
+  ],
+  "duracion": 37.2,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 1,
+    "fuente": 0,
+    "subtitulos": 1,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 0
+  }
+}
