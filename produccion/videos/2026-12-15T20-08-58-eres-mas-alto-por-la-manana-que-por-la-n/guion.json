@@ -1,0 +1,88 @@
+{
+  "tema": "Eres más alto por la mañana que por la noche",
+  "titulo": "¡Eres más alto en la mañana que en la noche! 📏",
+  "descripcion": "Tu estatura no es fija durante el día. La gravedad y el cartílago de tu columna hacen que te encojas un poco antes de ir a dormir.",
+  "hashtags": [
+    "#curiosidades",
+    "#cuerpohumano",
+    "#datoscuriosos",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "En la mañana eres más alto que en la noche.",
+      "rotulo": "¡ERES MÁS ALTO DE MAÑANA! 📏",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Tu cuerpo cambia de estatura durante el día y el motivo te va a sorprender.",
+      "rotulo": "EL SECRETO DE TU COLUMNA 🦴",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🦴"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Entre tus vértebras hay discos con agua que se hidratan y expanden mientras duermes plácidamente.",
+      "rotulo": "TUS DISCOS SE LLENAN 💧",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Pero al levantarte, la gravedad y tu peso van comprimiendo esos cartílagos hora tras hora.",
+      "rotulo": "LA GRAVEDAD TE ENCOGE ⬇️",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[impressed] Por eso al anochecer pierdes hasta un centímetro y medio completo sin darte cuenta.",
+      "rotulo": "LO QUE TE ENCOGES AL DÍA 📏",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 1.5,
+        "unidad": "centímetros"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Te has medido nada más salir de la cama? Sígueme para descubrir más.",
+      "rotulo": "¿TE MEDISTE AL DESPERTAR? 📏",
+      "entorno": "cielo",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}

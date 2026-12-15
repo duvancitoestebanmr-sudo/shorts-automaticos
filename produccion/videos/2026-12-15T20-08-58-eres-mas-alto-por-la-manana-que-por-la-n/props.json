@@ -1,0 +1,521 @@
+{
+  "guion": {
+    "tema": "Eres más alto por la mañana que por la noche",
+    "titulo": "¡Eres más alto en la mañana que en la noche! 📏",
+    "descripcion": "Tu estatura no es fija durante el día. La gravedad y el cartílago de tu columna hacen que te encojas un poco antes de ir a dormir.",
+    "hashtags": [
+      "#curiosidades",
+      "#cuerpohumano",
+      "#datoscuriosos",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "En la mañana eres más alto que en la noche.",
+        "rotulo": "¡ERES MÁS ALTO DE MAÑANA! 📏",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Tu cuerpo cambia de estatura durante el día y el motivo te va a sorprender.",
+        "rotulo": "EL SECRETO DE TU COLUMNA 🦴",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦴"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Entre tus vértebras hay discos con agua que se hidratan y expanden mientras duermes plácidamente.",
+        "rotulo": "TUS DISCOS SE LLENAN 💧",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Pero al levantarte, la gravedad y tu peso van comprimiendo esos cartílagos hora tras hora.",
+        "rotulo": "LA GRAVEDAD TE ENCOGE ⬇️",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[impressed] Por eso al anochecer pierdes hasta un centímetro y medio completo sin darte cuenta.",
+        "rotulo": "LO QUE TE ENCOGES AL DÍA 📏",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 1.5,
+          "unidad": "centímetros"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Te has medido nada más salir de la cama? Sígueme para descubrir más.",
+        "rotulo": "¿TE MEDISTE AL DESPERTAR? 📏",
+        "entorno": "cielo",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-15T20-08-58.mp3",
+  "palabras": [
+    {
+      "texto": "En",
+      "inicio": 0,
+      "fin": 0.3
+    },
+    {
+      "texto": "la",
+      "inicio": 0.3,
+      "fin": 0.44
+    },
+    {
+      "texto": "mañana",
+      "inicio": 0.44,
+      "fin": 0.88
+    },
+    {
+      "texto": "eres",
+      "inicio": 0.88,
+      "fin": 1.3
+    },
+    {
+      "texto": "más",
+      "inicio": 1.3,
+      "fin": 1.66
+    },
+    {
+      "texto": "alto",
+      "inicio": 1.66,
+      "fin": 1.96
+    },
+    {
+      "texto": "que",
+      "inicio": 1.96,
+      "fin": 2.12
+    },
+    {
+      "texto": "en",
+      "inicio": 2.12,
+      "fin": 2.22
+    },
+    {
+      "texto": "la",
+      "inicio": 2.22,
+      "fin": 2.32
+    },
+    {
+      "texto": "noche.",
+      "inicio": 2.32,
+      "fin": 2.62
+    },
+    {
+      "texto": "Tu",
+      "inicio": 3.06,
+      "fin": 3.16
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 3.16,
+      "fin": 3.48
+    },
+    {
+      "texto": "cambia",
+      "inicio": 3.48,
+      "fin": 4.06
+    },
+    {
+      "texto": "de",
+      "inicio": 4.06,
+      "fin": 4.18
+    },
+    {
+      "texto": "estatura",
+      "inicio": 4.18,
+      "fin": 4.56
+    },
+    {
+      "texto": "durante",
+      "inicio": 4.56,
+      "fin": 4.88
+    },
+    {
+      "texto": "el",
+      "inicio": 4.88,
+      "fin": 5.1
+    },
+    {
+      "texto": "día",
+      "inicio": 5.1,
+      "fin": 5.28
+    },
+    {
+      "texto": "y",
+      "inicio": 5.28,
+      "fin": 5.78
+    },
+    {
+      "texto": "el",
+      "inicio": 5.78,
+      "fin": 5.94
+    },
+    {
+      "texto": "motivo",
+      "inicio": 5.94,
+      "fin": 6.34
+    },
+    {
+      "texto": "te",
+      "inicio": 6.34,
+      "fin": 6.68
+    },
+    {
+      "texto": "va",
+      "inicio": 6.68,
+      "fin": 6.86
+    },
+    {
+      "texto": "a",
+      "inicio": 6.86,
+      "fin": 6.92
+    },
+    {
+      "texto": "sorprender.",
+      "inicio": 6.92,
+      "fin": 7.46
+    },
+    {
+      "texto": "Entre",
+      "inicio": 7.88,
+      "fin": 8.16
+    },
+    {
+      "texto": "tus",
+      "inicio": 8.16,
+      "fin": 8.38
+    },
+    {
+      "texto": "vértebras",
+      "inicio": 8.38,
+      "fin": 8.92
+    },
+    {
+      "texto": "hay",
+      "inicio": 8.92,
+      "fin": 9.26
+    },
+    {
+      "texto": "discos",
+      "inicio": 9.26,
+      "fin": 9.68
+    },
+    {
+      "texto": "con",
+      "inicio": 9.68,
+      "fin": 9.88
+    },
+    {
+      "texto": "agua",
+      "inicio": 9.88,
+      "fin": 10.12
+    },
+    {
+      "texto": "que",
+      "inicio": 10.12,
+      "fin": 10.3
+    },
+    {
+      "texto": "se",
+      "inicio": 10.3,
+      "fin": 10.48
+    },
+    {
+      "texto": "hidratan",
+      "inicio": 10.48,
+      "fin": 11
+    },
+    {
+      "texto": "y",
+      "inicio": 11,
+      "fin": 11.24
+    },
+    {
+      "texto": "expanden",
+      "inicio": 11.24,
+      "fin": 11.9
+    },
+    {
+      "texto": "mientras",
+      "inicio": 11.9,
+      "fin": 12.18
+    },
+    {
+      "texto": "duermes",
+      "inicio": 12.18,
+      "fin": 12.68
+    },
+    {
+      "texto": "plácidamente.",
+      "inicio": 12.68,
+      "fin": 13.4
+    },
+    {
+      "texto": "Pero",
+      "inicio": 13.86,
+      "fin": 14.14
+    },
+    {
+      "texto": "al",
+      "inicio": 14.14,
+      "fin": 14.3
+    },
+    {
+      "texto": "levantarte,",
+      "inicio": 14.3,
+      "fin": 14.92
+    },
+    {
+      "texto": "la",
+      "inicio": 15.34,
+      "fin": 15.42
+    },
+    {
+      "texto": "gravedad",
+      "inicio": 15.42,
+      "fin": 16.06
+    },
+    {
+      "texto": "y",
+      "inicio": 16.06,
+      "fin": 16.26
+    },
+    {
+      "texto": "tu",
+      "inicio": 16.26,
+      "fin": 16.42
+    },
+    {
+      "texto": "peso",
+      "inicio": 16.42,
+      "fin": 16.74
+    },
+    {
+      "texto": "van",
+      "inicio": 16.74,
+      "fin": 17.14
+    },
+    {
+      "texto": "comprimiendo",
+      "inicio": 17.14,
+      "fin": 17.92
+    },
+    {
+      "texto": "esos",
+      "inicio": 17.92,
+      "fin": 18.2
+    },
+    {
+      "texto": "cartílagos",
+      "inicio": 18.2,
+      "fin": 18.98
+    },
+    {
+      "texto": "hora",
+      "inicio": 18.98,
+      "fin": 19.3
+    },
+    {
+      "texto": "tras",
+      "inicio": 19.3,
+      "fin": 19.52
+    },
+    {
+      "texto": "hora.",
+      "inicio": 19.52,
+      "fin": 19.82
+    },
+    {
+      "texto": "Por",
+      "inicio": 20.18,
+      "fin": 20.42
+    },
+    {
+      "texto": "eso",
+      "inicio": 20.42,
+      "fin": 20.66
+    },
+    {
+      "texto": "al",
+      "inicio": 20.66,
+      "fin": 21.02
+    },
+    {
+      "texto": "anochecer",
+      "inicio": 21.02,
+      "fin": 21.38
+    },
+    {
+      "texto": "pierdes",
+      "inicio": 21.38,
+      "fin": 21.9
+    },
+    {
+      "texto": "hasta",
+      "inicio": 21.9,
+      "fin": 22.1
+    },
+    {
+      "texto": "un",
+      "inicio": 22.1,
+      "fin": 22.42
+    },
+    {
+      "texto": "centímetro",
+      "inicio": 22.42,
+      "fin": 22.96
+    },
+    {
+      "texto": "y",
+      "inicio": 22.96,
+      "fin": 23.08
+    },
+    {
+      "texto": "medio",
+      "inicio": 23.08,
+      "fin": 23.24
+    },
+    {
+      "texto": "completo",
+      "inicio": 23.24,
+      "fin": 23.76
+    },
+    {
+      "texto": "sin",
+      "inicio": 23.76,
+      "fin": 24.04
+    },
+    {
+      "texto": "darte",
+      "inicio": 24.04,
+      "fin": 24.34
+    },
+    {
+      "texto": "cuenta.",
+      "inicio": 24.34,
+      "fin": 24.64
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 25.1,
+      "fin": 25.22
+    },
+    {
+      "texto": "has",
+      "inicio": 25.22,
+      "fin": 25.32
+    },
+    {
+      "texto": "medido",
+      "inicio": 25.32,
+      "fin": 25.7
+    },
+    {
+      "texto": "nada",
+      "inicio": 25.7,
+      "fin": 25.88
+    },
+    {
+      "texto": "más",
+      "inicio": 25.88,
+      "fin": 26.1
+    },
+    {
+      "texto": "salir",
+      "inicio": 26.1,
+      "fin": 26.36
+    },
+    {
+      "texto": "de",
+      "inicio": 26.36,
+      "fin": 26.5
+    },
+    {
+      "texto": "la",
+      "inicio": 26.5,
+      "fin": 26.6
+    },
+    {
+      "texto": "cama?",
+      "inicio": 26.6,
+      "fin": 26.84
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 27.24,
+      "fin": 27.58
+    },
+    {
+      "texto": "para",
+      "inicio": 27.58,
+      "fin": 27.8
+    },
+    {
+      "texto": "descubrir",
+      "inicio": 27.8,
+      "fin": 28.24
+    },
+    {
+      "texto": "más.",
+      "inicio": 28.24,
+      "fin": 28.42
+    }
+  ],
+  "cortes": [
+    0,
+    2.94,
+    7.76,
+    13.74,
+    20.06,
+    24.98
+  ],
+  "duracion": 30.020000000000003,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 2,
+    "fuente": 2,
+    "subtitulos": 2,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 1
+  }
+}
