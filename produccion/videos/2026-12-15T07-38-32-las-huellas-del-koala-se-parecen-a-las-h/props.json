@@ -1,0 +1,539 @@
+{
+  "guion": {
+    "tema": "Las huellas del koala se parecen a las humanas",
+    "titulo": "¡Un koala podría confundir a la policía! 🐨🕵️‍♂️",
+    "descripcion": "Las huellas dactilares de los koalas son tan idénticas a las humanas que incluso los expertos las confunden. Descubre la increíble razón detrás de esta coincidencia evolutiva.",
+    "hashtags": [
+      "#curiosidades",
+      "#animales",
+      "#datoscuriosos",
+      "#koala",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Un koala podría confundir a un detective.",
+        "rotulo": "HUELLAS SOSPECHOSAS 🕵️",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐨"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Sus huellas dactilares son tan idénticas a las nuestras que la policía ha llegado a confundirlas en la escena de un crimen.",
+        "rotulo": "IGUALES A LAS TUYAS",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[impressed] Nos separan cerca de 110 millones de años de evolución, pero las crestas en sus dedos se ven exactamente iguales a las tuyas.",
+        "rotulo": "EVOLUCIÓN EN AÑOS 🧬",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 110,
+          "unidad": "millones de años"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y lo más raro es que las desarrollaron de forma independiente, solo para sujetarse con firmeza del tronco de los árboles.",
+        "rotulo": "SOLO PARA AGARRAR 🌿",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐨"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[playful] ¿Te imaginas a un koala dejando sus huellas en tu casa? Sígueme para más así.",
+        "rotulo": "¿LO SABÍAS? 🐨",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐨"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-15T07-38-32.mp3",
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.069458,
+      "fin": 0.208333
+    },
+    {
+      "texto": "koala",
+      "inicio": 0.219916,
+      "fin": 0.590291
+    },
+    {
+      "texto": "podría",
+      "inicio": 0.601833,
+      "fin": 0.983791
+    },
+    {
+      "texto": "confundir",
+      "inicio": 0.995375,
+      "fin": 1.5625
+    },
+    {
+      "texto": "a",
+      "inicio": 1.574083,
+      "fin": 1.643541
+    },
+    {
+      "texto": "un",
+      "inicio": 1.655083,
+      "fin": 1.770833
+    },
+    {
+      "texto": "detective.",
+      "inicio": 1.782416,
+      "fin": 2.488416
+    },
+    {
+      "texto": "Sus",
+      "inicio": 3.807875,
+      "fin": 4.004625
+    },
+    {
+      "texto": "huellas",
+      "inicio": 4.016208,
+      "fin": 4.317124
+    },
+    {
+      "texto": "dactilares",
+      "inicio": 4.328708,
+      "fin": 4.907416
+    },
+    {
+      "texto": "son",
+      "inicio": 4.919,
+      "fin": 5.081041
+    },
+    {
+      "texto": "tan",
+      "inicio": 5.092583,
+      "fin": 5.254624000000001
+    },
+    {
+      "texto": "idénticas",
+      "inicio": 5.266208,
+      "fin": 5.844916
+    },
+    {
+      "texto": "a",
+      "inicio": 5.8565,
+      "fin": 5.891208
+    },
+    {
+      "texto": "las",
+      "inicio": 5.902791,
+      "fin": 6.064832
+    },
+    {
+      "texto": "nuestras",
+      "inicio": 6.076375,
+      "fin": 6.469875
+    },
+    {
+      "texto": "que",
+      "inicio": 6.4815,
+      "fin": 6.574083
+    },
+    {
+      "texto": "la",
+      "inicio": 6.585666,
+      "fin": 6.678249
+    },
+    {
+      "texto": "policía",
+      "inicio": 6.689833,
+      "fin": 7.152791000000001
+    },
+    {
+      "texto": "ha",
+      "inicio": 7.164333,
+      "fin": 7.199041
+    },
+    {
+      "texto": "llegado",
+      "inicio": 7.210666,
+      "fin": 7.592624
+    },
+    {
+      "texto": "a",
+      "inicio": 7.604166,
+      "fin": 7.6504569
+    },
+    {
+      "texto": "confundirlas",
+      "inicio": 7.662041,
+      "fin": 8.414374
+    },
+    {
+      "texto": "en",
+      "inicio": 8.425916,
+      "fin": 8.506916
+    },
+    {
+      "texto": "la",
+      "inicio": 8.5185,
+      "fin": 8.599499999999999
+    },
+    {
+      "texto": "escena",
+      "inicio": 8.611125,
+      "fin": 8.946791
+    },
+    {
+      "texto": "de",
+      "inicio": 8.958333,
+      "fin": 9.050915999999999
+    },
+    {
+      "texto": "un",
+      "inicio": 9.0625,
+      "fin": 9.189833
+    },
+    {
+      "texto": "crimen.",
+      "inicio": 9.201375,
+      "fin": 9.710625
+    },
+    {
+      "texto": "Nos",
+      "inicio": 11.041666,
+      "fin": 11.168999
+    },
+    {
+      "texto": "separan",
+      "inicio": 11.180541,
+      "fin": 11.550915999999999
+    },
+    {
+      "texto": "cerca",
+      "inicio": 11.5625,
+      "fin": 11.875
+    },
+    {
+      "texto": "de",
+      "inicio": 11.886583,
+      "fin": 12.002333
+    },
+    {
+      "texto": "110",
+      "inicio": 12.013875,
+      "fin": 12.28008325
+    },
+    {
+      "texto": "millones",
+      "inicio": 12.368819333333334,
+      "fin": 13.078708
+    },
+    {
+      "texto": "de",
+      "inicio": 13.090291,
+      "fin": 13.182874
+    },
+    {
+      "texto": "años",
+      "inicio": 13.194458,
+      "fin": 13.449083
+    },
+    {
+      "texto": "de",
+      "inicio": 13.460666,
+      "fin": 13.541666
+    },
+    {
+      "texto": "evolución,",
+      "inicio": 13.55325,
+      "fin": 14.189833
+    },
+    {
+      "texto": "pero",
+      "inicio": 14.548625,
+      "fin": 14.733791
+    },
+    {
+      "texto": "las",
+      "inicio": 14.745375,
+      "fin": 14.918999999999999
+    },
+    {
+      "texto": "crestas",
+      "inicio": 14.930541,
+      "fin": 15.347207
+    },
+    {
+      "texto": "en",
+      "inicio": 15.358791,
+      "fin": 15.462957
+    },
+    {
+      "texto": "sus",
+      "inicio": 15.474541,
+      "fin": 15.648166
+    },
+    {
+      "texto": "dedos",
+      "inicio": 15.659708,
+      "fin": 15.960624000000001
+    },
+    {
+      "texto": "se",
+      "inicio": 15.972208,
+      "fin": 16.053208
+    },
+    {
+      "texto": "ven",
+      "inicio": 16.064833,
+      "fin": 16.226874
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 16.238416,
+      "fin": 16.967582
+    },
+    {
+      "texto": "iguales",
+      "inicio": 16.979166,
+      "fin": 17.453706999999998
+    },
+    {
+      "texto": "a",
+      "inicio": 17.465291,
+      "fin": 17.5115819
+    },
+    {
+      "texto": "las",
+      "inicio": 17.523166,
+      "fin": 17.685207
+    },
+    {
+      "texto": "tuyas.",
+      "inicio": 17.69675,
+      "fin": 18.240750000000002
+    },
+    {
+      "texto": "Y",
+      "inicio": 18.599541,
+      "fin": 18.668999
+    },
+    {
+      "texto": "lo",
+      "inicio": 18.680541,
+      "fin": 18.784707
+    },
+    {
+      "texto": "más",
+      "inicio": 18.796291,
+      "fin": 19.039332
+    },
+    {
+      "texto": "raro",
+      "inicio": 19.050916,
+      "fin": 19.328707
+    },
+    {
+      "texto": "es",
+      "inicio": 19.340291,
+      "fin": 19.467624
+    },
+    {
+      "texto": "que",
+      "inicio": 19.479166,
+      "fin": 19.571749
+    },
+    {
+      "texto": "las",
+      "inicio": 19.583333,
+      "fin": 19.710666
+    },
+    {
+      "texto": "desarrollaron",
+      "inicio": 19.722208,
+      "fin": 20.358791
+    },
+    {
+      "texto": "de",
+      "inicio": 20.370375,
+      "fin": 20.451375
+    },
+    {
+      "texto": "forma",
+      "inicio": 20.462958,
+      "fin": 20.775458
+    },
+    {
+      "texto": "independiente,",
+      "inicio": 20.787041,
+      "fin": 21.597206999999997
+    },
+    {
+      "texto": "solo",
+      "inicio": 21.979166,
+      "fin": 22.222207
+    },
+    {
+      "texto": "para",
+      "inicio": 22.233791,
+      "fin": 22.442124
+    },
+    {
+      "texto": "sujetarse",
+      "inicio": 22.453708,
+      "fin": 23.078708
+    },
+    {
+      "texto": "con",
+      "inicio": 23.090291,
+      "fin": 23.252332
+    },
+    {
+      "texto": "firmeza",
+      "inicio": 23.263875,
+      "fin": 23.703708
+    },
+    {
+      "texto": "del",
+      "inicio": 23.715291,
+      "fin": 23.900457
+    },
+    {
+      "texto": "tronco",
+      "inicio": 23.912041,
+      "fin": 24.224541
+    },
+    {
+      "texto": "de",
+      "inicio": 24.236125,
+      "fin": 24.328708000000002
+    },
+    {
+      "texto": "los",
+      "inicio": 24.340291,
+      "fin": 24.502332
+    },
+    {
+      "texto": "árboles.",
+      "inicio": 24.513875,
+      "fin": 25.115707999999998
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 25.902791,
+      "fin": 26.435208
+    },
+    {
+      "texto": "imaginas",
+      "inicio": 26.44675,
+      "fin": 27.037041000000002
+    },
+    {
+      "texto": "a",
+      "inicio": 27.048625,
+      "fin": 27.0949159
+    },
+    {
+      "texto": "un",
+      "inicio": 27.1065,
+      "fin": 27.245375
+    },
+    {
+      "texto": "koala",
+      "inicio": 27.256958,
+      "fin": 27.557874
+    },
+    {
+      "texto": "dejando",
+      "inicio": 27.569458,
+      "fin": 27.974541000000002
+    },
+    {
+      "texto": "sus",
+      "inicio": 27.986125,
+      "fin": 28.194458
+    },
+    {
+      "texto": "huellas",
+      "inicio": 28.206,
+      "fin": 28.541666
+    },
+    {
+      "texto": "en",
+      "inicio": 28.55325,
+      "fin": 28.645833
+    },
+    {
+      "texto": "tu",
+      "inicio": 28.657416,
+      "fin": 28.749999000000003
+    },
+    {
+      "texto": "casa?",
+      "inicio": 28.761583,
+      "fin": 29.212958
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 29.57175,
+      "fin": 30.023125
+    },
+    {
+      "texto": "para",
+      "inicio": 30.034708,
+      "fin": 30.231458
+    },
+    {
+      "texto": "más",
+      "inicio": 30.243041,
+      "fin": 30.486082000000003
+    },
+    {
+      "texto": "así.",
+      "inicio": 30.497666,
+      "fin": 30.891166
+    }
+  ],
+  "cortes": [
+    0,
+    3.687875,
+    10.921666,
+    18.479540999999998,
+    25.782791
+  ],
+  "duracion": 32.491166,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 0,
+    "fuente": 3,
+    "subtitulos": 0,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 2
+  }
+}

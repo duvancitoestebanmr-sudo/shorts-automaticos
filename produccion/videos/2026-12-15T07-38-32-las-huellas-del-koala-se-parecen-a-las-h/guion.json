@@ -1,0 +1,77 @@
+{
+  "tema": "Las huellas del koala se parecen a las humanas",
+  "titulo": "¡Un koala podría confundir a la policía! 🐨🕵️‍♂️",
+  "descripcion": "Las huellas dactilares de los koalas son tan idénticas a las humanas que incluso los expertos las confunden. Descubre la increíble razón detrás de esta coincidencia evolutiva.",
+  "hashtags": [
+    "#curiosidades",
+    "#animales",
+    "#datoscuriosos",
+    "#koala",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Un koala podría confundir a un detective.",
+      "rotulo": "HUELLAS SOSPECHOSAS 🕵️",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐨"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Sus huellas dactilares son tan idénticas a las nuestras que la policía ha llegado a confundirlas en la escena de un crimen.",
+      "rotulo": "IGUALES A LAS TUYAS",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[impressed] Nos separan cerca de 110 millones de años de evolución, pero las crestas en sus dedos se ven exactamente iguales a las tuyas.",
+      "rotulo": "EVOLUCIÓN EN AÑOS 🧬",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 110,
+        "unidad": "millones de años"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Y lo más raro es que las desarrollaron de forma independiente, solo para sujetarse con firmeza del tronco de los árboles.",
+      "rotulo": "SOLO PARA AGARRAR 🌿",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐨"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[playful] ¿Te imaginas a un koala dejando sus huellas en tu casa? Sígueme para más así.",
+      "rotulo": "¿LO SABÍAS? 🐨",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐨"
+    }
+  ]
+}
