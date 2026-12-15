@@ -1098,5 +1098,200 @@
         "dibujo": null
       }
     ]
+  },
+  {
+    "tema": "Mito: Comer zanahorias te da visión nocturna",
+    "titulo": "Mito #16: comer zanahorias te da visión nocturna, ¿cierto o falso? 🥕",
+    "descripcion": "Mitos vs. realidad #16. Las zanahorias aportan nutrientes pero no otorgan visión nocturna. Fuente: Smithsonian Institution.",
+    "hashtags": [
+      "#mitos",
+      "#mitosvsrealidad",
+      "#sabiasque",
+      "#aprende",
+      "#comida",
+      "#salud"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Dicen que comer zanahoria te da visión nocturna. Pero es totalmente falso.",
+        "rotulo": "¿ZANAHORIA Y VISTA?",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🥕"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Las zanahorias aportan vitamina A pero no te darán vista de superhéroe en la oscuridad.",
+        "rotulo": "MITO #16: FALSO",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🥕"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Fue una mentira británica en la Segunda Guerra Mundial para ocultar sus radares secretos.",
+        "rotulo": "¿POR QUÉ?",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🥕"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú lo creías? Comenta SÍ o NO, y quédate para el siguiente mito.",
+        "rotulo": "¿LO CREÍAS?",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🥕"
+      }
+    ],
+    "fecha": "2026-12-17",
+    "hora": "09:00"
+  },
+  {
+    "tema": "Mito: El graznido de un pato no produce eco",
+    "titulo": "Mito #17: el graznido de un pato no produce eco, ¿cierto o falso? 🦆",
+    "descripcion": "Mitos vs. realidad #17. El graznido del pato sí genera eco pero resulta muy difícil de percibir. Fuente: Universidad de Salford.",
+    "hashtags": [
+      "#mitos",
+      "#mitosvsrealidad",
+      "#sabiasque",
+      "#aprende",
+      "#animales",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Todos creen que el graznido de un pato no genera eco. Pero es mentira.",
+        "rotulo": "¿EL QUACK TIENE ECO?",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦆"
+      },
+      {
+        "tipo": "escena",
+        "voz": "El graznido de los patos sí genera eco exactamente como cualquier otro sonido existente.",
+        "rotulo": "MITO #17: FALSO",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦆"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Estudios acústicos demostraron que su eco es tan suave que el oído humano lo enmascara.",
+        "rotulo": "¿POR QUÉ?",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦆"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú lo creías? Comenta SÍ o NO, y quédate para el siguiente mito.",
+        "rotulo": "¿LO CREÍAS?",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦆"
+      }
+    ],
+    "fecha": "2026-12-17",
+    "hora": "14:00"
+  },
+  {
+    "tema": "Mito: El agua del inodoro gira al revés según el hemisferio",
+    "titulo": "Mito #18: el agua gira según el hemisferio, ¿cierto o falso? 🌊",
+    "descripcion": "Mitos vs. realidad #18. El giro del agua en desagües depende de la estructura del recipiente. Fuente: Met Office.",
+    "hashtags": [
+      "#mitos",
+      "#mitosvsrealidad",
+      "#sabiasque",
+      "#aprende",
+      "#ciencia",
+      "#curiosidades"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Dicen que el agua del inodoro gira distinto según el hemisferio. Pero es falso.",
+        "rotulo": "¿EL AGUA GIRA DISTINTO?",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌊"
+      },
+      {
+        "tipo": "escena",
+        "voz": "La dirección en la que gira el agua depende del diseño exacto del drenaje.",
+        "rotulo": "MITO #18: FALSO",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌊"
+      },
+      {
+        "tipo": "escena",
+        "voz": "El efecto Coriolis existe pero es demasiado débil para influir en volúmenes tan pequeños.",
+        "rotulo": "¿POR QUÉ?",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌊"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú lo creías? Comenta SÍ o NO, y quédate para el siguiente mito.",
+        "rotulo": "¿LO CREÍAS?",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌊"
+      }
+    ],
+    "fecha": "2026-12-17",
+    "hora": "20:00"
   }
 ]
