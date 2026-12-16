@@ -29,7 +29,7 @@ const CUENTA = (process.env.TIKTOK_CUENTA || "curi").toLowerCase();
 type Canal = { id: string; service: string; name?: string; displayName?: string };
 
 /** Busca en Buffer el canal de TikTok de CUENTA. Si hay varios y ninguno coincide, no publica en otro. */
-async function canalTikTok(): Promise<{ organizacion: string; canal: string }> {
+async function canalTikTok(cuenta = CUENTA): Promise<{ organizacion: string; canal: string }> {
   const tiktoks: (Canal & { organizacion: string })[] = [];
   const { account } = await consultar<{ account: { organizations: { id: string }[] } }>(
     "query { account { organizations { id } } }",
@@ -42,10 +42,10 @@ async function canalTikTok(): Promise<{ organizacion: string; canal: string }> {
     tiktoks.push(...channels.filter((c) => c.service === "tiktok").map((c) => ({ ...c, organizacion: id })));
   }
   const elegido =
-    tiktoks.find((c) => `${c.name ?? ""} ${c.displayName ?? ""}`.toLowerCase().includes(CUENTA)) ??
-    (CUENTA === "curi" && tiktoks.length === 1 ? tiktoks[0] : undefined);
+    tiktoks.find((c) => `${c.name ?? ""} ${c.displayName ?? ""}`.toLowerCase().includes(cuenta)) ??
+    (cuenta === "curi" && tiktoks.length === 1 ? tiktoks[0] : undefined);
   if (!elegido) {
-    throw new Error(tiktoks.length ? `Ningún canal de TikTok en Buffer coincide con "${CUENTA}".` : "No hay ningún canal de TikTok conectado en Buffer.");
+    throw new Error(tiktoks.length ? `Ningún canal de TikTok en Buffer coincide con "${cuenta}".` : "No hay ningún canal de TikTok conectado en Buffer.");
   }
   return { organizacion: elegido.organizacion, canal: elegido.id };
 }
@@ -70,8 +70,13 @@ async function subirArchivo(archivo: string, organizacion: string): Promise<stri
 }
 
 /** Deja el video programado en TikTok. Devuelve el id de la publicación en Buffer. */
-export async function programarTikTok(archivo: string, guion: Guion, publicarEn: Date): Promise<string> {
-  const { organizacion, canal } = await canalTikTok();
+export async function programarTikTok(
+  archivo: string,
+  guion: Pick<Guion, "titulo" | "descripcion" | "hashtags">,
+  publicarEn: Date,
+  cuenta?: string,
+): Promise<string> {
+  const { organizacion, canal } = await canalTikTok(cuenta);
   const assetId = await subirArchivo(archivo, organizacion);
   const hashtags = guion.hashtags.map((h) => (h.startsWith("#") ? h : `#${h}`)).join(" ");
 
@@ -85,7 +90,7 @@ export async function programarTikTok(archivo: string, guion: Guion, publicarEn:
     {
       input: {
         channelId: canal,
-        text: `${guion.titulo}\n\n${guion.descripcion}\n\n${hashtags}`,
+        text: [guion.titulo, guion.descripcion, hashtags].filter(Boolean).join("\n\n"),
         schedulingType: "automatic",
         mode: "customScheduled",
         dueAt: publicarEn.toISOString(),
