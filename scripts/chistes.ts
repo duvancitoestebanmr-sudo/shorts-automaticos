@@ -9,6 +9,7 @@ import path from "node:path";
 import { z } from "zod";
 import { pedirJSON } from "./ia";
 import { programarTikTok } from "./tiktok";
+import { subirVideo } from "./youtube";
 
 const HORAS = ["09:00", "13:00", "19:00"];
 const DIAS = 3; // hoy y 2 más: con 3 al día quedan 9 en cola (Buffer gratis admite 10 por canal)
@@ -49,7 +50,15 @@ const Chiste = z.object({
   ),
 });
 type TChiste = z.infer<typeof Chiste>;
-type Registro = { serie: Clave; fecha: string; hora: string; titulo: string; chiste?: string; tiktokId?: string };
+
+// YouTube (Esteban Char) recibe 3 chistes al día, además de las curiosidades:
+// el de Pipe de las 9:00, el de Nico de las 13:00 y el de las 19:00 alternando un día cada serie.
+function vaAYouTube(serie: Clave, fecha: string, hora: string) {
+  if (hora === "09:00") return serie === "pipe";
+  if (hora === "13:00") return serie === "nico";
+  return serie === (Number(fecha.slice(-2)) % 2 ? "pipe" : "nico");
+}
+type Registro = { serie: Clave; fecha: string; hora: string; titulo: string; chiste?: string; tiktokId?: string; youtubeId?: string };
 
 const palabras = (t: string) => t.trim().split(/\s+/);
 
@@ -227,9 +236,18 @@ async function main() {
           const mp4 = await crearVideo(serie, c, `${serie}-${fecha}-${hora.replace(":", "")}`);
           if (probar) continue;
           const tiktokId = await programarTikTok(mp4, { titulo: c.titulo, descripcion: "", hashtags: s.hashtags }, cuando(fecha, hora), s.cuenta);
-          historial.push({ serie, fecha, hora, titulo: c.titulo, chiste: c.lineas.map((l) => l.texto).join(" / "), tiktokId });
+          const registro: Registro = { serie, fecha, hora, titulo: c.titulo, chiste: c.lineas.map((l) => l.texto).join(" / "), tiktokId };
+          historial.push(registro);
           await writeFile("chistes/historial.json", JSON.stringify(historial, null, 1));
           console.log(`   programado en TikTok (${tiktokId})`);
+
+          if (vaAYouTube(serie, fecha, hora)) {
+            const descripcion = `${serie === "pipe" ? "Pipe y el Jefe" : "Nico y la Abuela"} 😂 Un chiste nuevo cada día.`;
+            // categoría 23 = Comedia
+            registro.youtubeId = await subirVideo(mp4, { titulo: c.titulo, descripcion, hashtags: s.hashtags }, cuando(fecha, hora), "23");
+            await writeFile("chistes/historial.json", JSON.stringify(historial, null, 1));
+            console.log(`   programado en YouTube (${registro.youtubeId})`);
+          }
         } catch (e) {
           fallos++;
           console.log(`::error::${serie} ${fecha} ${hora}: ${(e as Error).message.slice(0, 300)}`);

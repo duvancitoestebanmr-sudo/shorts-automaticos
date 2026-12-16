@@ -19,7 +19,12 @@ export async function ponerPortada(videoId: string, imagen: string) {
 }
 
 // Sin publicarEn queda privado; con publicarEn, YouTube lo hace público solo a esa hora.
-export async function subirVideo(archivo: string, guion: Guion, publicarEn?: Date): Promise<string> {
+export async function subirVideo(
+  archivo: string,
+  guion: Pick<Guion, "titulo" | "descripcion" | "hashtags">,
+  publicarEn?: Date,
+  categoria = "27", // Educación
+): Promise<string> {
   const refresh = process.env.YT_REFRESH_TOKEN;
   if (!refresh) throw new Error("Falta YT_REFRESH_TOKEN (ejecuta: npm run autorizar-youtube).");
   const auth = clienteOAuth();
@@ -34,7 +39,7 @@ export async function subirVideo(archivo: string, guion: Guion, publicarEn?: Dat
         title: guion.titulo.slice(0, 100),
         description: `${guion.descripcion}\n\n${hashtags.join(" ")} #shorts`,
         tags: hashtags.map((h) => h.slice(1)),
-        categoryId: "27", // Educación
+        categoryId: categoria,
         defaultLanguage: "es",
         defaultAudioLanguage: "es",
       },
