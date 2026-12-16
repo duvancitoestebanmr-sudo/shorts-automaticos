@@ -1,0 +1,509 @@
+{
+  "guion": {
+    "tema": "Colombia tiene miles de especies de orquídeas",
+    "titulo": "¡Colombia es el país con más orquídeas del mundo! 🌸",
+    "descripcion": "Colombia alberga la mayor diversidad de orquídeas de todo el planeta con miles de especies fascinantes. Descubre cuántas existen y lo diminutas que pueden llegar a ser.",
+    "hashtags": [
+      "#curiosidades"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[impressed] Colombia es el país de las orquídeas.",
+        "rotulo": "PAÍS DE LAS ORQUÍDEAS 🌸",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌸"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Tiene la mayor variedad de todo el planeta, pero hay un detalle increíble sobre su tamaño.",
+        "rotulo": "VARIEDAD ÚNICA 🌿",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[curious] En sus bosques y montañas crecen más de cuatro mil especies distintas de esta hermosa flor.",
+        "rotulo": "MÁS DE 4,000 ESPECIES 🌸",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 4000,
+          "unidad": "especies"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Eso significa que de cada diez orquídeas que existen en el planeta, una es colombiana.",
+        "rotulo": "",
+        "entorno": "noche",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "En Colombia 🇨🇴",
+          "valorA": 1,
+          "etiquetaB": "En el mundo 🌎",
+          "valorB": 10,
+          "unidad": "orquídeas"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Lo más increíble es que existen orquídeas microscópicas que miden menos de un milímetro de ancho.",
+        "rotulo": "¡MIDEN UN MILÍMETRO! 🔍",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🔍"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Has visto una de cerca? Sígueme para más así.",
+        "rotulo": "¿HAS VISTO UNA CERCA? 🌸",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-16T11-35-31.mp3",
+  "palabras": [
+    {
+      "texto": "Colombia",
+      "inicio": 0,
+      "fin": 0.66
+    },
+    {
+      "texto": "es",
+      "inicio": 0.66,
+      "fin": 1.14
+    },
+    {
+      "texto": "el",
+      "inicio": 1.14,
+      "fin": 1.3
+    },
+    {
+      "texto": "país",
+      "inicio": 1.3,
+      "fin": 1.6
+    },
+    {
+      "texto": "de",
+      "inicio": 1.6,
+      "fin": 1.84
+    },
+    {
+      "texto": "las",
+      "inicio": 1.84,
+      "fin": 2
+    },
+    {
+      "texto": "orquídeas.",
+      "inicio": 2,
+      "fin": 2.7
+    },
+    {
+      "texto": "Tiene",
+      "inicio": 3,
+      "fin": 3.26
+    },
+    {
+      "texto": "la",
+      "inicio": 3.26,
+      "fin": 3.46
+    },
+    {
+      "texto": "mayor",
+      "inicio": 3.46,
+      "fin": 3.86
+    },
+    {
+      "texto": "variedad",
+      "inicio": 3.86,
+      "fin": 4.46
+    },
+    {
+      "texto": "de",
+      "inicio": 4.46,
+      "fin": 4.66
+    },
+    {
+      "texto": "todo",
+      "inicio": 4.66,
+      "fin": 4.98
+    },
+    {
+      "texto": "el",
+      "inicio": 4.98,
+      "fin": 5.16
+    },
+    {
+      "texto": "planeta,",
+      "inicio": 5.16,
+      "fin": 5.46
+    },
+    {
+      "texto": "pero",
+      "inicio": 5.96,
+      "fin": 6.22
+    },
+    {
+      "texto": "hay",
+      "inicio": 6.22,
+      "fin": 6.44
+    },
+    {
+      "texto": "un",
+      "inicio": 6.44,
+      "fin": 6.56
+    },
+    {
+      "texto": "detalle",
+      "inicio": 6.56,
+      "fin": 6.88
+    },
+    {
+      "texto": "increíble",
+      "inicio": 6.88,
+      "fin": 7.56
+    },
+    {
+      "texto": "sobre",
+      "inicio": 7.56,
+      "fin": 7.8
+    },
+    {
+      "texto": "su",
+      "inicio": 7.8,
+      "fin": 7.98
+    },
+    {
+      "texto": "tamaño.",
+      "inicio": 7.98,
+      "fin": 8.48
+    },
+    {
+      "texto": "En",
+      "inicio": 8.94,
+      "fin": 9.12
+    },
+    {
+      "texto": "sus",
+      "inicio": 9.12,
+      "fin": 9.32
+    },
+    {
+      "texto": "bosques",
+      "inicio": 9.32,
+      "fin": 9.7
+    },
+    {
+      "texto": "y",
+      "inicio": 9.7,
+      "fin": 9.88
+    },
+    {
+      "texto": "montañas",
+      "inicio": 9.88,
+      "fin": 10.46
+    },
+    {
+      "texto": "crecen",
+      "inicio": 10.46,
+      "fin": 10.94
+    },
+    {
+      "texto": "más",
+      "inicio": 10.94,
+      "fin": 11.14
+    },
+    {
+      "texto": "de",
+      "inicio": 11.14,
+      "fin": 11.34
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 11.34,
+      "fin": 11.79
+    },
+    {
+      "texto": "mil",
+      "inicio": 11.79,
+      "fin": 12.24
+    },
+    {
+      "texto": "especies",
+      "inicio": 12.24,
+      "fin": 12.76
+    },
+    {
+      "texto": "distintas",
+      "inicio": 12.76,
+      "fin": 13.46
+    },
+    {
+      "texto": "de",
+      "inicio": 13.46,
+      "fin": 13.58
+    },
+    {
+      "texto": "esta",
+      "inicio": 13.58,
+      "fin": 13.76
+    },
+    {
+      "texto": "hermosa",
+      "inicio": 13.76,
+      "fin": 14.16
+    },
+    {
+      "texto": "flor.",
+      "inicio": 14.16,
+      "fin": 14.36
+    },
+    {
+      "texto": "Eso",
+      "inicio": 14.94,
+      "fin": 15.2
+    },
+    {
+      "texto": "significa",
+      "inicio": 15.2,
+      "fin": 15.64
+    },
+    {
+      "texto": "que",
+      "inicio": 15.64,
+      "fin": 16.06
+    },
+    {
+      "texto": "de",
+      "inicio": 16.06,
+      "fin": 16.22
+    },
+    {
+      "texto": "cada",
+      "inicio": 16.22,
+      "fin": 16.52
+    },
+    {
+      "texto": "diez",
+      "inicio": 16.52,
+      "fin": 16.84
+    },
+    {
+      "texto": "orquídeas",
+      "inicio": 16.84,
+      "fin": 17.52
+    },
+    {
+      "texto": "que",
+      "inicio": 17.52,
+      "fin": 17.64
+    },
+    {
+      "texto": "existen",
+      "inicio": 17.64,
+      "fin": 18.14
+    },
+    {
+      "texto": "en",
+      "inicio": 18.14,
+      "fin": 18.26
+    },
+    {
+      "texto": "el",
+      "inicio": 18.26,
+      "fin": 18.42
+    },
+    {
+      "texto": "planeta,",
+      "inicio": 18.42,
+      "fin": 18.76
+    },
+    {
+      "texto": "una",
+      "inicio": 19.24,
+      "fin": 19.44
+    },
+    {
+      "texto": "es",
+      "inicio": 19.44,
+      "fin": 19.76
+    },
+    {
+      "texto": "colombiana.",
+      "inicio": 19.76,
+      "fin": 20.32
+    },
+    {
+      "texto": "Lo",
+      "inicio": 20.98,
+      "fin": 21.12
+    },
+    {
+      "texto": "más",
+      "inicio": 21.12,
+      "fin": 21.42
+    },
+    {
+      "texto": "increíble",
+      "inicio": 21.42,
+      "fin": 22.06
+    },
+    {
+      "texto": "es",
+      "inicio": 22.06,
+      "fin": 22.36
+    },
+    {
+      "texto": "que",
+      "inicio": 22.36,
+      "fin": 22.48
+    },
+    {
+      "texto": "existen",
+      "inicio": 22.48,
+      "fin": 22.9
+    },
+    {
+      "texto": "orquídeas",
+      "inicio": 22.9,
+      "fin": 23.46
+    },
+    {
+      "texto": "microscópicas",
+      "inicio": 23.46,
+      "fin": 24.5
+    },
+    {
+      "texto": "que",
+      "inicio": 24.5,
+      "fin": 25.04
+    },
+    {
+      "texto": "miden",
+      "inicio": 25.04,
+      "fin": 25.36
+    },
+    {
+      "texto": "menos",
+      "inicio": 25.36,
+      "fin": 25.72
+    },
+    {
+      "texto": "de",
+      "inicio": 25.72,
+      "fin": 25.96
+    },
+    {
+      "texto": "un",
+      "inicio": 25.96,
+      "fin": 26.12
+    },
+    {
+      "texto": "milímetro",
+      "inicio": 26.12,
+      "fin": 26.62
+    },
+    {
+      "texto": "de",
+      "inicio": 26.62,
+      "fin": 26.82
+    },
+    {
+      "texto": "ancho.",
+      "inicio": 26.82,
+      "fin": 27.16
+    },
+    {
+      "texto": "¿Has",
+      "inicio": 27.68,
+      "fin": 27.9
+    },
+    {
+      "texto": "visto",
+      "inicio": 27.9,
+      "fin": 28.16
+    },
+    {
+      "texto": "una",
+      "inicio": 28.16,
+      "fin": 28.42
+    },
+    {
+      "texto": "de",
+      "inicio": 28.42,
+      "fin": 28.56
+    },
+    {
+      "texto": "cerca?",
+      "inicio": 28.56,
+      "fin": 28.8
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 28.8,
+      "fin": 29.9
+    },
+    {
+      "texto": "para",
+      "inicio": 29.9,
+      "fin": 30.14
+    },
+    {
+      "texto": "más",
+      "inicio": 30.14,
+      "fin": 30.42
+    },
+    {
+      "texto": "así.",
+      "inicio": 30.42,
+      "fin": 30.7
+    }
+  ],
+  "cortes": [
+    0,
+    2.88,
+    8.82,
+    14.82,
+    20.86,
+    27.56
+  ],
+  "duracion": 32.3,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 3,
+    "fuente": 4,
+    "subtitulos": 0,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 2
+  }
+}

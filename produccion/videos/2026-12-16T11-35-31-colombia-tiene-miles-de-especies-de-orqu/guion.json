@@ -1,0 +1,91 @@
+{
+  "tema": "Colombia tiene miles de especies de orquídeas",
+  "titulo": "¡Colombia es el país con más orquídeas del mundo! 🌸",
+  "descripcion": "Colombia alberga la mayor diversidad de orquídeas de todo el planeta con miles de especies fascinantes. Descubre cuántas existen y lo diminutas que pueden llegar a ser.",
+  "hashtags": [
+    "#curiosidades"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[impressed] Colombia es el país de las orquídeas.",
+      "rotulo": "PAÍS DE LAS ORQUÍDEAS 🌸",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌸"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Tiene la mayor variedad de todo el planeta, pero hay un detalle increíble sobre su tamaño.",
+      "rotulo": "VARIEDAD ÚNICA 🌿",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[curious] En sus bosques y montañas crecen más de cuatro mil especies distintas de esta hermosa flor.",
+      "rotulo": "MÁS DE 4,000 ESPECIES 🌸",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 4000,
+        "unidad": "especies"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Eso significa que de cada diez orquídeas que existen en el planeta, una es colombiana.",
+      "rotulo": "",
+      "entorno": "noche",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "En Colombia 🇨🇴",
+        "valorA": 1,
+        "etiquetaB": "En el mundo 🌎",
+        "valorB": 10,
+        "unidad": "orquídeas"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Lo más increíble es que existen orquídeas microscópicas que miden menos de un milímetro de ancho.",
+      "rotulo": "¡MIDEN UN MILÍMETRO! 🔍",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🔍"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Has visto una de cerca? Sígueme para más así.",
+      "rotulo": "¿HAS VISTO UNA CERCA? 🌸",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}
