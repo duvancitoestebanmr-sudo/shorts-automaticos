@@ -1,0 +1,89 @@
+{
+  "tema": "Colombia y su asombrosa diversidad de orquídeas",
+  "titulo": "Colombia es el verdadero país de las orquídeas 🌸",
+  "descripcion": "Colombia alberga la mayor diversidad de orquídeas de todo el planeta. Descubre por qué miles de estas especies no existen en ninguna otra parte del mundo.",
+  "hashtags": [
+    "#curiosidades",
+    "#colombia",
+    "#orquideas",
+    "#naturaleza",
+    "#flores"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Colombia es el país de las orquídeas.",
+      "rotulo": "EL PAÍS DE LAS ORQUÍDEAS 🌸",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌸"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] En sus montañas crecen tantas variedades que los científicos descubren flores nuevas casi cada mes.",
+      "rotulo": "DESCUBREN FLORES CADA MES 🌿",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[impressed] Cuenta con más de cuatro mil especies registradas en su territorio, una cifra récord mundial.",
+      "rotulo": "MÁS DE 4000 ESPECIES 🌺",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 4000,
+        "unidad": "especies"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Lo fascinante es que más de mil quinientas son únicas: no nacen en ningún otro lugar.",
+      "rotulo": "SÓLO VIVEN AQUÍ 🇨🇴",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[playful] Algunas miden apenas dos milímetros y otras fingen ser abejas hembra para engañar a los machos.",
+      "rotulo": "ENGAÑAN A LOS INSECTOS 🐝",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Alguna vez has cuidado una orquídea en tu casa? Sígueme para más curiosidades.",
+      "rotulo": "¿TIENES UNA EN CASA? 🪴",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌸"
+    }
+  ]
+}

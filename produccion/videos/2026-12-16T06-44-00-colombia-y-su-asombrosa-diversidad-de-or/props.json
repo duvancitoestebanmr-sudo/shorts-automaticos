@@ -1,0 +1,522 @@
+{
+  "guion": {
+    "tema": "Colombia y su asombrosa diversidad de orquídeas",
+    "titulo": "Colombia es el verdadero país de las orquídeas 🌸",
+    "descripcion": "Colombia alberga la mayor diversidad de orquídeas de todo el planeta. Descubre por qué miles de estas especies no existen en ninguna otra parte del mundo.",
+    "hashtags": [
+      "#curiosidades",
+      "#colombia",
+      "#orquideas",
+      "#naturaleza",
+      "#flores"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Colombia es el país de las orquídeas.",
+        "rotulo": "EL PAÍS DE LAS ORQUÍDEAS 🌸",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌸"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] En sus montañas crecen tantas variedades que los científicos descubren flores nuevas casi cada mes.",
+        "rotulo": "DESCUBREN FLORES CADA MES 🌿",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[impressed] Cuenta con más de cuatro mil especies registradas en su territorio, una cifra récord mundial.",
+        "rotulo": "MÁS DE 4000 ESPECIES 🌺",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 4000,
+          "unidad": "especies"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Lo fascinante es que más de mil quinientas son únicas: no nacen en ningún otro lugar.",
+        "rotulo": "SÓLO VIVEN AQUÍ 🇨🇴",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[playful] Algunas miden apenas dos milímetros y otras fingen ser abejas hembra para engañar a los machos.",
+        "rotulo": "ENGAÑAN A LOS INSECTOS 🐝",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Alguna vez has cuidado una orquídea en tu casa? Sígueme para más curiosidades.",
+        "rotulo": "¿TIENES UNA EN CASA? 🪴",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌸"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-16T06-44-00.mp3",
+  "palabras": [
+    {
+      "texto": "Colombia",
+      "inicio": 0,
+      "fin": 0.48
+    },
+    {
+      "texto": "es",
+      "inicio": 0.48,
+      "fin": 0.72
+    },
+    {
+      "texto": "el",
+      "inicio": 0.72,
+      "fin": 0.82
+    },
+    {
+      "texto": "país",
+      "inicio": 0.82,
+      "fin": 1.06
+    },
+    {
+      "texto": "de",
+      "inicio": 1.06,
+      "fin": 1.24
+    },
+    {
+      "texto": "las",
+      "inicio": 1.24,
+      "fin": 1.38
+    },
+    {
+      "texto": "orquídeas.",
+      "inicio": 1.38,
+      "fin": 2.16
+    },
+    {
+      "texto": "En",
+      "inicio": 2.62,
+      "fin": 2.86
+    },
+    {
+      "texto": "sus",
+      "inicio": 2.86,
+      "fin": 3.04
+    },
+    {
+      "texto": "montañas",
+      "inicio": 3.04,
+      "fin": 3.7
+    },
+    {
+      "texto": "crecen",
+      "inicio": 3.7,
+      "fin": 4.14
+    },
+    {
+      "texto": "tantas",
+      "inicio": 4.14,
+      "fin": 4.7
+    },
+    {
+      "texto": "variedades",
+      "inicio": 4.7,
+      "fin": 5.3
+    },
+    {
+      "texto": "que",
+      "inicio": 5.3,
+      "fin": 5.62
+    },
+    {
+      "texto": "los",
+      "inicio": 5.62,
+      "fin": 5.78
+    },
+    {
+      "texto": "científicos",
+      "inicio": 5.78,
+      "fin": 6.44
+    },
+    {
+      "texto": "descubren",
+      "inicio": 6.44,
+      "fin": 6.92
+    },
+    {
+      "texto": "flores",
+      "inicio": 6.92,
+      "fin": 7.32
+    },
+    {
+      "texto": "nuevas",
+      "inicio": 7.32,
+      "fin": 7.74
+    },
+    {
+      "texto": "casi",
+      "inicio": 7.74,
+      "fin": 8.3
+    },
+    {
+      "texto": "cada",
+      "inicio": 8.3,
+      "fin": 8.68
+    },
+    {
+      "texto": "mes.",
+      "inicio": 8.68,
+      "fin": 9.04
+    },
+    {
+      "texto": "Cuenta",
+      "inicio": 9.58,
+      "fin": 10.02
+    },
+    {
+      "texto": "con",
+      "inicio": 10.02,
+      "fin": 10.26
+    },
+    {
+      "texto": "más",
+      "inicio": 10.26,
+      "fin": 10.42
+    },
+    {
+      "texto": "de",
+      "inicio": 10.42,
+      "fin": 10.58
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 10.58,
+      "fin": 10.940000000000001
+    },
+    {
+      "texto": "mil",
+      "inicio": 10.940000000000001,
+      "fin": 11.3
+    },
+    {
+      "texto": "especies",
+      "inicio": 11.3,
+      "fin": 11.82
+    },
+    {
+      "texto": "registradas",
+      "inicio": 11.82,
+      "fin": 12.44
+    },
+    {
+      "texto": "en",
+      "inicio": 12.44,
+      "fin": 12.68
+    },
+    {
+      "texto": "su",
+      "inicio": 12.68,
+      "fin": 12.82
+    },
+    {
+      "texto": "territorio,",
+      "inicio": 12.82,
+      "fin": 13.44
+    },
+    {
+      "texto": "una",
+      "inicio": 13.8,
+      "fin": 14.02
+    },
+    {
+      "texto": "cifra",
+      "inicio": 14.02,
+      "fin": 14.4
+    },
+    {
+      "texto": "récord",
+      "inicio": 14.4,
+      "fin": 14.76
+    },
+    {
+      "texto": "mundial.",
+      "inicio": 14.76,
+      "fin": 15.24
+    },
+    {
+      "texto": "Lo",
+      "inicio": 15.98,
+      "fin": 16.16
+    },
+    {
+      "texto": "fascinante",
+      "inicio": 16.16,
+      "fin": 16.84
+    },
+    {
+      "texto": "es",
+      "inicio": 16.84,
+      "fin": 17.42
+    },
+    {
+      "texto": "que",
+      "inicio": 17.42,
+      "fin": 17.56
+    },
+    {
+      "texto": "más",
+      "inicio": 17.56,
+      "fin": 17.82
+    },
+    {
+      "texto": "de",
+      "inicio": 17.82,
+      "fin": 18.04
+    },
+    {
+      "texto": "mil",
+      "inicio": 18.04,
+      "fin": 18.32
+    },
+    {
+      "texto": "quinientas",
+      "inicio": 18.32,
+      "fin": 18.6
+    },
+    {
+      "texto": "son",
+      "inicio": 18.6,
+      "fin": 19.12
+    },
+    {
+      "texto": "únicas:",
+      "inicio": 19.12,
+      "fin": 19.48
+    },
+    {
+      "texto": "no",
+      "inicio": 19.92,
+      "fin": 20.2
+    },
+    {
+      "texto": "nacen",
+      "inicio": 20.2,
+      "fin": 20.54
+    },
+    {
+      "texto": "en",
+      "inicio": 20.54,
+      "fin": 20.7
+    },
+    {
+      "texto": "ningún",
+      "inicio": 20.7,
+      "fin": 21.08
+    },
+    {
+      "texto": "otro",
+      "inicio": 21.08,
+      "fin": 21.3
+    },
+    {
+      "texto": "lugar.",
+      "inicio": 21.3,
+      "fin": 21.66
+    },
+    {
+      "texto": "Algunas",
+      "inicio": 22.3,
+      "fin": 22.94
+    },
+    {
+      "texto": "miden",
+      "inicio": 22.94,
+      "fin": 23.28
+    },
+    {
+      "texto": "apenas",
+      "inicio": 23.28,
+      "fin": 23.64
+    },
+    {
+      "texto": "dos",
+      "inicio": 23.64,
+      "fin": 24.06
+    },
+    {
+      "texto": "milímetros",
+      "inicio": 24.06,
+      "fin": 24.62
+    },
+    {
+      "texto": "y",
+      "inicio": 24.62,
+      "fin": 25.22
+    },
+    {
+      "texto": "otras",
+      "inicio": 25.22,
+      "fin": 25.52
+    },
+    {
+      "texto": "fingen",
+      "inicio": 25.52,
+      "fin": 26.08
+    },
+    {
+      "texto": "ser",
+      "inicio": 26.08,
+      "fin": 26.28
+    },
+    {
+      "texto": "abejas",
+      "inicio": 26.28,
+      "fin": 26.62
+    },
+    {
+      "texto": "hembra",
+      "inicio": 26.62,
+      "fin": 27.04
+    },
+    {
+      "texto": "para",
+      "inicio": 27.04,
+      "fin": 27.22
+    },
+    {
+      "texto": "engañar",
+      "inicio": 27.22,
+      "fin": 27.62
+    },
+    {
+      "texto": "a",
+      "inicio": 27.62,
+      "fin": 27.68
+    },
+    {
+      "texto": "los",
+      "inicio": 27.68,
+      "fin": 27.82
+    },
+    {
+      "texto": "machos.",
+      "inicio": 27.82,
+      "fin": 28.2
+    },
+    {
+      "texto": "¿Alguna",
+      "inicio": 29.1,
+      "fin": 29.66
+    },
+    {
+      "texto": "vez",
+      "inicio": 29.66,
+      "fin": 29.82
+    },
+    {
+      "texto": "has",
+      "inicio": 29.82,
+      "fin": 30
+    },
+    {
+      "texto": "cuidado",
+      "inicio": 30,
+      "fin": 30.34
+    },
+    {
+      "texto": "una",
+      "inicio": 30.34,
+      "fin": 30.62
+    },
+    {
+      "texto": "orquídea",
+      "inicio": 30.62,
+      "fin": 31.06
+    },
+    {
+      "texto": "en",
+      "inicio": 31.06,
+      "fin": 31.1
+    },
+    {
+      "texto": "tu",
+      "inicio": 31.1,
+      "fin": 31.22
+    },
+    {
+      "texto": "casa?",
+      "inicio": 31.22,
+      "fin": 31.5
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 32,
+      "fin": 32.54
+    },
+    {
+      "texto": "para",
+      "inicio": 32.54,
+      "fin": 32.74
+    },
+    {
+      "texto": "más",
+      "inicio": 32.74,
+      "fin": 32.96
+    },
+    {
+      "texto": "curiosidades.",
+      "inicio": 32.96,
+      "fin": 33.6
+    }
+  ],
+  "cortes": [
+    0,
+    2.5,
+    9.46,
+    15.860000000000001,
+    22.18,
+    28.98
+  ],
+  "duracion": 35.2,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 3,
+    "fuente": 4,
+    "subtitulos": 0,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 2
+  }
+}
