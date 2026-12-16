@@ -1,0 +1,523 @@
+{
+  "guion": {
+    "tema": "Colombia tiene miles de especies de orquídeas",
+    "titulo": "Colombia es el país de las orquídeas 🌸",
+    "descripcion": "Colombia alberga la mayor diversidad de orquídeas del planeta. Con miles de formas, colores y aromas fascinantes, sus bosques esconden flores verdaderamente sorprendentes.",
+    "hashtags": [
+      "#orquideas",
+      "#colombia",
+      "#datoscuriosos",
+      "#naturaleza",
+      "#plantas"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Colombia es el país con más orquídeas.",
+        "rotulo": "PAÍS DE ORQUÍDEAS 🌸",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌸"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] De cada diez especies en el mundo, tres florecen en su suelo. Y la más extraña te va a sorprender.",
+        "rotulo": "VARIEDAD ÚNICA 🌿",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "En sus bosques crecen más de cuatro mil especies diferentes de esta flor.",
+        "rotulo": "ORQUÍDEAS REGISTRADAS 🌺",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 4000,
+          "unidad": "especies"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Tiene muchas más variedades de esta planta que todo el continente europeo junto.",
+        "rotulo": "",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "🇪🇺 Europa",
+          "valorA": 300,
+          "etiquetaB": "🇨🇴 Colombia",
+          "valorB": 4000,
+          "unidad": "especies"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Lo más asombroso es que algunas huelen a chocolate y otras imitan formas de insectos para defenderse.",
+        "rotulo": "¡HUELEN A CHOCOLATE! 🍫",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐝"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Habías visto alguna vez una orquídea silvestre? Sígueme para más así.",
+        "rotulo": "¿CONOCÍAS ESTO? 🌸",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌸"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-16T19-29-27.mp3",
+  "palabras": [
+    {
+      "texto": "Colombia",
+      "inicio": 0,
+      "fin": 0.78
+    },
+    {
+      "texto": "es",
+      "inicio": 0.78,
+      "fin": 1.22
+    },
+    {
+      "texto": "el",
+      "inicio": 1.22,
+      "fin": 1.38
+    },
+    {
+      "texto": "país",
+      "inicio": 1.38,
+      "fin": 1.66
+    },
+    {
+      "texto": "con",
+      "inicio": 1.66,
+      "fin": 2
+    },
+    {
+      "texto": "más",
+      "inicio": 2,
+      "fin": 2.38
+    },
+    {
+      "texto": "orquídeas.",
+      "inicio": 2.38,
+      "fin": 3.18
+    },
+    {
+      "texto": "De",
+      "inicio": 3.48,
+      "fin": 3.76
+    },
+    {
+      "texto": "cada",
+      "inicio": 3.76,
+      "fin": 4.06
+    },
+    {
+      "texto": "diez",
+      "inicio": 4.06,
+      "fin": 4.54
+    },
+    {
+      "texto": "especies",
+      "inicio": 4.54,
+      "fin": 5.18
+    },
+    {
+      "texto": "en",
+      "inicio": 5.18,
+      "fin": 5.36
+    },
+    {
+      "texto": "el",
+      "inicio": 5.36,
+      "fin": 5.48
+    },
+    {
+      "texto": "mundo,",
+      "inicio": 5.48,
+      "fin": 5.76
+    },
+    {
+      "texto": "tres",
+      "inicio": 6.28,
+      "fin": 6.56
+    },
+    {
+      "texto": "florecen",
+      "inicio": 6.56,
+      "fin": 7.22
+    },
+    {
+      "texto": "en",
+      "inicio": 7.22,
+      "fin": 7.38
+    },
+    {
+      "texto": "su",
+      "inicio": 7.38,
+      "fin": 7.52
+    },
+    {
+      "texto": "suelo.",
+      "inicio": 7.52,
+      "fin": 7.84
+    },
+    {
+      "texto": "Y",
+      "inicio": 7.84,
+      "fin": 8.54
+    },
+    {
+      "texto": "la",
+      "inicio": 8.54,
+      "fin": 8.7
+    },
+    {
+      "texto": "más",
+      "inicio": 8.7,
+      "fin": 8.98
+    },
+    {
+      "texto": "extraña",
+      "inicio": 8.98,
+      "fin": 9.6
+    },
+    {
+      "texto": "te",
+      "inicio": 9.6,
+      "fin": 9.86
+    },
+    {
+      "texto": "va",
+      "inicio": 9.86,
+      "fin": 10
+    },
+    {
+      "texto": "a",
+      "inicio": 10,
+      "fin": 10.1
+    },
+    {
+      "texto": "sorprender.",
+      "inicio": 10.1,
+      "fin": 10.6
+    },
+    {
+      "texto": "En",
+      "inicio": 11.3,
+      "fin": 11.5
+    },
+    {
+      "texto": "sus",
+      "inicio": 11.5,
+      "fin": 11.7
+    },
+    {
+      "texto": "bosques",
+      "inicio": 11.7,
+      "fin": 12.08
+    },
+    {
+      "texto": "crecen",
+      "inicio": 12.08,
+      "fin": 12.54
+    },
+    {
+      "texto": "más",
+      "inicio": 12.54,
+      "fin": 12.76
+    },
+    {
+      "texto": "de",
+      "inicio": 12.76,
+      "fin": 12.9
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 12.9,
+      "fin": 13.22
+    },
+    {
+      "texto": "mil",
+      "inicio": 13.22,
+      "fin": 13.7
+    },
+    {
+      "texto": "especies",
+      "inicio": 13.7,
+      "fin": 14.22
+    },
+    {
+      "texto": "diferentes",
+      "inicio": 14.22,
+      "fin": 14.64
+    },
+    {
+      "texto": "de",
+      "inicio": 14.64,
+      "fin": 14.96
+    },
+    {
+      "texto": "esta",
+      "inicio": 14.96,
+      "fin": 15.18
+    },
+    {
+      "texto": "flor.",
+      "inicio": 15.18,
+      "fin": 15.44
+    },
+    {
+      "texto": "Tiene",
+      "inicio": 16.02,
+      "fin": 16.42
+    },
+    {
+      "texto": "muchas",
+      "inicio": 16.42,
+      "fin": 16.92
+    },
+    {
+      "texto": "más",
+      "inicio": 16.92,
+      "fin": 17.22
+    },
+    {
+      "texto": "variedades",
+      "inicio": 17.22,
+      "fin": 17.78
+    },
+    {
+      "texto": "de",
+      "inicio": 17.78,
+      "fin": 17.98
+    },
+    {
+      "texto": "esta",
+      "inicio": 17.98,
+      "fin": 18.18
+    },
+    {
+      "texto": "planta",
+      "inicio": 18.18,
+      "fin": 18.62
+    },
+    {
+      "texto": "que",
+      "inicio": 18.62,
+      "fin": 18.86
+    },
+    {
+      "texto": "todo",
+      "inicio": 18.86,
+      "fin": 19.3
+    },
+    {
+      "texto": "el",
+      "inicio": 19.3,
+      "fin": 19.5
+    },
+    {
+      "texto": "continente",
+      "inicio": 19.5,
+      "fin": 20.02
+    },
+    {
+      "texto": "europeo",
+      "inicio": 20.02,
+      "fin": 20.5
+    },
+    {
+      "texto": "junto.",
+      "inicio": 20.5,
+      "fin": 20.8
+    },
+    {
+      "texto": "Lo",
+      "inicio": 21.74,
+      "fin": 21.96
+    },
+    {
+      "texto": "más",
+      "inicio": 21.96,
+      "fin": 22.3
+    },
+    {
+      "texto": "asombroso",
+      "inicio": 22.3,
+      "fin": 22.86
+    },
+    {
+      "texto": "es",
+      "inicio": 22.86,
+      "fin": 23.5
+    },
+    {
+      "texto": "que",
+      "inicio": 23.5,
+      "fin": 23.64
+    },
+    {
+      "texto": "algunas",
+      "inicio": 23.64,
+      "fin": 23.94
+    },
+    {
+      "texto": "huelen",
+      "inicio": 23.94,
+      "fin": 24.38
+    },
+    {
+      "texto": "a",
+      "inicio": 24.38,
+      "fin": 24.54
+    },
+    {
+      "texto": "chocolate",
+      "inicio": 24.54,
+      "fin": 24.9
+    },
+    {
+      "texto": "y",
+      "inicio": 24.9,
+      "fin": 25.74
+    },
+    {
+      "texto": "otras",
+      "inicio": 25.74,
+      "fin": 25.98
+    },
+    {
+      "texto": "imitan",
+      "inicio": 25.98,
+      "fin": 26.5
+    },
+    {
+      "texto": "formas",
+      "inicio": 26.5,
+      "fin": 26.9
+    },
+    {
+      "texto": "de",
+      "inicio": 26.9,
+      "fin": 27.12
+    },
+    {
+      "texto": "insectos",
+      "inicio": 27.12,
+      "fin": 27.66
+    },
+    {
+      "texto": "para",
+      "inicio": 27.66,
+      "fin": 27.84
+    },
+    {
+      "texto": "defenderse.",
+      "inicio": 27.84,
+      "fin": 28.5
+    },
+    {
+      "texto": "¿Habías",
+      "inicio": 29.12,
+      "fin": 29.6
+    },
+    {
+      "texto": "visto",
+      "inicio": 29.6,
+      "fin": 29.84
+    },
+    {
+      "texto": "alguna",
+      "inicio": 29.84,
+      "fin": 30.1
+    },
+    {
+      "texto": "vez",
+      "inicio": 30.1,
+      "fin": 30.36
+    },
+    {
+      "texto": "una",
+      "inicio": 30.36,
+      "fin": 30.56
+    },
+    {
+      "texto": "orquídea",
+      "inicio": 30.56,
+      "fin": 31
+    },
+    {
+      "texto": "silvestre?",
+      "inicio": 31,
+      "fin": 31.58
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 32.2,
+      "fin": 32.68
+    },
+    {
+      "texto": "para",
+      "inicio": 32.68,
+      "fin": 32.88
+    },
+    {
+      "texto": "más",
+      "inicio": 32.88,
+      "fin": 33.1
+    },
+    {
+      "texto": "así.",
+      "inicio": 33.1,
+      "fin": 33.36
+    }
+  ],
+  "cortes": [
+    0,
+    3.36,
+    11.180000000000001,
+    15.9,
+    21.619999999999997,
+    29
+  ],
+  "duracion": 34.96,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 3,
+    "fuente": 4,
+    "subtitulos": 0,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 2
+  }
+}

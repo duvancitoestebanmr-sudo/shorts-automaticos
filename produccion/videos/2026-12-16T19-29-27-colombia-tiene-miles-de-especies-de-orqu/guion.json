@@ -1,0 +1,95 @@
+{
+  "tema": "Colombia tiene miles de especies de orquídeas",
+  "titulo": "Colombia es el país de las orquídeas 🌸",
+  "descripcion": "Colombia alberga la mayor diversidad de orquídeas del planeta. Con miles de formas, colores y aromas fascinantes, sus bosques esconden flores verdaderamente sorprendentes.",
+  "hashtags": [
+    "#orquideas",
+    "#colombia",
+    "#datoscuriosos",
+    "#naturaleza",
+    "#plantas"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Colombia es el país con más orquídeas.",
+      "rotulo": "PAÍS DE ORQUÍDEAS 🌸",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌸"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] De cada diez especies en el mundo, tres florecen en su suelo. Y la más extraña te va a sorprender.",
+      "rotulo": "VARIEDAD ÚNICA 🌿",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "En sus bosques crecen más de cuatro mil especies diferentes de esta flor.",
+      "rotulo": "ORQUÍDEAS REGISTRADAS 🌺",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 4000,
+        "unidad": "especies"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Tiene muchas más variedades de esta planta que todo el continente europeo junto.",
+      "rotulo": "",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "🇪🇺 Europa",
+        "valorA": 300,
+        "etiquetaB": "🇨🇴 Colombia",
+        "valorB": 4000,
+        "unidad": "especies"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Lo más asombroso es que algunas huelen a chocolate y otras imitan formas de insectos para defenderse.",
+      "rotulo": "¡HUELEN A CHOCOLATE! 🍫",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐝"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Habías visto alguna vez una orquídea silvestre? Sígueme para más así.",
+      "rotulo": "¿CONOCÍAS ESTO? 🌸",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌸"
+    }
+  ]
+}
