@@ -1,0 +1,88 @@
+{
+  "tema": "La nota adhesiva nació de un pegamento que falló",
+  "titulo": "El pegamento falló y nació la nota adhesiva 📝",
+  "descripcion": "Un adhesivo que no pegaba con fuerza terminó revolucionando las oficinas de todo el planeta. Esta es la curiosa historia de cómo un error creó las notas adhesivas.",
+  "hashtags": [
+    "#curiosidades",
+    "#inventos",
+    "#datoscuriosos",
+    "#historia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "El pegamento era un fracaso… y se volvió famoso.",
+      "rotulo": "UN ERROR FAMOSO 📝",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "📝"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] En 1968, un científico buscaba un adhesivo súper resistente para aviones, pero el resultado apenas sostenía hojas.",
+      "rotulo": "PEGAMENTO DÉBIL 🧪",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Nadie sabía qué hacer con él y el invento quedó olvidado durante doce años.",
+      "rotulo": "AÑOS EN EL OLVIDO ⏳",
+      "entorno": "cocina",
+      "personaje": "ninguno",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 12,
+        "unidad": "años"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Hasta que a un compañero se le caían los separadores de su libro y probó esa goma débil.",
+      "rotulo": "LA IDEA DEL CORO 🎶",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] ¿Y su icónico color amarillo? Tampoco se planeó: usaron retazos de papel que sobraban en el laboratorio vecino.",
+      "rotulo": "EL AMARILLO FUE CASUAL 💛",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "💛"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Todavía usas notas de papel en tu día a día? Sígueme para más así.",
+      "rotulo": "¿PAPEL O CELULAR? 📱",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "📝"
+    }
+  ]
+}
