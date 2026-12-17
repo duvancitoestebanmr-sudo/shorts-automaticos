@@ -1,0 +1,89 @@
+{
+  "tema": "Por qué la natilla y los buñuelos nos saben a Navidad",
+  "titulo": "La natilla no sabe mejor por su receta 🍮",
+  "descripcion": "El sabor de la comida navideña está verdaderamente conectado a tus recuerdos emocionales. Tu cerebro activa la memoria afectiva mucho antes de dar el primer bocado.",
+  "hashtags": [
+    "#curiosidades",
+    "#navidad",
+    "#datoscuriosos",
+    "#cerebro",
+    "#comida"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "La natilla de diciembre no sabe mejor por la receta.",
+      "rotulo": "EL SECRETO DE LA NATILLA 🍮",
+      "entorno": "navidad",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🍮"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Tu cerebro cambia la forma de procesar ese sabor, pero hay un secreto que casi nadie nota.",
+      "rotulo": "¿POR QUÉ SABE MEJOR? 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Un solo olor activa hasta 100 recuerdos guardados de tu infancia.",
+      "rotulo": "RECUERDOS EN MEMORIA 💭",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "olfatear",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 100,
+        "unidad": "recuerdos"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[warmly] Al oler el queso y la canela caliente, tu mente no evalúa el plato: revive las risas y abrazos del pasado.",
+      "rotulo": "NO ES COMIDA, ES MEMORIA ❤️",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Por eso, si preparas buñuelos un martes cualquiera de mayo, el sabor se siente completamente ordinario.",
+      "rotulo": "¿BUÑUELOS EN MAYO? 🤔",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🍩"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[playful] ¿A qué huele la Navidad en tu casa? Sígueme para más así.",
+      "rotulo": "¿A QUÉ HUELE TU NAVIDAD? 🎄",
+      "entorno": "navidad",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}

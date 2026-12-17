@@ -1,0 +1,547 @@
+{
+  "guion": {
+    "tema": "Por qué la natilla y los buñuelos nos saben a Navidad",
+    "titulo": "La natilla no sabe mejor por su receta 🍮",
+    "descripcion": "El sabor de la comida navideña está verdaderamente conectado a tus recuerdos emocionales. Tu cerebro activa la memoria afectiva mucho antes de dar el primer bocado.",
+    "hashtags": [
+      "#curiosidades",
+      "#navidad",
+      "#datoscuriosos",
+      "#cerebro",
+      "#comida"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "La natilla de diciembre no sabe mejor por la receta.",
+        "rotulo": "EL SECRETO DE LA NATILLA 🍮",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🍮"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Tu cerebro cambia la forma de procesar ese sabor, pero hay un secreto que casi nadie nota.",
+        "rotulo": "¿POR QUÉ SABE MEJOR? 🧠",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Un solo olor activa hasta 100 recuerdos guardados de tu infancia.",
+        "rotulo": "RECUERDOS EN MEMORIA 💭",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "olfatear",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 100,
+          "unidad": "recuerdos"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[warmly] Al oler el queso y la canela caliente, tu mente no evalúa el plato: revive las risas y abrazos del pasado.",
+        "rotulo": "NO ES COMIDA, ES MEMORIA ❤️",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Por eso, si preparas buñuelos un martes cualquiera de mayo, el sabor se siente completamente ordinario.",
+        "rotulo": "¿BUÑUELOS EN MAYO? 🤔",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🍩"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[playful] ¿A qué huele la Navidad en tu casa? Sígueme para más así.",
+        "rotulo": "¿A QUÉ HUELE TU NAVIDAD? 🎄",
+        "entorno": "navidad",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-17T06-43-25.mp3",
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0,
+      "fin": 0.42
+    },
+    {
+      "texto": "natilla",
+      "inicio": 0.42,
+      "fin": 0.88
+    },
+    {
+      "texto": "de",
+      "inicio": 0.88,
+      "fin": 1.08
+    },
+    {
+      "texto": "diciembre",
+      "inicio": 1.08,
+      "fin": 1.56
+    },
+    {
+      "texto": "no",
+      "inicio": 1.56,
+      "fin": 1.9
+    },
+    {
+      "texto": "sabe",
+      "inicio": 1.9,
+      "fin": 2.24
+    },
+    {
+      "texto": "mejor",
+      "inicio": 2.24,
+      "fin": 2.58
+    },
+    {
+      "texto": "por",
+      "inicio": 2.58,
+      "fin": 2.74
+    },
+    {
+      "texto": "la",
+      "inicio": 2.74,
+      "fin": 2.88
+    },
+    {
+      "texto": "receta.",
+      "inicio": 2.88,
+      "fin": 3.28
+    },
+    {
+      "texto": "Tu",
+      "inicio": 3.72,
+      "fin": 3.86
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 3.86,
+      "fin": 4.26
+    },
+    {
+      "texto": "cambia",
+      "inicio": 4.26,
+      "fin": 4.6
+    },
+    {
+      "texto": "la",
+      "inicio": 4.6,
+      "fin": 4.72
+    },
+    {
+      "texto": "forma",
+      "inicio": 4.72,
+      "fin": 4.96
+    },
+    {
+      "texto": "de",
+      "inicio": 4.96,
+      "fin": 5.14
+    },
+    {
+      "texto": "procesar",
+      "inicio": 5.14,
+      "fin": 5.56
+    },
+    {
+      "texto": "ese",
+      "inicio": 5.56,
+      "fin": 5.74
+    },
+    {
+      "texto": "sabor,",
+      "inicio": 5.74,
+      "fin": 6.06
+    },
+    {
+      "texto": "pero",
+      "inicio": 6.46,
+      "fin": 6.66
+    },
+    {
+      "texto": "hay",
+      "inicio": 6.66,
+      "fin": 6.8
+    },
+    {
+      "texto": "un",
+      "inicio": 6.8,
+      "fin": 6.94
+    },
+    {
+      "texto": "secreto",
+      "inicio": 6.94,
+      "fin": 7.5
+    },
+    {
+      "texto": "que",
+      "inicio": 7.5,
+      "fin": 7.66
+    },
+    {
+      "texto": "casi",
+      "inicio": 7.66,
+      "fin": 7.96
+    },
+    {
+      "texto": "nadie",
+      "inicio": 7.96,
+      "fin": 8.24
+    },
+    {
+      "texto": "nota.",
+      "inicio": 8.24,
+      "fin": 8.56
+    },
+    {
+      "texto": "Un",
+      "inicio": 9.06,
+      "fin": 9.24
+    },
+    {
+      "texto": "solo",
+      "inicio": 9.24,
+      "fin": 9.56
+    },
+    {
+      "texto": "olor",
+      "inicio": 9.56,
+      "fin": 9.98
+    },
+    {
+      "texto": "activa",
+      "inicio": 9.98,
+      "fin": 10.52
+    },
+    {
+      "texto": "hasta",
+      "inicio": 10.52,
+      "fin": 10.72
+    },
+    {
+      "texto": "100",
+      "inicio": 10.72,
+      "fin": 11.1
+    },
+    {
+      "texto": "recuerdos",
+      "inicio": 11.1,
+      "fin": 11.6
+    },
+    {
+      "texto": "guardados",
+      "inicio": 11.6,
+      "fin": 12.04
+    },
+    {
+      "texto": "de",
+      "inicio": 12.04,
+      "fin": 12.26
+    },
+    {
+      "texto": "tu",
+      "inicio": 12.26,
+      "fin": 12.34
+    },
+    {
+      "texto": "infancia.",
+      "inicio": 12.34,
+      "fin": 12.74
+    },
+    {
+      "texto": "Al",
+      "inicio": 13.34,
+      "fin": 13.5
+    },
+    {
+      "texto": "oler",
+      "inicio": 13.5,
+      "fin": 13.76
+    },
+    {
+      "texto": "el",
+      "inicio": 13.76,
+      "fin": 13.92
+    },
+    {
+      "texto": "queso",
+      "inicio": 13.92,
+      "fin": 14.2
+    },
+    {
+      "texto": "y",
+      "inicio": 14.2,
+      "fin": 14.3
+    },
+    {
+      "texto": "la",
+      "inicio": 14.3,
+      "fin": 14.42
+    },
+    {
+      "texto": "canela",
+      "inicio": 14.42,
+      "fin": 14.68
+    },
+    {
+      "texto": "caliente,",
+      "inicio": 14.68,
+      "fin": 15.18
+    },
+    {
+      "texto": "tu",
+      "inicio": 15.66,
+      "fin": 15.72
+    },
+    {
+      "texto": "mente",
+      "inicio": 15.72,
+      "fin": 15.9
+    },
+    {
+      "texto": "no",
+      "inicio": 15.9,
+      "fin": 16.18
+    },
+    {
+      "texto": "evalúa",
+      "inicio": 16.18,
+      "fin": 16.52
+    },
+    {
+      "texto": "el",
+      "inicio": 16.52,
+      "fin": 16.66
+    },
+    {
+      "texto": "plato:",
+      "inicio": 16.66,
+      "fin": 16.98
+    },
+    {
+      "texto": "revive",
+      "inicio": 17.42,
+      "fin": 17.84
+    },
+    {
+      "texto": "las",
+      "inicio": 17.84,
+      "fin": 18.1
+    },
+    {
+      "texto": "risas",
+      "inicio": 18.1,
+      "fin": 18.62
+    },
+    {
+      "texto": "y",
+      "inicio": 18.62,
+      "fin": 18.78
+    },
+    {
+      "texto": "abrazos",
+      "inicio": 18.78,
+      "fin": 19.14
+    },
+    {
+      "texto": "del",
+      "inicio": 19.14,
+      "fin": 19.32
+    },
+    {
+      "texto": "pasado.",
+      "inicio": 19.32,
+      "fin": 19.6
+    },
+    {
+      "texto": "Por",
+      "inicio": 20.16,
+      "fin": 20.4
+    },
+    {
+      "texto": "eso,",
+      "inicio": 20.4,
+      "fin": 20.64
+    },
+    {
+      "texto": "si",
+      "inicio": 20.88,
+      "fin": 20.96
+    },
+    {
+      "texto": "preparas",
+      "inicio": 20.96,
+      "fin": 21.38
+    },
+    {
+      "texto": "buñuelos",
+      "inicio": 21.38,
+      "fin": 21.84
+    },
+    {
+      "texto": "un",
+      "inicio": 21.84,
+      "fin": 22.04
+    },
+    {
+      "texto": "martes",
+      "inicio": 22.04,
+      "fin": 22.38
+    },
+    {
+      "texto": "cualquiera",
+      "inicio": 22.38,
+      "fin": 22.82
+    },
+    {
+      "texto": "de",
+      "inicio": 22.82,
+      "fin": 22.96
+    },
+    {
+      "texto": "mayo,",
+      "inicio": 22.96,
+      "fin": 23.2
+    },
+    {
+      "texto": "el",
+      "inicio": 23.72,
+      "fin": 23.78
+    },
+    {
+      "texto": "sabor",
+      "inicio": 23.78,
+      "fin": 24.04
+    },
+    {
+      "texto": "se",
+      "inicio": 24.04,
+      "fin": 24.22
+    },
+    {
+      "texto": "siente",
+      "inicio": 24.22,
+      "fin": 24.5
+    },
+    {
+      "texto": "completamente",
+      "inicio": 24.5,
+      "fin": 25.22
+    },
+    {
+      "texto": "ordinario.",
+      "inicio": 25.22,
+      "fin": 26.02
+    },
+    {
+      "texto": "¿A",
+      "inicio": 26.5,
+      "fin": 26.64
+    },
+    {
+      "texto": "qué",
+      "inicio": 26.64,
+      "fin": 26.78
+    },
+    {
+      "texto": "huele",
+      "inicio": 26.78,
+      "fin": 27
+    },
+    {
+      "texto": "la",
+      "inicio": 27,
+      "fin": 27.16
+    },
+    {
+      "texto": "Navidad",
+      "inicio": 27.16,
+      "fin": 27.52
+    },
+    {
+      "texto": "en",
+      "inicio": 27.52,
+      "fin": 27.62
+    },
+    {
+      "texto": "tu",
+      "inicio": 27.62,
+      "fin": 27.72
+    },
+    {
+      "texto": "casa?",
+      "inicio": 27.72,
+      "fin": 27.98
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 28.38,
+      "fin": 28.84
+    },
+    {
+      "texto": "para",
+      "inicio": 28.84,
+      "fin": 29.04
+    },
+    {
+      "texto": "más",
+      "inicio": 29.04,
+      "fin": 29.26
+    },
+    {
+      "texto": "así.",
+      "inicio": 29.26,
+      "fin": 29.52
+    }
+  ],
+  "cortes": [
+    0,
+    3.6,
+    8.940000000000001,
+    13.22,
+    20.04,
+    26.38
+  ],
+  "duracion": 31.12,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 4,
+    "fuente": 1,
+    "subtitulos": 1,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 0
+  }
+}
