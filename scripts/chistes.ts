@@ -80,7 +80,7 @@ async function escribir(serie: Clave, cuantos: number, anteriores: { titulo: str
 Personajes: ${s.personajes}
 Reglas:
 - Chistes originales, aptos para toda la familia. Nada de política, religión, groserías, burlas por el físico, el origen o el género, ni temas sexuales.
-- La línea 1 la dice "pipe", es un grito o algo alarmante que obliga a quedarse (gancho), con golpe=true.
+- La línea 1 la dice "pipe", es un grito o algo alarmante que obliga a quedarse (gancho), con golpe=true. Máximo 8 palabras, empieza directo por el problema concreto (sin "oye", "mira" ni saludos) y deja una pregunta en el aire que solo se resuelve al final.
 - Cada réplica sube la apuesta. El remate va en las últimas 3 líneas, es sorprendente y se entiende a la primera. Antes del remate, pausaLarga=true.
 - Frases cortas y habladas. 8 a 15 líneas, 55 a 120 palabras en total, máximo 16 por línea. Números con letras. Sin acotaciones ni emojis en las líneas.
 - "titulo": intriga sin contar el remate, máximo 50 letras, termina con un emoji.
