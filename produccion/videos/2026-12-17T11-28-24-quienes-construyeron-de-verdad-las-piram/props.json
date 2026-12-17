@@ -1,0 +1,537 @@
+{
+  "guion": {
+    "tema": "Quiénes construyeron de verdad las pirámides de Egipto",
+    "titulo": "Esclavos NO construyeron las pirámides 🏛️",
+    "descripcion": "La historia nos contó que las pirámides fueron hechas por esclavos castigados, pero los descubrimientos arqueológicos dicen algo muy distinto. Descubre cómo vivían realmente los verdaderos constructores de Egipto.",
+    "hashtags": [
+      "#curiosidades",
+      "#egipto",
+      "#historia",
+      "#datoscuriosos",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[impressed] Esclavos no construyeron las pirámides de Egipto.",
+        "rotulo": "¡NO FUERON ESCLAVOS! 🏛️",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏛️"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Los arqueólogos descubrieron tumbas de honor junto a las pirámides, pero el menú diario escondía la prueba definitiva.",
+        "rotulo": "EL MENÚ REVELADOR 🥩",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[curious] Se comían más de cuatro mil kilos de carne al día para alimentar a miles de trabajadores libres.",
+        "rotulo": "CARNE CONSUMIDA AL DÍA 🍖",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 4000,
+          "unidad": "kilos"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Estos obreros tenían beneficios increíbles que ningún esclavo soñó jamás:",
+        "rotulo": "SUS BENEFICIOS 📜",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [
+          "🥩 Carne de res diaria",
+          "🍺 Cerveza de pago",
+          "🩺 Atención médica"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Eran constructores contratados por turnos de tres meses que descansaban como verdaderos profesionales de elite.",
+        "rotulo": "",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "⛓️ Esclavos",
+          "valorA": 0,
+          "etiquetaB": "👷 Obreros libres",
+          "valorB": 20000,
+          "unidad": "trabajadores"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Te imaginabas a los egipcios trabajando con sueldos y carne diaria? Sígueme para más así.",
+        "rotulo": "¿LO SABÍAS? 🏛️",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏛️"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-17T11-28-24.mp3",
+  "palabras": [
+    {
+      "texto": "Esclavos",
+      "inicio": 0,
+      "fin": 0.98
+    },
+    {
+      "texto": "no",
+      "inicio": 0.98,
+      "fin": 1.28
+    },
+    {
+      "texto": "construyeron",
+      "inicio": 1.28,
+      "fin": 1.9
+    },
+    {
+      "texto": "las",
+      "inicio": 1.9,
+      "fin": 2.06
+    },
+    {
+      "texto": "pirámides",
+      "inicio": 2.06,
+      "fin": 2.46
+    },
+    {
+      "texto": "de",
+      "inicio": 2.46,
+      "fin": 2.64
+    },
+    {
+      "texto": "Egipto.",
+      "inicio": 2.64,
+      "fin": 3.08
+    },
+    {
+      "texto": "Los",
+      "inicio": 3.5,
+      "fin": 3.6
+    },
+    {
+      "texto": "arqueólogos",
+      "inicio": 3.6,
+      "fin": 4.18
+    },
+    {
+      "texto": "descubrieron",
+      "inicio": 4.18,
+      "fin": 4.72
+    },
+    {
+      "texto": "tumbas",
+      "inicio": 4.72,
+      "fin": 5.08
+    },
+    {
+      "texto": "de",
+      "inicio": 5.08,
+      "fin": 5.18
+    },
+    {
+      "texto": "honor",
+      "inicio": 5.18,
+      "fin": 5.32
+    },
+    {
+      "texto": "junto",
+      "inicio": 5.32,
+      "fin": 5.68
+    },
+    {
+      "texto": "a",
+      "inicio": 5.68,
+      "fin": 5.86
+    },
+    {
+      "texto": "las",
+      "inicio": 5.86,
+      "fin": 5.98
+    },
+    {
+      "texto": "pirámides,",
+      "inicio": 5.98,
+      "fin": 6.54
+    },
+    {
+      "texto": "pero",
+      "inicio": 6.92,
+      "fin": 7.14
+    },
+    {
+      "texto": "el",
+      "inicio": 7.14,
+      "fin": 7.24
+    },
+    {
+      "texto": "menú",
+      "inicio": 7.24,
+      "fin": 7.5
+    },
+    {
+      "texto": "diario",
+      "inicio": 7.5,
+      "fin": 7.9
+    },
+    {
+      "texto": "escondía",
+      "inicio": 7.9,
+      "fin": 8.78
+    },
+    {
+      "texto": "la",
+      "inicio": 8.78,
+      "fin": 8.94
+    },
+    {
+      "texto": "prueba",
+      "inicio": 8.94,
+      "fin": 9.18
+    },
+    {
+      "texto": "definitiva.",
+      "inicio": 9.18,
+      "fin": 9.86
+    },
+    {
+      "texto": "Se",
+      "inicio": 10.38,
+      "fin": 10.62
+    },
+    {
+      "texto": "comían",
+      "inicio": 10.62,
+      "fin": 10.96
+    },
+    {
+      "texto": "más",
+      "inicio": 10.96,
+      "fin": 11.2
+    },
+    {
+      "texto": "de",
+      "inicio": 11.2,
+      "fin": 11.38
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 11.38,
+      "fin": 11.82
+    },
+    {
+      "texto": "mil",
+      "inicio": 11.82,
+      "fin": 12.26
+    },
+    {
+      "texto": "kilos",
+      "inicio": 12.26,
+      "fin": 12.62
+    },
+    {
+      "texto": "de",
+      "inicio": 12.62,
+      "fin": 12.86
+    },
+    {
+      "texto": "carne",
+      "inicio": 12.86,
+      "fin": 13.1
+    },
+    {
+      "texto": "al",
+      "inicio": 13.1,
+      "fin": 13.28
+    },
+    {
+      "texto": "día",
+      "inicio": 13.28,
+      "fin": 13.6
+    },
+    {
+      "texto": "para",
+      "inicio": 13.6,
+      "fin": 14.2
+    },
+    {
+      "texto": "alimentar",
+      "inicio": 14.2,
+      "fin": 14.68
+    },
+    {
+      "texto": "a",
+      "inicio": 14.68,
+      "fin": 14.76
+    },
+    {
+      "texto": "miles",
+      "inicio": 14.76,
+      "fin": 15.14
+    },
+    {
+      "texto": "de",
+      "inicio": 15.14,
+      "fin": 15.36
+    },
+    {
+      "texto": "trabajadores",
+      "inicio": 15.36,
+      "fin": 15.9
+    },
+    {
+      "texto": "libres.",
+      "inicio": 15.9,
+      "fin": 16.44
+    },
+    {
+      "texto": "Estos",
+      "inicio": 16.94,
+      "fin": 17.22
+    },
+    {
+      "texto": "obreros",
+      "inicio": 17.22,
+      "fin": 17.68
+    },
+    {
+      "texto": "tenían",
+      "inicio": 17.68,
+      "fin": 17.98
+    },
+    {
+      "texto": "beneficios",
+      "inicio": 17.98,
+      "fin": 18.6
+    },
+    {
+      "texto": "increíbles",
+      "inicio": 18.6,
+      "fin": 19.52
+    },
+    {
+      "texto": "que",
+      "inicio": 19.52,
+      "fin": 20.04
+    },
+    {
+      "texto": "ningún",
+      "inicio": 20.04,
+      "fin": 20.42
+    },
+    {
+      "texto": "esclavo",
+      "inicio": 20.42,
+      "fin": 20.88
+    },
+    {
+      "texto": "soñó",
+      "inicio": 20.88,
+      "fin": 21.22
+    },
+    {
+      "texto": "jamás:",
+      "inicio": 21.22,
+      "fin": 21.68
+    },
+    {
+      "texto": "Eran",
+      "inicio": 22.08,
+      "fin": 22.36
+    },
+    {
+      "texto": "constructores",
+      "inicio": 22.36,
+      "fin": 22.9
+    },
+    {
+      "texto": "contratados",
+      "inicio": 22.9,
+      "fin": 23.52
+    },
+    {
+      "texto": "por",
+      "inicio": 23.52,
+      "fin": 23.74
+    },
+    {
+      "texto": "turnos",
+      "inicio": 23.74,
+      "fin": 24.1
+    },
+    {
+      "texto": "de",
+      "inicio": 24.1,
+      "fin": 24.24
+    },
+    {
+      "texto": "tres",
+      "inicio": 24.24,
+      "fin": 24.58
+    },
+    {
+      "texto": "meses",
+      "inicio": 24.58,
+      "fin": 25
+    },
+    {
+      "texto": "que",
+      "inicio": 25,
+      "fin": 25.48
+    },
+    {
+      "texto": "descansaban",
+      "inicio": 25.48,
+      "fin": 26.04
+    },
+    {
+      "texto": "como",
+      "inicio": 26.04,
+      "fin": 26.32
+    },
+    {
+      "texto": "verdaderos",
+      "inicio": 26.32,
+      "fin": 27
+    },
+    {
+      "texto": "profesionales",
+      "inicio": 27,
+      "fin": 27.68
+    },
+    {
+      "texto": "de",
+      "inicio": 27.68,
+      "fin": 27.78
+    },
+    {
+      "texto": "elite.",
+      "inicio": 27.78,
+      "fin": 28.14
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 28.56,
+      "fin": 28.78
+    },
+    {
+      "texto": "imaginabas",
+      "inicio": 28.78,
+      "fin": 29.34
+    },
+    {
+      "texto": "a",
+      "inicio": 29.34,
+      "fin": 29.44
+    },
+    {
+      "texto": "los",
+      "inicio": 29.44,
+      "fin": 29.52
+    },
+    {
+      "texto": "egipcios",
+      "inicio": 29.52,
+      "fin": 29.96
+    },
+    {
+      "texto": "trabajando",
+      "inicio": 29.96,
+      "fin": 30.3
+    },
+    {
+      "texto": "con",
+      "inicio": 30.3,
+      "fin": 30.66
+    },
+    {
+      "texto": "sueldos",
+      "inicio": 30.66,
+      "fin": 31.18
+    },
+    {
+      "texto": "y",
+      "inicio": 31.18,
+      "fin": 31.26
+    },
+    {
+      "texto": "carne",
+      "inicio": 31.26,
+      "fin": 31.52
+    },
+    {
+      "texto": "diaria?",
+      "inicio": 31.52,
+      "fin": 31.96
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 32.4,
+      "fin": 32.72
+    },
+    {
+      "texto": "para",
+      "inicio": 32.72,
+      "fin": 32.92
+    },
+    {
+      "texto": "más",
+      "inicio": 32.92,
+      "fin": 33.1
+    },
+    {
+      "texto": "así.",
+      "inicio": 33.1,
+      "fin": 33.36
+    }
+  ],
+  "cortes": [
+    0,
+    3.38,
+    10.260000000000002,
+    16.82,
+    21.959999999999997,
+    28.439999999999998
+  ],
+  "duracion": 34.96,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 5,
+    "fuente": 3,
+    "subtitulos": 2,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 1
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "tema": "Quiénes construyeron de verdad las pirámides de Egipto",
+  "titulo": "Esclavos NO construyeron las pirámides 🏛️",
+  "descripcion": "La historia nos contó que las pirámides fueron hechas por esclavos castigados, pero los descubrimientos arqueológicos dicen algo muy distinto. Descubre cómo vivían realmente los verdaderos constructores de Egipto.",
+  "hashtags": [
+    "#curiosidades",
+    "#egipto",
+    "#historia",
+    "#datoscuriosos",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[impressed] Esclavos no construyeron las pirámides de Egipto.",
+      "rotulo": "¡NO FUERON ESCLAVOS! 🏛️",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🏛️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Los arqueólogos descubrieron tumbas de honor junto a las pirámides, pero el menú diario escondía la prueba definitiva.",
+      "rotulo": "EL MENÚ REVELADOR 🥩",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[curious] Se comían más de cuatro mil kilos de carne al día para alimentar a miles de trabajadores libres.",
+      "rotulo": "CARNE CONSUMIDA AL DÍA 🍖",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 4000,
+        "unidad": "kilos"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "lista",
+      "voz": "Estos obreros tenían beneficios increíbles que ningún esclavo soñó jamás:",
+      "rotulo": "SUS BENEFICIOS 📜",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [
+        "🥩 Carne de res diaria",
+        "🍺 Cerveza de pago",
+        "🩺 Atención médica"
+      ],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Eran constructores contratados por turnos de tres meses que descansaban como verdaderos profesionales de elite.",
+      "rotulo": "",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "⛓️ Esclavos",
+        "valorA": 0,
+        "etiquetaB": "👷 Obreros libres",
+        "valorB": 20000,
+        "unidad": "trabajadores"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Te imaginabas a los egipcios trabajando con sueldos y carne diaria? Sígueme para más así.",
+      "rotulo": "¿LO SABÍAS? 🏛️",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🏛️"
+    }
+  ]
+}
