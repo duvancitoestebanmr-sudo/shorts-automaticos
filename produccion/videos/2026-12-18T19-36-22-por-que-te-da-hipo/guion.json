@@ -1,0 +1,92 @@
+{
+  "tema": "Por qué te da hipo",
+  "titulo": "El hipo es un error de un músculo oculto 🫁",
+  "descripcion": "Descubre qué pasa en tu cuerpo cuando te da hipo y por qué se produce ese sonido tan curioso. Todo ocurre por un espasmo en tu diafragma y un reflejo repentino en tus cuerdas vocales.",
+  "hashtags": [
+    "#curiosidades",
+    "#cuerpohumano",
+    "#datoscuriosos",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[curious] El hipo es un error de un músculo oculto.",
+      "rotulo": "UN ERROR DEL CUERPO 🫁",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Tu diafragma se irrita y se contrae de golpe, aunque el misterio verdadero ocurre segundos después.",
+      "rotulo": "MÚSCULO FUERA DE CONTROL ⚡",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "En apenas 35 milisegundos, tu cuerpo reacciona intentando frenar esa entrada brusca de aire.",
+      "rotulo": "REACCIÓN EN MILISEGUNDOS ⏱️",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 35,
+        "unidad": "milisegundos"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "lista",
+      "voz": "[impressed] Comer muy rápido, las bebidas con gas o un susto repentino desatan este fallo.",
+      "rotulo": "LO QUE LO PROVOCA 🥤",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [
+        "🥤 Bebidas con gas",
+        "🍕 Comer muy rápido",
+        "⚡ Sustos o nervios"
+      ],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🥤"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Y el famoso sonido 'hip' es solo tu garganta cerrándose de golpe para protegerte.",
+      "rotulo": "EL ORIGEN DEL SONIDO 🗣️",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Cuál es tu remedio secreto para quitar el hipo? Sígueme para más así.",
+      "rotulo": "¿CÓMO LO QUITAS TÚ? 🤔",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}

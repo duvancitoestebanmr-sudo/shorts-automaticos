@@ -1,0 +1,515 @@
+{
+  "guion": {
+    "tema": "Por qué te da hipo",
+    "titulo": "El hipo es un error de un músculo oculto 🫁",
+    "descripcion": "Descubre qué pasa en tu cuerpo cuando te da hipo y por qué se produce ese sonido tan curioso. Todo ocurre por un espasmo en tu diafragma y un reflejo repentino en tus cuerdas vocales.",
+    "hashtags": [
+      "#curiosidades",
+      "#cuerpohumano",
+      "#datoscuriosos",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[curious] El hipo es un error de un músculo oculto.",
+        "rotulo": "UN ERROR DEL CUERPO 🫁",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Tu diafragma se irrita y se contrae de golpe, aunque el misterio verdadero ocurre segundos después.",
+        "rotulo": "MÚSCULO FUERA DE CONTROL ⚡",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "En apenas 35 milisegundos, tu cuerpo reacciona intentando frenar esa entrada brusca de aire.",
+        "rotulo": "REACCIÓN EN MILISEGUNDOS ⏱️",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 35,
+          "unidad": "milisegundos"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "[impressed] Comer muy rápido, las bebidas con gas o un susto repentino desatan este fallo.",
+        "rotulo": "LO QUE LO PROVOCA 🥤",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [
+          "🥤 Bebidas con gas",
+          "🍕 Comer muy rápido",
+          "⚡ Sustos o nervios"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🥤"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y el famoso sonido 'hip' es solo tu garganta cerrándose de golpe para protegerte.",
+        "rotulo": "EL ORIGEN DEL SONIDO 🗣️",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Cuál es tu remedio secreto para quitar el hipo? Sígueme para más así.",
+        "rotulo": "¿CÓMO LO QUITAS TÚ? 🤔",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-18T19-36-22.mp3",
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0,
+      "fin": 0.32
+    },
+    {
+      "texto": "hipo",
+      "inicio": 0.32,
+      "fin": 0.68
+    },
+    {
+      "texto": "es",
+      "inicio": 0.68,
+      "fin": 1.04
+    },
+    {
+      "texto": "un",
+      "inicio": 1.04,
+      "fin": 1.18
+    },
+    {
+      "texto": "error",
+      "inicio": 1.18,
+      "fin": 1.46
+    },
+    {
+      "texto": "de",
+      "inicio": 1.46,
+      "fin": 1.68
+    },
+    {
+      "texto": "un",
+      "inicio": 1.68,
+      "fin": 1.82
+    },
+    {
+      "texto": "músculo",
+      "inicio": 1.82,
+      "fin": 2.32
+    },
+    {
+      "texto": "oculto.",
+      "inicio": 2.32,
+      "fin": 3.02
+    },
+    {
+      "texto": "Tu",
+      "inicio": 3.42,
+      "fin": 3.56
+    },
+    {
+      "texto": "diafragma",
+      "inicio": 3.56,
+      "fin": 4.28
+    },
+    {
+      "texto": "se",
+      "inicio": 4.28,
+      "fin": 4.58
+    },
+    {
+      "texto": "irrita",
+      "inicio": 4.58,
+      "fin": 5.14
+    },
+    {
+      "texto": "y",
+      "inicio": 5.14,
+      "fin": 5.46
+    },
+    {
+      "texto": "se",
+      "inicio": 5.46,
+      "fin": 5.6
+    },
+    {
+      "texto": "contrae",
+      "inicio": 5.6,
+      "fin": 6.24
+    },
+    {
+      "texto": "de",
+      "inicio": 6.24,
+      "fin": 6.34
+    },
+    {
+      "texto": "golpe,",
+      "inicio": 6.34,
+      "fin": 6.64
+    },
+    {
+      "texto": "aunque",
+      "inicio": 7.16,
+      "fin": 7.44
+    },
+    {
+      "texto": "el",
+      "inicio": 7.44,
+      "fin": 7.6
+    },
+    {
+      "texto": "misterio",
+      "inicio": 7.6,
+      "fin": 8.08
+    },
+    {
+      "texto": "verdadero",
+      "inicio": 8.08,
+      "fin": 8.66
+    },
+    {
+      "texto": "ocurre",
+      "inicio": 8.66,
+      "fin": 9.22
+    },
+    {
+      "texto": "segundos",
+      "inicio": 9.22,
+      "fin": 9.72
+    },
+    {
+      "texto": "después.",
+      "inicio": 9.72,
+      "fin": 10.14
+    },
+    {
+      "texto": "En",
+      "inicio": 10.98,
+      "fin": 11.2
+    },
+    {
+      "texto": "apenas",
+      "inicio": 11.2,
+      "fin": 11.56
+    },
+    {
+      "texto": "35",
+      "inicio": 11.56,
+      "fin": 12.2
+    },
+    {
+      "texto": "milisegundos,",
+      "inicio": 12.2,
+      "fin": 13.36
+    },
+    {
+      "texto": "tu",
+      "inicio": 13.88,
+      "fin": 13.92
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 13.92,
+      "fin": 14.2
+    },
+    {
+      "texto": "reacciona",
+      "inicio": 14.2,
+      "fin": 14.92
+    },
+    {
+      "texto": "intentando",
+      "inicio": 14.92,
+      "fin": 15.56
+    },
+    {
+      "texto": "frenar",
+      "inicio": 15.56,
+      "fin": 16.2
+    },
+    {
+      "texto": "esa",
+      "inicio": 16.2,
+      "fin": 16.42
+    },
+    {
+      "texto": "entrada",
+      "inicio": 16.42,
+      "fin": 16.72
+    },
+    {
+      "texto": "brusca",
+      "inicio": 16.72,
+      "fin": 17.18
+    },
+    {
+      "texto": "de",
+      "inicio": 17.18,
+      "fin": 17.32
+    },
+    {
+      "texto": "aire.",
+      "inicio": 17.32,
+      "fin": 17.6
+    },
+    {
+      "texto": "Comer",
+      "inicio": 18.52,
+      "fin": 18.88
+    },
+    {
+      "texto": "muy",
+      "inicio": 18.88,
+      "fin": 19.06
+    },
+    {
+      "texto": "rápido,",
+      "inicio": 19.06,
+      "fin": 19.58
+    },
+    {
+      "texto": "las",
+      "inicio": 20.12,
+      "fin": 20.3
+    },
+    {
+      "texto": "bebidas",
+      "inicio": 20.3,
+      "fin": 20.6
+    },
+    {
+      "texto": "con",
+      "inicio": 20.6,
+      "fin": 20.88
+    },
+    {
+      "texto": "gas",
+      "inicio": 20.88,
+      "fin": 21.22
+    },
+    {
+      "texto": "o",
+      "inicio": 21.22,
+      "fin": 21.7
+    },
+    {
+      "texto": "un",
+      "inicio": 21.7,
+      "fin": 21.86
+    },
+    {
+      "texto": "susto",
+      "inicio": 21.86,
+      "fin": 22.12
+    },
+    {
+      "texto": "repentino",
+      "inicio": 22.12,
+      "fin": 22.74
+    },
+    {
+      "texto": "desatan",
+      "inicio": 22.74,
+      "fin": 23.44
+    },
+    {
+      "texto": "este",
+      "inicio": 23.44,
+      "fin": 23.74
+    },
+    {
+      "texto": "fallo.",
+      "inicio": 23.74,
+      "fin": 24.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 24.52,
+      "fin": 24.76
+    },
+    {
+      "texto": "el",
+      "inicio": 24.76,
+      "fin": 24.88
+    },
+    {
+      "texto": "famoso",
+      "inicio": 24.88,
+      "fin": 25.22
+    },
+    {
+      "texto": "sonido",
+      "inicio": 25.22,
+      "fin": 25.74
+    },
+    {
+      "texto": "'hip'",
+      "inicio": 25.74,
+      "fin": 26.24
+    },
+    {
+      "texto": "es",
+      "inicio": 26.24,
+      "fin": 26.8
+    },
+    {
+      "texto": "solo",
+      "inicio": 26.8,
+      "fin": 27
+    },
+    {
+      "texto": "tu",
+      "inicio": 27,
+      "fin": 27.16
+    },
+    {
+      "texto": "garganta",
+      "inicio": 27.16,
+      "fin": 27.62
+    },
+    {
+      "texto": "cerrándose",
+      "inicio": 27.62,
+      "fin": 28.38
+    },
+    {
+      "texto": "de",
+      "inicio": 28.38,
+      "fin": 28.56
+    },
+    {
+      "texto": "golpe",
+      "inicio": 28.56,
+      "fin": 28.84
+    },
+    {
+      "texto": "para",
+      "inicio": 28.84,
+      "fin": 29.1
+    },
+    {
+      "texto": "protegerte.",
+      "inicio": 29.1,
+      "fin": 29.8
+    },
+    {
+      "texto": "¿Cuál",
+      "inicio": 30.34,
+      "fin": 30.9
+    },
+    {
+      "texto": "es",
+      "inicio": 30.9,
+      "fin": 31.02
+    },
+    {
+      "texto": "tu",
+      "inicio": 31.02,
+      "fin": 31.1
+    },
+    {
+      "texto": "remedio",
+      "inicio": 31.1,
+      "fin": 31.5
+    },
+    {
+      "texto": "secreto",
+      "inicio": 31.5,
+      "fin": 31.92
+    },
+    {
+      "texto": "para",
+      "inicio": 31.92,
+      "fin": 32.08
+    },
+    {
+      "texto": "quitar",
+      "inicio": 32.08,
+      "fin": 32.4
+    },
+    {
+      "texto": "el",
+      "inicio": 32.4,
+      "fin": 32.52
+    },
+    {
+      "texto": "hipo?",
+      "inicio": 32.52,
+      "fin": 33.1
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 33.1,
+      "fin": 33.68
+    },
+    {
+      "texto": "para",
+      "inicio": 33.68,
+      "fin": 33.9
+    },
+    {
+      "texto": "más",
+      "inicio": 33.9,
+      "fin": 34.16
+    },
+    {
+      "texto": "así.",
+      "inicio": 34.16,
+      "fin": 34.44
+    }
+  ],
+  "cortes": [
+    0,
+    3.3,
+    10.860000000000001,
+    18.4,
+    24.4,
+    30.22
+  ],
+  "duracion": 36.04,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 3,
+    "fuente": 1,
+    "subtitulos": 0,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 2
+  }
+}
