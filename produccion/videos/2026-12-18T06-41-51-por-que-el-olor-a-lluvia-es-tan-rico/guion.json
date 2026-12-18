@@ -1,0 +1,95 @@
+{
+  "tema": "Por qué el olor a lluvia es tan rico",
+  "titulo": "El secreto detrás del delicioso olor a lluvia 🌧️",
+  "descripcion": "Ese aroma tan agradable cuando empieza a llover no es casualidad. Descubre qué lo produce y por qué a los humanos nos fascina tanto desde tiempos ancestrales.",
+  "hashtags": [
+    "#curiosidades",
+    "#lluvia",
+    "#datoscuriosos",
+    "#ciencia",
+    "#petricor"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Ese olor a lluvia lo fabrican unas bacterias.",
+      "rotulo": "EL OLOR A LLUVIA 🌧️",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌧️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Se llama petricor, y nuestro cerebro lo detecta antes de que caiga la primera gota.",
+      "rotulo": "¿QUÉ ES EL PETRICOR? 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Las bacterias liberan un compuesto llamado geosmina, y tu nariz puede olerlo en concentraciones de solo 5 partes por billón.",
+      "rotulo": "SENSIBILIDAD DEL OLFATO 👃",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "olfatear",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 5,
+        "unidad": "partes por billón"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Somos doscientas veces más sensibles a este olor que un tiburón a una gota de sangre.",
+      "rotulo": "",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "Tiburón y sangre 🦈",
+        "valorA": 1,
+        "etiquetaB": "Humano y lluvia 🌧️",
+        "valorB": 200,
+        "unidad": "veces más sensible"
+      },
+      "cifra": null,
+      "emoji": "🦈"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Los científicos creen que conservamos este superpoder porque ayudaba a nuestros antepasados a encontrar agua dulce para sobrevivir.",
+      "rotulo": "UN INSTINTO ANCESTRAL 💧",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿A ti también te fascina el olor a tierra mojada? Sígueme para más así.",
+      "rotulo": "¿TE GUSTA ESE OLOR? 🌧️",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}

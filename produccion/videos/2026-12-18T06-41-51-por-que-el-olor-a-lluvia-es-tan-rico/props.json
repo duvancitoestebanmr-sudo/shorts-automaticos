@@ -1,0 +1,573 @@
+{
+  "guion": {
+    "tema": "Por qué el olor a lluvia es tan rico",
+    "titulo": "El secreto detrás del delicioso olor a lluvia 🌧️",
+    "descripcion": "Ese aroma tan agradable cuando empieza a llover no es casualidad. Descubre qué lo produce y por qué a los humanos nos fascina tanto desde tiempos ancestrales.",
+    "hashtags": [
+      "#curiosidades",
+      "#lluvia",
+      "#datoscuriosos",
+      "#ciencia",
+      "#petricor"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Ese olor a lluvia lo fabrican unas bacterias.",
+        "rotulo": "EL OLOR A LLUVIA 🌧️",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌧️"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Se llama petricor, y nuestro cerebro lo detecta antes de que caiga la primera gota.",
+        "rotulo": "¿QUÉ ES EL PETRICOR? 🧠",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Las bacterias liberan un compuesto llamado geosmina, y tu nariz puede olerlo en concentraciones de solo 5 partes por billón.",
+        "rotulo": "SENSIBILIDAD DEL OLFATO 👃",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "olfatear",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 5,
+          "unidad": "partes por billón"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Somos doscientas veces más sensibles a este olor que un tiburón a una gota de sangre.",
+        "rotulo": "",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "Tiburón y sangre 🦈",
+          "valorA": 1,
+          "etiquetaB": "Humano y lluvia 🌧️",
+          "valorB": 200,
+          "unidad": "veces más sensible"
+        },
+        "cifra": null,
+        "emoji": "🦈"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Los científicos creen que conservamos este superpoder porque ayudaba a nuestros antepasados a encontrar agua dulce para sobrevivir.",
+        "rotulo": "UN INSTINTO ANCESTRAL 💧",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿A ti también te fascina el olor a tierra mojada? Sígueme para más así.",
+        "rotulo": "¿TE GUSTA ESE OLOR? 🌧️",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-18T06-41-51.mp3",
+  "palabras": [
+    {
+      "texto": "Ese",
+      "inicio": 0,
+      "fin": 0.46
+    },
+    {
+      "texto": "olor",
+      "inicio": 0.46,
+      "fin": 0.76
+    },
+    {
+      "texto": "a",
+      "inicio": 0.76,
+      "fin": 0.84
+    },
+    {
+      "texto": "lluvia",
+      "inicio": 0.84,
+      "fin": 1.2
+    },
+    {
+      "texto": "lo",
+      "inicio": 1.2,
+      "fin": 1.52
+    },
+    {
+      "texto": "fabrican",
+      "inicio": 1.52,
+      "fin": 2
+    },
+    {
+      "texto": "unas",
+      "inicio": 2,
+      "fin": 2.24
+    },
+    {
+      "texto": "bacterias.",
+      "inicio": 2.24,
+      "fin": 3.02
+    },
+    {
+      "texto": "Se",
+      "inicio": 3.3,
+      "fin": 3.58
+    },
+    {
+      "texto": "llama",
+      "inicio": 3.58,
+      "fin": 3.82
+    },
+    {
+      "texto": "petricor,",
+      "inicio": 3.82,
+      "fin": 4.54
+    },
+    {
+      "texto": "y",
+      "inicio": 4.96,
+      "fin": 5.08
+    },
+    {
+      "texto": "nuestro",
+      "inicio": 5.08,
+      "fin": 5.28
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 5.28,
+      "fin": 5.78
+    },
+    {
+      "texto": "lo",
+      "inicio": 5.78,
+      "fin": 5.96
+    },
+    {
+      "texto": "detecta",
+      "inicio": 5.96,
+      "fin": 6.54
+    },
+    {
+      "texto": "antes",
+      "inicio": 6.54,
+      "fin": 7
+    },
+    {
+      "texto": "de",
+      "inicio": 7,
+      "fin": 7.2
+    },
+    {
+      "texto": "que",
+      "inicio": 7.2,
+      "fin": 7.32
+    },
+    {
+      "texto": "caiga",
+      "inicio": 7.32,
+      "fin": 7.56
+    },
+    {
+      "texto": "la",
+      "inicio": 7.56,
+      "fin": 7.72
+    },
+    {
+      "texto": "primera",
+      "inicio": 7.72,
+      "fin": 8.04
+    },
+    {
+      "texto": "gota.",
+      "inicio": 8.04,
+      "fin": 8.46
+    },
+    {
+      "texto": "Las",
+      "inicio": 9.04,
+      "fin": 9.2
+    },
+    {
+      "texto": "bacterias",
+      "inicio": 9.2,
+      "fin": 9.72
+    },
+    {
+      "texto": "liberan",
+      "inicio": 9.72,
+      "fin": 10.32
+    },
+    {
+      "texto": "un",
+      "inicio": 10.32,
+      "fin": 10.46
+    },
+    {
+      "texto": "compuesto",
+      "inicio": 10.46,
+      "fin": 10.9
+    },
+    {
+      "texto": "llamado",
+      "inicio": 10.9,
+      "fin": 11.36
+    },
+    {
+      "texto": "geosmina,",
+      "inicio": 11.36,
+      "fin": 12
+    },
+    {
+      "texto": "y",
+      "inicio": 12.56,
+      "fin": 12.64
+    },
+    {
+      "texto": "tu",
+      "inicio": 12.64,
+      "fin": 12.74
+    },
+    {
+      "texto": "nariz",
+      "inicio": 12.74,
+      "fin": 13.06
+    },
+    {
+      "texto": "puede",
+      "inicio": 13.06,
+      "fin": 13.38
+    },
+    {
+      "texto": "olerlo",
+      "inicio": 13.38,
+      "fin": 13.82
+    },
+    {
+      "texto": "en",
+      "inicio": 13.82,
+      "fin": 13.92
+    },
+    {
+      "texto": "concentraciones",
+      "inicio": 13.92,
+      "fin": 14.7
+    },
+    {
+      "texto": "de",
+      "inicio": 14.7,
+      "fin": 14.94
+    },
+    {
+      "texto": "solo",
+      "inicio": 14.94,
+      "fin": 15.16
+    },
+    {
+      "texto": "5",
+      "inicio": 15.16,
+      "fin": 15.64
+    },
+    {
+      "texto": "partes",
+      "inicio": 15.64,
+      "fin": 16.16
+    },
+    {
+      "texto": "por",
+      "inicio": 16.16,
+      "fin": 16.44
+    },
+    {
+      "texto": "billón.",
+      "inicio": 16.44,
+      "fin": 16.86
+    },
+    {
+      "texto": "Somos",
+      "inicio": 17.44,
+      "fin": 17.82
+    },
+    {
+      "texto": "doscientas",
+      "inicio": 17.82,
+      "fin": 18.6
+    },
+    {
+      "texto": "veces",
+      "inicio": 18.6,
+      "fin": 18.8
+    },
+    {
+      "texto": "más",
+      "inicio": 18.8,
+      "fin": 19.1
+    },
+    {
+      "texto": "sensibles",
+      "inicio": 19.1,
+      "fin": 19.62
+    },
+    {
+      "texto": "a",
+      "inicio": 19.62,
+      "fin": 19.82
+    },
+    {
+      "texto": "este",
+      "inicio": 19.82,
+      "fin": 20
+    },
+    {
+      "texto": "olor",
+      "inicio": 20,
+      "fin": 20.5
+    },
+    {
+      "texto": "que",
+      "inicio": 20.5,
+      "fin": 20.72
+    },
+    {
+      "texto": "un",
+      "inicio": 20.72,
+      "fin": 20.92
+    },
+    {
+      "texto": "tiburón",
+      "inicio": 20.92,
+      "fin": 21.36
+    },
+    {
+      "texto": "a",
+      "inicio": 21.36,
+      "fin": 21.5
+    },
+    {
+      "texto": "una",
+      "inicio": 21.5,
+      "fin": 21.64
+    },
+    {
+      "texto": "gota",
+      "inicio": 21.64,
+      "fin": 21.96
+    },
+    {
+      "texto": "de",
+      "inicio": 21.96,
+      "fin": 22.06
+    },
+    {
+      "texto": "sangre.",
+      "inicio": 22.06,
+      "fin": 22.34
+    },
+    {
+      "texto": "Los",
+      "inicio": 22.88,
+      "fin": 23.04
+    },
+    {
+      "texto": "científicos",
+      "inicio": 23.04,
+      "fin": 23.66
+    },
+    {
+      "texto": "creen",
+      "inicio": 23.66,
+      "fin": 24
+    },
+    {
+      "texto": "que",
+      "inicio": 24,
+      "fin": 24.16
+    },
+    {
+      "texto": "conservamos",
+      "inicio": 24.16,
+      "fin": 24.74
+    },
+    {
+      "texto": "este",
+      "inicio": 24.74,
+      "fin": 25.02
+    },
+    {
+      "texto": "superpoder",
+      "inicio": 25.02,
+      "fin": 25.66
+    },
+    {
+      "texto": "porque",
+      "inicio": 25.66,
+      "fin": 26
+    },
+    {
+      "texto": "ayudaba",
+      "inicio": 26,
+      "fin": 26.5
+    },
+    {
+      "texto": "a",
+      "inicio": 26.5,
+      "fin": 26.56
+    },
+    {
+      "texto": "nuestros",
+      "inicio": 26.56,
+      "fin": 26.7
+    },
+    {
+      "texto": "antepasados",
+      "inicio": 26.7,
+      "fin": 27.54
+    },
+    {
+      "texto": "a",
+      "inicio": 27.54,
+      "fin": 27.68
+    },
+    {
+      "texto": "encontrar",
+      "inicio": 27.68,
+      "fin": 28.04
+    },
+    {
+      "texto": "agua",
+      "inicio": 28.04,
+      "fin": 28.32
+    },
+    {
+      "texto": "dulce",
+      "inicio": 28.32,
+      "fin": 28.68
+    },
+    {
+      "texto": "para",
+      "inicio": 28.68,
+      "fin": 28.86
+    },
+    {
+      "texto": "sobrevivir.",
+      "inicio": 28.86,
+      "fin": 29.86
+    },
+    {
+      "texto": "¿A",
+      "inicio": 29.98,
+      "fin": 30.14
+    },
+    {
+      "texto": "ti",
+      "inicio": 30.14,
+      "fin": 30.28
+    },
+    {
+      "texto": "también",
+      "inicio": 30.28,
+      "fin": 30.52
+    },
+    {
+      "texto": "te",
+      "inicio": 30.52,
+      "fin": 30.72
+    },
+    {
+      "texto": "fascina",
+      "inicio": 30.72,
+      "fin": 31.16
+    },
+    {
+      "texto": "el",
+      "inicio": 31.16,
+      "fin": 31.24
+    },
+    {
+      "texto": "olor",
+      "inicio": 31.24,
+      "fin": 31.5
+    },
+    {
+      "texto": "a",
+      "inicio": 31.5,
+      "fin": 31.58
+    },
+    {
+      "texto": "tierra",
+      "inicio": 31.58,
+      "fin": 31.74
+    },
+    {
+      "texto": "mojada?",
+      "inicio": 31.74,
+      "fin": 32.26
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 32.72,
+      "fin": 33.16
+    },
+    {
+      "texto": "para",
+      "inicio": 33.16,
+      "fin": 33.36
+    },
+    {
+      "texto": "más",
+      "inicio": 33.36,
+      "fin": 33.54
+    },
+    {
+      "texto": "así.",
+      "inicio": 33.54,
+      "fin": 33.8
+    }
+  ],
+  "cortes": [
+    0,
+    3.1799999999999997,
+    8.92,
+    17.32,
+    22.759999999999998,
+    29.86
+  ],
+  "duracion": 35.4,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 1,
+    "fuente": 2,
+    "subtitulos": 1,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 0
+  }
+}
