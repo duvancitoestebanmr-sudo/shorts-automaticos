@@ -1,0 +1,95 @@
+{
+  "tema": "Los átomos están casi vacíos",
+  "titulo": "Toda la humanidad cabría en un terrón de azúcar 🧊",
+  "descripcion": "Aunque nos sentimos sólidos, los átomos que componen nuestro cuerpo son casi en su totalidad espacio vacío. Si elimináramos ese espacio de toda la humanidad, cabríamos en un pequeño cubo.",
+  "hashtags": [
+    "#curiosidades",
+    "#ciencia",
+    "#datoscuriosos",
+    "#atomos",
+    "#universo"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Toda la humanidad cabría en un terrón de azúcar.",
+      "rotulo": "HUMANIDAD EN UN AZÚCAR 🧊",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🧊"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Parece imposible, pero la materia que te rodea oculta un misterio gigante.",
+      "rotulo": "EL SECRETO DE LA MATERIA ⚛️",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[curious] Resulta que cada átomo del universo es noventa y nueve por ciento espacio totalmente vacío.",
+      "rotulo": "ESPACIO VACÍO EN ÁTOMOS 🌌",
+      "entorno": "espacio",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 99.9,
+        "unidad": "por ciento"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Si el núcleo fuera una canica en el centro de un estadio, los electrones volarían por las gradas.",
+      "rotulo": "",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "⚽ Canica",
+        "valorA": 1,
+        "etiquetaB": "🏟️ Estadio",
+        "valorB": 100000,
+        "unidad": "veces mayor"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Si le quitáramos todo ese espacio a los ocho mil millones de personas, cabríamos en ese pequeño cubito.",
+      "rotulo": "¡HUMANIDAD COMPRIMIDA! 🤯",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌍"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Te habías imaginado que estás hecha casi de puro vacío? Sígueme para más datos así.",
+      "rotulo": "¿SOMOS ESPACIO VACÍO? ⚛️",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}

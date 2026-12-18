@@ -1,0 +1,553 @@
+{
+  "guion": {
+    "tema": "Los átomos están casi vacíos",
+    "titulo": "Toda la humanidad cabría en un terrón de azúcar 🧊",
+    "descripcion": "Aunque nos sentimos sólidos, los átomos que componen nuestro cuerpo son casi en su totalidad espacio vacío. Si elimináramos ese espacio de toda la humanidad, cabríamos en un pequeño cubo.",
+    "hashtags": [
+      "#curiosidades",
+      "#ciencia",
+      "#datoscuriosos",
+      "#atomos",
+      "#universo"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Toda la humanidad cabría en un terrón de azúcar.",
+        "rotulo": "HUMANIDAD EN UN AZÚCAR 🧊",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧊"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Parece imposible, pero la materia que te rodea oculta un misterio gigante.",
+        "rotulo": "EL SECRETO DE LA MATERIA ⚛️",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[curious] Resulta que cada átomo del universo es noventa y nueve por ciento espacio totalmente vacío.",
+        "rotulo": "ESPACIO VACÍO EN ÁTOMOS 🌌",
+        "entorno": "espacio",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 99.9,
+          "unidad": "por ciento"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Si el núcleo fuera una canica en el centro de un estadio, los electrones volarían por las gradas.",
+        "rotulo": "",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "⚽ Canica",
+          "valorA": 1,
+          "etiquetaB": "🏟️ Estadio",
+          "valorB": 100000,
+          "unidad": "veces mayor"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Si le quitáramos todo ese espacio a los ocho mil millones de personas, cabríamos en ese pequeño cubito.",
+        "rotulo": "¡HUMANIDAD COMPRIMIDA! 🤯",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌍"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Te habías imaginado que estás hecha casi de puro vacío? Sígueme para más datos así.",
+        "rotulo": "¿SOMOS ESPACIO VACÍO? ⚛️",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-18T11-29-33.mp3",
+  "palabras": [
+    {
+      "texto": "Toda",
+      "inicio": 0,
+      "fin": 0.44
+    },
+    {
+      "texto": "la",
+      "inicio": 0.44,
+      "fin": 0.56
+    },
+    {
+      "texto": "humanidad",
+      "inicio": 0.56,
+      "fin": 1.1
+    },
+    {
+      "texto": "cabría",
+      "inicio": 1.1,
+      "fin": 1.7999999999999998
+    },
+    {
+      "texto": "en",
+      "inicio": 1.8,
+      "fin": 2.18
+    },
+    {
+      "texto": "un",
+      "inicio": 2.18,
+      "fin": 2.4
+    },
+    {
+      "texto": "terrón",
+      "inicio": 2.4,
+      "fin": 2.82
+    },
+    {
+      "texto": "de",
+      "inicio": 2.82,
+      "fin": 2.96
+    },
+    {
+      "texto": "azúcar.",
+      "inicio": 2.96,
+      "fin": 3.32
+    },
+    {
+      "texto": "Parece",
+      "inicio": 3.68,
+      "fin": 4.08
+    },
+    {
+      "texto": "imposible,",
+      "inicio": 4.08,
+      "fin": 4.8
+    },
+    {
+      "texto": "pero",
+      "inicio": 5.08,
+      "fin": 5.3
+    },
+    {
+      "texto": "la",
+      "inicio": 5.3,
+      "fin": 5.48
+    },
+    {
+      "texto": "materia",
+      "inicio": 5.48,
+      "fin": 5.88
+    },
+    {
+      "texto": "que",
+      "inicio": 5.88,
+      "fin": 6.14
+    },
+    {
+      "texto": "te",
+      "inicio": 6.14,
+      "fin": 6.28
+    },
+    {
+      "texto": "rodea",
+      "inicio": 6.28,
+      "fin": 6.76
+    },
+    {
+      "texto": "oculta",
+      "inicio": 6.76,
+      "fin": 7.34
+    },
+    {
+      "texto": "un",
+      "inicio": 7.34,
+      "fin": 7.48
+    },
+    {
+      "texto": "misterio",
+      "inicio": 7.48,
+      "fin": 8.12
+    },
+    {
+      "texto": "gigante.",
+      "inicio": 8.12,
+      "fin": 8.8
+    },
+    {
+      "texto": "Resulta",
+      "inicio": 9.28,
+      "fin": 10.02
+    },
+    {
+      "texto": "que",
+      "inicio": 10.02,
+      "fin": 10.3
+    },
+    {
+      "texto": "cada",
+      "inicio": 10.3,
+      "fin": 10.74
+    },
+    {
+      "texto": "átomo",
+      "inicio": 10.74,
+      "fin": 11.16
+    },
+    {
+      "texto": "del",
+      "inicio": 11.16,
+      "fin": 11.36
+    },
+    {
+      "texto": "universo",
+      "inicio": 11.36,
+      "fin": 11.86
+    },
+    {
+      "texto": "es",
+      "inicio": 11.86,
+      "fin": 12.3
+    },
+    {
+      "texto": "noventa",
+      "inicio": 12.3,
+      "fin": 12.576
+    },
+    {
+      "texto": "y",
+      "inicio": 12.576,
+      "fin": 12.852
+    },
+    {
+      "texto": "nueve",
+      "inicio": 12.852,
+      "fin": 13.128
+    },
+    {
+      "texto": "por",
+      "inicio": 13.128,
+      "fin": 13.404
+    },
+    {
+      "texto": "ciento",
+      "inicio": 13.404,
+      "fin": 13.68
+    },
+    {
+      "texto": "espacio",
+      "inicio": 13.68,
+      "fin": 14.48
+    },
+    {
+      "texto": "totalmente",
+      "inicio": 14.48,
+      "fin": 15.26
+    },
+    {
+      "texto": "vacío.",
+      "inicio": 15.26,
+      "fin": 16.12
+    },
+    {
+      "texto": "Si",
+      "inicio": 16.62,
+      "fin": 16.92
+    },
+    {
+      "texto": "el",
+      "inicio": 16.92,
+      "fin": 17.06
+    },
+    {
+      "texto": "núcleo",
+      "inicio": 17.06,
+      "fin": 17.44
+    },
+    {
+      "texto": "fuera",
+      "inicio": 17.44,
+      "fin": 17.68
+    },
+    {
+      "texto": "una",
+      "inicio": 17.68,
+      "fin": 17.92
+    },
+    {
+      "texto": "canica",
+      "inicio": 17.92,
+      "fin": 18.4
+    },
+    {
+      "texto": "en",
+      "inicio": 18.4,
+      "fin": 18.76
+    },
+    {
+      "texto": "el",
+      "inicio": 18.76,
+      "fin": 18.88
+    },
+    {
+      "texto": "centro",
+      "inicio": 18.88,
+      "fin": 19.22
+    },
+    {
+      "texto": "de",
+      "inicio": 19.22,
+      "fin": 19.42
+    },
+    {
+      "texto": "un",
+      "inicio": 19.42,
+      "fin": 19.58
+    },
+    {
+      "texto": "estadio,",
+      "inicio": 19.58,
+      "fin": 20.08
+    },
+    {
+      "texto": "los",
+      "inicio": 20.48,
+      "fin": 20.58
+    },
+    {
+      "texto": "electrones",
+      "inicio": 20.58,
+      "fin": 21.28
+    },
+    {
+      "texto": "volarían",
+      "inicio": 21.28,
+      "fin": 21.84
+    },
+    {
+      "texto": "por",
+      "inicio": 21.84,
+      "fin": 22.06
+    },
+    {
+      "texto": "las",
+      "inicio": 22.06,
+      "fin": 22.24
+    },
+    {
+      "texto": "gradas.",
+      "inicio": 22.24,
+      "fin": 22.66
+    },
+    {
+      "texto": "Si",
+      "inicio": 23.16,
+      "fin": 23.4
+    },
+    {
+      "texto": "le",
+      "inicio": 23.4,
+      "fin": 23.54
+    },
+    {
+      "texto": "quitáramos",
+      "inicio": 23.54,
+      "fin": 24.06
+    },
+    {
+      "texto": "todo",
+      "inicio": 24.06,
+      "fin": 24.44
+    },
+    {
+      "texto": "ese",
+      "inicio": 24.44,
+      "fin": 24.8
+    },
+    {
+      "texto": "espacio",
+      "inicio": 24.8,
+      "fin": 25.28
+    },
+    {
+      "texto": "a",
+      "inicio": 25.28,
+      "fin": 25.6
+    },
+    {
+      "texto": "los",
+      "inicio": 25.6,
+      "fin": 25.72
+    },
+    {
+      "texto": "ocho",
+      "inicio": 25.72,
+      "fin": 26
+    },
+    {
+      "texto": "mil",
+      "inicio": 26,
+      "fin": 26.28
+    },
+    {
+      "texto": "millones",
+      "inicio": 26.28,
+      "fin": 26.78
+    },
+    {
+      "texto": "de",
+      "inicio": 26.78,
+      "fin": 26.92
+    },
+    {
+      "texto": "personas,",
+      "inicio": 26.92,
+      "fin": 27.4
+    },
+    {
+      "texto": "cabríamos",
+      "inicio": 27.68,
+      "fin": 28.4
+    },
+    {
+      "texto": "en",
+      "inicio": 28.4,
+      "fin": 28.76
+    },
+    {
+      "texto": "ese",
+      "inicio": 28.76,
+      "fin": 29
+    },
+    {
+      "texto": "pequeño",
+      "inicio": 29,
+      "fin": 29.36
+    },
+    {
+      "texto": "cubito.",
+      "inicio": 29.36,
+      "fin": 29.92
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 30.32,
+      "fin": 30.54
+    },
+    {
+      "texto": "habías",
+      "inicio": 30.54,
+      "fin": 30.84
+    },
+    {
+      "texto": "imaginado",
+      "inicio": 30.84,
+      "fin": 31.52
+    },
+    {
+      "texto": "que",
+      "inicio": 31.52,
+      "fin": 31.7
+    },
+    {
+      "texto": "estás",
+      "inicio": 31.7,
+      "fin": 31.94
+    },
+    {
+      "texto": "hecha",
+      "inicio": 31.94,
+      "fin": 32.36
+    },
+    {
+      "texto": "casi",
+      "inicio": 32.36,
+      "fin": 32.82
+    },
+    {
+      "texto": "de",
+      "inicio": 32.82,
+      "fin": 33.02
+    },
+    {
+      "texto": "puro",
+      "inicio": 33.02,
+      "fin": 33.3
+    },
+    {
+      "texto": "vacío?",
+      "inicio": 33.3,
+      "fin": 33.76
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 34.22,
+      "fin": 34.7
+    },
+    {
+      "texto": "para",
+      "inicio": 34.7,
+      "fin": 34.94
+    },
+    {
+      "texto": "más",
+      "inicio": 34.94,
+      "fin": 35.24
+    },
+    {
+      "texto": "datos",
+      "inicio": 35.24,
+      "fin": 35.6
+    },
+    {
+      "texto": "así.",
+      "inicio": 35.6,
+      "fin": 35.86
+    }
+  ],
+  "cortes": [
+    0,
+    3.56,
+    9.16,
+    16.5,
+    23.04,
+    30.2
+  ],
+  "duracion": 37.46,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 2,
+    "fuente": 4,
+    "subtitulos": 2,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 1
+  }
+}
