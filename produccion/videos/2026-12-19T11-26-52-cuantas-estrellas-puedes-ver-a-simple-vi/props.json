@@ -1,0 +1,527 @@
+{
+  "guion": {
+    "tema": "Cuántas estrellas puedes ver a simple vista en una noche oscura",
+    "titulo": "2.500 estrellas te estás perdiendo cada noche 🌌",
+    "descripcion": "En las grandes ciudades la contaminación lumínica nos oculta la mayor parte del firmamento. Descubre cuántas estrellas realmente puede apreciar el ojo humano en un cielo despejado.",
+    "hashtags": [
+      "#curiosidades",
+      "#astronomia",
+      "#espacio",
+      "#datoscuriosos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "2.500 estrellas te estás perdiendo cada noche.",
+        "rotulo": "2.500 ESTRELLAS PERDIDAS 🌌",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⭐"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Piensas que el cielo nocturno está repleto de brillo, pero la luz artificial borra casi todo.",
+        "rotulo": "EL BRILLO URBANO 🏙️",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "En una ciudad concurrida solo logras distinguir unas 50 estrellas a simple vista.",
+        "rotulo": "LO QUE VES EN CIUDAD 🏙️",
+        "entorno": "casa",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 50,
+          "unidad": "estrellas"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Mientras que en un campo despejado la cantidad de luces visibles se multiplica enormemente.",
+        "rotulo": "",
+        "entorno": "parque",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "🏙️ Ciudad",
+          "valorA": 50,
+          "etiquetaB": "🌌 Campo",
+          "valorB": 2500,
+          "unidad": "estrellas"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Y lo más increíble es que todas esas luces pertenecen a una mínima fracción de nuestra Vía Láctea.",
+        "rotulo": "VECINDARIO GALÁCTICO 🌌",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🚀"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Cuándo fue la última vez que viste un cielo estrellado? Sígueme para más así.",
+        "rotulo": "¿LO HAS VISTO? 🌌",
+        "entorno": "cielo",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-19T11-26-52.mp3",
+  "palabras": [
+    {
+      "texto": "2.500",
+      "inicio": 0,
+      "fin": 0.9
+    },
+    {
+      "texto": "estrellas",
+      "inicio": 0.9,
+      "fin": 1.98
+    },
+    {
+      "texto": "te",
+      "inicio": 1.98,
+      "fin": 2.14
+    },
+    {
+      "texto": "estás",
+      "inicio": 2.14,
+      "fin": 2.48
+    },
+    {
+      "texto": "perdiendo",
+      "inicio": 2.48,
+      "fin": 2.96
+    },
+    {
+      "texto": "cada",
+      "inicio": 2.96,
+      "fin": 3.18
+    },
+    {
+      "texto": "noche.",
+      "inicio": 3.18,
+      "fin": 3.56
+    },
+    {
+      "texto": "Piensas",
+      "inicio": 4.02,
+      "fin": 4.5
+    },
+    {
+      "texto": "que",
+      "inicio": 4.5,
+      "fin": 4.68
+    },
+    {
+      "texto": "el",
+      "inicio": 4.68,
+      "fin": 4.82
+    },
+    {
+      "texto": "cielo",
+      "inicio": 4.82,
+      "fin": 5.02
+    },
+    {
+      "texto": "nocturno",
+      "inicio": 5.02,
+      "fin": 5.6
+    },
+    {
+      "texto": "está",
+      "inicio": 5.6,
+      "fin": 5.82
+    },
+    {
+      "texto": "repleto",
+      "inicio": 5.82,
+      "fin": 6.52
+    },
+    {
+      "texto": "de",
+      "inicio": 6.52,
+      "fin": 6.66
+    },
+    {
+      "texto": "brillo,",
+      "inicio": 6.66,
+      "fin": 7.08
+    },
+    {
+      "texto": "pero",
+      "inicio": 7.28,
+      "fin": 7.56
+    },
+    {
+      "texto": "la",
+      "inicio": 7.56,
+      "fin": 7.74
+    },
+    {
+      "texto": "luz",
+      "inicio": 7.74,
+      "fin": 7.9
+    },
+    {
+      "texto": "artificial",
+      "inicio": 7.9,
+      "fin": 8.56
+    },
+    {
+      "texto": "borra",
+      "inicio": 8.56,
+      "fin": 9.14
+    },
+    {
+      "texto": "casi",
+      "inicio": 9.14,
+      "fin": 9.48
+    },
+    {
+      "texto": "todo.",
+      "inicio": 9.48,
+      "fin": 9.84
+    },
+    {
+      "texto": "En",
+      "inicio": 10.46,
+      "fin": 10.62
+    },
+    {
+      "texto": "una",
+      "inicio": 10.62,
+      "fin": 10.8
+    },
+    {
+      "texto": "ciudad",
+      "inicio": 10.8,
+      "fin": 11.1
+    },
+    {
+      "texto": "concurrida",
+      "inicio": 11.1,
+      "fin": 11.78
+    },
+    {
+      "texto": "solo",
+      "inicio": 11.78,
+      "fin": 12.44
+    },
+    {
+      "texto": "logras",
+      "inicio": 12.44,
+      "fin": 12.84
+    },
+    {
+      "texto": "distinguir",
+      "inicio": 12.84,
+      "fin": 13.38
+    },
+    {
+      "texto": "unas",
+      "inicio": 13.38,
+      "fin": 13.58
+    },
+    {
+      "texto": "50",
+      "inicio": 13.58,
+      "fin": 14.02
+    },
+    {
+      "texto": "estrellas",
+      "inicio": 14.02,
+      "fin": 14.82
+    },
+    {
+      "texto": "a",
+      "inicio": 14.82,
+      "fin": 14.94
+    },
+    {
+      "texto": "simple",
+      "inicio": 14.94,
+      "fin": 15.24
+    },
+    {
+      "texto": "vista.",
+      "inicio": 15.24,
+      "fin": 15.62
+    },
+    {
+      "texto": "Mientras",
+      "inicio": 16,
+      "fin": 16.56
+    },
+    {
+      "texto": "que",
+      "inicio": 16.56,
+      "fin": 16.82
+    },
+    {
+      "texto": "en",
+      "inicio": 16.82,
+      "fin": 16.94
+    },
+    {
+      "texto": "un",
+      "inicio": 16.94,
+      "fin": 17.04
+    },
+    {
+      "texto": "campo",
+      "inicio": 17.04,
+      "fin": 17.28
+    },
+    {
+      "texto": "despejado",
+      "inicio": 17.28,
+      "fin": 17.98
+    },
+    {
+      "texto": "la",
+      "inicio": 17.98,
+      "fin": 18.54
+    },
+    {
+      "texto": "cantidad",
+      "inicio": 18.54,
+      "fin": 18.86
+    },
+    {
+      "texto": "de",
+      "inicio": 18.86,
+      "fin": 19.2
+    },
+    {
+      "texto": "luces",
+      "inicio": 19.2,
+      "fin": 19.44
+    },
+    {
+      "texto": "visibles",
+      "inicio": 19.44,
+      "fin": 19.96
+    },
+    {
+      "texto": "se",
+      "inicio": 19.96,
+      "fin": 20.2
+    },
+    {
+      "texto": "multiplica",
+      "inicio": 20.2,
+      "fin": 20.9
+    },
+    {
+      "texto": "enormemente.",
+      "inicio": 20.9,
+      "fin": 21.92
+    },
+    {
+      "texto": "Y",
+      "inicio": 22.46,
+      "fin": 22.74
+    },
+    {
+      "texto": "lo",
+      "inicio": 22.74,
+      "fin": 22.88
+    },
+    {
+      "texto": "más",
+      "inicio": 22.88,
+      "fin": 23.12
+    },
+    {
+      "texto": "increíble",
+      "inicio": 23.12,
+      "fin": 23.72
+    },
+    {
+      "texto": "es",
+      "inicio": 23.72,
+      "fin": 24.26
+    },
+    {
+      "texto": "que",
+      "inicio": 24.26,
+      "fin": 24.4
+    },
+    {
+      "texto": "todas",
+      "inicio": 24.4,
+      "fin": 24.7
+    },
+    {
+      "texto": "esas",
+      "inicio": 24.7,
+      "fin": 25.02
+    },
+    {
+      "texto": "luces",
+      "inicio": 25.02,
+      "fin": 25.44
+    },
+    {
+      "texto": "pertenecen",
+      "inicio": 25.44,
+      "fin": 26.12
+    },
+    {
+      "texto": "a",
+      "inicio": 26.12,
+      "fin": 26.24
+    },
+    {
+      "texto": "una",
+      "inicio": 26.24,
+      "fin": 26.4
+    },
+    {
+      "texto": "mínima",
+      "inicio": 26.4,
+      "fin": 26.94
+    },
+    {
+      "texto": "fracción",
+      "inicio": 26.94,
+      "fin": 27.4
+    },
+    {
+      "texto": "de",
+      "inicio": 27.4,
+      "fin": 27.56
+    },
+    {
+      "texto": "nuestra",
+      "inicio": 27.56,
+      "fin": 27.74
+    },
+    {
+      "texto": "Vía",
+      "inicio": 27.74,
+      "fin": 28.1
+    },
+    {
+      "texto": "Láctea.",
+      "inicio": 28.1,
+      "fin": 28.5
+    },
+    {
+      "texto": "¿Cuándo",
+      "inicio": 28.98,
+      "fin": 29.46
+    },
+    {
+      "texto": "fue",
+      "inicio": 29.46,
+      "fin": 29.58
+    },
+    {
+      "texto": "la",
+      "inicio": 29.58,
+      "fin": 29.7
+    },
+    {
+      "texto": "última",
+      "inicio": 29.7,
+      "fin": 29.96
+    },
+    {
+      "texto": "vez",
+      "inicio": 29.96,
+      "fin": 30.24
+    },
+    {
+      "texto": "que",
+      "inicio": 30.24,
+      "fin": 30.4
+    },
+    {
+      "texto": "viste",
+      "inicio": 30.4,
+      "fin": 30.7
+    },
+    {
+      "texto": "un",
+      "inicio": 30.7,
+      "fin": 30.84
+    },
+    {
+      "texto": "cielo",
+      "inicio": 30.84,
+      "fin": 31.04
+    },
+    {
+      "texto": "estrellado?",
+      "inicio": 31.04,
+      "fin": 31.62
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 32.12,
+      "fin": 32.56
+    },
+    {
+      "texto": "para",
+      "inicio": 32.56,
+      "fin": 32.78
+    },
+    {
+      "texto": "más",
+      "inicio": 32.78,
+      "fin": 32.98
+    },
+    {
+      "texto": "así.",
+      "inicio": 32.98,
+      "fin": 33.24
+    }
+  ],
+  "cortes": [
+    0,
+    3.8999999999999995,
+    10.340000000000002,
+    15.88,
+    22.34,
+    28.86
+  ],
+  "duracion": 34.84,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 5,
+    "fuente": 0,
+    "subtitulos": 2,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 1
+  }
+}

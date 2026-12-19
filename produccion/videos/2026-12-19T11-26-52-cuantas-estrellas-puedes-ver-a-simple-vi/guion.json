@@ -1,0 +1,94 @@
+{
+  "tema": "Cuántas estrellas puedes ver a simple vista en una noche oscura",
+  "titulo": "2.500 estrellas te estás perdiendo cada noche 🌌",
+  "descripcion": "En las grandes ciudades la contaminación lumínica nos oculta la mayor parte del firmamento. Descubre cuántas estrellas realmente puede apreciar el ojo humano en un cielo despejado.",
+  "hashtags": [
+    "#curiosidades",
+    "#astronomia",
+    "#espacio",
+    "#datoscuriosos"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "2.500 estrellas te estás perdiendo cada noche.",
+      "rotulo": "2.500 ESTRELLAS PERDIDAS 🌌",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "⭐"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Piensas que el cielo nocturno está repleto de brillo, pero la luz artificial borra casi todo.",
+      "rotulo": "EL BRILLO URBANO 🏙️",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "En una ciudad concurrida solo logras distinguir unas 50 estrellas a simple vista.",
+      "rotulo": "LO QUE VES EN CIUDAD 🏙️",
+      "entorno": "casa",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 50,
+        "unidad": "estrellas"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Mientras que en un campo despejado la cantidad de luces visibles se multiplica enormemente.",
+      "rotulo": "",
+      "entorno": "parque",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "🏙️ Ciudad",
+        "valorA": 50,
+        "etiquetaB": "🌌 Campo",
+        "valorB": 2500,
+        "unidad": "estrellas"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Y lo más increíble es que todas esas luces pertenecen a una mínima fracción de nuestra Vía Láctea.",
+      "rotulo": "VECINDARIO GALÁCTICO 🌌",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🚀"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Cuándo fue la última vez que viste un cielo estrellado? Sígueme para más así.",
+      "rotulo": "¿LO HAS VISTO? 🌌",
+      "entorno": "cielo",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}
