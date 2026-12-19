@@ -1,0 +1,89 @@
+{
+  "tema": "Los elefantes se reconocen en un espejo",
+  "titulo": "Un elefante sabe que el del espejo es él 🐘 mirror test",
+  "descripcion": "Los elefantes forman parte del selecto grupo de animales capaces de reconocerse a sí mismos frente a un espejo. Descubre cómo los científicos comprobaron su impresionante autoconciencia.",
+  "hashtags": [
+    "#curiosidades",
+    "#elefantes",
+    "#animales",
+    "#datoscuriosos",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Un elefante sabe que el del espejo es él.",
+      "rotulo": "SE RECONOCEN EN EL ESPEJO 🐘",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐘"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Muy pocos animales en la Tierra tienen autoconciencia, pero hay un detalle con su mirada que sorprendió a todos.",
+      "rotulo": "SOLO UNOS POCOS PUEDEN 🪞",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "En pruebas científicas, estos gigantes usaron espejos gigantescos de hasta 2 metros para inspeccionarse el cuerpo.",
+      "rotulo": "TAMAÑO DEL ESPEJO 🪞",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 2,
+        "unidad": "metros"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Se tocaban marcas pintadas en sus frentes que solo podían ver reflejadas, demostrando una mente brillante.",
+      "rotulo": "UNA MENTE INTELIGENTE 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Lo más raro es que no intentan agredir a su reflejo ni piensan que es otro elefante.",
+      "rotulo": "NO ATACAN SU REFLEJO 🐘",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐘"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Tu mascota reacciona al verse en el espejo? Sígueme para más así.",
+      "rotulo": "¿TU MASCOTA SE RECONOCE? 🐶",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐘"
+    }
+  ]
+}

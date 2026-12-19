@@ -1,0 +1,557 @@
+{
+  "guion": {
+    "tema": "Los elefantes se reconocen en un espejo",
+    "titulo": "Un elefante sabe que el del espejo es él 🐘 mirror test",
+    "descripcion": "Los elefantes forman parte del selecto grupo de animales capaces de reconocerse a sí mismos frente a un espejo. Descubre cómo los científicos comprobaron su impresionante autoconciencia.",
+    "hashtags": [
+      "#curiosidades",
+      "#elefantes",
+      "#animales",
+      "#datoscuriosos",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Un elefante sabe que el del espejo es él.",
+        "rotulo": "SE RECONOCEN EN EL ESPEJO 🐘",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐘"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Muy pocos animales en la Tierra tienen autoconciencia, pero hay un detalle con su mirada que sorprendió a todos.",
+        "rotulo": "SOLO UNOS POCOS PUEDEN 🪞",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "En pruebas científicas, estos gigantes usaron espejos gigantescos de hasta 2 metros para inspeccionarse el cuerpo.",
+        "rotulo": "TAMAÑO DEL ESPEJO 🪞",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 2,
+          "unidad": "metros"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Se tocaban marcas pintadas en sus frentes que solo podían ver reflejadas, demostrando una mente brillante.",
+        "rotulo": "UNA MENTE INTELIGENTE 🧠",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Lo más raro es que no intentan agredir a su reflejo ni piensan que es otro elefante.",
+        "rotulo": "NO ATACAN SU REFLEJO 🐘",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐘"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Tu mascota reacciona al verse en el espejo? Sígueme para más así.",
+        "rotulo": "¿TU MASCOTA SE RECONOCE? 🐶",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐘"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-19T19-27-54.mp3",
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0,
+      "fin": 0.4
+    },
+    {
+      "texto": "elefante",
+      "inicio": 0.4,
+      "fin": 0.96
+    },
+    {
+      "texto": "sabe",
+      "inicio": 0.96,
+      "fin": 1.48
+    },
+    {
+      "texto": "que",
+      "inicio": 1.48,
+      "fin": 1.7
+    },
+    {
+      "texto": "el",
+      "inicio": 1.7,
+      "fin": 1.78
+    },
+    {
+      "texto": "del",
+      "inicio": 1.78,
+      "fin": 1.88
+    },
+    {
+      "texto": "espejo",
+      "inicio": 1.88,
+      "fin": 2.32
+    },
+    {
+      "texto": "es",
+      "inicio": 2.32,
+      "fin": 2.48
+    },
+    {
+      "texto": "él.",
+      "inicio": 2.48,
+      "fin": 2.7
+    },
+    {
+      "texto": "Muy",
+      "inicio": 3.18,
+      "fin": 3.58
+    },
+    {
+      "texto": "pocos",
+      "inicio": 3.58,
+      "fin": 3.94
+    },
+    {
+      "texto": "animales",
+      "inicio": 3.94,
+      "fin": 4.34
+    },
+    {
+      "texto": "en",
+      "inicio": 4.34,
+      "fin": 4.6
+    },
+    {
+      "texto": "la",
+      "inicio": 4.6,
+      "fin": 4.7
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 4.7,
+      "fin": 4.98
+    },
+    {
+      "texto": "tienen",
+      "inicio": 4.98,
+      "fin": 5.32
+    },
+    {
+      "texto": "autoconciencia,",
+      "inicio": 5.32,
+      "fin": 6.26
+    },
+    {
+      "texto": "pero",
+      "inicio": 6.6,
+      "fin": 6.84
+    },
+    {
+      "texto": "hay",
+      "inicio": 6.84,
+      "fin": 7
+    },
+    {
+      "texto": "un",
+      "inicio": 7,
+      "fin": 7.1
+    },
+    {
+      "texto": "detalle",
+      "inicio": 7.1,
+      "fin": 7.46
+    },
+    {
+      "texto": "con",
+      "inicio": 7.46,
+      "fin": 7.7
+    },
+    {
+      "texto": "su",
+      "inicio": 7.7,
+      "fin": 7.76
+    },
+    {
+      "texto": "mirada",
+      "inicio": 7.76,
+      "fin": 8.1
+    },
+    {
+      "texto": "que",
+      "inicio": 8.1,
+      "fin": 8.28
+    },
+    {
+      "texto": "sorprendió",
+      "inicio": 8.28,
+      "fin": 8.78
+    },
+    {
+      "texto": "a",
+      "inicio": 8.78,
+      "fin": 8.9
+    },
+    {
+      "texto": "todos.",
+      "inicio": 8.9,
+      "fin": 9.2
+    },
+    {
+      "texto": "En",
+      "inicio": 9.8,
+      "fin": 9.98
+    },
+    {
+      "texto": "pruebas",
+      "inicio": 9.98,
+      "fin": 10.24
+    },
+    {
+      "texto": "científicas,",
+      "inicio": 10.24,
+      "fin": 11.06
+    },
+    {
+      "texto": "estos",
+      "inicio": 11.28,
+      "fin": 11.62
+    },
+    {
+      "texto": "gigantes",
+      "inicio": 11.62,
+      "fin": 12.2
+    },
+    {
+      "texto": "usaron",
+      "inicio": 12.2,
+      "fin": 12.76
+    },
+    {
+      "texto": "espejos",
+      "inicio": 12.76,
+      "fin": 13.24
+    },
+    {
+      "texto": "gigantescos",
+      "inicio": 13.24,
+      "fin": 14.2
+    },
+    {
+      "texto": "de",
+      "inicio": 14.2,
+      "fin": 14.44
+    },
+    {
+      "texto": "hasta",
+      "inicio": 14.44,
+      "fin": 14.62
+    },
+    {
+      "texto": "2",
+      "inicio": 14.62,
+      "fin": 14.98
+    },
+    {
+      "texto": "metros",
+      "inicio": 14.98,
+      "fin": 15.36
+    },
+    {
+      "texto": "para",
+      "inicio": 15.36,
+      "fin": 15.92
+    },
+    {
+      "texto": "inspeccionarse",
+      "inicio": 15.92,
+      "fin": 16.6
+    },
+    {
+      "texto": "el",
+      "inicio": 16.6,
+      "fin": 16.8
+    },
+    {
+      "texto": "cuerpo.",
+      "inicio": 16.8,
+      "fin": 17.12
+    },
+    {
+      "texto": "Se",
+      "inicio": 17.64,
+      "fin": 17.82
+    },
+    {
+      "texto": "tocaban",
+      "inicio": 17.82,
+      "fin": 18.22
+    },
+    {
+      "texto": "marcas",
+      "inicio": 18.22,
+      "fin": 18.6
+    },
+    {
+      "texto": "pintadas",
+      "inicio": 18.6,
+      "fin": 19.1
+    },
+    {
+      "texto": "en",
+      "inicio": 19.1,
+      "fin": 19.32
+    },
+    {
+      "texto": "sus",
+      "inicio": 19.32,
+      "fin": 19.48
+    },
+    {
+      "texto": "frentes",
+      "inicio": 19.48,
+      "fin": 19.94
+    },
+    {
+      "texto": "que",
+      "inicio": 19.94,
+      "fin": 20.12
+    },
+    {
+      "texto": "solo",
+      "inicio": 20.12,
+      "fin": 20.46
+    },
+    {
+      "texto": "podían",
+      "inicio": 20.46,
+      "fin": 20.9
+    },
+    {
+      "texto": "ver",
+      "inicio": 20.9,
+      "fin": 21.1
+    },
+    {
+      "texto": "reflejadas,",
+      "inicio": 21.1,
+      "fin": 21.78
+    },
+    {
+      "texto": "demostrando",
+      "inicio": 22.2,
+      "fin": 22.84
+    },
+    {
+      "texto": "una",
+      "inicio": 22.84,
+      "fin": 23.12
+    },
+    {
+      "texto": "mente",
+      "inicio": 23.12,
+      "fin": 23.54
+    },
+    {
+      "texto": "brillante.",
+      "inicio": 23.54,
+      "fin": 24.12
+    },
+    {
+      "texto": "Lo",
+      "inicio": 24.7,
+      "fin": 24.92
+    },
+    {
+      "texto": "más",
+      "inicio": 24.92,
+      "fin": 25.14
+    },
+    {
+      "texto": "raro",
+      "inicio": 25.14,
+      "fin": 25.54
+    },
+    {
+      "texto": "es",
+      "inicio": 25.54,
+      "fin": 26.04
+    },
+    {
+      "texto": "que",
+      "inicio": 26.04,
+      "fin": 26.16
+    },
+    {
+      "texto": "no",
+      "inicio": 26.16,
+      "fin": 26.28
+    },
+    {
+      "texto": "intentan",
+      "inicio": 26.28,
+      "fin": 26.7
+    },
+    {
+      "texto": "agredir",
+      "inicio": 26.7,
+      "fin": 27.16
+    },
+    {
+      "texto": "a",
+      "inicio": 27.16,
+      "fin": 27.28
+    },
+    {
+      "texto": "su",
+      "inicio": 27.28,
+      "fin": 27.42
+    },
+    {
+      "texto": "reflejo",
+      "inicio": 27.42,
+      "fin": 27.98
+    },
+    {
+      "texto": "ni",
+      "inicio": 27.98,
+      "fin": 28.38
+    },
+    {
+      "texto": "piensan",
+      "inicio": 28.38,
+      "fin": 28.76
+    },
+    {
+      "texto": "que",
+      "inicio": 28.76,
+      "fin": 28.9
+    },
+    {
+      "texto": "es",
+      "inicio": 28.9,
+      "fin": 29.04
+    },
+    {
+      "texto": "otro",
+      "inicio": 29.04,
+      "fin": 29.2
+    },
+    {
+      "texto": "elefante.",
+      "inicio": 29.2,
+      "fin": 29.72
+    },
+    {
+      "texto": "¿Tu",
+      "inicio": 30.14,
+      "fin": 30.38
+    },
+    {
+      "texto": "mascota",
+      "inicio": 30.38,
+      "fin": 30.84
+    },
+    {
+      "texto": "reacciona",
+      "inicio": 30.84,
+      "fin": 31.44
+    },
+    {
+      "texto": "al",
+      "inicio": 31.44,
+      "fin": 31.56
+    },
+    {
+      "texto": "verse",
+      "inicio": 31.56,
+      "fin": 31.74
+    },
+    {
+      "texto": "en",
+      "inicio": 31.74,
+      "fin": 31.9
+    },
+    {
+      "texto": "el",
+      "inicio": 31.9,
+      "fin": 32
+    },
+    {
+      "texto": "espejo?",
+      "inicio": 32,
+      "fin": 32.42
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 32.78,
+      "fin": 33.24
+    },
+    {
+      "texto": "para",
+      "inicio": 33.24,
+      "fin": 33.46
+    },
+    {
+      "texto": "más",
+      "inicio": 33.46,
+      "fin": 33.66
+    },
+    {
+      "texto": "así.",
+      "inicio": 33.66,
+      "fin": 33.94
+    }
+  ],
+  "cortes": [
+    0,
+    3.06,
+    9.680000000000001,
+    17.52,
+    24.58,
+    30.02
+  ],
+  "duracion": 35.54,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 0,
+    "fuente": 2,
+    "subtitulos": 0,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 2
+  }
+}
