@@ -1,0 +1,95 @@
+{
+  "tema": "El colibrí: el único pájaro que vuela hacia atrás",
+  "titulo": "¡El único pájaro que vuela hacia atrás! 🐦✨",
+  "descripcion": "El colibrí es una de las criaturas más impresionantes del planeta. Descubre cómo su increíble metabolismo le permite hacer piruetas únicas en el aire.",
+  "hashtags": [
+    "#colibri",
+    "#animales",
+    "#datoscuriosos",
+    "#naturaleza",
+    "#colombia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Los colibríes vuelan hacia atrás. Y Colombia es su hogar.",
+      "rotulo": "¡VUELAN HACIA ATRÁS! 🐦",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐦"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Son las únicas aves capaces de hacer esto, pero la razón de su superpoder guarda un secreto.",
+      "rotulo": "SUPERPODER ÚNICO ⚡",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Para lograr semejante pirueta, mueven sus alas a una velocidad alucinante de hasta ochenta veces por segundo.",
+      "rotulo": "80 ALETAZOS POR SEG ⚡",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 80,
+        "unidad": "aletazos por segundo"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "[impressed] Eso exige tanta energía que su corazón late mil doscientas veces por minuto, diez veces más rápido que el tuyo.",
+      "rotulo": "",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "Tú",
+        "valorA": 120,
+        "etiquetaB": "Colibrí",
+        "valorB": 1200,
+        "unidad": "latidos/min"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Lo más loco es que para no morir de hambre mientras duermen, entran en un sueño tan profundo que congelan su metabolismo.",
+      "rotulo": "SUEÑO DE SUPERVIVENCIA 💤",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌸"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Has visto alguna vez volar de cerca a un colibrí? Sígueme para más datos así.",
+      "rotulo": "¿VISTE UN COLIBRÍ? 🐦",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐦"
+    }
+  ]
+}

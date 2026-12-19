@@ -1,0 +1,623 @@
+{
+  "guion": {
+    "tema": "El colibrí: el único pájaro que vuela hacia atrás",
+    "titulo": "¡El único pájaro que vuela hacia atrás! 🐦✨",
+    "descripcion": "El colibrí es una de las criaturas más impresionantes del planeta. Descubre cómo su increíble metabolismo le permite hacer piruetas únicas en el aire.",
+    "hashtags": [
+      "#colibri",
+      "#animales",
+      "#datoscuriosos",
+      "#naturaleza",
+      "#colombia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Los colibríes vuelan hacia atrás. Y Colombia es su hogar.",
+        "rotulo": "¡VUELAN HACIA ATRÁS! 🐦",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐦"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Son las únicas aves capaces de hacer esto, pero la razón de su superpoder guarda un secreto.",
+        "rotulo": "SUPERPODER ÚNICO ⚡",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Para lograr semejante pirueta, mueven sus alas a una velocidad alucinante de hasta ochenta veces por segundo.",
+        "rotulo": "80 ALETAZOS POR SEG ⚡",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 80,
+          "unidad": "aletazos por segundo"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "[impressed] Eso exige tanta energía que su corazón late mil doscientas veces por minuto, diez veces más rápido que el tuyo.",
+        "rotulo": "",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "Tú",
+          "valorA": 120,
+          "etiquetaB": "Colibrí",
+          "valorB": 1200,
+          "unidad": "latidos/min"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Lo más loco es que para no morir de hambre mientras duermen, entran en un sueño tan profundo que congelan su metabolismo.",
+        "rotulo": "SUEÑO DE SUPERVIVENCIA 💤",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌸"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Has visto alguna vez volar de cerca a un colibrí? Sígueme para más datos así.",
+        "rotulo": "¿VISTE UN COLIBRÍ? 🐦",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐦"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-19T06-36-15.mp3",
+  "palabras": [
+    {
+      "texto": "Los",
+      "inicio": 0,
+      "fin": 0.26
+    },
+    {
+      "texto": "colibríes",
+      "inicio": 0.26,
+      "fin": 1
+    },
+    {
+      "texto": "vuelan",
+      "inicio": 1,
+      "fin": 1.48
+    },
+    {
+      "texto": "hacia",
+      "inicio": 1.48,
+      "fin": 1.74
+    },
+    {
+      "texto": "atrás.",
+      "inicio": 1.74,
+      "fin": 2.02
+    },
+    {
+      "texto": "Y",
+      "inicio": 2.22,
+      "fin": 2.62
+    },
+    {
+      "texto": "Colombia",
+      "inicio": 2.62,
+      "fin": 3.08
+    },
+    {
+      "texto": "es",
+      "inicio": 3.08,
+      "fin": 3.68
+    },
+    {
+      "texto": "su",
+      "inicio": 3.68,
+      "fin": 3.88
+    },
+    {
+      "texto": "hogar.",
+      "inicio": 3.88,
+      "fin": 4.2
+    },
+    {
+      "texto": "Son",
+      "inicio": 4.86,
+      "fin": 5.2
+    },
+    {
+      "texto": "las",
+      "inicio": 5.2,
+      "fin": 5.36
+    },
+    {
+      "texto": "únicas",
+      "inicio": 5.36,
+      "fin": 5.68
+    },
+    {
+      "texto": "aves",
+      "inicio": 5.68,
+      "fin": 5.98
+    },
+    {
+      "texto": "capaces",
+      "inicio": 5.98,
+      "fin": 6.4
+    },
+    {
+      "texto": "de",
+      "inicio": 6.4,
+      "fin": 6.54
+    },
+    {
+      "texto": "hacer",
+      "inicio": 6.54,
+      "fin": 6.68
+    },
+    {
+      "texto": "esto,",
+      "inicio": 6.68,
+      "fin": 7
+    },
+    {
+      "texto": "pero",
+      "inicio": 7.36,
+      "fin": 7.58
+    },
+    {
+      "texto": "la",
+      "inicio": 7.58,
+      "fin": 7.76
+    },
+    {
+      "texto": "razón",
+      "inicio": 7.76,
+      "fin": 8.1
+    },
+    {
+      "texto": "de",
+      "inicio": 8.1,
+      "fin": 8.26
+    },
+    {
+      "texto": "su",
+      "inicio": 8.26,
+      "fin": 8.38
+    },
+    {
+      "texto": "superpoder",
+      "inicio": 8.38,
+      "fin": 8.96
+    },
+    {
+      "texto": "guarda",
+      "inicio": 8.96,
+      "fin": 9.66
+    },
+    {
+      "texto": "un",
+      "inicio": 9.66,
+      "fin": 9.84
+    },
+    {
+      "texto": "secreto.",
+      "inicio": 9.84,
+      "fin": 10.34
+    },
+    {
+      "texto": "Para",
+      "inicio": 10.82,
+      "fin": 11.06
+    },
+    {
+      "texto": "lograr",
+      "inicio": 11.06,
+      "fin": 11.48
+    },
+    {
+      "texto": "semejante",
+      "inicio": 11.48,
+      "fin": 12.04
+    },
+    {
+      "texto": "pirueta,",
+      "inicio": 12.04,
+      "fin": 12.56
+    },
+    {
+      "texto": "mueven",
+      "inicio": 12.86,
+      "fin": 13.26
+    },
+    {
+      "texto": "sus",
+      "inicio": 13.26,
+      "fin": 13.46
+    },
+    {
+      "texto": "alas",
+      "inicio": 13.46,
+      "fin": 13.86
+    },
+    {
+      "texto": "a",
+      "inicio": 13.86,
+      "fin": 14.06
+    },
+    {
+      "texto": "una",
+      "inicio": 14.06,
+      "fin": 14.2
+    },
+    {
+      "texto": "velocidad",
+      "inicio": 14.2,
+      "fin": 14.62
+    },
+    {
+      "texto": "alucinante",
+      "inicio": 14.62,
+      "fin": 15.74
+    },
+    {
+      "texto": "de",
+      "inicio": 16.02,
+      "fin": 16.2
+    },
+    {
+      "texto": "hasta",
+      "inicio": 16.2,
+      "fin": 16.38
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 16.38,
+      "fin": 16.86
+    },
+    {
+      "texto": "veces",
+      "inicio": 16.86,
+      "fin": 17.3
+    },
+    {
+      "texto": "por",
+      "inicio": 17.3,
+      "fin": 17.56
+    },
+    {
+      "texto": "segundo.",
+      "inicio": 17.56,
+      "fin": 17.94
+    },
+    {
+      "texto": "Eso",
+      "inicio": 18.48,
+      "fin": 18.74
+    },
+    {
+      "texto": "exige",
+      "inicio": 18.74,
+      "fin": 19.1
+    },
+    {
+      "texto": "tanta",
+      "inicio": 19.1,
+      "fin": 19.46
+    },
+    {
+      "texto": "energía",
+      "inicio": 19.46,
+      "fin": 20.02
+    },
+    {
+      "texto": "que",
+      "inicio": 20.02,
+      "fin": 20.48
+    },
+    {
+      "texto": "su",
+      "inicio": 20.48,
+      "fin": 20.64
+    },
+    {
+      "texto": "corazón",
+      "inicio": 20.64,
+      "fin": 20.96
+    },
+    {
+      "texto": "late",
+      "inicio": 20.96,
+      "fin": 21.4
+    },
+    {
+      "texto": "mil",
+      "inicio": 21.4,
+      "fin": 21.799999999999997
+    },
+    {
+      "texto": "doscientas",
+      "inicio": 21.799999999999997,
+      "fin": 22.2
+    },
+    {
+      "texto": "veces",
+      "inicio": 22.2,
+      "fin": 22.7
+    },
+    {
+      "texto": "por",
+      "inicio": 22.7,
+      "fin": 22.96
+    },
+    {
+      "texto": "minuto,",
+      "inicio": 22.96,
+      "fin": 23.4
+    },
+    {
+      "texto": "diez",
+      "inicio": 23.4,
+      "fin": 24.18
+    },
+    {
+      "texto": "veces",
+      "inicio": 24.18,
+      "fin": 24.6
+    },
+    {
+      "texto": "más",
+      "inicio": 24.6,
+      "fin": 25.04
+    },
+    {
+      "texto": "rápido",
+      "inicio": 25.04,
+      "fin": 25.52
+    },
+    {
+      "texto": "que",
+      "inicio": 25.52,
+      "fin": 25.72
+    },
+    {
+      "texto": "el",
+      "inicio": 25.72,
+      "fin": 25.82
+    },
+    {
+      "texto": "tuyo.",
+      "inicio": 25.82,
+      "fin": 26.14
+    },
+    {
+      "texto": "Lo",
+      "inicio": 26.14,
+      "fin": 26.82
+    },
+    {
+      "texto": "más",
+      "inicio": 26.82,
+      "fin": 27.1
+    },
+    {
+      "texto": "loco",
+      "inicio": 27.1,
+      "fin": 27.46
+    },
+    {
+      "texto": "es",
+      "inicio": 27.46,
+      "fin": 27.88
+    },
+    {
+      "texto": "que",
+      "inicio": 27.88,
+      "fin": 28.02
+    },
+    {
+      "texto": "para",
+      "inicio": 28.02,
+      "fin": 28.22
+    },
+    {
+      "texto": "no",
+      "inicio": 28.22,
+      "fin": 28.4
+    },
+    {
+      "texto": "morir",
+      "inicio": 28.4,
+      "fin": 28.72
+    },
+    {
+      "texto": "de",
+      "inicio": 28.72,
+      "fin": 28.84
+    },
+    {
+      "texto": "hambre",
+      "inicio": 28.84,
+      "fin": 29.12
+    },
+    {
+      "texto": "mientras",
+      "inicio": 29.12,
+      "fin": 29.34
+    },
+    {
+      "texto": "duermen,",
+      "inicio": 29.34,
+      "fin": 30.1
+    },
+    {
+      "texto": "entran",
+      "inicio": 30.2,
+      "fin": 30.6
+    },
+    {
+      "texto": "en",
+      "inicio": 30.6,
+      "fin": 30.72
+    },
+    {
+      "texto": "un",
+      "inicio": 30.72,
+      "fin": 30.86
+    },
+    {
+      "texto": "sueño",
+      "inicio": 30.86,
+      "fin": 31.22
+    },
+    {
+      "texto": "tan",
+      "inicio": 31.22,
+      "fin": 31.54
+    },
+    {
+      "texto": "profundo",
+      "inicio": 31.54,
+      "fin": 32.18
+    },
+    {
+      "texto": "que",
+      "inicio": 32.18,
+      "fin": 32.56
+    },
+    {
+      "texto": "congelan",
+      "inicio": 32.56,
+      "fin": 33.22
+    },
+    {
+      "texto": "su",
+      "inicio": 33.22,
+      "fin": 33.34
+    },
+    {
+      "texto": "metabolismo.",
+      "inicio": 33.34,
+      "fin": 33.94
+    },
+    {
+      "texto": "¿Has",
+      "inicio": 34.56,
+      "fin": 34.88
+    },
+    {
+      "texto": "visto",
+      "inicio": 34.88,
+      "fin": 35.1
+    },
+    {
+      "texto": "alguna",
+      "inicio": 35.1,
+      "fin": 35.34
+    },
+    {
+      "texto": "vez",
+      "inicio": 35.34,
+      "fin": 35.64
+    },
+    {
+      "texto": "volar",
+      "inicio": 35.64,
+      "fin": 35.96
+    },
+    {
+      "texto": "de",
+      "inicio": 35.96,
+      "fin": 36.08
+    },
+    {
+      "texto": "cerca",
+      "inicio": 36.08,
+      "fin": 36.34
+    },
+    {
+      "texto": "a",
+      "inicio": 36.34,
+      "fin": 36.52
+    },
+    {
+      "texto": "un",
+      "inicio": 36.52,
+      "fin": 36.6
+    },
+    {
+      "texto": "colibrí?",
+      "inicio": 36.6,
+      "fin": 37.06
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 37.4,
+      "fin": 37.86
+    },
+    {
+      "texto": "para",
+      "inicio": 37.86,
+      "fin": 38.06
+    },
+    {
+      "texto": "más",
+      "inicio": 38.06,
+      "fin": 38.32
+    },
+    {
+      "texto": "datos",
+      "inicio": 38.32,
+      "fin": 38.6
+    },
+    {
+      "texto": "así.",
+      "inicio": 38.6,
+      "fin": 38.9
+    }
+  ],
+  "cortes": [
+    0,
+    4.74,
+    10.700000000000001,
+    18.36,
+    26.02,
+    34.440000000000005
+  ],
+  "duracion": 40.5,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 4,
+    "fuente": 3,
+    "subtitulos": 1,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 0
+  }
+}
