@@ -1,0 +1,571 @@
+{
+  "guion": {
+    "tema": "Por qué sueñas cosas que no tienen ningún sentido",
+    "titulo": "¿Por qué tus sueños no tienen sentido? 🧠",
+    "descripcion": "Cuando duermes, tu cerebro apaga la zona encargada de la lógica y la coherencia. Por eso aceptas los escenarios más absurdos sin sospechar nada hasta que despiertas.",
+    "hashtags": [
+      "#curiosidades",
+      "#sueños",
+      "#cerebro",
+      "#datoscuriosos",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[curious] Tu cerebro apaga la lógica cuando sueñas.",
+        "rotulo": "¿POR QUÉ SUEÑAS RARO? 🧠",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Durante la fase REM, la corteza prefrontal se desconecta. Por eso vuelas o ves vacas moradas sin cuestionarlo... pero hay algo aún más extraño.",
+        "rotulo": "TU CORTEZA DORMIDA 💤",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "En una sola noche puedes tener hasta 6 sueños diferentes, aunque al despertar olvides la mayoría.",
+        "rotulo": "SUEÑOS POR NOCHE 🌙",
+        "entorno": "noche",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 6,
+          "unidad": "sueños"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Mientras duermes, tu mente mezcla tres cosas sin ningún filtro:",
+        "rotulo": "LO QUE MEZCLA TU MENTE 🌀",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [
+          "🧠 Recuerdos del día",
+          "❤️ Emociones guardadas",
+          "🎨 Fantasías absurdas"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Lo más raro es que tu cerebro apaga la lógica, pero activa las emociones al máximo para procesar lo que viviste.",
+        "rotulo": "EMOCIONES AL LÍMITE 🔥",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "💭"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Qué es lo más absurdo que has soñado últimamente? [warmly] Sígueme para más datos.",
+        "rotulo": "¿QUÉ HAS SOÑADO TÚ? 😴",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-20T11-21-28.mp3",
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0,
+      "fin": 0.18
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 0.18,
+      "fin": 0.7
+    },
+    {
+      "texto": "apaga",
+      "inicio": 0.7,
+      "fin": 1.4
+    },
+    {
+      "texto": "la",
+      "inicio": 1.4,
+      "fin": 1.58
+    },
+    {
+      "texto": "lógica",
+      "inicio": 1.58,
+      "fin": 1.98
+    },
+    {
+      "texto": "cuando",
+      "inicio": 1.98,
+      "fin": 2.22
+    },
+    {
+      "texto": "sueñas.",
+      "inicio": 2.22,
+      "fin": 2.64
+    },
+    {
+      "texto": "Durante",
+      "inicio": 3.14,
+      "fin": 3.5
+    },
+    {
+      "texto": "la",
+      "inicio": 3.5,
+      "fin": 3.64
+    },
+    {
+      "texto": "fase",
+      "inicio": 3.64,
+      "fin": 3.88
+    },
+    {
+      "texto": "REM,",
+      "inicio": 3.88,
+      "fin": 4.24
+    },
+    {
+      "texto": "la",
+      "inicio": 4.62,
+      "fin": 4.7
+    },
+    {
+      "texto": "corteza",
+      "inicio": 4.7,
+      "fin": 5.12
+    },
+    {
+      "texto": "prefrontal",
+      "inicio": 5.12,
+      "fin": 5.84
+    },
+    {
+      "texto": "se",
+      "inicio": 5.84,
+      "fin": 6.02
+    },
+    {
+      "texto": "desconecta.",
+      "inicio": 6.02,
+      "fin": 6.74
+    },
+    {
+      "texto": "Por",
+      "inicio": 7.12,
+      "fin": 7.36
+    },
+    {
+      "texto": "eso",
+      "inicio": 7.36,
+      "fin": 7.56
+    },
+    {
+      "texto": "vuelas",
+      "inicio": 7.7,
+      "fin": 8.2
+    },
+    {
+      "texto": "o",
+      "inicio": 8.2,
+      "fin": 8.44
+    },
+    {
+      "texto": "ves",
+      "inicio": 8.44,
+      "fin": 8.64
+    },
+    {
+      "texto": "vacas",
+      "inicio": 8.64,
+      "fin": 8.98
+    },
+    {
+      "texto": "moradas",
+      "inicio": 8.98,
+      "fin": 9.3
+    },
+    {
+      "texto": "sin",
+      "inicio": 9.3,
+      "fin": 9.54
+    },
+    {
+      "texto": "cuestionarlo...",
+      "inicio": 9.54,
+      "fin": 10.12
+    },
+    {
+      "texto": "pero",
+      "inicio": 10.6,
+      "fin": 10.86
+    },
+    {
+      "texto": "hay",
+      "inicio": 10.86,
+      "fin": 11.06
+    },
+    {
+      "texto": "algo",
+      "inicio": 11.06,
+      "fin": 11.32
+    },
+    {
+      "texto": "aún",
+      "inicio": 11.32,
+      "fin": 11.72
+    },
+    {
+      "texto": "más",
+      "inicio": 11.72,
+      "fin": 12.04
+    },
+    {
+      "texto": "extraño.",
+      "inicio": 12.04,
+      "fin": 12.54
+    },
+    {
+      "texto": "En",
+      "inicio": 13.12,
+      "fin": 13.34
+    },
+    {
+      "texto": "una",
+      "inicio": 13.34,
+      "fin": 13.62
+    },
+    {
+      "texto": "sola",
+      "inicio": 13.62,
+      "fin": 13.86
+    },
+    {
+      "texto": "noche",
+      "inicio": 13.86,
+      "fin": 14.22
+    },
+    {
+      "texto": "puedes",
+      "inicio": 14.78,
+      "fin": 14.88
+    },
+    {
+      "texto": "tener",
+      "inicio": 14.88,
+      "fin": 15.2
+    },
+    {
+      "texto": "hasta",
+      "inicio": 15.2,
+      "fin": 15.44
+    },
+    {
+      "texto": "6",
+      "inicio": 15.44,
+      "fin": 15.88
+    },
+    {
+      "texto": "sueños",
+      "inicio": 15.88,
+      "fin": 16.2
+    },
+    {
+      "texto": "diferentes,",
+      "inicio": 16.2,
+      "fin": 16.8
+    },
+    {
+      "texto": "aunque",
+      "inicio": 17.34,
+      "fin": 17.56
+    },
+    {
+      "texto": "al",
+      "inicio": 17.56,
+      "fin": 17.72
+    },
+    {
+      "texto": "despertar",
+      "inicio": 17.72,
+      "fin": 18.2
+    },
+    {
+      "texto": "olvides",
+      "inicio": 18.4,
+      "fin": 18.76
+    },
+    {
+      "texto": "la",
+      "inicio": 18.76,
+      "fin": 18.92
+    },
+    {
+      "texto": "mayoría.",
+      "inicio": 18.92,
+      "fin": 19.24
+    },
+    {
+      "texto": "Mientras",
+      "inicio": 20.06,
+      "fin": 20.5
+    },
+    {
+      "texto": "duermes,",
+      "inicio": 20.5,
+      "fin": 21.08
+    },
+    {
+      "texto": "tu",
+      "inicio": 21.5,
+      "fin": 21.62
+    },
+    {
+      "texto": "mente",
+      "inicio": 21.62,
+      "fin": 21.82
+    },
+    {
+      "texto": "mezcla",
+      "inicio": 21.82,
+      "fin": 22.3
+    },
+    {
+      "texto": "tres",
+      "inicio": 22.3,
+      "fin": 22.66
+    },
+    {
+      "texto": "cosas",
+      "inicio": 22.66,
+      "fin": 23.16
+    },
+    {
+      "texto": "sin",
+      "inicio": 23.16,
+      "fin": 23.48
+    },
+    {
+      "texto": "ningún",
+      "inicio": 23.48,
+      "fin": 23.8
+    },
+    {
+      "texto": "filtro:",
+      "inicio": 23.8,
+      "fin": 24.22
+    },
+    {
+      "texto": "Lo",
+      "inicio": 24.8,
+      "fin": 25
+    },
+    {
+      "texto": "más",
+      "inicio": 25,
+      "fin": 25.24
+    },
+    {
+      "texto": "raro",
+      "inicio": 25.24,
+      "fin": 25.58
+    },
+    {
+      "texto": "es",
+      "inicio": 25.58,
+      "fin": 26.02
+    },
+    {
+      "texto": "que",
+      "inicio": 26.02,
+      "fin": 26.14
+    },
+    {
+      "texto": "tu",
+      "inicio": 26.14,
+      "fin": 26.28
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 26.28,
+      "fin": 26.68
+    },
+    {
+      "texto": "apaga",
+      "inicio": 26.68,
+      "fin": 27.1
+    },
+    {
+      "texto": "la",
+      "inicio": 27.1,
+      "fin": 27.26
+    },
+    {
+      "texto": "lógica,",
+      "inicio": 27.26,
+      "fin": 27.76
+    },
+    {
+      "texto": "pero",
+      "inicio": 27.76,
+      "fin": 28.24
+    },
+    {
+      "texto": "activa",
+      "inicio": 28.24,
+      "fin": 28.7
+    },
+    {
+      "texto": "las",
+      "inicio": 28.7,
+      "fin": 28.82
+    },
+    {
+      "texto": "emociones",
+      "inicio": 28.82,
+      "fin": 29.38
+    },
+    {
+      "texto": "al",
+      "inicio": 29.38,
+      "fin": 29.6
+    },
+    {
+      "texto": "máximo",
+      "inicio": 29.6,
+      "fin": 30.04
+    },
+    {
+      "texto": "para",
+      "inicio": 30.04,
+      "fin": 30.44
+    },
+    {
+      "texto": "procesar",
+      "inicio": 30.44,
+      "fin": 31.04
+    },
+    {
+      "texto": "lo",
+      "inicio": 31.04,
+      "fin": 31.12
+    },
+    {
+      "texto": "que",
+      "inicio": 31.12,
+      "fin": 31.24
+    },
+    {
+      "texto": "viviste.",
+      "inicio": 31.24,
+      "fin": 31.68
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 32.32,
+      "fin": 32.48
+    },
+    {
+      "texto": "es",
+      "inicio": 32.48,
+      "fin": 32.64
+    },
+    {
+      "texto": "lo",
+      "inicio": 32.64,
+      "fin": 32.76
+    },
+    {
+      "texto": "más",
+      "inicio": 32.76,
+      "fin": 32.92
+    },
+    {
+      "texto": "absurdo",
+      "inicio": 32.92,
+      "fin": 33.52
+    },
+    {
+      "texto": "que",
+      "inicio": 33.52,
+      "fin": 33.64
+    },
+    {
+      "texto": "has",
+      "inicio": 33.64,
+      "fin": 33.82
+    },
+    {
+      "texto": "soñado",
+      "inicio": 33.82,
+      "fin": 34.18
+    },
+    {
+      "texto": "últimamente?",
+      "inicio": 34.18,
+      "fin": 34.84
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 35.46,
+      "fin": 35.9
+    },
+    {
+      "texto": "para",
+      "inicio": 35.9,
+      "fin": 36.1
+    },
+    {
+      "texto": "más",
+      "inicio": 36.1,
+      "fin": 36.28
+    },
+    {
+      "texto": "datos.",
+      "inicio": 36.28,
+      "fin": 36.54
+    }
+  ],
+  "cortes": [
+    0,
+    3.02,
+    13,
+    19.939999999999998,
+    24.68,
+    32.2
+  ],
+  "duracion": 38.14,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 2,
+    "fuente": 1,
+    "subtitulos": 2,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 1
+  }
+}
