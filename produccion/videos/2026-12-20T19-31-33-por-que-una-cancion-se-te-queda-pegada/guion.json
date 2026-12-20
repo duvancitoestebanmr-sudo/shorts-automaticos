@@ -1,0 +1,88 @@
+{
+  "tema": "Por qué una canción se te queda pegada",
+  "titulo": "Por qué una canción se te queda pegada en la mente 🎵",
+  "descripcion": "Ese coro que repites todo el día tiene una explicación científica muy clara. Tu cerebro entra en un bucle involuntario por una razón fascinante. Descubre el truco definitivo para apagarlo.",
+  "hashtags": [
+    "#curiosidades",
+    "#cienciadivertida",
+    "#datoscuriosos",
+    "#cerebro"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Esa canción que no paras de repetir tiene explicación.",
+      "rotulo": "ESA CANCIÓN EN TU CABEZA 🎵",
+      "entorno": "cerebro",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🎵"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] La ciencia la llama gusano musical. Ocurre cuando tu mente divaga y busca algo con qué entretenerse.",
+      "rotulo": "EL GUSANO MUSICAL 🧠",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Suele atrapar melodías con ritmos rápidos y pegajosos, repitiendo en bucle un fragmento de apenas:",
+      "rotulo": "DURACIÓN DEL BUCLE ⏱️",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 20,
+        "unidad": "segundos"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Lo curioso es que tu cerebro odia los ciclos abiertos: cree que la canción quedó incompleta y por eso insiste.",
+      "rotulo": "UN CICLO INCOMPLETO 🔄",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] El truco para sacarla no es ignorarla, sino escucharla entera hasta el último acorde para darle un cierre real.",
+      "rotulo": "CÓMO SACARLA DE TU MENTE 🎧",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Qué canción tienes pegada ahora mismo? Sígueme para más así.",
+      "rotulo": "¿CUÁL TRAES HOY? 🤔",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🎵"
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "guion": {
+    "tema": "Por qué una canción se te queda pegada",
+    "titulo": "Por qué una canción se te queda pegada en la mente 🎵",
+    "descripcion": "Ese coro que repites todo el día tiene una explicación científica muy clara. Tu cerebro entra en un bucle involuntario por una razón fascinante. Descubre el truco definitivo para apagarlo.",
+    "hashtags": [
+      "#curiosidades",
+      "#cienciadivertida",
+      "#datoscuriosos",
+      "#cerebro"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Esa canción que no paras de repetir tiene explicación.",
+        "rotulo": "ESA CANCIÓN EN TU CABEZA 🎵",
+        "entorno": "cerebro",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎵"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] La ciencia la llama gusano musical. Ocurre cuando tu mente divaga y busca algo con qué entretenerse.",
+        "rotulo": "EL GUSANO MUSICAL 🧠",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Suele atrapar melodías con ritmos rápidos y pegajosos, repitiendo en bucle un fragmento de apenas:",
+        "rotulo": "DURACIÓN DEL BUCLE ⏱️",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 20,
+          "unidad": "segundos"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Lo curioso es que tu cerebro odia los ciclos abiertos: cree que la canción quedó incompleta y por eso insiste.",
+        "rotulo": "UN CICLO INCOMPLETO 🔄",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] El truco para sacarla no es ignorarla, sino escucharla entera hasta el último acorde para darle un cierre real.",
+        "rotulo": "CÓMO SACARLA DE TU MENTE 🎧",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Qué canción tienes pegada ahora mismo? Sígueme para más así.",
+        "rotulo": "¿CUÁL TRAES HOY? 🤔",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎵"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-20T19-31-33.mp3",
+  "palabras": [
+    {
+      "texto": "Esa",
+      "inicio": 0,
+      "fin": 0.54
+    },
+    {
+      "texto": "canción",
+      "inicio": 0.54,
+      "fin": 0.94
+    },
+    {
+      "texto": "que",
+      "inicio": 0.94,
+      "fin": 1.18
+    },
+    {
+      "texto": "no",
+      "inicio": 1.18,
+      "fin": 1.5
+    },
+    {
+      "texto": "paras",
+      "inicio": 1.5,
+      "fin": 1.82
+    },
+    {
+      "texto": "de",
+      "inicio": 1.82,
+      "fin": 2
+    },
+    {
+      "texto": "repetir",
+      "inicio": 2,
+      "fin": 2.56
+    },
+    {
+      "texto": "tiene",
+      "inicio": 2.56,
+      "fin": 2.96
+    },
+    {
+      "texto": "explicación.",
+      "inicio": 2.96,
+      "fin": 3.68
+    },
+    {
+      "texto": "La",
+      "inicio": 4.18,
+      "fin": 4.38
+    },
+    {
+      "texto": "ciencia",
+      "inicio": 4.38,
+      "fin": 4.78
+    },
+    {
+      "texto": "la",
+      "inicio": 4.78,
+      "fin": 5.14
+    },
+    {
+      "texto": "llama",
+      "inicio": 5.14,
+      "fin": 5.36
+    },
+    {
+      "texto": "gusano",
+      "inicio": 5.36,
+      "fin": 6
+    },
+    {
+      "texto": "musical.",
+      "inicio": 6,
+      "fin": 6.42
+    },
+    {
+      "texto": "Ocurre",
+      "inicio": 7.04,
+      "fin": 7.58
+    },
+    {
+      "texto": "cuando",
+      "inicio": 7.58,
+      "fin": 7.78
+    },
+    {
+      "texto": "tu",
+      "inicio": 7.78,
+      "fin": 8.02
+    },
+    {
+      "texto": "mente",
+      "inicio": 8.02,
+      "fin": 8.24
+    },
+    {
+      "texto": "divaga",
+      "inicio": 8.24,
+      "fin": 8.82
+    },
+    {
+      "texto": "y",
+      "inicio": 8.82,
+      "fin": 9.16
+    },
+    {
+      "texto": "busca",
+      "inicio": 9.16,
+      "fin": 9.4
+    },
+    {
+      "texto": "algo",
+      "inicio": 9.4,
+      "fin": 9.7
+    },
+    {
+      "texto": "con",
+      "inicio": 9.7,
+      "fin": 9.94
+    },
+    {
+      "texto": "qué",
+      "inicio": 9.94,
+      "fin": 10.14
+    },
+    {
+      "texto": "entretenerse.",
+      "inicio": 10.14,
+      "fin": 10.82
+    },
+    {
+      "texto": "Suele",
+      "inicio": 11.3,
+      "fin": 11.62
+    },
+    {
+      "texto": "atrapar",
+      "inicio": 11.62,
+      "fin": 12
+    },
+    {
+      "texto": "melodías",
+      "inicio": 12,
+      "fin": 12.44
+    },
+    {
+      "texto": "con",
+      "inicio": 12.44,
+      "fin": 12.66
+    },
+    {
+      "texto": "ritmos",
+      "inicio": 12.66,
+      "fin": 13
+    },
+    {
+      "texto": "rápidos",
+      "inicio": 13,
+      "fin": 13.62
+    },
+    {
+      "texto": "y",
+      "inicio": 13.62,
+      "fin": 13.9
+    },
+    {
+      "texto": "pegajosos,",
+      "inicio": 13.9,
+      "fin": 14.46
+    },
+    {
+      "texto": "repitiendo",
+      "inicio": 14.88,
+      "fin": 15.52
+    },
+    {
+      "texto": "en",
+      "inicio": 15.52,
+      "fin": 15.68
+    },
+    {
+      "texto": "bucle",
+      "inicio": 15.68,
+      "fin": 15.98
+    },
+    {
+      "texto": "un",
+      "inicio": 15.98,
+      "fin": 16.1
+    },
+    {
+      "texto": "fragmento",
+      "inicio": 16.1,
+      "fin": 16.6
+    },
+    {
+      "texto": "de",
+      "inicio": 16.6,
+      "fin": 16.68
+    },
+    {
+      "texto": "apenas:",
+      "inicio": 16.68,
+      "fin": 16.96
+    },
+    {
+      "texto": "Lo",
+      "inicio": 17.64,
+      "fin": 17.84
+    },
+    {
+      "texto": "curioso",
+      "inicio": 17.84,
+      "fin": 18.38
+    },
+    {
+      "texto": "es",
+      "inicio": 18.38,
+      "fin": 18.8
+    },
+    {
+      "texto": "que",
+      "inicio": 18.8,
+      "fin": 18.92
+    },
+    {
+      "texto": "tu",
+      "inicio": 18.92,
+      "fin": 19.04
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 19.04,
+      "fin": 19.44
+    },
+    {
+      "texto": "odia",
+      "inicio": 19.44,
+      "fin": 19.88
+    },
+    {
+      "texto": "los",
+      "inicio": 19.88,
+      "fin": 20.06
+    },
+    {
+      "texto": "ciclos",
+      "inicio": 20.06,
+      "fin": 20.34
+    },
+    {
+      "texto": "abiertos:",
+      "inicio": 20.34,
+      "fin": 20.94
+    },
+    {
+      "texto": "cree",
+      "inicio": 21.28,
+      "fin": 21.52
+    },
+    {
+      "texto": "que",
+      "inicio": 21.52,
+      "fin": 21.66
+    },
+    {
+      "texto": "la",
+      "inicio": 21.66,
+      "fin": 21.78
+    },
+    {
+      "texto": "canción",
+      "inicio": 21.78,
+      "fin": 22.06
+    },
+    {
+      "texto": "quedó",
+      "inicio": 22.06,
+      "fin": 22.34
+    },
+    {
+      "texto": "incompleta",
+      "inicio": 22.34,
+      "fin": 22.96
+    },
+    {
+      "texto": "y",
+      "inicio": 22.96,
+      "fin": 23.48
+    },
+    {
+      "texto": "por",
+      "inicio": 23.48,
+      "fin": 23.7
+    },
+    {
+      "texto": "eso",
+      "inicio": 23.7,
+      "fin": 23.9
+    },
+    {
+      "texto": "insiste.",
+      "inicio": 23.9,
+      "fin": 24.4
+    },
+    {
+      "texto": "El",
+      "inicio": 24.92,
+      "fin": 25.2
+    },
+    {
+      "texto": "truco",
+      "inicio": 25.2,
+      "fin": 25.46
+    },
+    {
+      "texto": "para",
+      "inicio": 25.46,
+      "fin": 25.68
+    },
+    {
+      "texto": "sacarla",
+      "inicio": 25.68,
+      "fin": 26.16
+    },
+    {
+      "texto": "no",
+      "inicio": 26.16,
+      "fin": 26.56
+    },
+    {
+      "texto": "es",
+      "inicio": 26.56,
+      "fin": 26.74
+    },
+    {
+      "texto": "ignorarla,",
+      "inicio": 26.74,
+      "fin": 27.34
+    },
+    {
+      "texto": "sino",
+      "inicio": 27.34,
+      "fin": 27.88
+    },
+    {
+      "texto": "escucharla",
+      "inicio": 27.88,
+      "fin": 28.46
+    },
+    {
+      "texto": "entera",
+      "inicio": 28.46,
+      "fin": 29
+    },
+    {
+      "texto": "hasta",
+      "inicio": 29,
+      "fin": 29.34
+    },
+    {
+      "texto": "el",
+      "inicio": 29.34,
+      "fin": 29.52
+    },
+    {
+      "texto": "último",
+      "inicio": 29.52,
+      "fin": 29.76
+    },
+    {
+      "texto": "acorde",
+      "inicio": 29.76,
+      "fin": 30.24
+    },
+    {
+      "texto": "para",
+      "inicio": 30.5,
+      "fin": 30.74
+    },
+    {
+      "texto": "darle",
+      "inicio": 30.74,
+      "fin": 31.04
+    },
+    {
+      "texto": "un",
+      "inicio": 31.04,
+      "fin": 31.18
+    },
+    {
+      "texto": "cierre",
+      "inicio": 31.18,
+      "fin": 31.52
+    },
+    {
+      "texto": "real.",
+      "inicio": 31.52,
+      "fin": 31.76
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 32.42,
+      "fin": 32.52
+    },
+    {
+      "texto": "canción",
+      "inicio": 32.52,
+      "fin": 32.84
+    },
+    {
+      "texto": "tienes",
+      "inicio": 32.84,
+      "fin": 33.14
+    },
+    {
+      "texto": "pegada",
+      "inicio": 33.14,
+      "fin": 33.52
+    },
+    {
+      "texto": "ahora",
+      "inicio": 33.52,
+      "fin": 33.64
+    },
+    {
+      "texto": "mismo?",
+      "inicio": 33.64,
+      "fin": 33.94
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 34.36,
+      "fin": 34.84
+    },
+    {
+      "texto": "para",
+      "inicio": 34.84,
+      "fin": 35.1
+    },
+    {
+      "texto": "más",
+      "inicio": 35.1,
+      "fin": 35.34
+    },
+    {
+      "texto": "así.",
+      "inicio": 35.34,
+      "fin": 35.62
+    }
+  ],
+  "cortes": [
+    0,
+    4.06,
+    11.180000000000001,
+    17.52,
+    24.8,
+    32.300000000000004
+  ],
+  "duracion": 37.22,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 3,
+    "fuente": 3,
+    "subtitulos": 0,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 2
+  }
+}
