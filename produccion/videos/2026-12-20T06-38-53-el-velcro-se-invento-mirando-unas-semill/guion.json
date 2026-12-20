@@ -1,0 +1,77 @@
+{
+  "tema": "El velcro se inventó mirando unas semillas pegadas a la ropa",
+  "titulo": "El velcro se inventó gracias a un perro 🐕",
+  "descripcion": "En 1941, el ingeniero George de Mestral paseaba con su perro y notó semillas de bardana pegadas a su pelaje. Al mirarlas al microscopio descubrió diminutos ganchos que dieron origen al velcro, un invento que años después adoptaría la mismísima NASA.",
+  "hashtags": [
+    "#curiosidades",
+    "#perros",
+    "#datoscuriosos",
+    "#inventos",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[curious] El velcro se inventó gracias a un perro.",
+      "rotulo": "EL ORIGEN DEL VELCRO 🐕",
+      "entorno": "parque",
+      "personaje": "perro",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Al volver del bosque, su pelaje venía repleto de semillas, pero hay un lugar increíble donde este invento triunfó.",
+      "rotulo": "SEMILLAS PEGADAS 🌿",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Bajo el microscopio descubrió ganchitos perfectos. Le tomó diez años copiar a la naturaleza para fabricar dos cintas adherentes.",
+      "rotulo": "AÑOS DE DISEÑO 🔬",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 10,
+        "unidad": "años de diseño"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Y ese gran lugar fue el espacio: la NASA lo adoptó en trajes lunares para que nada saliera flotando.",
+      "rotulo": "LLEGÓ AL ESPACIO 🚀",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🚀"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Tu perro ha regresado del parque lleno de estas semillas? Sígueme para más curiosidades así.",
+      "rotulo": "¿TE HA PASADO? 🐾",
+      "entorno": "calle",
+      "personaje": "perro",
+      "accion": "olfatear",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}

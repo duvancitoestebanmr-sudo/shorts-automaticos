@@ -1,0 +1,499 @@
+{
+  "guion": {
+    "tema": "El velcro se inventó mirando unas semillas pegadas a la ropa",
+    "titulo": "El velcro se inventó gracias a un perro 🐕",
+    "descripcion": "En 1941, el ingeniero George de Mestral paseaba con su perro y notó semillas de bardana pegadas a su pelaje. Al mirarlas al microscopio descubrió diminutos ganchos que dieron origen al velcro, un invento que años después adoptaría la mismísima NASA.",
+    "hashtags": [
+      "#curiosidades",
+      "#perros",
+      "#datoscuriosos",
+      "#inventos",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[curious] El velcro se inventó gracias a un perro.",
+        "rotulo": "EL ORIGEN DEL VELCRO 🐕",
+        "entorno": "parque",
+        "personaje": "perro",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Al volver del bosque, su pelaje venía repleto de semillas, pero hay un lugar increíble donde este invento triunfó.",
+        "rotulo": "SEMILLAS PEGADAS 🌿",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Bajo el microscopio descubrió ganchitos perfectos. Le tomó diez años copiar a la naturaleza para fabricar dos cintas adherentes.",
+        "rotulo": "AÑOS DE DISEÑO 🔬",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 10,
+          "unidad": "años de diseño"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Y ese gran lugar fue el espacio: la NASA lo adoptó en trajes lunares para que nada saliera flotando.",
+        "rotulo": "LLEGÓ AL ESPACIO 🚀",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🚀"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tu perro ha regresado del parque lleno de estas semillas? Sígueme para más curiosidades así.",
+        "rotulo": "¿TE HA PASADO? 🐾",
+        "entorno": "calle",
+        "personaje": "perro",
+        "accion": "olfatear",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-20T06-38-53.mp3",
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0,
+      "fin": 0.36
+    },
+    {
+      "texto": "velcro",
+      "inicio": 0.36,
+      "fin": 0.8
+    },
+    {
+      "texto": "se",
+      "inicio": 0.8,
+      "fin": 1
+    },
+    {
+      "texto": "inventó",
+      "inicio": 1,
+      "fin": 1.44
+    },
+    {
+      "texto": "gracias",
+      "inicio": 1.44,
+      "fin": 1.84
+    },
+    {
+      "texto": "a",
+      "inicio": 1.84,
+      "fin": 2.06
+    },
+    {
+      "texto": "un",
+      "inicio": 2.06,
+      "fin": 2.16
+    },
+    {
+      "texto": "perro.",
+      "inicio": 2.16,
+      "fin": 2.48
+    },
+    {
+      "texto": "Al",
+      "inicio": 2.8,
+      "fin": 3.02
+    },
+    {
+      "texto": "volver",
+      "inicio": 3.02,
+      "fin": 3.28
+    },
+    {
+      "texto": "del",
+      "inicio": 3.28,
+      "fin": 3.5
+    },
+    {
+      "texto": "bosque,",
+      "inicio": 3.5,
+      "fin": 3.88
+    },
+    {
+      "texto": "su",
+      "inicio": 4.16,
+      "fin": 4.2
+    },
+    {
+      "texto": "pelaje",
+      "inicio": 4.2,
+      "fin": 4.5
+    },
+    {
+      "texto": "venía",
+      "inicio": 4.5,
+      "fin": 4.88
+    },
+    {
+      "texto": "repleto",
+      "inicio": 4.88,
+      "fin": 5.56
+    },
+    {
+      "texto": "de",
+      "inicio": 5.56,
+      "fin": 5.7
+    },
+    {
+      "texto": "semillas,",
+      "inicio": 5.7,
+      "fin": 6.1
+    },
+    {
+      "texto": "pero",
+      "inicio": 6.56,
+      "fin": 6.76
+    },
+    {
+      "texto": "hay",
+      "inicio": 6.76,
+      "fin": 6.9
+    },
+    {
+      "texto": "un",
+      "inicio": 6.9,
+      "fin": 7.02
+    },
+    {
+      "texto": "lugar",
+      "inicio": 7.02,
+      "fin": 7.22
+    },
+    {
+      "texto": "increíble",
+      "inicio": 7.22,
+      "fin": 7.92
+    },
+    {
+      "texto": "donde",
+      "inicio": 7.92,
+      "fin": 8.1
+    },
+    {
+      "texto": "este",
+      "inicio": 8.1,
+      "fin": 8.46
+    },
+    {
+      "texto": "invento",
+      "inicio": 8.46,
+      "fin": 8.86
+    },
+    {
+      "texto": "triunfó.",
+      "inicio": 8.86,
+      "fin": 9.22
+    },
+    {
+      "texto": "Bajo",
+      "inicio": 9.7,
+      "fin": 10
+    },
+    {
+      "texto": "el",
+      "inicio": 10,
+      "fin": 10.12
+    },
+    {
+      "texto": "microscopio",
+      "inicio": 10.12,
+      "fin": 10.82
+    },
+    {
+      "texto": "descubrió",
+      "inicio": 10.82,
+      "fin": 11.46
+    },
+    {
+      "texto": "ganchitos",
+      "inicio": 11.46,
+      "fin": 12.14
+    },
+    {
+      "texto": "perfectos.",
+      "inicio": 12.14,
+      "fin": 12.8
+    },
+    {
+      "texto": "Le",
+      "inicio": 13.22,
+      "fin": 13.4
+    },
+    {
+      "texto": "tomó",
+      "inicio": 13.4,
+      "fin": 13.7
+    },
+    {
+      "texto": "diez",
+      "inicio": 13.7,
+      "fin": 14.02
+    },
+    {
+      "texto": "años",
+      "inicio": 14.02,
+      "fin": 14.46
+    },
+    {
+      "texto": "copiar",
+      "inicio": 14.46,
+      "fin": 14.84
+    },
+    {
+      "texto": "a",
+      "inicio": 14.84,
+      "fin": 14.94
+    },
+    {
+      "texto": "la",
+      "inicio": 14.94,
+      "fin": 15.06
+    },
+    {
+      "texto": "naturaleza",
+      "inicio": 15.06,
+      "fin": 15.68
+    },
+    {
+      "texto": "para",
+      "inicio": 15.68,
+      "fin": 15.96
+    },
+    {
+      "texto": "fabricar",
+      "inicio": 15.96,
+      "fin": 16.48
+    },
+    {
+      "texto": "dos",
+      "inicio": 16.48,
+      "fin": 16.78
+    },
+    {
+      "texto": "cintas",
+      "inicio": 16.78,
+      "fin": 17.16
+    },
+    {
+      "texto": "adherentes.",
+      "inicio": 17.16,
+      "fin": 17.64
+    },
+    {
+      "texto": "Y",
+      "inicio": 18.32,
+      "fin": 18.5
+    },
+    {
+      "texto": "ese",
+      "inicio": 18.5,
+      "fin": 18.72
+    },
+    {
+      "texto": "gran",
+      "inicio": 18.72,
+      "fin": 18.94
+    },
+    {
+      "texto": "lugar",
+      "inicio": 18.94,
+      "fin": 19.24
+    },
+    {
+      "texto": "fue",
+      "inicio": 19.24,
+      "fin": 19.54
+    },
+    {
+      "texto": "el",
+      "inicio": 19.54,
+      "fin": 19.66
+    },
+    {
+      "texto": "espacio:",
+      "inicio": 19.66,
+      "fin": 19.96
+    },
+    {
+      "texto": "la",
+      "inicio": 20.6,
+      "fin": 20.78
+    },
+    {
+      "texto": "NASA",
+      "inicio": 20.78,
+      "fin": 21.08
+    },
+    {
+      "texto": "lo",
+      "inicio": 21.08,
+      "fin": 21.28
+    },
+    {
+      "texto": "adoptó",
+      "inicio": 21.28,
+      "fin": 21.66
+    },
+    {
+      "texto": "en",
+      "inicio": 21.66,
+      "fin": 21.8
+    },
+    {
+      "texto": "trajes",
+      "inicio": 21.8,
+      "fin": 22.08
+    },
+    {
+      "texto": "lunares",
+      "inicio": 22.08,
+      "fin": 22.56
+    },
+    {
+      "texto": "para",
+      "inicio": 22.56,
+      "fin": 22.8
+    },
+    {
+      "texto": "que",
+      "inicio": 22.8,
+      "fin": 22.98
+    },
+    {
+      "texto": "nada",
+      "inicio": 22.98,
+      "fin": 23.32
+    },
+    {
+      "texto": "saliera",
+      "inicio": 23.32,
+      "fin": 23.7
+    },
+    {
+      "texto": "flotando.",
+      "inicio": 23.7,
+      "fin": 24.2
+    },
+    {
+      "texto": "¿Tu",
+      "inicio": 24.2,
+      "fin": 25.04
+    },
+    {
+      "texto": "perro",
+      "inicio": 25.04,
+      "fin": 25.34
+    },
+    {
+      "texto": "ha",
+      "inicio": 25.34,
+      "fin": 25.4
+    },
+    {
+      "texto": "regresado",
+      "inicio": 25.4,
+      "fin": 25.9
+    },
+    {
+      "texto": "del",
+      "inicio": 25.9,
+      "fin": 26.08
+    },
+    {
+      "texto": "parque",
+      "inicio": 26.08,
+      "fin": 26.42
+    },
+    {
+      "texto": "lleno",
+      "inicio": 26.42,
+      "fin": 26.8
+    },
+    {
+      "texto": "de",
+      "inicio": 26.8,
+      "fin": 26.92
+    },
+    {
+      "texto": "estas",
+      "inicio": 26.92,
+      "fin": 27.12
+    },
+    {
+      "texto": "semillas?",
+      "inicio": 27.12,
+      "fin": 27.54
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 27.94,
+      "fin": 28.48
+    },
+    {
+      "texto": "para",
+      "inicio": 28.48,
+      "fin": 28.72
+    },
+    {
+      "texto": "más",
+      "inicio": 28.72,
+      "fin": 28.98
+    },
+    {
+      "texto": "curiosidades",
+      "inicio": 28.98,
+      "fin": 29.62
+    },
+    {
+      "texto": "así.",
+      "inicio": 29.62,
+      "fin": 29.86
+    }
+  ],
+  "cortes": [
+    0,
+    2.6799999999999997,
+    9.58,
+    18.2,
+    24.08
+  ],
+  "duracion": 31.46,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 1,
+    "fuente": 4,
+    "subtitulos": 1,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 0
+  }
+}
