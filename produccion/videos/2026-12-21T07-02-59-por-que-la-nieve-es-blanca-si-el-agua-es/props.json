@@ -1,0 +1,532 @@
+{
+  "guion": {
+    "tema": "Por qué la nieve es blanca si el agua es transparente",
+    "titulo": "Por qué la nieve es blanca si el agua es transparente ❄️",
+    "descripcion": "El agua y el hielo son transparentes, pero la nieve luce blanca por la forma en que sus cristales dispersan la luz. Cada rayo de luz rebota en tantas direcciones que todos los colores se mezclan en blanco.",
+    "hashtags": [
+      "#curiosidades",
+      "#ciencia",
+      "#nieve",
+      "#datoscuriosos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Agua y hielo son transparentes. La nieve no.",
+        "rotulo": "¿POR QUÉ ES BLANCA? ❄️",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "❄️"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Todo cambia cuando el agua se convierte en millones de cristales microscópicos con formas distintas.",
+        "rotulo": "CRISTALES MICROSCÓPICOS 🧊",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Un solo copo puede contener hasta cien cristales diminutos que atrapan el aire.",
+        "rotulo": "LUZ ATRAPADA EN EL COPO 💡",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 100,
+          "unidad": "cristales"
+        },
+        "emoji": "❄️"
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "El hielo transparente deja pasar la luz, pero la nieve refleja hasta noventa y cinco por ciento.",
+        "rotulo": "",
+        "entorno": "parque",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "🧊 Hielo transparente",
+          "valorA": 100,
+          "etiquetaB": "❄️ Nieve reflejada",
+          "valorB": 95,
+          "unidad": "% de luz"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Al rebotar en tantas superficies, todos los colores de la luz se mezclan en blanco puro.",
+        "rotulo": "EL TRUCO DE LA LUZ ☀️",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "☀️"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Te imaginabas que la nieve era solo un espejo gigante? Sígueme para más así.",
+        "rotulo": "¿UN ESPEJO GIGANTE? ❄️",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-21T07-02-59.mp3",
+  "palabras": [
+    {
+      "texto": "Agua",
+      "inicio": 0,
+      "fin": 0.6
+    },
+    {
+      "texto": "y",
+      "inicio": 0.6,
+      "fin": 0.86
+    },
+    {
+      "texto": "hielo",
+      "inicio": 0.86,
+      "fin": 1.2
+    },
+    {
+      "texto": "son",
+      "inicio": 1.2,
+      "fin": 1.46
+    },
+    {
+      "texto": "transparentes.",
+      "inicio": 1.46,
+      "fin": 2.32
+    },
+    {
+      "texto": "La",
+      "inicio": 2.56,
+      "fin": 2.8
+    },
+    {
+      "texto": "nieve",
+      "inicio": 2.8,
+      "fin": 3.18
+    },
+    {
+      "texto": "no.",
+      "inicio": 3.18,
+      "fin": 3.52
+    },
+    {
+      "texto": "Todo",
+      "inicio": 4.02,
+      "fin": 4.24
+    },
+    {
+      "texto": "cambia",
+      "inicio": 4.24,
+      "fin": 4.8
+    },
+    {
+      "texto": "cuando",
+      "inicio": 4.8,
+      "fin": 5.04
+    },
+    {
+      "texto": "el",
+      "inicio": 5.04,
+      "fin": 5.26
+    },
+    {
+      "texto": "agua",
+      "inicio": 5.26,
+      "fin": 5.44
+    },
+    {
+      "texto": "se",
+      "inicio": 5.44,
+      "fin": 5.62
+    },
+    {
+      "texto": "convierte",
+      "inicio": 5.62,
+      "fin": 6.08
+    },
+    {
+      "texto": "en",
+      "inicio": 6.08,
+      "fin": 6.32
+    },
+    {
+      "texto": "millones",
+      "inicio": 6.32,
+      "fin": 6.8
+    },
+    {
+      "texto": "de",
+      "inicio": 6.8,
+      "fin": 7.16
+    },
+    {
+      "texto": "cristales",
+      "inicio": 7.16,
+      "fin": 7.58
+    },
+    {
+      "texto": "microscópicos",
+      "inicio": 7.58,
+      "fin": 8.48
+    },
+    {
+      "texto": "con",
+      "inicio": 8.48,
+      "fin": 8.82
+    },
+    {
+      "texto": "formas",
+      "inicio": 8.82,
+      "fin": 9.12
+    },
+    {
+      "texto": "distintas.",
+      "inicio": 9.12,
+      "fin": 9.78
+    },
+    {
+      "texto": "Un",
+      "inicio": 10.22,
+      "fin": 10.44
+    },
+    {
+      "texto": "solo",
+      "inicio": 10.44,
+      "fin": 10.68
+    },
+    {
+      "texto": "copo",
+      "inicio": 10.68,
+      "fin": 11.12
+    },
+    {
+      "texto": "puede",
+      "inicio": 11.12,
+      "fin": 11.42
+    },
+    {
+      "texto": "contener",
+      "inicio": 11.42,
+      "fin": 11.92
+    },
+    {
+      "texto": "hasta",
+      "inicio": 11.92,
+      "fin": 12.2
+    },
+    {
+      "texto": "cien",
+      "inicio": 12.2,
+      "fin": 12.6
+    },
+    {
+      "texto": "cristales",
+      "inicio": 12.6,
+      "fin": 13.18
+    },
+    {
+      "texto": "diminutos",
+      "inicio": 13.18,
+      "fin": 13.76
+    },
+    {
+      "texto": "que",
+      "inicio": 13.76,
+      "fin": 14
+    },
+    {
+      "texto": "atrapan",
+      "inicio": 14,
+      "fin": 14.44
+    },
+    {
+      "texto": "el",
+      "inicio": 14.44,
+      "fin": 14.56
+    },
+    {
+      "texto": "aire.",
+      "inicio": 14.56,
+      "fin": 14.74
+    },
+    {
+      "texto": "El",
+      "inicio": 15.42,
+      "fin": 15.64
+    },
+    {
+      "texto": "hielo",
+      "inicio": 15.64,
+      "fin": 15.94
+    },
+    {
+      "texto": "transparente",
+      "inicio": 15.94,
+      "fin": 16.72
+    },
+    {
+      "texto": "deja",
+      "inicio": 16.72,
+      "fin": 17.02
+    },
+    {
+      "texto": "pasar",
+      "inicio": 17.02,
+      "fin": 17.32
+    },
+    {
+      "texto": "la",
+      "inicio": 17.32,
+      "fin": 17.54
+    },
+    {
+      "texto": "luz,",
+      "inicio": 17.54,
+      "fin": 17.76
+    },
+    {
+      "texto": "pero",
+      "inicio": 18.12,
+      "fin": 18.3
+    },
+    {
+      "texto": "la",
+      "inicio": 18.3,
+      "fin": 18.48
+    },
+    {
+      "texto": "nieve",
+      "inicio": 18.48,
+      "fin": 18.84
+    },
+    {
+      "texto": "refleja",
+      "inicio": 18.84,
+      "fin": 19.46
+    },
+    {
+      "texto": "hasta",
+      "inicio": 19.46,
+      "fin": 19.7
+    },
+    {
+      "texto": "noventa",
+      "inicio": 19.7,
+      "fin": 19.983333333333334
+    },
+    {
+      "texto": "y",
+      "inicio": 19.983333333333334,
+      "fin": 20.266666666666666
+    },
+    {
+      "texto": "cinco",
+      "inicio": 20.266666666666666,
+      "fin": 20.549999999999997
+    },
+    {
+      "texto": "por",
+      "inicio": 20.549999999999997,
+      "fin": 20.833333333333332
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 20.833333333333332,
+      "fin": 21.116666666666667
+    },
+    {
+      "texto": "Al",
+      "inicio": 21.4,
+      "fin": 21.88
+    },
+    {
+      "texto": "rebotar",
+      "inicio": 21.88,
+      "fin": 22.48
+    },
+    {
+      "texto": "en",
+      "inicio": 22.48,
+      "fin": 22.64
+    },
+    {
+      "texto": "tantas",
+      "inicio": 22.64,
+      "fin": 23.02
+    },
+    {
+      "texto": "superficies,",
+      "inicio": 23.02,
+      "fin": 24.08
+    },
+    {
+      "texto": "todos",
+      "inicio": 24.08,
+      "fin": 24.28
+    },
+    {
+      "texto": "los",
+      "inicio": 24.28,
+      "fin": 24.58
+    },
+    {
+      "texto": "colores",
+      "inicio": 24.58,
+      "fin": 24.96
+    },
+    {
+      "texto": "de",
+      "inicio": 24.96,
+      "fin": 25.1
+    },
+    {
+      "texto": "la",
+      "inicio": 25.1,
+      "fin": 25.2
+    },
+    {
+      "texto": "luz",
+      "inicio": 25.2,
+      "fin": 25.42
+    },
+    {
+      "texto": "se",
+      "inicio": 25.42,
+      "fin": 25.66
+    },
+    {
+      "texto": "mezclan",
+      "inicio": 25.66,
+      "fin": 26.14
+    },
+    {
+      "texto": "en",
+      "inicio": 26.14,
+      "fin": 26.3
+    },
+    {
+      "texto": "blanco",
+      "inicio": 26.3,
+      "fin": 26.58
+    },
+    {
+      "texto": "puro.",
+      "inicio": 26.58,
+      "fin": 26.92
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 27.42,
+      "fin": 27.58
+    },
+    {
+      "texto": "imaginabas",
+      "inicio": 27.58,
+      "fin": 28.22
+    },
+    {
+      "texto": "que",
+      "inicio": 28.22,
+      "fin": 28.38
+    },
+    {
+      "texto": "la",
+      "inicio": 28.38,
+      "fin": 28.52
+    },
+    {
+      "texto": "nieve",
+      "inicio": 28.52,
+      "fin": 28.8
+    },
+    {
+      "texto": "era",
+      "inicio": 28.8,
+      "fin": 29.02
+    },
+    {
+      "texto": "solo",
+      "inicio": 29.02,
+      "fin": 29.3
+    },
+    {
+      "texto": "un",
+      "inicio": 29.3,
+      "fin": 29.54
+    },
+    {
+      "texto": "espejo",
+      "inicio": 29.54,
+      "fin": 29.94
+    },
+    {
+      "texto": "gigante?",
+      "inicio": 29.94,
+      "fin": 30.42
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 30.82,
+      "fin": 31.3
+    },
+    {
+      "texto": "para",
+      "inicio": 31.3,
+      "fin": 31.5
+    },
+    {
+      "texto": "más",
+      "inicio": 31.5,
+      "fin": 31.72
+    },
+    {
+      "texto": "así.",
+      "inicio": 31.72,
+      "fin": 31.94
+    }
+  ],
+  "cortes": [
+    0,
+    3.8999999999999995,
+    10.100000000000001,
+    15.3,
+    21.279999999999998,
+    27.3
+  ],
+  "duracion": 33.54,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 4,
+    "fuente": 0,
+    "subtitulos": 1,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 0
+  }
+}

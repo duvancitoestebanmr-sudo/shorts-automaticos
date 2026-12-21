@@ -1,0 +1,94 @@
+{
+  "tema": "Por qué la nieve es blanca si el agua es transparente",
+  "titulo": "Por qué la nieve es blanca si el agua es transparente ❄️",
+  "descripcion": "El agua y el hielo son transparentes, pero la nieve luce blanca por la forma en que sus cristales dispersan la luz. Cada rayo de luz rebota en tantas direcciones que todos los colores se mezclan en blanco.",
+  "hashtags": [
+    "#curiosidades",
+    "#ciencia",
+    "#nieve",
+    "#datoscuriosos"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Agua y hielo son transparentes. La nieve no.",
+      "rotulo": "¿POR QUÉ ES BLANCA? ❄️",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "❄️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Todo cambia cuando el agua se convierte en millones de cristales microscópicos con formas distintas.",
+      "rotulo": "CRISTALES MICROSCÓPICOS 🧊",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Un solo copo puede contener hasta cien cristales diminutos que atrapan el aire.",
+      "rotulo": "LUZ ATRAPADA EN EL COPO 💡",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 100,
+        "unidad": "cristales"
+      },
+      "emoji": "❄️"
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "El hielo transparente deja pasar la luz, pero la nieve refleja hasta noventa y cinco por ciento.",
+      "rotulo": "",
+      "entorno": "parque",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "🧊 Hielo transparente",
+        "valorA": 100,
+        "etiquetaB": "❄️ Nieve reflejada",
+        "valorB": 95,
+        "unidad": "% de luz"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Al rebotar en tantas superficies, todos los colores de la luz se mezclan en blanco puro.",
+      "rotulo": "EL TRUCO DE LA LUZ ☀️",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "☀️"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Te imaginabas que la nieve era solo un espejo gigante? Sígueme para más así.",
+      "rotulo": "¿UN ESPEJO GIGANTE? ❄️",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}
