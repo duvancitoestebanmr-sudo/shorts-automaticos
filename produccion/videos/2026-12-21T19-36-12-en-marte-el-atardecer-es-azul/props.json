@@ -1,0 +1,577 @@
+{
+  "guion": {
+    "tema": "En Marte el atardecer es azul",
+    "titulo": "En Marte el atardecer es completamente azul 🪐",
+    "descripcion": "Aunque conocemos a Marte como el planeta rojo, sus puestas de sol son de un color azul brillante. Esto se debe a la forma en que el polvo fino de su atmósfera filtra la luz del Sol.",
+    "hashtags": [
+      "#curiosidades",
+      "#marte",
+      "#espacio",
+      "#astronomia",
+      "#datoscuriosos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "En Marte el atardecer es al revés.",
+        "rotulo": "ATARDECER AL REVÉS 🪐",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🪐"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Mientras aquí nuestro cielo pasa del azul al naranja, en el planeta rojo ocurre algo totalmente opuesto.",
+        "rotulo": "TODO LO CONTRARIO ☀️",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Durante el mediodía marciano, el cielo se tiñe de un color anaranjado oxidado por su polvo flotante.",
+        "rotulo": "MEDIODÍA ROJIZO 🏜️",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Su atmósfera es tan ligera que tiene apenas el uno por ciento de la densidad de la Tierra.",
+        "rotulo": "DENSIDAD DE SU AIRE 💨",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 1,
+          "unidad": "por ciento"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Al ocultarse el Sol, ese fino polvo dispersa los rayos cálidos y deja pasar solo una intensa luz azul.",
+        "rotulo": "HORIZONTE AZUL REAL 💙",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌅"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Cambiarías tus atardeceres dorados por ver uno azul en otro planeta? Sígueme para más así.",
+        "rotulo": "¿IRÍAS A MARTE A VERLO? 🚀",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🚀"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-21T19-36-12.mp3",
+  "palabras": [
+    {
+      "texto": "En",
+      "inicio": 0,
+      "fin": 0.38
+    },
+    {
+      "texto": "Marte",
+      "inicio": 0.38,
+      "fin": 0.9
+    },
+    {
+      "texto": "el",
+      "inicio": 1.12,
+      "fin": 1.24
+    },
+    {
+      "texto": "atardecer",
+      "inicio": 1.24,
+      "fin": 1.78
+    },
+    {
+      "texto": "es",
+      "inicio": 1.78,
+      "fin": 1.94
+    },
+    {
+      "texto": "al",
+      "inicio": 1.94,
+      "fin": 2.08
+    },
+    {
+      "texto": "revés.",
+      "inicio": 2.08,
+      "fin": 2.56
+    },
+    {
+      "texto": "Mientras",
+      "inicio": 2.96,
+      "fin": 3.32
+    },
+    {
+      "texto": "aquí",
+      "inicio": 3.32,
+      "fin": 3.68
+    },
+    {
+      "texto": "nuestro",
+      "inicio": 3.68,
+      "fin": 3.82
+    },
+    {
+      "texto": "cielo",
+      "inicio": 3.82,
+      "fin": 4.26
+    },
+    {
+      "texto": "pasa",
+      "inicio": 4.26,
+      "fin": 4.68
+    },
+    {
+      "texto": "del",
+      "inicio": 4.68,
+      "fin": 4.9
+    },
+    {
+      "texto": "azul",
+      "inicio": 4.9,
+      "fin": 5.16
+    },
+    {
+      "texto": "al",
+      "inicio": 5.16,
+      "fin": 5.32
+    },
+    {
+      "texto": "naranja,",
+      "inicio": 5.32,
+      "fin": 5.76
+    },
+    {
+      "texto": "en",
+      "inicio": 6.16,
+      "fin": 6.32
+    },
+    {
+      "texto": "el",
+      "inicio": 6.32,
+      "fin": 6.42
+    },
+    {
+      "texto": "planeta",
+      "inicio": 6.42,
+      "fin": 6.72
+    },
+    {
+      "texto": "rojo",
+      "inicio": 6.72,
+      "fin": 7.22
+    },
+    {
+      "texto": "ocurre",
+      "inicio": 7.22,
+      "fin": 7.62
+    },
+    {
+      "texto": "algo",
+      "inicio": 7.62,
+      "fin": 7.86
+    },
+    {
+      "texto": "totalmente",
+      "inicio": 7.86,
+      "fin": 8.58
+    },
+    {
+      "texto": "opuesto.",
+      "inicio": 8.58,
+      "fin": 9.1
+    },
+    {
+      "texto": "Durante",
+      "inicio": 9.66,
+      "fin": 10.02
+    },
+    {
+      "texto": "el",
+      "inicio": 10.02,
+      "fin": 10.12
+    },
+    {
+      "texto": "mediodía",
+      "inicio": 10.12,
+      "fin": 10.54
+    },
+    {
+      "texto": "marciano,",
+      "inicio": 10.54,
+      "fin": 11.06
+    },
+    {
+      "texto": "el",
+      "inicio": 11.54,
+      "fin": 11.6
+    },
+    {
+      "texto": "cielo",
+      "inicio": 11.6,
+      "fin": 11.82
+    },
+    {
+      "texto": "se",
+      "inicio": 11.82,
+      "fin": 12.04
+    },
+    {
+      "texto": "tiñe",
+      "inicio": 12.04,
+      "fin": 12.34
+    },
+    {
+      "texto": "de",
+      "inicio": 12.34,
+      "fin": 12.44
+    },
+    {
+      "texto": "un",
+      "inicio": 12.44,
+      "fin": 12.58
+    },
+    {
+      "texto": "color",
+      "inicio": 12.58,
+      "fin": 12.84
+    },
+    {
+      "texto": "anaranjado",
+      "inicio": 12.84,
+      "fin": 13.48
+    },
+    {
+      "texto": "oxidado",
+      "inicio": 13.48,
+      "fin": 14.06
+    },
+    {
+      "texto": "por",
+      "inicio": 14.06,
+      "fin": 14.28
+    },
+    {
+      "texto": "su",
+      "inicio": 14.28,
+      "fin": 14.44
+    },
+    {
+      "texto": "polvo",
+      "inicio": 14.44,
+      "fin": 14.72
+    },
+    {
+      "texto": "flotante.",
+      "inicio": 14.72,
+      "fin": 15.22
+    },
+    {
+      "texto": "Su",
+      "inicio": 15.72,
+      "fin": 15.88
+    },
+    {
+      "texto": "atmósfera",
+      "inicio": 15.88,
+      "fin": 16.36
+    },
+    {
+      "texto": "es",
+      "inicio": 16.36,
+      "fin": 16.64
+    },
+    {
+      "texto": "tan",
+      "inicio": 16.64,
+      "fin": 16.74
+    },
+    {
+      "texto": "ligera",
+      "inicio": 16.74,
+      "fin": 17.2
+    },
+    {
+      "texto": "que",
+      "inicio": 17.2,
+      "fin": 17.62
+    },
+    {
+      "texto": "tiene",
+      "inicio": 17.62,
+      "fin": 17.84
+    },
+    {
+      "texto": "apenas",
+      "inicio": 17.84,
+      "fin": 18.2
+    },
+    {
+      "texto": "el",
+      "inicio": 18.2,
+      "fin": 18.44
+    },
+    {
+      "texto": "uno",
+      "inicio": 18.44,
+      "fin": 18.64
+    },
+    {
+      "texto": "por",
+      "inicio": 18.64,
+      "fin": 18.84
+    },
+    {
+      "texto": "ciento",
+      "inicio": 18.84,
+      "fin": 19.04
+    },
+    {
+      "texto": "de",
+      "inicio": 19.04,
+      "fin": 19.36
+    },
+    {
+      "texto": "la",
+      "inicio": 19.36,
+      "fin": 19.48
+    },
+    {
+      "texto": "densidad",
+      "inicio": 19.48,
+      "fin": 19.92
+    },
+    {
+      "texto": "de",
+      "inicio": 19.92,
+      "fin": 20.08
+    },
+    {
+      "texto": "la",
+      "inicio": 20.08,
+      "fin": 20.18
+    },
+    {
+      "texto": "Tierra.",
+      "inicio": 20.18,
+      "fin": 20.48
+    },
+    {
+      "texto": "Al",
+      "inicio": 21.06,
+      "fin": 21.24
+    },
+    {
+      "texto": "ocultarse",
+      "inicio": 21.24,
+      "fin": 21.74
+    },
+    {
+      "texto": "el",
+      "inicio": 21.74,
+      "fin": 21.94
+    },
+    {
+      "texto": "Sol,",
+      "inicio": 21.94,
+      "fin": 22.1
+    },
+    {
+      "texto": "ese",
+      "inicio": 22.52,
+      "fin": 22.68
+    },
+    {
+      "texto": "fino",
+      "inicio": 22.68,
+      "fin": 23.06
+    },
+    {
+      "texto": "polvo",
+      "inicio": 23.06,
+      "fin": 23.52
+    },
+    {
+      "texto": "dispersa",
+      "inicio": 23.52,
+      "fin": 24.06
+    },
+    {
+      "texto": "los",
+      "inicio": 24.06,
+      "fin": 24.22
+    },
+    {
+      "texto": "rayos",
+      "inicio": 24.22,
+      "fin": 24.56
+    },
+    {
+      "texto": "cálidos",
+      "inicio": 24.56,
+      "fin": 25.04
+    },
+    {
+      "texto": "y",
+      "inicio": 25.04,
+      "fin": 25.52
+    },
+    {
+      "texto": "deja",
+      "inicio": 25.52,
+      "fin": 25.72
+    },
+    {
+      "texto": "pasar",
+      "inicio": 25.72,
+      "fin": 26
+    },
+    {
+      "texto": "solo",
+      "inicio": 26,
+      "fin": 26.46
+    },
+    {
+      "texto": "una",
+      "inicio": 26.46,
+      "fin": 26.72
+    },
+    {
+      "texto": "intensa",
+      "inicio": 26.72,
+      "fin": 27.32
+    },
+    {
+      "texto": "luz",
+      "inicio": 27.32,
+      "fin": 27.5
+    },
+    {
+      "texto": "azul.",
+      "inicio": 27.5,
+      "fin": 27.8
+    },
+    {
+      "texto": "¿Cambiarías",
+      "inicio": 28.48,
+      "fin": 29.08
+    },
+    {
+      "texto": "tus",
+      "inicio": 29.08,
+      "fin": 29.24
+    },
+    {
+      "texto": "atardeceres",
+      "inicio": 29.24,
+      "fin": 29.9
+    },
+    {
+      "texto": "dorados",
+      "inicio": 29.9,
+      "fin": 30.16
+    },
+    {
+      "texto": "por",
+      "inicio": 30.16,
+      "fin": 30.54
+    },
+    {
+      "texto": "ver",
+      "inicio": 30.54,
+      "fin": 30.68
+    },
+    {
+      "texto": "uno",
+      "inicio": 30.68,
+      "fin": 30.88
+    },
+    {
+      "texto": "azul",
+      "inicio": 30.88,
+      "fin": 31.14
+    },
+    {
+      "texto": "en",
+      "inicio": 31.14,
+      "fin": 31.28
+    },
+    {
+      "texto": "otro",
+      "inicio": 31.28,
+      "fin": 31.42
+    },
+    {
+      "texto": "planeta?",
+      "inicio": 31.42,
+      "fin": 31.86
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 32.54,
+      "fin": 32.98
+    },
+    {
+      "texto": "para",
+      "inicio": 32.98,
+      "fin": 33.18
+    },
+    {
+      "texto": "más",
+      "inicio": 33.18,
+      "fin": 33.38
+    },
+    {
+      "texto": "así.",
+      "inicio": 33.38,
+      "fin": 33.62
+    }
+  ],
+  "cortes": [
+    0,
+    2.84,
+    9.540000000000001,
+    15.600000000000001,
+    20.939999999999998,
+    28.36
+  ],
+  "duracion": 35.22,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 0,
+    "fuente": 4,
+    "subtitulos": 0,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 2
+  }
+}

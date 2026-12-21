@@ -1,0 +1,89 @@
+{
+  "tema": "En Marte el atardecer es azul",
+  "titulo": "En Marte el atardecer es completamente azul 🪐",
+  "descripcion": "Aunque conocemos a Marte como el planeta rojo, sus puestas de sol son de un color azul brillante. Esto se debe a la forma en que el polvo fino de su atmósfera filtra la luz del Sol.",
+  "hashtags": [
+    "#curiosidades",
+    "#marte",
+    "#espacio",
+    "#astronomia",
+    "#datoscuriosos"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "En Marte el atardecer es al revés.",
+      "rotulo": "ATARDECER AL REVÉS 🪐",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🪐"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Mientras aquí nuestro cielo pasa del azul al naranja, en el planeta rojo ocurre algo totalmente opuesto.",
+      "rotulo": "TODO LO CONTRARIO ☀️",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Durante el mediodía marciano, el cielo se tiñe de un color anaranjado oxidado por su polvo flotante.",
+      "rotulo": "MEDIODÍA ROJIZO 🏜️",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Su atmósfera es tan ligera que tiene apenas el uno por ciento de la densidad de la Tierra.",
+      "rotulo": "DENSIDAD DE SU AIRE 💨",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 1,
+        "unidad": "por ciento"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Al ocultarse el Sol, ese fino polvo dispersa los rayos cálidos y deja pasar solo una intensa luz azul.",
+      "rotulo": "HORIZONTE AZUL REAL 💙",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌅"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Cambiarías tus atardeceres dorados por ver uno azul en otro planeta? Sígueme para más así.",
+      "rotulo": "¿IRÍAS A MARTE A VERLO? 🚀",
+      "entorno": "calle",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🚀"
+    }
+  ]
+}
