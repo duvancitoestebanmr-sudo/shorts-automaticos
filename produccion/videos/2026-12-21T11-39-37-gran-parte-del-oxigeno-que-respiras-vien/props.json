@@ -1,0 +1,571 @@
+{
+  "guion": {
+    "tema": "Gran parte del oxígeno que respiras viene del mar",
+    "titulo": "Cerca de la mitad del oxígeno que respiras no viene de los árboles 🌊",
+    "descripcion": "Descubre de dónde viene realmente el oxígeno que respiras cada día y qué sorpresa esconde el océano en su interior.",
+    "hashtags": [
+      "#curiosidades",
+      "#oceano",
+      "#datoscuriosos",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[curious] Cerca de la mitad del oxígeno que respiras no viene de los árboles.",
+        "rotulo": "EL OXÍGENO DEL MAR 🌊",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌊"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Pensamos que los bosques son los grandes pulmones del planeta, pero la verdadera magia ocurre bajo el agua.",
+        "rotulo": "PULMONES DE AGUA 🐠",
+        "entorno": "oceano",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[impressed] Todo es gracias a diminutos organismos invisibles llamados fitoplancton que flotan a la deriva.",
+        "rotulo": "FITOPLANCTON INVISIBLE ✨",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 50,
+          "unidad": "por ciento"
+        },
+        "emoji": "🦠"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Producen más de la mitad del aire que usas en este preciso momento, y lo último es lo más raro.",
+        "rotulo": "FABRICA MARINA 🌬️",
+        "entorno": "oceano",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Aunque son microscópicos, hay tantos millones de ellos que juntos superan a todos los árboles de la Tierra.",
+        "rotulo": "MAS QUE LOS ÁRBOLES 🌳",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Sabías esto sobre el océano? Sígueme para más así.",
+        "rotulo": "RESPIRA HONDO 🪸",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🪸"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-21T11-39-37.mp3",
+  "palabras": [
+    {
+      "texto": "Cerca",
+      "inicio": 0,
+      "fin": 0.4
+    },
+    {
+      "texto": "de",
+      "inicio": 0.4,
+      "fin": 0.54
+    },
+    {
+      "texto": "la",
+      "inicio": 0.54,
+      "fin": 0.6
+    },
+    {
+      "texto": "mitad",
+      "inicio": 0.6,
+      "fin": 0.8
+    },
+    {
+      "texto": "del",
+      "inicio": 0.8,
+      "fin": 1.04
+    },
+    {
+      "texto": "oxígeno",
+      "inicio": 1.04,
+      "fin": 1.6
+    },
+    {
+      "texto": "que",
+      "inicio": 1.6,
+      "fin": 1.7
+    },
+    {
+      "texto": "respiras",
+      "inicio": 1.7,
+      "fin": 2.3
+    },
+    {
+      "texto": "no",
+      "inicio": 2.3,
+      "fin": 2.66
+    },
+    {
+      "texto": "viene",
+      "inicio": 2.66,
+      "fin": 2.94
+    },
+    {
+      "texto": "de",
+      "inicio": 2.94,
+      "fin": 3.12
+    },
+    {
+      "texto": "los",
+      "inicio": 3.12,
+      "fin": 3.26
+    },
+    {
+      "texto": "árboles.",
+      "inicio": 3.26,
+      "fin": 4.08
+    },
+    {
+      "texto": "Pensamos",
+      "inicio": 4.08,
+      "fin": 4.56
+    },
+    {
+      "texto": "que",
+      "inicio": 4.56,
+      "fin": 4.76
+    },
+    {
+      "texto": "los",
+      "inicio": 4.76,
+      "fin": 4.9
+    },
+    {
+      "texto": "bosques",
+      "inicio": 4.9,
+      "fin": 5.24
+    },
+    {
+      "texto": "son",
+      "inicio": 5.24,
+      "fin": 5.4
+    },
+    {
+      "texto": "los",
+      "inicio": 5.4,
+      "fin": 5.56
+    },
+    {
+      "texto": "grandes",
+      "inicio": 5.56,
+      "fin": 5.86
+    },
+    {
+      "texto": "pulmones",
+      "inicio": 5.86,
+      "fin": 6.38
+    },
+    {
+      "texto": "del",
+      "inicio": 6.38,
+      "fin": 6.6
+    },
+    {
+      "texto": "planeta,",
+      "inicio": 6.6,
+      "fin": 7
+    },
+    {
+      "texto": "pero",
+      "inicio": 7.28,
+      "fin": 7.62
+    },
+    {
+      "texto": "la",
+      "inicio": 7.62,
+      "fin": 7.78
+    },
+    {
+      "texto": "verdadera",
+      "inicio": 7.78,
+      "fin": 8.28
+    },
+    {
+      "texto": "magia",
+      "inicio": 8.28,
+      "fin": 8.7
+    },
+    {
+      "texto": "ocurre",
+      "inicio": 8.7,
+      "fin": 9.32
+    },
+    {
+      "texto": "bajo",
+      "inicio": 9.32,
+      "fin": 9.62
+    },
+    {
+      "texto": "el",
+      "inicio": 9.62,
+      "fin": 9.8
+    },
+    {
+      "texto": "agua.",
+      "inicio": 9.8,
+      "fin": 10.02
+    },
+    {
+      "texto": "Todo",
+      "inicio": 10.253333333333334,
+      "fin": 10.486666666666666
+    },
+    {
+      "texto": "es",
+      "inicio": 10.486666666666666,
+      "fin": 10.72
+    },
+    {
+      "texto": "gracias",
+      "inicio": 10.72,
+      "fin": 11.12
+    },
+    {
+      "texto": "a",
+      "inicio": 11.12,
+      "fin": 11.36
+    },
+    {
+      "texto": "diminutos",
+      "inicio": 11.36,
+      "fin": 11.94
+    },
+    {
+      "texto": "organismos",
+      "inicio": 11.94,
+      "fin": 12.64
+    },
+    {
+      "texto": "invisibles",
+      "inicio": 12.64,
+      "fin": 13.22
+    },
+    {
+      "texto": "llamados",
+      "inicio": 13.54,
+      "fin": 14.06
+    },
+    {
+      "texto": "fitoplancton",
+      "inicio": 14.06,
+      "fin": 15.44
+    },
+    {
+      "texto": "que",
+      "inicio": 15.44,
+      "fin": 15.48
+    },
+    {
+      "texto": "flotan",
+      "inicio": 15.48,
+      "fin": 15.9
+    },
+    {
+      "texto": "a",
+      "inicio": 15.9,
+      "fin": 15.98
+    },
+    {
+      "texto": "la",
+      "inicio": 15.98,
+      "fin": 16.06
+    },
+    {
+      "texto": "deriva.",
+      "inicio": 16.06,
+      "fin": 16.44
+    },
+    {
+      "texto": "Producen",
+      "inicio": 16.98,
+      "fin": 17.38
+    },
+    {
+      "texto": "más",
+      "inicio": 17.38,
+      "fin": 17.74
+    },
+    {
+      "texto": "de",
+      "inicio": 17.74,
+      "fin": 17.96
+    },
+    {
+      "texto": "la",
+      "inicio": 17.96,
+      "fin": 18.06
+    },
+    {
+      "texto": "mitad",
+      "inicio": 18.06,
+      "fin": 18.34
+    },
+    {
+      "texto": "del",
+      "inicio": 18.34,
+      "fin": 18.62
+    },
+    {
+      "texto": "aire",
+      "inicio": 18.62,
+      "fin": 18.84
+    },
+    {
+      "texto": "que",
+      "inicio": 18.84,
+      "fin": 19.06
+    },
+    {
+      "texto": "usas",
+      "inicio": 19.06,
+      "fin": 19.46
+    },
+    {
+      "texto": "en",
+      "inicio": 19.46,
+      "fin": 19.72
+    },
+    {
+      "texto": "este",
+      "inicio": 19.72,
+      "fin": 20.04
+    },
+    {
+      "texto": "preciso",
+      "inicio": 20.04,
+      "fin": 20.44
+    },
+    {
+      "texto": "momento,",
+      "inicio": 20.44,
+      "fin": 20.82
+    },
+    {
+      "texto": "y",
+      "inicio": 21.44,
+      "fin": 21.5
+    },
+    {
+      "texto": "lo",
+      "inicio": 21.5,
+      "fin": 21.62
+    },
+    {
+      "texto": "último",
+      "inicio": 21.62,
+      "fin": 21.96
+    },
+    {
+      "texto": "es",
+      "inicio": 21.96,
+      "fin": 22.36
+    },
+    {
+      "texto": "lo",
+      "inicio": 22.36,
+      "fin": 22.54
+    },
+    {
+      "texto": "más",
+      "inicio": 22.54,
+      "fin": 22.94
+    },
+    {
+      "texto": "raro.",
+      "inicio": 22.94,
+      "fin": 23.34
+    },
+    {
+      "texto": "Aunque",
+      "inicio": 23.76,
+      "fin": 23.94
+    },
+    {
+      "texto": "son",
+      "inicio": 23.94,
+      "fin": 24.2
+    },
+    {
+      "texto": "microscópicos,",
+      "inicio": 24.2,
+      "fin": 24.98
+    },
+    {
+      "texto": "hay",
+      "inicio": 25.42,
+      "fin": 25.52
+    },
+    {
+      "texto": "tantos",
+      "inicio": 25.52,
+      "fin": 26.12
+    },
+    {
+      "texto": "millones",
+      "inicio": 26.12,
+      "fin": 26.42
+    },
+    {
+      "texto": "de",
+      "inicio": 26.42,
+      "fin": 26.72
+    },
+    {
+      "texto": "ellos",
+      "inicio": 26.72,
+      "fin": 26.98
+    },
+    {
+      "texto": "que",
+      "inicio": 26.98,
+      "fin": 27.42
+    },
+    {
+      "texto": "juntos",
+      "inicio": 27.42,
+      "fin": 27.76
+    },
+    {
+      "texto": "superan",
+      "inicio": 27.76,
+      "fin": 28.3
+    },
+    {
+      "texto": "a",
+      "inicio": 28.3,
+      "fin": 28.5
+    },
+    {
+      "texto": "todos",
+      "inicio": 28.5,
+      "fin": 28.86
+    },
+    {
+      "texto": "los",
+      "inicio": 28.86,
+      "fin": 29.14
+    },
+    {
+      "texto": "árboles",
+      "inicio": 29.14,
+      "fin": 29.56
+    },
+    {
+      "texto": "de",
+      "inicio": 29.56,
+      "fin": 29.68
+    },
+    {
+      "texto": "la",
+      "inicio": 29.68,
+      "fin": 29.78
+    },
+    {
+      "texto": "Tierra.",
+      "inicio": 29.78,
+      "fin": 30.1
+    },
+    {
+      "texto": "¿Sabías",
+      "inicio": 30.54,
+      "fin": 31
+    },
+    {
+      "texto": "esto",
+      "inicio": 31,
+      "fin": 31.3
+    },
+    {
+      "texto": "sobre",
+      "inicio": 31.3,
+      "fin": 31.56
+    },
+    {
+      "texto": "el",
+      "inicio": 31.56,
+      "fin": 31.68
+    },
+    {
+      "texto": "océano?",
+      "inicio": 31.68,
+      "fin": 32.06
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 32.52,
+      "fin": 32.98
+    },
+    {
+      "texto": "para",
+      "inicio": 32.98,
+      "fin": 33.2
+    },
+    {
+      "texto": "más",
+      "inicio": 33.2,
+      "fin": 33.4
+    },
+    {
+      "texto": "así.",
+      "inicio": 33.4,
+      "fin": 33.66
+    }
+  ],
+  "cortes": [
+    0,
+    3.96,
+    10.133333333333335,
+    16.86,
+    23.64,
+    30.419999999999998
+  ],
+  "duracion": 35.26,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 5,
+    "fuente": 2,
+    "subtitulos": 2,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 1
+  }
+}

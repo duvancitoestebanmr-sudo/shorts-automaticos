@@ -1,0 +1,88 @@
+{
+  "tema": "Gran parte del oxígeno que respiras viene del mar",
+  "titulo": "Cerca de la mitad del oxígeno que respiras no viene de los árboles 🌊",
+  "descripcion": "Descubre de dónde viene realmente el oxígeno que respiras cada día y qué sorpresa esconde el océano en su interior.",
+  "hashtags": [
+    "#curiosidades",
+    "#oceano",
+    "#datoscuriosos",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[curious] Cerca de la mitad del oxígeno que respiras no viene de los árboles.",
+      "rotulo": "EL OXÍGENO DEL MAR 🌊",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌊"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Pensamos que los bosques son los grandes pulmones del planeta, pero la verdadera magia ocurre bajo el agua.",
+      "rotulo": "PULMONES DE AGUA 🐠",
+      "entorno": "oceano",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[impressed] Todo es gracias a diminutos organismos invisibles llamados fitoplancton que flotan a la deriva.",
+      "rotulo": "FITOPLANCTON INVISIBLE ✨",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 50,
+        "unidad": "por ciento"
+      },
+      "emoji": "🦠"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Producen más de la mitad del aire que usas en este preciso momento, y lo último es lo más raro.",
+      "rotulo": "FABRICA MARINA 🌬️",
+      "entorno": "oceano",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Aunque son microscópicos, hay tantos millones de ellos que juntos superan a todos los árboles de la Tierra.",
+      "rotulo": "MAS QUE LOS ÁRBOLES 🌳",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Sabías esto sobre el océano? Sígueme para más así.",
+      "rotulo": "RESPIRA HONDO 🪸",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🪸"
+    }
+  ]
+}
