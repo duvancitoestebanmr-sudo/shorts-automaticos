@@ -1,0 +1,496 @@
+{
+  "guion": {
+    "tema": "Por qué el pan huele tan bien al hornearse",
+    "titulo": "El olor a pan caliente es pura química 🥖",
+    "descripcion": "Descubre la razón científica por la cual ese aroma irresistible del pan recién horneado activa todos tus sentidos al instante.",
+    "hashtags": [
+      "#curiosidades",
+      "#datoscuriosos",
+      "#ciencia",
+      "#pan"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "El olor del pan caliente es pura química.",
+        "rotulo": "EL OLOR DEL PAN 🥖",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🍞"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Cuando la masa entra al horno, empieza una gran transformación a altas temperaturas.",
+        "rotulo": "MAGIA EN EL HORNO 🔥",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Se mezclan azúcares y proteínas creando hasta quinientas sustancias aromáticas diferentes.",
+        "rotulo": "AROMAS OCULTOS 👃",
+        "entorno": "cocina",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 500,
+          "unidad": "sustancias"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "A ese proceso se le conoce como la reacción de Maillard y es el responsable de atraparte.",
+        "rotulo": "REACCIÓN QUÍMICA 🧪",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Pero lo más raro es que tu cerebro reconoce ese olor antes de que lo veas.",
+        "rotulo": "MEMORIA Y OLFATO 🧠",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Cuál es tu pan favorito de la panadería? Sígueme para más así.",
+        "rotulo": "TU PAN FAVORITO 🥐",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🥐"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-22T19-37-51.mp3",
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0,
+      "fin": 0.28
+    },
+    {
+      "texto": "olor",
+      "inicio": 0.28,
+      "fin": 0.54
+    },
+    {
+      "texto": "del",
+      "inicio": 0.54,
+      "fin": 0.7
+    },
+    {
+      "texto": "pan",
+      "inicio": 0.7,
+      "fin": 0.92
+    },
+    {
+      "texto": "caliente",
+      "inicio": 0.92,
+      "fin": 1.4
+    },
+    {
+      "texto": "es",
+      "inicio": 1.4,
+      "fin": 1.84
+    },
+    {
+      "texto": "pura",
+      "inicio": 1.84,
+      "fin": 2.24
+    },
+    {
+      "texto": "química.",
+      "inicio": 2.24,
+      "fin": 2.72
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 3.36,
+      "fin": 3.56
+    },
+    {
+      "texto": "la",
+      "inicio": 3.56,
+      "fin": 3.78
+    },
+    {
+      "texto": "masa",
+      "inicio": 3.78,
+      "fin": 4.04
+    },
+    {
+      "texto": "entra",
+      "inicio": 4.04,
+      "fin": 4.34
+    },
+    {
+      "texto": "al",
+      "inicio": 4.34,
+      "fin": 4.5
+    },
+    {
+      "texto": "horno,",
+      "inicio": 4.5,
+      "fin": 4.78
+    },
+    {
+      "texto": "empieza",
+      "inicio": 4.92,
+      "fin": 5.34
+    },
+    {
+      "texto": "una",
+      "inicio": 5.34,
+      "fin": 5.7
+    },
+    {
+      "texto": "gran",
+      "inicio": 5.7,
+      "fin": 6.04
+    },
+    {
+      "texto": "transformación",
+      "inicio": 6.04,
+      "fin": 6.9
+    },
+    {
+      "texto": "a",
+      "inicio": 6.9,
+      "fin": 7.28
+    },
+    {
+      "texto": "altas",
+      "inicio": 7.28,
+      "fin": 7.6
+    },
+    {
+      "texto": "temperaturas.",
+      "inicio": 7.6,
+      "fin": 8.24
+    },
+    {
+      "texto": "Se",
+      "inicio": 8.82,
+      "fin": 9.06
+    },
+    {
+      "texto": "mezclan",
+      "inicio": 9.06,
+      "fin": 9.5
+    },
+    {
+      "texto": "azúcares",
+      "inicio": 9.5,
+      "fin": 10.2
+    },
+    {
+      "texto": "y",
+      "inicio": 10.2,
+      "fin": 10.36
+    },
+    {
+      "texto": "proteínas",
+      "inicio": 10.36,
+      "fin": 11.04
+    },
+    {
+      "texto": "creando",
+      "inicio": 11.28,
+      "fin": 11.76
+    },
+    {
+      "texto": "hasta",
+      "inicio": 11.76,
+      "fin": 11.98
+    },
+    {
+      "texto": "quinientas",
+      "inicio": 11.98,
+      "fin": 12.42
+    },
+    {
+      "texto": "sustancias",
+      "inicio": 12.42,
+      "fin": 13.4
+    },
+    {
+      "texto": "aromáticas",
+      "inicio": 13.4,
+      "fin": 13.94
+    },
+    {
+      "texto": "diferentes.",
+      "inicio": 13.94,
+      "fin": 14.4
+    },
+    {
+      "texto": "A",
+      "inicio": 15.24,
+      "fin": 15.44
+    },
+    {
+      "texto": "ese",
+      "inicio": 15.44,
+      "fin": 15.64
+    },
+    {
+      "texto": "proceso",
+      "inicio": 15.64,
+      "fin": 16.12
+    },
+    {
+      "texto": "se",
+      "inicio": 16.12,
+      "fin": 16.64
+    },
+    {
+      "texto": "le",
+      "inicio": 16.64,
+      "fin": 16.76
+    },
+    {
+      "texto": "conoce",
+      "inicio": 16.76,
+      "fin": 17.14
+    },
+    {
+      "texto": "como",
+      "inicio": 17.14,
+      "fin": 17.36
+    },
+    {
+      "texto": "la",
+      "inicio": 17.36,
+      "fin": 17.52
+    },
+    {
+      "texto": "reacción",
+      "inicio": 17.52,
+      "fin": 18.02
+    },
+    {
+      "texto": "de",
+      "inicio": 18.02,
+      "fin": 18.22
+    },
+    {
+      "texto": "Maillard",
+      "inicio": 18.22,
+      "fin": 18.62
+    },
+    {
+      "texto": "y",
+      "inicio": 18.94,
+      "fin": 19.36
+    },
+    {
+      "texto": "es",
+      "inicio": 19.36,
+      "fin": 19.56
+    },
+    {
+      "texto": "el",
+      "inicio": 19.56,
+      "fin": 19.7
+    },
+    {
+      "texto": "responsable",
+      "inicio": 19.7,
+      "fin": 20.3
+    },
+    {
+      "texto": "de",
+      "inicio": 20.3,
+      "fin": 20.44
+    },
+    {
+      "texto": "atraparte.",
+      "inicio": 20.44,
+      "fin": 20.96
+    },
+    {
+      "texto": "Pero",
+      "inicio": 21.64,
+      "fin": 22.06
+    },
+    {
+      "texto": "lo",
+      "inicio": 22.06,
+      "fin": 22.22
+    },
+    {
+      "texto": "más",
+      "inicio": 22.22,
+      "fin": 22.48
+    },
+    {
+      "texto": "raro",
+      "inicio": 22.48,
+      "fin": 22.86
+    },
+    {
+      "texto": "es",
+      "inicio": 22.86,
+      "fin": 23.22
+    },
+    {
+      "texto": "que",
+      "inicio": 23.22,
+      "fin": 23.34
+    },
+    {
+      "texto": "tu",
+      "inicio": 23.34,
+      "fin": 23.48
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 23.48,
+      "fin": 23.88
+    },
+    {
+      "texto": "reconoce",
+      "inicio": 23.88,
+      "fin": 24.52
+    },
+    {
+      "texto": "ese",
+      "inicio": 24.52,
+      "fin": 24.7
+    },
+    {
+      "texto": "olor",
+      "inicio": 24.7,
+      "fin": 25.04
+    },
+    {
+      "texto": "antes",
+      "inicio": 25.04,
+      "fin": 25.48
+    },
+    {
+      "texto": "de",
+      "inicio": 25.48,
+      "fin": 25.66
+    },
+    {
+      "texto": "que",
+      "inicio": 25.66,
+      "fin": 25.76
+    },
+    {
+      "texto": "lo",
+      "inicio": 25.76,
+      "fin": 25.9
+    },
+    {
+      "texto": "veas.",
+      "inicio": 25.9,
+      "fin": 26.24
+    },
+    {
+      "texto": "¿Cuál",
+      "inicio": 26.76,
+      "fin": 26.94
+    },
+    {
+      "texto": "es",
+      "inicio": 26.94,
+      "fin": 27.1
+    },
+    {
+      "texto": "tu",
+      "inicio": 27.1,
+      "fin": 27.16
+    },
+    {
+      "texto": "pan",
+      "inicio": 27.16,
+      "fin": 27.34
+    },
+    {
+      "texto": "favorito",
+      "inicio": 27.34,
+      "fin": 27.76
+    },
+    {
+      "texto": "de",
+      "inicio": 27.76,
+      "fin": 27.88
+    },
+    {
+      "texto": "la",
+      "inicio": 27.88,
+      "fin": 27.96
+    },
+    {
+      "texto": "panadería?",
+      "inicio": 27.96,
+      "fin": 28.5
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 28.5,
+      "fin": 29.26
+    },
+    {
+      "texto": "para",
+      "inicio": 29.26,
+      "fin": 29.48
+    },
+    {
+      "texto": "más",
+      "inicio": 29.48,
+      "fin": 29.66
+    },
+    {
+      "texto": "así.",
+      "inicio": 29.66,
+      "fin": 29.9
+    }
+  ],
+  "cortes": [
+    0,
+    3.2399999999999998,
+    8.700000000000001,
+    15.120000000000001,
+    21.52,
+    26.64
+  ],
+  "duracion": 31.5,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 3,
+    "fuente": 0,
+    "subtitulos": 0,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 2
+  }
+}

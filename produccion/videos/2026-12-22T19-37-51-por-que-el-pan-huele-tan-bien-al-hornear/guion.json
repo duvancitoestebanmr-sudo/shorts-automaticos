@@ -1,0 +1,88 @@
+{
+  "tema": "Por qué el pan huele tan bien al hornearse",
+  "titulo": "El olor a pan caliente es pura química 🥖",
+  "descripcion": "Descubre la razón científica por la cual ese aroma irresistible del pan recién horneado activa todos tus sentidos al instante.",
+  "hashtags": [
+    "#curiosidades",
+    "#datoscuriosos",
+    "#ciencia",
+    "#pan"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "El olor del pan caliente es pura química.",
+      "rotulo": "EL OLOR DEL PAN 🥖",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🍞"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Cuando la masa entra al horno, empieza una gran transformación a altas temperaturas.",
+      "rotulo": "MAGIA EN EL HORNO 🔥",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Se mezclan azúcares y proteínas creando hasta quinientas sustancias aromáticas diferentes.",
+      "rotulo": "AROMAS OCULTOS 👃",
+      "entorno": "cocina",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 500,
+        "unidad": "sustancias"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "A ese proceso se le conoce como la reacción de Maillard y es el responsable de atraparte.",
+      "rotulo": "REACCIÓN QUÍMICA 🧪",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Pero lo más raro es que tu cerebro reconoce ese olor antes de que lo veas.",
+      "rotulo": "MEMORIA Y OLFATO 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Cuál es tu pan favorito de la panadería? Sígueme para más así.",
+      "rotulo": "TU PAN FAVORITO 🥐",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🥐"
+    }
+  ]
+}
