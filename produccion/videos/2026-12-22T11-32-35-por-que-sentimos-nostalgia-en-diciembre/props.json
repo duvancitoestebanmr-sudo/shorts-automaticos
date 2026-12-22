@@ -1,0 +1,491 @@
+{
+  "guion": {
+    "tema": "Por qué sentimos nostalgia en diciembre",
+    "titulo": "Por qué sientes nostalgia en diciembre 🎄",
+    "descripcion": "Explicamos por qué la época navideña activa recuerdos intensos en tu mente. La ciencia detrás de los aromas, rituales y emociones de fin de año.",
+    "hashtags": [
+      "#curiosidades",
+      "#navidad",
+      "#psicologia",
+      "#datoscuriosos",
+      "#nostalgia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Tu nostalgia en diciembre tiene una causa secreta.",
+        "rotulo": "NOSTALGIA EN DICIEMBRE 🎄",
+        "entorno": "navidad",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Tu cerebro conecta las canciones de fin de año directamente con tus recuerdos de la infancia.",
+        "rotulo": "MEMORIAS ACTIVAS 🧠",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Hasta el 80 % de nosotros reflexiona sobre el pasado durante estas fiestas.",
+        "rotulo": "BALANCE DE FIN DE AÑO 📊",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 80,
+          "unidad": "%"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Esta mezcla de emociones responde a varios factores:",
+        "rotulo": "DISPARADORES MENTALES ✨",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [
+          "🎄 Luces y adornos",
+          "🎶 Canciones de siempre",
+          "🕯️ Aromas familiares"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] El olor a canela o pino activa la memoria olfativa, la forma más rápida de revivir el pasado.",
+        "rotulo": "MEMORIA OLFATIVA 🕯️",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Sueles sentir esta nostalgia al terminar el año? Sígueme para más así.",
+        "rotulo": "¿TE PASA A TI? 🎄",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎄"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-22T11-32-35.mp3",
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0,
+      "fin": 0.18
+    },
+    {
+      "texto": "nostalgia",
+      "inicio": 0.18,
+      "fin": 0.62
+    },
+    {
+      "texto": "en",
+      "inicio": 0.62,
+      "fin": 0.82
+    },
+    {
+      "texto": "diciembre",
+      "inicio": 0.82,
+      "fin": 1.26
+    },
+    {
+      "texto": "tiene",
+      "inicio": 1.26,
+      "fin": 1.5
+    },
+    {
+      "texto": "una",
+      "inicio": 1.5,
+      "fin": 1.7
+    },
+    {
+      "texto": "causa",
+      "inicio": 1.7,
+      "fin": 2.04
+    },
+    {
+      "texto": "secreta.",
+      "inicio": 2.04,
+      "fin": 2.7
+    },
+    {
+      "texto": "Tu",
+      "inicio": 3.08,
+      "fin": 3.22
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 3.22,
+      "fin": 3.66
+    },
+    {
+      "texto": "conecta",
+      "inicio": 3.66,
+      "fin": 4.1
+    },
+    {
+      "texto": "las",
+      "inicio": 4.1,
+      "fin": 4.24
+    },
+    {
+      "texto": "canciones",
+      "inicio": 4.24,
+      "fin": 4.66
+    },
+    {
+      "texto": "de",
+      "inicio": 4.66,
+      "fin": 4.88
+    },
+    {
+      "texto": "fin",
+      "inicio": 4.88,
+      "fin": 5.08
+    },
+    {
+      "texto": "de",
+      "inicio": 5.08,
+      "fin": 5.22
+    },
+    {
+      "texto": "año",
+      "inicio": 5.22,
+      "fin": 5.5
+    },
+    {
+      "texto": "directamente",
+      "inicio": 5.5,
+      "fin": 6.06
+    },
+    {
+      "texto": "con",
+      "inicio": 6.06,
+      "fin": 6.6
+    },
+    {
+      "texto": "tus",
+      "inicio": 6.6,
+      "fin": 6.74
+    },
+    {
+      "texto": "recuerdos",
+      "inicio": 6.74,
+      "fin": 7.18
+    },
+    {
+      "texto": "de",
+      "inicio": 7.18,
+      "fin": 7.34
+    },
+    {
+      "texto": "la",
+      "inicio": 7.34,
+      "fin": 7.44
+    },
+    {
+      "texto": "infancia.",
+      "inicio": 7.44,
+      "fin": 7.9
+    },
+    {
+      "texto": "Hasta",
+      "inicio": 8.36,
+      "fin": 8.66
+    },
+    {
+      "texto": "el",
+      "inicio": 8.66,
+      "fin": 8.82
+    },
+    {
+      "texto": "80",
+      "inicio": 8.82,
+      "fin": 9.12
+    },
+    {
+      "texto": "%",
+      "inicio": 9.12,
+      "fin": 9.48
+    },
+    {
+      "texto": "de",
+      "inicio": 9.48,
+      "fin": 9.82
+    },
+    {
+      "texto": "nosotros",
+      "inicio": 9.82,
+      "fin": 10.16
+    },
+    {
+      "texto": "reflexiona",
+      "inicio": 10.16,
+      "fin": 11.08
+    },
+    {
+      "texto": "sobre",
+      "inicio": 11.08,
+      "fin": 11.34
+    },
+    {
+      "texto": "el",
+      "inicio": 11.34,
+      "fin": 11.46
+    },
+    {
+      "texto": "pasado",
+      "inicio": 11.46,
+      "fin": 11.8
+    },
+    {
+      "texto": "durante",
+      "inicio": 11.8,
+      "fin": 12.2
+    },
+    {
+      "texto": "estas",
+      "inicio": 12.2,
+      "fin": 12.62
+    },
+    {
+      "texto": "fiestas.",
+      "inicio": 12.62,
+      "fin": 13.14
+    },
+    {
+      "texto": "Esta",
+      "inicio": 13.74,
+      "fin": 14.14
+    },
+    {
+      "texto": "mezcla",
+      "inicio": 14.14,
+      "fin": 14.58
+    },
+    {
+      "texto": "de",
+      "inicio": 14.58,
+      "fin": 14.76
+    },
+    {
+      "texto": "emociones",
+      "inicio": 14.76,
+      "fin": 15.22
+    },
+    {
+      "texto": "responde",
+      "inicio": 15.22,
+      "fin": 15.82
+    },
+    {
+      "texto": "a",
+      "inicio": 15.82,
+      "fin": 15.9
+    },
+    {
+      "texto": "varios",
+      "inicio": 15.9,
+      "fin": 16.16
+    },
+    {
+      "texto": "factores:",
+      "inicio": 16.16,
+      "fin": 16.66
+    },
+    {
+      "texto": "El",
+      "inicio": 17.28,
+      "fin": 17.42
+    },
+    {
+      "texto": "olor",
+      "inicio": 17.42,
+      "fin": 17.68
+    },
+    {
+      "texto": "a",
+      "inicio": 17.68,
+      "fin": 17.76
+    },
+    {
+      "texto": "canela",
+      "inicio": 17.76,
+      "fin": 18.24
+    },
+    {
+      "texto": "o",
+      "inicio": 18.24,
+      "fin": 18.5
+    },
+    {
+      "texto": "pino",
+      "inicio": 18.5,
+      "fin": 18.94
+    },
+    {
+      "texto": "activa",
+      "inicio": 18.94,
+      "fin": 19.68
+    },
+    {
+      "texto": "la",
+      "inicio": 19.68,
+      "fin": 19.78
+    },
+    {
+      "texto": "memoria",
+      "inicio": 19.78,
+      "fin": 20.14
+    },
+    {
+      "texto": "olfativa,",
+      "inicio": 20.14,
+      "fin": 20.56
+    },
+    {
+      "texto": "la",
+      "inicio": 21.12,
+      "fin": 21.18
+    },
+    {
+      "texto": "forma",
+      "inicio": 21.18,
+      "fin": 21.48
+    },
+    {
+      "texto": "más",
+      "inicio": 21.48,
+      "fin": 21.88
+    },
+    {
+      "texto": "rápida",
+      "inicio": 21.88,
+      "fin": 22.3
+    },
+    {
+      "texto": "de",
+      "inicio": 22.3,
+      "fin": 22.46
+    },
+    {
+      "texto": "revivir",
+      "inicio": 22.46,
+      "fin": 22.94
+    },
+    {
+      "texto": "el",
+      "inicio": 22.94,
+      "fin": 23.06
+    },
+    {
+      "texto": "pasado.",
+      "inicio": 23.06,
+      "fin": 23.38
+    },
+    {
+      "texto": "¿Sueles",
+      "inicio": 23.9,
+      "fin": 24.42
+    },
+    {
+      "texto": "sentir",
+      "inicio": 24.42,
+      "fin": 24.74
+    },
+    {
+      "texto": "esta",
+      "inicio": 24.74,
+      "fin": 25.06
+    },
+    {
+      "texto": "nostalgia",
+      "inicio": 25.06,
+      "fin": 25.52
+    },
+    {
+      "texto": "al",
+      "inicio": 25.52,
+      "fin": 25.7
+    },
+    {
+      "texto": "terminar",
+      "inicio": 25.7,
+      "fin": 26
+    },
+    {
+      "texto": "el",
+      "inicio": 26,
+      "fin": 26.24
+    },
+    {
+      "texto": "año?",
+      "inicio": 26.24,
+      "fin": 26.46
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 27.04,
+      "fin": 27.34
+    },
+    {
+      "texto": "para",
+      "inicio": 27.34,
+      "fin": 27.58
+    },
+    {
+      "texto": "más",
+      "inicio": 27.58,
+      "fin": 27.8
+    },
+    {
+      "texto": "así.",
+      "inicio": 27.8,
+      "fin": 28.08
+    }
+  ],
+  "cortes": [
+    0,
+    2.96,
+    8.24,
+    13.620000000000001,
+    17.16,
+    23.779999999999998
+  ],
+  "duracion": 29.68,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 2,
+    "fuente": 3,
+    "subtitulos": 2,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 1
+  }
+}

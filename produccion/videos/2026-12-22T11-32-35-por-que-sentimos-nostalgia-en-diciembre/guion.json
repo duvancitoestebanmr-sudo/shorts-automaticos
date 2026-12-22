@@ -1,0 +1,93 @@
+{
+  "tema": "Por qué sentimos nostalgia en diciembre",
+  "titulo": "Por qué sientes nostalgia en diciembre 🎄",
+  "descripcion": "Explicamos por qué la época navideña activa recuerdos intensos en tu mente. La ciencia detrás de los aromas, rituales y emociones de fin de año.",
+  "hashtags": [
+    "#curiosidades",
+    "#navidad",
+    "#psicologia",
+    "#datoscuriosos",
+    "#nostalgia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Tu nostalgia en diciembre tiene una causa secreta.",
+      "rotulo": "NOSTALGIA EN DICIEMBRE 🎄",
+      "entorno": "navidad",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Tu cerebro conecta las canciones de fin de año directamente con tus recuerdos de la infancia.",
+      "rotulo": "MEMORIAS ACTIVAS 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Hasta el 80 % de nosotros reflexiona sobre el pasado durante estas fiestas.",
+      "rotulo": "BALANCE DE FIN DE AÑO 📊",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 80,
+        "unidad": "%"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "lista",
+      "voz": "Esta mezcla de emociones responde a varios factores:",
+      "rotulo": "DISPARADORES MENTALES ✨",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [
+        "🎄 Luces y adornos",
+        "🎶 Canciones de siempre",
+        "🕯️ Aromas familiares"
+      ],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] El olor a canela o pino activa la memoria olfativa, la forma más rápida de revivir el pasado.",
+      "rotulo": "MEMORIA OLFATIVA 🕯️",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Sueles sentir esta nostalgia al terminar el año? Sígueme para más así.",
+      "rotulo": "¿TE PASA A TI? 🎄",
+      "entorno": "navidad",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🎄"
+    }
+  ]
+}
