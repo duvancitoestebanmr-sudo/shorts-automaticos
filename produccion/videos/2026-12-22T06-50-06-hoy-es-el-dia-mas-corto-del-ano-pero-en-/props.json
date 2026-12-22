@@ -1,0 +1,572 @@
+{
+  "guion": {
+    "tema": "Hoy es el día más corto del año (pero en Colombia casi no se nota)",
+    "titulo": "Hoy es el día más corto del año ☀️ ¿Lo sentiste?",
+    "descripcion": "El solsticio cambia drásticamente las horas de luz en muchas partes del mundo. Sin embargo, en los países cercanos a la línea del ecuador, el sol brilla casi la misma cantidad de tiempo todo el año.",
+    "hashtags": [
+      "#curiosidades",
+      "#planetatierra",
+      "#solsticio",
+      "#datoscuriosos",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Hoy es el día más corto del año. Pero en Colombia casi ni se nota.",
+        "rotulo": "EL DÍA MÁS CORTO ☀️",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "☀️"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] En lugares como Madrid o Nueva York hoy el sol se oculta rapidísimo, pero hay un secreto en la forma de la Tierra.",
+        "rotulo": "EL SECRETO SOLAR ☀️",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌎"
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Mientras en el norte la luz cambia radicalmente, en el trópico la diferencia del sol durante todo el año es mínima.",
+        "rotulo": "",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "Trópico",
+          "valorA": 0,
+          "etiquetaB": "Zona Norte",
+          "valorB": 6,
+          "unidad": "horas"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Al estar justo en el centro del planeta, la curva terrestre recibe siempre el mismo ángulo de luz solar todo el año.",
+        "rotulo": "ÁNGULO CONSTANTE 📐",
+        "entorno": "noche",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿En tu ciudad anochece siempre a la misma hora? Sígueme para más así.",
+        "rotulo": "¿Y EN TU CIUDAD? 🌆",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-22T06-50-06.mp3",
+  "palabras": [
+    {
+      "texto": "Hoy",
+      "inicio": 0,
+      "fin": 0.46
+    },
+    {
+      "texto": "es",
+      "inicio": 0.46,
+      "fin": 0.68
+    },
+    {
+      "texto": "el",
+      "inicio": 0.68,
+      "fin": 0.84
+    },
+    {
+      "texto": "día",
+      "inicio": 0.84,
+      "fin": 1.06
+    },
+    {
+      "texto": "más",
+      "inicio": 1.06,
+      "fin": 1.5
+    },
+    {
+      "texto": "corto",
+      "inicio": 1.5,
+      "fin": 1.96
+    },
+    {
+      "texto": "del",
+      "inicio": 1.96,
+      "fin": 2.12
+    },
+    {
+      "texto": "año.",
+      "inicio": 2.12,
+      "fin": 2.4
+    },
+    {
+      "texto": "Pero",
+      "inicio": 2.68,
+      "fin": 3.08
+    },
+    {
+      "texto": "en",
+      "inicio": 3.08,
+      "fin": 3.22
+    },
+    {
+      "texto": "Colombia",
+      "inicio": 3.22,
+      "fin": 3.64
+    },
+    {
+      "texto": "casi",
+      "inicio": 3.64,
+      "fin": 4.12
+    },
+    {
+      "texto": "ni",
+      "inicio": 4.12,
+      "fin": 4.36
+    },
+    {
+      "texto": "se",
+      "inicio": 4.36,
+      "fin": 4.52
+    },
+    {
+      "texto": "nota.",
+      "inicio": 4.52,
+      "fin": 4.8
+    },
+    {
+      "texto": "En",
+      "inicio": 5.38,
+      "fin": 5.58
+    },
+    {
+      "texto": "lugares",
+      "inicio": 5.58,
+      "fin": 5.82
+    },
+    {
+      "texto": "como",
+      "inicio": 5.82,
+      "fin": 6.22
+    },
+    {
+      "texto": "Madrid",
+      "inicio": 6.22,
+      "fin": 6.64
+    },
+    {
+      "texto": "o",
+      "inicio": 6.64,
+      "fin": 6.94
+    },
+    {
+      "texto": "Nueva",
+      "inicio": 6.94,
+      "fin": 7.16
+    },
+    {
+      "texto": "York",
+      "inicio": 7.16,
+      "fin": 7.54
+    },
+    {
+      "texto": "hoy",
+      "inicio": 7.88,
+      "fin": 8.02
+    },
+    {
+      "texto": "el",
+      "inicio": 8.02,
+      "fin": 8.18
+    },
+    {
+      "texto": "sol",
+      "inicio": 8.18,
+      "fin": 8.38
+    },
+    {
+      "texto": "se",
+      "inicio": 8.38,
+      "fin": 8.5
+    },
+    {
+      "texto": "oculta",
+      "inicio": 8.5,
+      "fin": 8.9
+    },
+    {
+      "texto": "rapidísimo,",
+      "inicio": 8.9,
+      "fin": 9.76
+    },
+    {
+      "texto": "pero",
+      "inicio": 10.2,
+      "fin": 10.5
+    },
+    {
+      "texto": "hay",
+      "inicio": 10.5,
+      "fin": 10.7
+    },
+    {
+      "texto": "un",
+      "inicio": 10.7,
+      "fin": 10.84
+    },
+    {
+      "texto": "secreto",
+      "inicio": 10.84,
+      "fin": 11.36
+    },
+    {
+      "texto": "en",
+      "inicio": 11.36,
+      "fin": 11.46
+    },
+    {
+      "texto": "la",
+      "inicio": 11.46,
+      "fin": 11.54
+    },
+    {
+      "texto": "forma",
+      "inicio": 11.54,
+      "fin": 11.84
+    },
+    {
+      "texto": "de",
+      "inicio": 11.84,
+      "fin": 12
+    },
+    {
+      "texto": "la",
+      "inicio": 12,
+      "fin": 12.12
+    },
+    {
+      "texto": "Tierra.",
+      "inicio": 12.12,
+      "fin": 12.46
+    },
+    {
+      "texto": "Mientras",
+      "inicio": 13.2,
+      "fin": 13.78
+    },
+    {
+      "texto": "en",
+      "inicio": 13.78,
+      "fin": 14
+    },
+    {
+      "texto": "el",
+      "inicio": 14,
+      "fin": 14.14
+    },
+    {
+      "texto": "norte",
+      "inicio": 14.14,
+      "fin": 14.4
+    },
+    {
+      "texto": "la",
+      "inicio": 14.4,
+      "fin": 14.68
+    },
+    {
+      "texto": "luz",
+      "inicio": 14.68,
+      "fin": 14.9
+    },
+    {
+      "texto": "cambia",
+      "inicio": 14.9,
+      "fin": 15.32
+    },
+    {
+      "texto": "radicalmente,",
+      "inicio": 15.32,
+      "fin": 16.18
+    },
+    {
+      "texto": "en",
+      "inicio": 16.6,
+      "fin": 16.82
+    },
+    {
+      "texto": "el",
+      "inicio": 16.82,
+      "fin": 16.94
+    },
+    {
+      "texto": "trópico",
+      "inicio": 16.94,
+      "fin": 17.4
+    },
+    {
+      "texto": "la",
+      "inicio": 17.4,
+      "fin": 17.72
+    },
+    {
+      "texto": "diferencia",
+      "inicio": 17.72,
+      "fin": 18.06
+    },
+    {
+      "texto": "del",
+      "inicio": 18.06,
+      "fin": 18.5
+    },
+    {
+      "texto": "sol",
+      "inicio": 18.5,
+      "fin": 18.76
+    },
+    {
+      "texto": "durante",
+      "inicio": 18.76,
+      "fin": 19.1
+    },
+    {
+      "texto": "todo",
+      "inicio": 19.1,
+      "fin": 19.42
+    },
+    {
+      "texto": "el",
+      "inicio": 19.42,
+      "fin": 19.62
+    },
+    {
+      "texto": "año",
+      "inicio": 19.62,
+      "fin": 19.86
+    },
+    {
+      "texto": "es",
+      "inicio": 19.86,
+      "fin": 20.18
+    },
+    {
+      "texto": "mínima.",
+      "inicio": 20.18,
+      "fin": 20.76
+    },
+    {
+      "texto": "Al",
+      "inicio": 21.56,
+      "fin": 21.86
+    },
+    {
+      "texto": "estar",
+      "inicio": 21.86,
+      "fin": 22.14
+    },
+    {
+      "texto": "justo",
+      "inicio": 22.14,
+      "fin": 22.5
+    },
+    {
+      "texto": "en",
+      "inicio": 22.5,
+      "fin": 22.76
+    },
+    {
+      "texto": "el",
+      "inicio": 22.76,
+      "fin": 22.88
+    },
+    {
+      "texto": "centro",
+      "inicio": 22.88,
+      "fin": 23.16
+    },
+    {
+      "texto": "del",
+      "inicio": 23.16,
+      "fin": 23.36
+    },
+    {
+      "texto": "planeta,",
+      "inicio": 23.36,
+      "fin": 23.78
+    },
+    {
+      "texto": "la",
+      "inicio": 24.36,
+      "fin": 24.44
+    },
+    {
+      "texto": "curva",
+      "inicio": 24.44,
+      "fin": 24.76
+    },
+    {
+      "texto": "terrestre",
+      "inicio": 24.76,
+      "fin": 25.32
+    },
+    {
+      "texto": "recibe",
+      "inicio": 25.32,
+      "fin": 25.74
+    },
+    {
+      "texto": "siempre",
+      "inicio": 25.74,
+      "fin": 26.14
+    },
+    {
+      "texto": "el",
+      "inicio": 26.14,
+      "fin": 26.36
+    },
+    {
+      "texto": "mismo",
+      "inicio": 26.36,
+      "fin": 26.62
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 26.62,
+      "fin": 27.02
+    },
+    {
+      "texto": "de",
+      "inicio": 27.02,
+      "fin": 27.2
+    },
+    {
+      "texto": "luz",
+      "inicio": 27.2,
+      "fin": 27.36
+    },
+    {
+      "texto": "solar",
+      "inicio": 27.36,
+      "fin": 27.68
+    },
+    {
+      "texto": "todo",
+      "inicio": 27.68,
+      "fin": 28.18
+    },
+    {
+      "texto": "el",
+      "inicio": 28.18,
+      "fin": 28.42
+    },
+    {
+      "texto": "año.",
+      "inicio": 28.42,
+      "fin": 28.7
+    },
+    {
+      "texto": "¿En",
+      "inicio": 29.3,
+      "fin": 29.78
+    },
+    {
+      "texto": "tu",
+      "inicio": 29.78,
+      "fin": 29.92
+    },
+    {
+      "texto": "ciudad",
+      "inicio": 29.92,
+      "fin": 30.26
+    },
+    {
+      "texto": "anochece",
+      "inicio": 30.26,
+      "fin": 30.86
+    },
+    {
+      "texto": "siempre",
+      "inicio": 30.86,
+      "fin": 31.22
+    },
+    {
+      "texto": "a",
+      "inicio": 31.22,
+      "fin": 31.4
+    },
+    {
+      "texto": "la",
+      "inicio": 31.4,
+      "fin": 31.46
+    },
+    {
+      "texto": "misma",
+      "inicio": 31.46,
+      "fin": 31.68
+    },
+    {
+      "texto": "hora?",
+      "inicio": 31.68,
+      "fin": 32.02
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 32.56,
+      "fin": 33
+    },
+    {
+      "texto": "para",
+      "inicio": 33,
+      "fin": 33.2
+    },
+    {
+      "texto": "más",
+      "inicio": 33.2,
+      "fin": 33.4
+    },
+    {
+      "texto": "así.",
+      "inicio": 33.4,
+      "fin": 33.64
+    }
+  ],
+  "cortes": [
+    0,
+    5.26,
+    13.08,
+    21.439999999999998,
+    29.18
+  ],
+  "duracion": 35.24,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 1,
+    "fuente": 1,
+    "subtitulos": 1,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 0
+  }
+}
