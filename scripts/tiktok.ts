@@ -90,7 +90,7 @@ export async function programarTikTok(
     {
       input: {
         channelId: canal,
-        text: [guion.titulo, guion.descripcion, hashtags].filter(Boolean).join("\n\n"),
+        text: [guion.titulo, guion.descripcion, hashtags, "no olvides seguirme"].filter(Boolean).join("\n\n"),
         schedulingType: "automatic",
         mode: "customScheduled",
         dueAt: publicarEn.toISOString(),

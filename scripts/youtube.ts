@@ -37,7 +37,7 @@ export async function subirVideo(
     requestBody: {
       snippet: {
         title: guion.titulo.slice(0, 100),
-        description: `${guion.descripcion}\n\n${hashtags.join(" ")} #shorts`,
+        description: `${guion.descripcion}\n\n${hashtags.join(" ")} #shorts\n\nno olvides seguirme`,
         tags: hashtags.map((h) => h.slice(1)),
         categoryId: categoria,
         defaultLanguage: "es",
