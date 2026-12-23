@@ -8,7 +8,7 @@ import { z } from "zod";
 const MODELOS_GEMINI = (process.env.GEMINI_MODELOS ?? "gemini-3.5-flash,gemini-flash-latest,gemini-3.8-flash,gemini-2.5-flash,gemini-3.5-flash-lite").split(",");
 const espera = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-type Opciones = { esfuerzo?: "low" | "medium" | "high"; maxTokens?: number };
+type Opciones = { esfuerzo?: "low" | "medium" | "high"; maxTokens?: number; proveedor?: "claude" };
 
 async function conGemini<T extends z.ZodType>(esquema: T, sistema: string, pedido: string, op: Opciones): Promise<z.infer<T>> {
   const clave = process.env.GEMINI_API_KEY!;
@@ -85,6 +85,9 @@ async function conClaude<T extends z.ZodType>(esquema: T, sistema: string, pedid
 /** Devuelve un objeto que cumple `esquema`. Usa Gemini y, si falla, Claude. */
 export async function pedirJSON<T extends z.ZodType>(esquema: T, sistema: string, pedido: string, op: Opciones = {}): Promise<z.infer<T>> {
   const fallos: string[] = [];
+  if (op.proveedor === "claude" && process.env.ANTHROPIC_API_KEY) {
+    return await conClaude(esquema, sistema, pedido, op);
+  }
   if (process.env.GEMINI_API_KEY) {
     try {
       return await conGemini(esquema, sistema, pedido, op);

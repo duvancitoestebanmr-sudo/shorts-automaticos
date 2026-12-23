@@ -35,6 +35,7 @@ const SERIES = {
     cuenta: "siguefirme",
     composicion: "sigue" as "abuela" | "sigue" | undefined,
     activa: false, // no se programa hasta aprobar el primer lote de prueba
+    claude: true, // escribe con Claude: Gemini tiene el cupo agotado
     voces: { jefe: ["Don Beto", "Charon"], pipe: ["Mari", "Kore"] },
     hashtags: ["motivacion", "sigueFirme", "chistes", "humor"],
     personajes: 'Don Beto ("jefe": hombre mayor, con lentes, da frases motivadoras y casi nunca las cumple) y Mari ("pipe": joven con audífonos, quiere cambiar su vida y siempre empieza mañana). Situaciones de metas, pereza y excusas. Sin humor negro.',
@@ -105,7 +106,7 @@ ${propios.slice(0, 4).map((e) => `* ${e.titulo}: ${e.chiste}`).join("\n")}`;
       z.object({ chistes: z.array(Chiste) }),
       sistema,
       `Escribe ${cuantos + 4} sketches nuevos, cada uno sobre una situación distinta. No repitas situaciones ni remates de estos:\n- ${evitar}${ultimo ? `\n\nEl intento anterior falló porque ${ultimo}.` : ""}`,
-      { maxTokens: 24000 },
+      { maxTokens: 24000, ...((s as { claude?: boolean }).claude ? { proveedor: "claude" as const } : {}) },
     );
     for (const c of lote.chistes) {
       const p = problema(c);
@@ -120,6 +121,7 @@ ${propios.slice(0, 4).map((e) => `* ${e.titulo}: ${e.chiste}`).join("\n")}`;
     z.object({ mejores: z.array(z.number()) }),
     "Eres un editor de comedia exigente. Prefieres remates claros y sorprendentes y descartas lo gastado, confuso u ofensivo.",
     `Devuelve los números de los ${cuantos} sketches más graciosos, del mejor al peor:\n\n${buenos.map((c, i) => `${i}) ${c.titulo}\n${c.lineas.map((l) => `${l.quien}: ${l.texto}`).join("\n")}`).join("\n\n")}`,
+    (s as { claude?: boolean }).claude ? { proveedor: "claude" } : {},
   );
   const elegidos = [...new Set(mejores)].map((i) => buenos[i]).filter(Boolean);
   return [...elegidos, ...buenos.filter((c) => !elegidos.includes(c))].slice(0, cuantos);
