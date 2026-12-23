@@ -222,7 +222,7 @@ async function main() {
     const libres = probar
       ? [{ fecha: "prueba", hora: "09:00" }]
       : fechas.flatMap((fecha) => HORAS.map((hora) => ({ fecha, hora })))
-          .filter((x) => !hechos.has(`${x.fecha} ${x.hora}`) && cuando(x.fecha, x.hora).getTime() > Date.now() + 40 * 60_000);
+          .filter((x) => { const t = cuando(x.fecha, x.hora).getTime() - Date.now(); return !hechos.has(`${x.fecha} ${x.hora}`) && t >= 90 * 60_000 && t <= 180 * 60_000; }); // solo los que salen entre 1,5 y 3 horas después
     console.log(`${serie}: ${libres.length} video(s) por crear`);
     if (!libres.length) continue;
 

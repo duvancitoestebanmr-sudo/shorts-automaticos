@@ -2,10 +2,11 @@ name: Chistes de monigotes (Curi Col y sofichar09)
 
 on:
   schedule:
-    # 07:10 UTC = 2:10 a. m. en Colombia: completa los 3 videos diarios de cada cuenta (hasta 3 días adelante).
-    # 16:10 UTC = 11:10 a. m.: segundo intento por si algo falló (no repite los ya programados).
-    - cron: "10 7 * * *"
-    - cron: "10 16 * * *"
+    # Cada hora de publicación (9:00, 13:00 y 19:00) tiene su propia ejecución ~2,5 horas antes (6:30, 10:30 y 16:30 hora Colombia).
+    # Cada ejecución crea solo el video cuyo horario cae entre 1,5 y 3 horas después.
+    - cron: "30 11 * * *"
+    - cron: "30 15 * * *"
+    - cron: "30 21 * * *"
   workflow_dispatch:
     inputs:
       probar:
