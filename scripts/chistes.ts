@@ -106,7 +106,7 @@ ${propios.slice(0, 4).map((e) => `* ${e.titulo}: ${e.chiste}`).join("\n")}`;
       z.object({ chistes: z.array(Chiste) }),
       sistema,
       `Escribe ${cuantos + 4} sketches nuevos, cada uno sobre una situación distinta. No repitas situaciones ni remates de estos:\n- ${evitar}${ultimo ? `\n\nEl intento anterior falló porque ${ultimo}.` : ""}`,
-      { maxTokens: 24000, ...((s as { claude?: boolean }).claude ? { proveedor: "claude" as const } : {}) },
+      { maxTokens: (s as { claude?: boolean }).claude ? 8000 : 24000, ...((s as { claude?: boolean }).claude ? { proveedor: "claude" as const } : {}) },
     );
     for (const c of lote.chistes) {
       const p = problema(c);
