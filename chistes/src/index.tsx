@@ -3,6 +3,7 @@ import {AbsoluteFill, Audio, Composition, Sequence, registerRoot, staticFile, us
 import {loadFont} from '@remotion/google-fonts/Montserrat';
 import {Jefe, Pipe, Animo} from './Personajes';
 import {Nico, Abuela, Cocina} from './Casa';
+import {DonBeto, Mari} from './Sigue';
 import {Oficina, Sueno, Billetes} from './Fondos';
 
 const {fontFamily} = loadFont('normal', {weights: ['800', '900'], subsets: ['latin', 'latin-ext']});
@@ -13,7 +14,7 @@ type Linea = {
   jefe: Animo; pipe: Animo; fondo?: 'sueno'; billetes?: boolean; sale?: boolean; tiembla?: boolean; golpe?: boolean;
   pausa?: number; dur: number; palabras: Palabra[]; audio: string;
 };
-type Props = {titulo: string; serie?: 'abuela'; lineas: Linea[]};
+type Props = {titulo: string; serie?: 'abuela' | 'sigue'; lineas: Linea[]};
 
 const FPS = 30;
 const frames = (l: Linea) => Math.round((l.dur + (l.pausa ?? 0.25)) * FPS);
@@ -53,8 +54,8 @@ const Subtitulo: React.FC<{linea: Linea; t: number}> = ({linea, t}) => {
   );
 };
 
-const Escena: React.FC<{linea: Linea; serie?: 'abuela'}> = ({linea, serie}) => {
-  const [Izq, Der, Fondo] = serie === 'abuela' ? [Nico, Abuela, Cocina] : [Pipe, Jefe, Oficina];
+const Escena: React.FC<{linea: Linea; serie?: 'abuela' | 'sigue'}> = ({linea, serie}) => {
+  const [Izq, Der, Fondo] = serie === 'abuela' ? [Nico, Abuela, Cocina] : serie === 'sigue' ? [Mari, DonBeto, Oficina] : [Pipe, Jefe, Oficina];
   const frame = useCurrentFrame();
   const {fps, durationInFrames} = useVideoConfig();
   const t = frame / fps;

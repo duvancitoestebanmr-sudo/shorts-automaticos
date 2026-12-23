@@ -25,11 +25,20 @@ const SERIES = {
   },
   nico: {
     cuenta: "sofichar",
-    composicion: "abuela" as "abuela" | undefined,
+    composicion: "abuela" as "abuela" | "sigue" | undefined,
     voces: { jefe: ["Abuela", "Gacrux"], pipe: ["Nico", "Fenrir"] },
     hashtags: ["humor", "chistes", "comedia", "familia"],
     personajes: 'La Abuela ("jefe": señora mayor colombiana, tranquila, pícara e irónica, casi siempre gana) y su nieto Nico ("pipe": joven dramático y exagerado). Situaciones de la casa.',
     actuacion: "Abuela: señora mayor colombiana, tranquila, pícara e irónica. Nico: su nieto joven, dramático y exagerado; arranca gritando.",
+  },
+  sigue: {
+    cuenta: "siguefirme",
+    composicion: "sigue" as "abuela" | "sigue" | undefined,
+    activa: false, // no se programa hasta aprobar el primer lote de prueba
+    voces: { jefe: ["Don Beto", "Charon"], pipe: ["Mari", "Kore"] },
+    hashtags: ["motivacion", "sigueFirme", "chistes", "humor"],
+    personajes: 'Don Beto ("jefe": hombre mayor, con lentes, da frases motivadoras y casi nunca las cumple) y Mari ("pipe": joven con audífonos, quiere cambiar su vida y siempre empieza mañana). Situaciones de metas, pereza y excusas. Sin humor negro.',
+    actuacion: "Don Beto: hombre mayor, seguro y solemne, con frases de motivación. Mari: joven, dramática y perezosa; arranca quejándose.",
   },
 };
 type Clave = keyof typeof SERIES;
@@ -218,6 +227,7 @@ async function main() {
 
   for (const serie of Object.keys(SERIES) as Clave[]) {
     const s = SERIES[serie];
+    if (!probar && !(s as { activa?: boolean }).activa && (s as { activa?: boolean }).activa === false) continue;
     const hechos = new Set(historial.filter((h) => h.serie === serie).map((h) => `${h.fecha} ${h.hora}`));
     const libres = probar
       ? [{ fecha: "prueba", hora: "09:00" }]

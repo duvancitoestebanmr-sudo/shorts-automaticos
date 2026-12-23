@@ -2,7 +2,7 @@ import React from 'react';
 
 export type Animo = 'bravo' | 'cansado' | 'sorpresa' | 'serio' | 'pillo' | 'triste' | 'feliz';
 
-const TINTA = '#141414';
+export const TINTA = '#141414';
 export const linea = {stroke: TINTA, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const, fill: 'none'};
 
 // Cara dibujada con el centro de la cabeza en (0,0)
