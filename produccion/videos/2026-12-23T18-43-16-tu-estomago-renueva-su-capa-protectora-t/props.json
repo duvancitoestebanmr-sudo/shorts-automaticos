@@ -1,0 +1,531 @@
+{
+  "guion": {
+    "tema": "Tu estómago renueva su capa protectora todo el tiempo",
+    "titulo": "¡Tu estómago se reconstruye a sí mismo cada 3 días! 🧪",
+    "descripcion": "El ácido de tu estómago es tan potente que podría disolver metal. Descubre cómo tu propio cuerpo evita autodigerirse fabricando un escudo totalmente nuevo constantemente.",
+    "hashtags": [
+      "#curiosidades",
+      "#cuerpohumano",
+      "#datoscuriosos",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Ácido capaz de disolver metal vive en tu estómago.",
+        "rotulo": "ÁCIDO EN TU ESTÓMAGO 🧪",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧪"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Produce jugo gástrico tan potente que podría perforar tu propia piel en minutos, pero a ti no te hace nada.",
+        "rotulo": "¿POR QUÉ NO TE QUEMA? 🤔",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Tu cuerpo se defiende creando una barrera mucosa superresistente, pero el ácido la va desgastando sin descanso.",
+        "rotulo": "BARRERA PROTECTORA 🛡️",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[impressed] Por eso, tu estómago fabrica un revestimiento completamente nuevo cada tres días.",
+        "rotulo": "RENOVACIÓN CONSTANTE ⏳",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 3,
+          "unidad": "días"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Sin ese escudo constante, los jugos digestivos comenzarían a comerse tu propio cuerpo.",
+        "rotulo": "EL DATO MÁS RARO 💥",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Te imaginabas que te reconstruías tan rápido por dentro? Sígueme para más así.",
+        "rotulo": "¿LO SABÍAS? 🤯",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-23T18-43-16.mp3",
+  "palabras": [
+    {
+      "texto": "Ácido",
+      "inicio": 0,
+      "fin": 0.68
+    },
+    {
+      "texto": "capaz",
+      "inicio": 0.68,
+      "fin": 1
+    },
+    {
+      "texto": "de",
+      "inicio": 1,
+      "fin": 1.26
+    },
+    {
+      "texto": "disolver",
+      "inicio": 1.26,
+      "fin": 1.68
+    },
+    {
+      "texto": "metal",
+      "inicio": 1.68,
+      "fin": 2.26
+    },
+    {
+      "texto": "vive",
+      "inicio": 2.26,
+      "fin": 2.78
+    },
+    {
+      "texto": "en",
+      "inicio": 2.78,
+      "fin": 3.02
+    },
+    {
+      "texto": "tu",
+      "inicio": 3.02,
+      "fin": 3.1
+    },
+    {
+      "texto": "estómago.",
+      "inicio": 3.1,
+      "fin": 3.74
+    },
+    {
+      "texto": "Produce",
+      "inicio": 4.04,
+      "fin": 4.92
+    },
+    {
+      "texto": "jugo",
+      "inicio": 4.92,
+      "fin": 5.32
+    },
+    {
+      "texto": "gástrico",
+      "inicio": 5.32,
+      "fin": 5.82
+    },
+    {
+      "texto": "tan",
+      "inicio": 5.82,
+      "fin": 6.26
+    },
+    {
+      "texto": "potente",
+      "inicio": 6.26,
+      "fin": 6.8
+    },
+    {
+      "texto": "que",
+      "inicio": 6.8,
+      "fin": 7.14
+    },
+    {
+      "texto": "podría",
+      "inicio": 7.14,
+      "fin": 7.5
+    },
+    {
+      "texto": "perforar",
+      "inicio": 7.5,
+      "fin": 8.12
+    },
+    {
+      "texto": "tu",
+      "inicio": 8.12,
+      "fin": 8.32
+    },
+    {
+      "texto": "propia",
+      "inicio": 8.32,
+      "fin": 8.64
+    },
+    {
+      "texto": "piel",
+      "inicio": 8.64,
+      "fin": 9.02
+    },
+    {
+      "texto": "en",
+      "inicio": 9.02,
+      "fin": 9.24
+    },
+    {
+      "texto": "minutos,",
+      "inicio": 9.24,
+      "fin": 9.76
+    },
+    {
+      "texto": "pero",
+      "inicio": 10.24,
+      "fin": 10.48
+    },
+    {
+      "texto": "a",
+      "inicio": 10.48,
+      "fin": 10.64
+    },
+    {
+      "texto": "ti",
+      "inicio": 10.64,
+      "fin": 10.76
+    },
+    {
+      "texto": "no",
+      "inicio": 10.76,
+      "fin": 11.1
+    },
+    {
+      "texto": "te",
+      "inicio": 11.1,
+      "fin": 11.24
+    },
+    {
+      "texto": "hace",
+      "inicio": 11.24,
+      "fin": 11.4
+    },
+    {
+      "texto": "nada.",
+      "inicio": 11.4,
+      "fin": 11.68
+    },
+    {
+      "texto": "Tu",
+      "inicio": 12.22,
+      "fin": 12.38
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 12.38,
+      "fin": 12.74
+    },
+    {
+      "texto": "se",
+      "inicio": 12.74,
+      "fin": 12.94
+    },
+    {
+      "texto": "defiende",
+      "inicio": 12.94,
+      "fin": 13.4
+    },
+    {
+      "texto": "creando",
+      "inicio": 13.4,
+      "fin": 13.86
+    },
+    {
+      "texto": "una",
+      "inicio": 13.86,
+      "fin": 14.08
+    },
+    {
+      "texto": "barrera",
+      "inicio": 14.08,
+      "fin": 14.44
+    },
+    {
+      "texto": "mucosa",
+      "inicio": 14.44,
+      "fin": 15.04
+    },
+    {
+      "texto": "superresistente,",
+      "inicio": 15.04,
+      "fin": 16.6
+    },
+    {
+      "texto": "pero",
+      "inicio": 16.6,
+      "fin": 16.9
+    },
+    {
+      "texto": "el",
+      "inicio": 16.9,
+      "fin": 17.04
+    },
+    {
+      "texto": "ácido",
+      "inicio": 17.04,
+      "fin": 17.34
+    },
+    {
+      "texto": "la",
+      "inicio": 17.34,
+      "fin": 17.54
+    },
+    {
+      "texto": "va",
+      "inicio": 17.54,
+      "fin": 17.66
+    },
+    {
+      "texto": "desgastando",
+      "inicio": 17.66,
+      "fin": 18.36
+    },
+    {
+      "texto": "sin",
+      "inicio": 18.36,
+      "fin": 18.56
+    },
+    {
+      "texto": "descanso.",
+      "inicio": 18.56,
+      "fin": 19.12
+    },
+    {
+      "texto": "Por",
+      "inicio": 20.36,
+      "fin": 20.48
+    },
+    {
+      "texto": "eso,",
+      "inicio": 20.48,
+      "fin": 20.64
+    },
+    {
+      "texto": "tu",
+      "inicio": 20.64,
+      "fin": 20.78
+    },
+    {
+      "texto": "estómago",
+      "inicio": 20.78,
+      "fin": 21.28
+    },
+    {
+      "texto": "fabrica",
+      "inicio": 21.28,
+      "fin": 21.78
+    },
+    {
+      "texto": "un",
+      "inicio": 21.78,
+      "fin": 21.88
+    },
+    {
+      "texto": "revestimiento",
+      "inicio": 21.88,
+      "fin": 22.58
+    },
+    {
+      "texto": "completamente",
+      "inicio": 22.58,
+      "fin": 23.4
+    },
+    {
+      "texto": "nuevo",
+      "inicio": 23.4,
+      "fin": 23.92
+    },
+    {
+      "texto": "cada",
+      "inicio": 23.92,
+      "fin": 24.38
+    },
+    {
+      "texto": "tres",
+      "inicio": 24.38,
+      "fin": 24.84
+    },
+    {
+      "texto": "días.",
+      "inicio": 24.84,
+      "fin": 25.24
+    },
+    {
+      "texto": "Sin",
+      "inicio": 25.86,
+      "fin": 26.08
+    },
+    {
+      "texto": "ese",
+      "inicio": 26.08,
+      "fin": 26.36
+    },
+    {
+      "texto": "escudo",
+      "inicio": 26.36,
+      "fin": 26.78
+    },
+    {
+      "texto": "constante,",
+      "inicio": 26.78,
+      "fin": 27.28
+    },
+    {
+      "texto": "los",
+      "inicio": 27.82,
+      "fin": 27.94
+    },
+    {
+      "texto": "jugos",
+      "inicio": 27.94,
+      "fin": 28.28
+    },
+    {
+      "texto": "digestivos",
+      "inicio": 28.28,
+      "fin": 28.86
+    },
+    {
+      "texto": "comenzarían",
+      "inicio": 28.86,
+      "fin": 29.56
+    },
+    {
+      "texto": "a",
+      "inicio": 29.56,
+      "fin": 29.66
+    },
+    {
+      "texto": "comerse",
+      "inicio": 29.66,
+      "fin": 30.26
+    },
+    {
+      "texto": "tu",
+      "inicio": 30.26,
+      "fin": 30.42
+    },
+    {
+      "texto": "propio",
+      "inicio": 30.42,
+      "fin": 30.8
+    },
+    {
+      "texto": "cuerpo.",
+      "inicio": 30.8,
+      "fin": 31.34
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 31.86,
+      "fin": 32.04
+    },
+    {
+      "texto": "imaginabas",
+      "inicio": 32.04,
+      "fin": 32.68
+    },
+    {
+      "texto": "que",
+      "inicio": 32.68,
+      "fin": 32.8
+    },
+    {
+      "texto": "te",
+      "inicio": 32.8,
+      "fin": 32.92
+    },
+    {
+      "texto": "reconstruías",
+      "inicio": 32.92,
+      "fin": 33.62
+    },
+    {
+      "texto": "tan",
+      "inicio": 33.62,
+      "fin": 33.88
+    },
+    {
+      "texto": "rápido",
+      "inicio": 33.88,
+      "fin": 34.26
+    },
+    {
+      "texto": "por",
+      "inicio": 34.26,
+      "fin": 34.52
+    },
+    {
+      "texto": "dentro?",
+      "inicio": 34.52,
+      "fin": 34.8
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 35.34,
+      "fin": 35.76
+    },
+    {
+      "texto": "para",
+      "inicio": 35.76,
+      "fin": 35.98
+    },
+    {
+      "texto": "más",
+      "inicio": 35.98,
+      "fin": 36.24
+    },
+    {
+      "texto": "así.",
+      "inicio": 36.24,
+      "fin": 36.5
+    }
+  ],
+  "cortes": [
+    0,
+    3.92,
+    12.100000000000001,
+    20.24,
+    25.74,
+    31.74
+  ],
+  "duracion": 38.1,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 0,
+    "fuente": 1,
+    "subtitulos": 0,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 2
+  }
+}

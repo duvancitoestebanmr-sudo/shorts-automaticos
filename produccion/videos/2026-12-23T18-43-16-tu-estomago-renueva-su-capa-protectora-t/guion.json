@@ -1,0 +1,88 @@
+{
+  "tema": "Tu estómago renueva su capa protectora todo el tiempo",
+  "titulo": "¡Tu estómago se reconstruye a sí mismo cada 3 días! 🧪",
+  "descripcion": "El ácido de tu estómago es tan potente que podría disolver metal. Descubre cómo tu propio cuerpo evita autodigerirse fabricando un escudo totalmente nuevo constantemente.",
+  "hashtags": [
+    "#curiosidades",
+    "#cuerpohumano",
+    "#datoscuriosos",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Ácido capaz de disolver metal vive en tu estómago.",
+      "rotulo": "ÁCIDO EN TU ESTÓMAGO 🧪",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🧪"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Produce jugo gástrico tan potente que podría perforar tu propia piel en minutos, pero a ti no te hace nada.",
+      "rotulo": "¿POR QUÉ NO TE QUEMA? 🤔",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Tu cuerpo se defiende creando una barrera mucosa superresistente, pero el ácido la va desgastando sin descanso.",
+      "rotulo": "BARRERA PROTECTORA 🛡️",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[impressed] Por eso, tu estómago fabrica un revestimiento completamente nuevo cada tres días.",
+      "rotulo": "RENOVACIÓN CONSTANTE ⏳",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 3,
+        "unidad": "días"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Sin ese escudo constante, los jugos digestivos comenzarían a comerse tu propio cuerpo.",
+      "rotulo": "EL DATO MÁS RARO 💥",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Te imaginabas que te reconstruías tan rápido por dentro? Sígueme para más así.",
+      "rotulo": "¿LO SABÍAS? 🤯",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}
