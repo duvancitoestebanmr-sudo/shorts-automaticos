@@ -38,7 +38,7 @@ const SERIES = {
     voces: { jefe: ["Don Beto", "Charon"], pipe: ["Mari", "Kore"] },
     hashtags: ["motivacion", "sigueFirme", "chistes", "humor"],
     personajes: 'Don Beto ("jefe": hombre mayor, con lentes, da frases motivadoras y casi nunca las cumple) y Mari ("pipe": joven con audífonos, quiere cambiar su vida y siempre empieza mañana). Situaciones de metas, pereza y excusas. Sin humor negro.',
-    actuacion: "Don Beto: hombre mayor, seguro y solemne, con frases de motivación. Mari: joven, dramática y perezosa; arranca quejándose.",
+    actuacion: "Don Beto: hombre mayor, seguro y solemne, con frases de motivación. Mari: joven, dramática y perezosa; arranca quejándose. Cada chiste tiene 10 a 12 líneas, alternando Mari y Don Beto y empezando por Mari.",
   },
 };
 type Clave = keyof typeof SERIES;
