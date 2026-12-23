@@ -1,0 +1,89 @@
+{
+  "tema": "Cómo sabe tu celular dónde estás",
+  "titulo": "¿Cómo sabe tu celular dónde estás? 📱🛰️",
+  "descripcion": "Tu teléfono se comunica constantemente con satélites a miles de kilómetros de la Tierra. Descubre cómo la física y la matemática se unen para darte tu ubicación en tiempo real.",
+  "hashtags": [
+    "#curiosidades",
+    "#tecnologia",
+    "#datoscuriosos",
+    "#ciencia",
+    "#tecnologia3d"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[curious] Tu celular sabe dónde estás desde veinte mil kilómetros.",
+      "rotulo": "A 20.000 KM DE DISTANCIA 🛰️",
+      "entorno": "calle",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "📱"
+    },
+    {
+      "tipo": "escena",
+      "voz": "No necesita internet para saber tu posición, pero usa un truco de matemática puro.",
+      "rotulo": "¿CÓMO FUNCIONA EL GPS? 🤔",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🛰️"
+    },
+    {
+      "tipo": "dato",
+      "voz": "Al menos cuatro satélites cruzan el cielo sobre ti calculando el tiempo en que llega su señal.",
+      "rotulo": "SATÉLITES EN EL CIELO 📡",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 4,
+        "unidad": "satélites"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Miden la tardanza de esa luz en milmillonísimas de segundo para cruzar datos y ubicarte exacto.",
+      "rotulo": "PRECISIÓN MILIMÉTRICA ⏱️",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Y lo más raro es que como arriba el tiempo pasa más rápido, los satélites ajustan sus relojes a diario.",
+      "rotulo": "EL TIEMPO PASA MÁS RÁPIDO ⏰",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌍"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Usas el GPS todos los días? Sígueme para más datos así.",
+      "rotulo": "¿USAS EL GPS A DIARIO? 🗺️",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "📱"
+    }
+  ]
+}

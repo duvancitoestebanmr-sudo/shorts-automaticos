@@ -1,0 +1,547 @@
+{
+  "guion": {
+    "tema": "Cómo sabe tu celular dónde estás",
+    "titulo": "¿Cómo sabe tu celular dónde estás? 📱🛰️",
+    "descripcion": "Tu teléfono se comunica constantemente con satélites a miles de kilómetros de la Tierra. Descubre cómo la física y la matemática se unen para darte tu ubicación en tiempo real.",
+    "hashtags": [
+      "#curiosidades",
+      "#tecnologia",
+      "#datoscuriosos",
+      "#ciencia",
+      "#tecnologia3d"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[curious] Tu celular sabe dónde estás desde veinte mil kilómetros.",
+        "rotulo": "A 20.000 KM DE DISTANCIA 🛰️",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📱"
+      },
+      {
+        "tipo": "escena",
+        "voz": "No necesita internet para saber tu posición, pero usa un truco de matemática puro.",
+        "rotulo": "¿CÓMO FUNCIONA EL GPS? 🤔",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛰️"
+      },
+      {
+        "tipo": "dato",
+        "voz": "Al menos cuatro satélites cruzan el cielo sobre ti calculando el tiempo en que llega su señal.",
+        "rotulo": "SATÉLITES EN EL CIELO 📡",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 4,
+          "unidad": "satélites"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Miden la tardanza de esa luz en milmillonísimas de segundo para cruzar datos y ubicarte exacto.",
+        "rotulo": "PRECISIÓN MILIMÉTRICA ⏱️",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y lo más raro es que como arriba el tiempo pasa más rápido, los satélites ajustan sus relojes a diario.",
+        "rotulo": "EL TIEMPO PASA MÁS RÁPIDO ⏰",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌍"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Usas el GPS todos los días? Sígueme para más datos así.",
+        "rotulo": "¿USAS EL GPS A DIARIO? 🗺️",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📱"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-23T21-28-03.mp3",
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0,
+      "fin": 0.36
+    },
+    {
+      "texto": "celular",
+      "inicio": 0.36,
+      "fin": 0.8
+    },
+    {
+      "texto": "sabe",
+      "inicio": 0.8,
+      "fin": 1.16
+    },
+    {
+      "texto": "dónde",
+      "inicio": 1.16,
+      "fin": 1.38
+    },
+    {
+      "texto": "estás",
+      "inicio": 1.38,
+      "fin": 1.78
+    },
+    {
+      "texto": "desde",
+      "inicio": 1.78,
+      "fin": 2.12
+    },
+    {
+      "texto": "veinte",
+      "inicio": 2.12,
+      "fin": 2.63
+    },
+    {
+      "texto": "mil",
+      "inicio": 2.63,
+      "fin": 3.14
+    },
+    {
+      "texto": "kilómetros.",
+      "inicio": 3.14,
+      "fin": 3.9
+    },
+    {
+      "texto": "No",
+      "inicio": 4.3,
+      "fin": 4.6
+    },
+    {
+      "texto": "necesita",
+      "inicio": 4.6,
+      "fin": 4.98
+    },
+    {
+      "texto": "internet",
+      "inicio": 4.98,
+      "fin": 5.5
+    },
+    {
+      "texto": "para",
+      "inicio": 5.5,
+      "fin": 5.76
+    },
+    {
+      "texto": "saber",
+      "inicio": 5.76,
+      "fin": 6.02
+    },
+    {
+      "texto": "tu",
+      "inicio": 6.02,
+      "fin": 6.16
+    },
+    {
+      "texto": "posición,",
+      "inicio": 6.16,
+      "fin": 6.62
+    },
+    {
+      "texto": "pero",
+      "inicio": 6.92,
+      "fin": 7.18
+    },
+    {
+      "texto": "usa",
+      "inicio": 7.18,
+      "fin": 7.48
+    },
+    {
+      "texto": "un",
+      "inicio": 7.48,
+      "fin": 7.62
+    },
+    {
+      "texto": "truco",
+      "inicio": 7.62,
+      "fin": 7.94
+    },
+    {
+      "texto": "de",
+      "inicio": 7.94,
+      "fin": 8.18
+    },
+    {
+      "texto": "matemática",
+      "inicio": 8.18,
+      "fin": 8.8
+    },
+    {
+      "texto": "puro.",
+      "inicio": 8.8,
+      "fin": 9.36
+    },
+    {
+      "texto": "Al",
+      "inicio": 9.84,
+      "fin": 10.04
+    },
+    {
+      "texto": "menos",
+      "inicio": 10.04,
+      "fin": 10.26
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 10.26,
+      "fin": 10.68
+    },
+    {
+      "texto": "satélites",
+      "inicio": 10.68,
+      "fin": 11.34
+    },
+    {
+      "texto": "cruzan",
+      "inicio": 11.34,
+      "fin": 11.92
+    },
+    {
+      "texto": "el",
+      "inicio": 11.92,
+      "fin": 12.14
+    },
+    {
+      "texto": "cielo",
+      "inicio": 12.14,
+      "fin": 12.4
+    },
+    {
+      "texto": "sobre",
+      "inicio": 12.4,
+      "fin": 12.68
+    },
+    {
+      "texto": "ti",
+      "inicio": 12.68,
+      "fin": 12.94
+    },
+    {
+      "texto": "calculando",
+      "inicio": 13.32,
+      "fin": 13.84
+    },
+    {
+      "texto": "el",
+      "inicio": 13.84,
+      "fin": 14
+    },
+    {
+      "texto": "tiempo",
+      "inicio": 14,
+      "fin": 14.34
+    },
+    {
+      "texto": "en",
+      "inicio": 14.34,
+      "fin": 14.5
+    },
+    {
+      "texto": "que",
+      "inicio": 14.5,
+      "fin": 14.6
+    },
+    {
+      "texto": "llega",
+      "inicio": 14.6,
+      "fin": 14.84
+    },
+    {
+      "texto": "su",
+      "inicio": 14.84,
+      "fin": 15.04
+    },
+    {
+      "texto": "señal.",
+      "inicio": 15.04,
+      "fin": 15.46
+    },
+    {
+      "texto": "Miden",
+      "inicio": 15.98,
+      "fin": 16.34
+    },
+    {
+      "texto": "la",
+      "inicio": 16.34,
+      "fin": 16.6
+    },
+    {
+      "texto": "tardanza",
+      "inicio": 16.6,
+      "fin": 17.24
+    },
+    {
+      "texto": "de",
+      "inicio": 17.24,
+      "fin": 17.48
+    },
+    {
+      "texto": "esa",
+      "inicio": 17.48,
+      "fin": 17.68
+    },
+    {
+      "texto": "luz",
+      "inicio": 17.68,
+      "fin": 17.92
+    },
+    {
+      "texto": "en",
+      "inicio": 17.92,
+      "fin": 18.16
+    },
+    {
+      "texto": "milmillonísimas",
+      "inicio": 18.16,
+      "fin": 19.36
+    },
+    {
+      "texto": "de",
+      "inicio": 19.36,
+      "fin": 19.54
+    },
+    {
+      "texto": "segundo",
+      "inicio": 19.54,
+      "fin": 19.94
+    },
+    {
+      "texto": "para",
+      "inicio": 19.94,
+      "fin": 20.48
+    },
+    {
+      "texto": "cruzar",
+      "inicio": 20.48,
+      "fin": 20.82
+    },
+    {
+      "texto": "datos",
+      "inicio": 20.82,
+      "fin": 21.22
+    },
+    {
+      "texto": "y",
+      "inicio": 21.22,
+      "fin": 21.5
+    },
+    {
+      "texto": "ubicarte",
+      "inicio": 21.5,
+      "fin": 22.04
+    },
+    {
+      "texto": "exacto.",
+      "inicio": 22.04,
+      "fin": 22.98
+    },
+    {
+      "texto": "Y",
+      "inicio": 23.32,
+      "fin": 23.5
+    },
+    {
+      "texto": "lo",
+      "inicio": 23.5,
+      "fin": 23.6
+    },
+    {
+      "texto": "más",
+      "inicio": 23.6,
+      "fin": 23.8
+    },
+    {
+      "texto": "raro",
+      "inicio": 23.8,
+      "fin": 24.1
+    },
+    {
+      "texto": "es",
+      "inicio": 24.1,
+      "fin": 24.64
+    },
+    {
+      "texto": "que",
+      "inicio": 24.64,
+      "fin": 24.76
+    },
+    {
+      "texto": "como",
+      "inicio": 24.76,
+      "fin": 24.96
+    },
+    {
+      "texto": "arriba",
+      "inicio": 24.96,
+      "fin": 25.22
+    },
+    {
+      "texto": "el",
+      "inicio": 25.22,
+      "fin": 25.42
+    },
+    {
+      "texto": "tiempo",
+      "inicio": 25.42,
+      "fin": 25.7
+    },
+    {
+      "texto": "pasa",
+      "inicio": 25.7,
+      "fin": 25.96
+    },
+    {
+      "texto": "más",
+      "inicio": 25.96,
+      "fin": 26.22
+    },
+    {
+      "texto": "rápido,",
+      "inicio": 26.22,
+      "fin": 26.54
+    },
+    {
+      "texto": "los",
+      "inicio": 27.04,
+      "fin": 27.12
+    },
+    {
+      "texto": "satélites",
+      "inicio": 27.12,
+      "fin": 27.68
+    },
+    {
+      "texto": "ajustan",
+      "inicio": 27.68,
+      "fin": 28.4
+    },
+    {
+      "texto": "sus",
+      "inicio": 28.4,
+      "fin": 28.54
+    },
+    {
+      "texto": "relojes",
+      "inicio": 28.54,
+      "fin": 29.02
+    },
+    {
+      "texto": "a",
+      "inicio": 29.02,
+      "fin": 29.14
+    },
+    {
+      "texto": "diario.",
+      "inicio": 29.14,
+      "fin": 29.48
+    },
+    {
+      "texto": "¿Usas",
+      "inicio": 29.8,
+      "fin": 30.3
+    },
+    {
+      "texto": "el",
+      "inicio": 30.3,
+      "fin": 30.42
+    },
+    {
+      "texto": "GPS",
+      "inicio": 30.42,
+      "fin": 30.64
+    },
+    {
+      "texto": "todos",
+      "inicio": 30.64,
+      "fin": 31.08
+    },
+    {
+      "texto": "los",
+      "inicio": 31.08,
+      "fin": 31.34
+    },
+    {
+      "texto": "días?",
+      "inicio": 31.34,
+      "fin": 31.58
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 31.98,
+      "fin": 32.44
+    },
+    {
+      "texto": "para",
+      "inicio": 32.44,
+      "fin": 32.64
+    },
+    {
+      "texto": "más",
+      "inicio": 32.64,
+      "fin": 32.9
+    },
+    {
+      "texto": "datos",
+      "inicio": 32.9,
+      "fin": 33.22
+    },
+    {
+      "texto": "así.",
+      "inicio": 33.22,
+      "fin": 33.48
+    }
+  ],
+  "cortes": [
+    0,
+    4.18,
+    9.72,
+    15.860000000000001,
+    23.2,
+    29.68
+  ],
+  "duracion": 35.08,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 1,
+    "fuente": 3,
+    "subtitulos": 1,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 0
+  }
+}
