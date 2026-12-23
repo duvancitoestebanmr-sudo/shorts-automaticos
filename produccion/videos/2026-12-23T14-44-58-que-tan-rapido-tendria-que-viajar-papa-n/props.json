@@ -1,0 +1,537 @@
+{
+  "guion": {
+    "tema": "Qué tan rápido tendría que viajar Papá Noel para repartir todos los regalos",
+    "titulo": "¡La velocidad imposible de Papá Noel! 🎅🚀",
+    "descripcion": "Calculamos la increíble velocidad a la que tendría que viajar Papá Noel para entregar todos los regalos del mundo en una sola noche.",
+    "hashtags": [
+      "#curiosidades",
+      "#navidad",
+      "#datoscuriosos",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[impressed] Papá Noel viajaría más rápido que un cohete.",
+        "rotulo": "¡MÁS RÁPIDO QUE UN COHETE! 🚀",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎅"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Para entregar todos los regalos, debe visitar ochocientos millones de hogares en solo treinta y una horas.",
+        "rotulo": "31 HORAS PARA CUMPLIR ⏱️",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🛷"
+      },
+      {
+        "tipo": "dato",
+        "voz": "Eso significa volar a una velocidad casi imposible de dos mil kilómetros por segundo.",
+        "rotulo": "VELOCIDAD DEL TRINEO ⚡",
+        "entorno": "espacio",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 2000,
+          "unidad": "km/s"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Un avión de pasajeros vuela a cero punto dos kilómetros por segundo, infinitamente más lento.",
+        "rotulo": "",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "✈️ Avión",
+          "valorA": 0.2,
+          "etiquetaB": "🎅 Papá Noel",
+          "valorB": 2000,
+          "unidad": "km/s"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Lo más loco es que tendría apenas un milisegundo para entrar por la chimenea y dejar los paquetes.",
+        "rotulo": "UN MILISEGUNDO POR CASA 🏠",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Crees que lo logra con magia o física? Sígueme para más así.",
+        "rotulo": "¿MAGIA O FÍSICA? ✨",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎁"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-23T14-44-58.mp3",
+  "palabras": [
+    {
+      "texto": "Papá",
+      "inicio": 0,
+      "fin": 0.42
+    },
+    {
+      "texto": "Noel",
+      "inicio": 0.42,
+      "fin": 0.68
+    },
+    {
+      "texto": "viajaría",
+      "inicio": 0.68,
+      "fin": 1.32
+    },
+    {
+      "texto": "más",
+      "inicio": 1.32,
+      "fin": 1.78
+    },
+    {
+      "texto": "rápido",
+      "inicio": 1.78,
+      "fin": 2.32
+    },
+    {
+      "texto": "que",
+      "inicio": 2.32,
+      "fin": 2.54
+    },
+    {
+      "texto": "un",
+      "inicio": 2.54,
+      "fin": 2.74
+    },
+    {
+      "texto": "cohete.",
+      "inicio": 2.74,
+      "fin": 3.28
+    },
+    {
+      "texto": "Para",
+      "inicio": 3.84,
+      "fin": 4.18
+    },
+    {
+      "texto": "entregar",
+      "inicio": 4.18,
+      "fin": 4.62
+    },
+    {
+      "texto": "todos",
+      "inicio": 4.62,
+      "fin": 4.9
+    },
+    {
+      "texto": "los",
+      "inicio": 4.9,
+      "fin": 5.18
+    },
+    {
+      "texto": "regalos,",
+      "inicio": 5.18,
+      "fin": 5.66
+    },
+    {
+      "texto": "debe",
+      "inicio": 5.66,
+      "fin": 5.94
+    },
+    {
+      "texto": "visitar",
+      "inicio": 5.94,
+      "fin": 6.48
+    },
+    {
+      "texto": "ochocientos",
+      "inicio": 6.48,
+      "fin": 6.98
+    },
+    {
+      "texto": "millones",
+      "inicio": 6.98,
+      "fin": 7.88
+    },
+    {
+      "texto": "de",
+      "inicio": 7.88,
+      "fin": 8.36
+    },
+    {
+      "texto": "hogares",
+      "inicio": 8.36,
+      "fin": 8.66
+    },
+    {
+      "texto": "en",
+      "inicio": 8.66,
+      "fin": 9.04
+    },
+    {
+      "texto": "solo",
+      "inicio": 9.04,
+      "fin": 9.42
+    },
+    {
+      "texto": "treinta",
+      "inicio": 9.42,
+      "fin": 9.646666666666667
+    },
+    {
+      "texto": "y",
+      "inicio": 9.646666666666667,
+      "fin": 9.873333333333333
+    },
+    {
+      "texto": "una",
+      "inicio": 9.873333333333333,
+      "fin": 10.1
+    },
+    {
+      "texto": "horas.",
+      "inicio": 10.1,
+      "fin": 10.68
+    },
+    {
+      "texto": "Eso",
+      "inicio": 11.4,
+      "fin": 11.64
+    },
+    {
+      "texto": "significa",
+      "inicio": 11.64,
+      "fin": 12.1
+    },
+    {
+      "texto": "volar",
+      "inicio": 12.1,
+      "fin": 12.5
+    },
+    {
+      "texto": "a",
+      "inicio": 12.5,
+      "fin": 12.58
+    },
+    {
+      "texto": "una",
+      "inicio": 12.58,
+      "fin": 12.72
+    },
+    {
+      "texto": "velocidad",
+      "inicio": 12.72,
+      "fin": 13.18
+    },
+    {
+      "texto": "casi",
+      "inicio": 13.18,
+      "fin": 13.58
+    },
+    {
+      "texto": "imposible",
+      "inicio": 13.58,
+      "fin": 14.56
+    },
+    {
+      "texto": "de",
+      "inicio": 14.56,
+      "fin": 15.02
+    },
+    {
+      "texto": "dos",
+      "inicio": 15.02,
+      "fin": 15.32
+    },
+    {
+      "texto": "mil",
+      "inicio": 15.32,
+      "fin": 15.62
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 15.62,
+      "fin": 16.12
+    },
+    {
+      "texto": "por",
+      "inicio": 16.12,
+      "fin": 16.4
+    },
+    {
+      "texto": "segundo.",
+      "inicio": 16.4,
+      "fin": 16.8
+    },
+    {
+      "texto": "Un",
+      "inicio": 17.52,
+      "fin": 17.76
+    },
+    {
+      "texto": "avión",
+      "inicio": 17.76,
+      "fin": 17.96
+    },
+    {
+      "texto": "de",
+      "inicio": 17.96,
+      "fin": 18.08
+    },
+    {
+      "texto": "pasajeros",
+      "inicio": 18.08,
+      "fin": 18.56
+    },
+    {
+      "texto": "vuela",
+      "inicio": 18.56,
+      "fin": 18.9
+    },
+    {
+      "texto": "a",
+      "inicio": 18.9,
+      "fin": 19.22
+    },
+    {
+      "texto": "cero",
+      "inicio": 19.22,
+      "fin": 19.546666666666667
+    },
+    {
+      "texto": "punto",
+      "inicio": 19.546666666666667,
+      "fin": 19.87333333333333
+    },
+    {
+      "texto": "dos",
+      "inicio": 19.87333333333333,
+      "fin": 20.2
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 20.2,
+      "fin": 20.78
+    },
+    {
+      "texto": "por",
+      "inicio": 20.78,
+      "fin": 21.02
+    },
+    {
+      "texto": "segundo,",
+      "inicio": 21.02,
+      "fin": 21.44
+    },
+    {
+      "texto": "infinitamente",
+      "inicio": 21.8,
+      "fin": 22.74
+    },
+    {
+      "texto": "más",
+      "inicio": 22.74,
+      "fin": 22.96
+    },
+    {
+      "texto": "lento.",
+      "inicio": 22.96,
+      "fin": 23.3
+    },
+    {
+      "texto": "Lo",
+      "inicio": 23.3,
+      "fin": 24.16
+    },
+    {
+      "texto": "más",
+      "inicio": 24.16,
+      "fin": 24.5
+    },
+    {
+      "texto": "loco",
+      "inicio": 24.5,
+      "fin": 24.9
+    },
+    {
+      "texto": "es",
+      "inicio": 24.9,
+      "fin": 25.4
+    },
+    {
+      "texto": "que",
+      "inicio": 25.4,
+      "fin": 25.52
+    },
+    {
+      "texto": "tendría",
+      "inicio": 25.52,
+      "fin": 25.94
+    },
+    {
+      "texto": "apenas",
+      "inicio": 25.94,
+      "fin": 26.26
+    },
+    {
+      "texto": "un",
+      "inicio": 26.26,
+      "fin": 26.72
+    },
+    {
+      "texto": "milisegundo",
+      "inicio": 26.72,
+      "fin": 27.48
+    },
+    {
+      "texto": "para",
+      "inicio": 27.48,
+      "fin": 27.6
+    },
+    {
+      "texto": "entrar",
+      "inicio": 27.6,
+      "fin": 27.9
+    },
+    {
+      "texto": "por",
+      "inicio": 27.9,
+      "fin": 28.1
+    },
+    {
+      "texto": "la",
+      "inicio": 28.1,
+      "fin": 28.26
+    },
+    {
+      "texto": "chimenea",
+      "inicio": 28.26,
+      "fin": 28.84
+    },
+    {
+      "texto": "y",
+      "inicio": 28.84,
+      "fin": 29.12
+    },
+    {
+      "texto": "dejar",
+      "inicio": 29.12,
+      "fin": 29.46
+    },
+    {
+      "texto": "los",
+      "inicio": 29.46,
+      "fin": 29.66
+    },
+    {
+      "texto": "paquetes.",
+      "inicio": 29.66,
+      "fin": 30.28
+    },
+    {
+      "texto": "¿Crees",
+      "inicio": 30.86,
+      "fin": 31.14
+    },
+    {
+      "texto": "que",
+      "inicio": 31.14,
+      "fin": 31.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 31.32,
+      "fin": 31.42
+    },
+    {
+      "texto": "logra",
+      "inicio": 31.42,
+      "fin": 31.7
+    },
+    {
+      "texto": "con",
+      "inicio": 31.7,
+      "fin": 31.9
+    },
+    {
+      "texto": "magia",
+      "inicio": 31.9,
+      "fin": 32.52
+    },
+    {
+      "texto": "o",
+      "inicio": 32.52,
+      "fin": 32.7
+    },
+    {
+      "texto": "física?",
+      "inicio": 32.7,
+      "fin": 33.06
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 33.78,
+      "fin": 34.1
+    },
+    {
+      "texto": "para",
+      "inicio": 34.1,
+      "fin": 34.3
+    },
+    {
+      "texto": "más",
+      "inicio": 34.3,
+      "fin": 34.48
+    },
+    {
+      "texto": "así.",
+      "inicio": 34.48,
+      "fin": 34.72
+    }
+  ],
+  "cortes": [
+    0,
+    3.7199999999999998,
+    11.280000000000001,
+    17.4,
+    23.18,
+    30.74
+  ],
+  "duracion": 36.32,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 5,
+    "fuente": 4,
+    "subtitulos": 2,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 1
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "tema": "Qué tan rápido tendría que viajar Papá Noel para repartir todos los regalos",
+  "titulo": "¡La velocidad imposible de Papá Noel! 🎅🚀",
+  "descripcion": "Calculamos la increíble velocidad a la que tendría que viajar Papá Noel para entregar todos los regalos del mundo en una sola noche.",
+  "hashtags": [
+    "#curiosidades",
+    "#navidad",
+    "#datoscuriosos",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[impressed] Papá Noel viajaría más rápido que un cohete.",
+      "rotulo": "¡MÁS RÁPIDO QUE UN COHETE! 🚀",
+      "entorno": "navidad",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🎅"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Para entregar todos los regalos, debe visitar ochocientos millones de hogares en solo treinta y una horas.",
+      "rotulo": "31 HORAS PARA CUMPLIR ⏱️",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🛷"
+    },
+    {
+      "tipo": "dato",
+      "voz": "Eso significa volar a una velocidad casi imposible de dos mil kilómetros por segundo.",
+      "rotulo": "VELOCIDAD DEL TRINEO ⚡",
+      "entorno": "espacio",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 2000,
+        "unidad": "km/s"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Un avión de pasajeros vuela a cero punto dos kilómetros por segundo, infinitamente más lento.",
+      "rotulo": "",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "✈️ Avión",
+        "valorA": 0.2,
+        "etiquetaB": "🎅 Papá Noel",
+        "valorB": 2000,
+        "unidad": "km/s"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Lo más loco es que tendría apenas un milisegundo para entrar por la chimenea y dejar los paquetes.",
+      "rotulo": "UN MILISEGUNDO POR CASA 🏠",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Crees que lo logra con magia o física? Sígueme para más así.",
+      "rotulo": "¿MAGIA O FÍSICA? ✨",
+      "entorno": "navidad",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🎁"
+    }
+  ]
+}
