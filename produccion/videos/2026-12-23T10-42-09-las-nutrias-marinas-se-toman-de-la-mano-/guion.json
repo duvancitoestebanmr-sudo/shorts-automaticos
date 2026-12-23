@@ -1,0 +1,89 @@
+{
+  "tema": "Las nutrias marinas se toman de la mano para dormir",
+  "titulo": "Nutrias tomadas de la mano para dormir 🦦",
+  "descripcion": "Las nutrias marinas tienen una razón muy importante para agarrarse de las manos mientras duermen en el agua. Descubre por qué hacen este adorable comportamiento.",
+  "hashtags": [
+    "#curiosidades",
+    "#animales",
+    "#nutrias",
+    "#datoscuriosos",
+    "#naturaleza"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[playful] Nutrias tomadas de la mano mientras duermen.",
+      "rotulo": "AGARRADAS DE LA MANO 🦦",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🦦"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Y no lo hacen solo por verse tiernas flotando juntas en la superficie del agua.",
+      "rotulo": "NO ES SOLO POR TIERNEZ 🌊",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[curious] Estos animales pasan cerca del noventa por ciento de toda su vida flotando en el mar.",
+      "rotulo": "VIDA EN EL OCÉANO 🌊",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 90,
+        "unidad": "por ciento"
+      },
+      "emoji": "🦦"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Al quedarse dormidas, las fuertes corrientes mar adentro pueden separarlas por completo de su familia.",
+      "rotulo": "LA CORRIENTE SE LAS LLEVA 🌊",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Por eso se toman fuerte, e incluso se amarran con algas como cinturón de seguridad.",
+      "rotulo": "CINTURÓN DE ALGAS 🌱",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🦦"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Tú también necesitas abrazar una almohada para poder dormir bien? Sígueme para más así.",
+      "rotulo": "¿ABRAZAS TU ALMOHADA? 😴",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🦦"
+    }
+  ]
+}

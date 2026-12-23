@@ -1,0 +1,522 @@
+{
+  "guion": {
+    "tema": "Las nutrias marinas se toman de la mano para dormir",
+    "titulo": "Nutrias tomadas de la mano para dormir 🦦",
+    "descripcion": "Las nutrias marinas tienen una razón muy importante para agarrarse de las manos mientras duermen en el agua. Descubre por qué hacen este adorable comportamiento.",
+    "hashtags": [
+      "#curiosidades",
+      "#animales",
+      "#nutrias",
+      "#datoscuriosos",
+      "#naturaleza"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[playful] Nutrias tomadas de la mano mientras duermen.",
+        "rotulo": "AGARRADAS DE LA MANO 🦦",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦦"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y no lo hacen solo por verse tiernas flotando juntas en la superficie del agua.",
+        "rotulo": "NO ES SOLO POR TIERNEZ 🌊",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[curious] Estos animales pasan cerca del noventa por ciento de toda su vida flotando en el mar.",
+        "rotulo": "VIDA EN EL OCÉANO 🌊",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 90,
+          "unidad": "por ciento"
+        },
+        "emoji": "🦦"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Al quedarse dormidas, las fuertes corrientes mar adentro pueden separarlas por completo de su familia.",
+        "rotulo": "LA CORRIENTE SE LAS LLEVA 🌊",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Por eso se toman fuerte, e incluso se amarran con algas como cinturón de seguridad.",
+        "rotulo": "CINTURÓN DE ALGAS 🌱",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦦"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Tú también necesitas abrazar una almohada para poder dormir bien? Sígueme para más así.",
+        "rotulo": "¿ABRAZAS TU ALMOHADA? 😴",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦦"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-23T10-42-09.mp3",
+  "palabras": [
+    {
+      "texto": "Nutrias",
+      "inicio": 0,
+      "fin": 0.6
+    },
+    {
+      "texto": "tomadas",
+      "inicio": 0.6,
+      "fin": 1.14
+    },
+    {
+      "texto": "de",
+      "inicio": 1.14,
+      "fin": 1.34
+    },
+    {
+      "texto": "la",
+      "inicio": 1.34,
+      "fin": 1.46
+    },
+    {
+      "texto": "mano",
+      "inicio": 1.46,
+      "fin": 1.74
+    },
+    {
+      "texto": "mientras",
+      "inicio": 1.74,
+      "fin": 2.04
+    },
+    {
+      "texto": "duermen.",
+      "inicio": 2.04,
+      "fin": 2.66
+    },
+    {
+      "texto": "Y",
+      "inicio": 3.06,
+      "fin": 3.32
+    },
+    {
+      "texto": "no",
+      "inicio": 3.32,
+      "fin": 3.44
+    },
+    {
+      "texto": "lo",
+      "inicio": 3.44,
+      "fin": 3.56
+    },
+    {
+      "texto": "hacen",
+      "inicio": 3.56,
+      "fin": 3.84
+    },
+    {
+      "texto": "solo",
+      "inicio": 3.84,
+      "fin": 4.1
+    },
+    {
+      "texto": "por",
+      "inicio": 4.1,
+      "fin": 4.34
+    },
+    {
+      "texto": "verse",
+      "inicio": 4.34,
+      "fin": 4.62
+    },
+    {
+      "texto": "tiernas",
+      "inicio": 4.62,
+      "fin": 5.22
+    },
+    {
+      "texto": "flotando",
+      "inicio": 5.22,
+      "fin": 5.72
+    },
+    {
+      "texto": "juntas",
+      "inicio": 5.72,
+      "fin": 6.16
+    },
+    {
+      "texto": "en",
+      "inicio": 6.16,
+      "fin": 6.28
+    },
+    {
+      "texto": "la",
+      "inicio": 6.28,
+      "fin": 6.38
+    },
+    {
+      "texto": "superficie",
+      "inicio": 6.38,
+      "fin": 6.94
+    },
+    {
+      "texto": "del",
+      "inicio": 6.94,
+      "fin": 7.12
+    },
+    {
+      "texto": "agua.",
+      "inicio": 7.12,
+      "fin": 7.34
+    },
+    {
+      "texto": "Estos",
+      "inicio": 7.9,
+      "fin": 8.32
+    },
+    {
+      "texto": "animales",
+      "inicio": 8.32,
+      "fin": 8.76
+    },
+    {
+      "texto": "pasan",
+      "inicio": 8.76,
+      "fin": 9.28
+    },
+    {
+      "texto": "cerca",
+      "inicio": 9.28,
+      "fin": 9.52
+    },
+    {
+      "texto": "del",
+      "inicio": 9.52,
+      "fin": 9.82
+    },
+    {
+      "texto": "noventa",
+      "inicio": 9.82,
+      "fin": 10.166666666666666
+    },
+    {
+      "texto": "por",
+      "inicio": 10.166666666666666,
+      "fin": 10.513333333333334
+    },
+    {
+      "texto": "ciento",
+      "inicio": 10.513333333333334,
+      "fin": 10.86
+    },
+    {
+      "texto": "de",
+      "inicio": 10.86,
+      "fin": 11.3
+    },
+    {
+      "texto": "toda",
+      "inicio": 11.3,
+      "fin": 11.46
+    },
+    {
+      "texto": "su",
+      "inicio": 11.46,
+      "fin": 11.66
+    },
+    {
+      "texto": "vida",
+      "inicio": 11.66,
+      "fin": 11.94
+    },
+    {
+      "texto": "flotando",
+      "inicio": 11.94,
+      "fin": 12.54
+    },
+    {
+      "texto": "en",
+      "inicio": 12.54,
+      "fin": 12.66
+    },
+    {
+      "texto": "el",
+      "inicio": 12.66,
+      "fin": 12.78
+    },
+    {
+      "texto": "mar.",
+      "inicio": 12.78,
+      "fin": 12.94
+    },
+    {
+      "texto": "Al",
+      "inicio": 13.62,
+      "fin": 13.82
+    },
+    {
+      "texto": "quedarse",
+      "inicio": 13.82,
+      "fin": 14.24
+    },
+    {
+      "texto": "dormidas,",
+      "inicio": 14.24,
+      "fin": 14.76
+    },
+    {
+      "texto": "las",
+      "inicio": 15.28,
+      "fin": 15.4
+    },
+    {
+      "texto": "fuertes",
+      "inicio": 15.4,
+      "fin": 15.88
+    },
+    {
+      "texto": "corrientes",
+      "inicio": 15.88,
+      "fin": 16.34
+    },
+    {
+      "texto": "mar",
+      "inicio": 16.34,
+      "fin": 16.62
+    },
+    {
+      "texto": "adentro",
+      "inicio": 16.62,
+      "fin": 17.1
+    },
+    {
+      "texto": "pueden",
+      "inicio": 17.1,
+      "fin": 17.32
+    },
+    {
+      "texto": "separarlas",
+      "inicio": 17.32,
+      "fin": 18.04
+    },
+    {
+      "texto": "por",
+      "inicio": 18.04,
+      "fin": 18.22
+    },
+    {
+      "texto": "completo",
+      "inicio": 18.22,
+      "fin": 18.74
+    },
+    {
+      "texto": "de",
+      "inicio": 18.74,
+      "fin": 18.98
+    },
+    {
+      "texto": "su",
+      "inicio": 18.98,
+      "fin": 19.1
+    },
+    {
+      "texto": "familia.",
+      "inicio": 19.1,
+      "fin": 19.48
+    },
+    {
+      "texto": "Por",
+      "inicio": 20.02,
+      "fin": 20.2
+    },
+    {
+      "texto": "eso",
+      "inicio": 20.2,
+      "fin": 20.42
+    },
+    {
+      "texto": "se",
+      "inicio": 20.42,
+      "fin": 20.58
+    },
+    {
+      "texto": "toman",
+      "inicio": 20.58,
+      "fin": 20.88
+    },
+    {
+      "texto": "fuerte,",
+      "inicio": 20.88,
+      "fin": 21.22
+    },
+    {
+      "texto": "e",
+      "inicio": 21.78,
+      "fin": 21.88
+    },
+    {
+      "texto": "incluso",
+      "inicio": 21.88,
+      "fin": 22.26
+    },
+    {
+      "texto": "se",
+      "inicio": 22.26,
+      "fin": 22.68
+    },
+    {
+      "texto": "amarran",
+      "inicio": 22.68,
+      "fin": 23.1
+    },
+    {
+      "texto": "con",
+      "inicio": 23.1,
+      "fin": 23.28
+    },
+    {
+      "texto": "algas",
+      "inicio": 23.28,
+      "fin": 23.66
+    },
+    {
+      "texto": "como",
+      "inicio": 23.66,
+      "fin": 23.92
+    },
+    {
+      "texto": "cinturón",
+      "inicio": 23.92,
+      "fin": 24.42
+    },
+    {
+      "texto": "de",
+      "inicio": 24.42,
+      "fin": 24.54
+    },
+    {
+      "texto": "seguridad.",
+      "inicio": 24.54,
+      "fin": 24.98
+    },
+    {
+      "texto": "¿Tú",
+      "inicio": 25.72,
+      "fin": 25.92
+    },
+    {
+      "texto": "también",
+      "inicio": 25.92,
+      "fin": 26.18
+    },
+    {
+      "texto": "necesitas",
+      "inicio": 26.18,
+      "fin": 26.7
+    },
+    {
+      "texto": "abrazar",
+      "inicio": 26.7,
+      "fin": 27.16
+    },
+    {
+      "texto": "una",
+      "inicio": 27.16,
+      "fin": 27.36
+    },
+    {
+      "texto": "almohada",
+      "inicio": 27.36,
+      "fin": 27.7
+    },
+    {
+      "texto": "para",
+      "inicio": 27.7,
+      "fin": 27.94
+    },
+    {
+      "texto": "poder",
+      "inicio": 27.94,
+      "fin": 28.26
+    },
+    {
+      "texto": "dormir",
+      "inicio": 28.26,
+      "fin": 28.48
+    },
+    {
+      "texto": "bien?",
+      "inicio": 28.48,
+      "fin": 28.78
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 29.259999999999998,
+      "fin": 29.7
+    },
+    {
+      "texto": "para",
+      "inicio": 29.7,
+      "fin": 29.92
+    },
+    {
+      "texto": "más",
+      "inicio": 29.92,
+      "fin": 30.12
+    },
+    {
+      "texto": "así.",
+      "inicio": 30.12,
+      "fin": 30.34
+    }
+  ],
+  "cortes": [
+    0,
+    2.94,
+    7.78,
+    13.5,
+    19.9,
+    25.599999999999998
+  ],
+  "duracion": 31.94,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 4,
+    "fuente": 2,
+    "subtitulos": 1,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 0
+  }
+}
