@@ -1,0 +1,554 @@
+{
+  "guion": {
+    "tema": "Por qué los abrazos de Navidad se sienten tan bien",
+    "titulo": "El poder secreto de un abrazo en Navidad 🫂🎄",
+    "descripcion": "Descubre lo que le ocurre a tu cuerpo y a tu mente cuando recibes un abrazo largo en esta temporada navideña.",
+    "hashtags": [
+      "#curiosidades,#navidad,#ciencia,#cerebro,#datoscuriosos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[warmly] Un abrazo largo transforma tu cerebro por completo.",
+        "rotulo": "UN ABRAZO TE CAMBIA 🫂",
+        "entorno": "navidad",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Al apretar a alguien querido, tu cuerpo libera oxitocina. Pero hay un detalle que casi nadie sabe.",
+        "rotulo": "HORMONA DEL AFECTO 💕",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[curious] El cortisol, que es la hormona del estrés, cae hasta un 20 por ciento en pocos segundos.",
+        "rotulo": "EL ESTRÉS BAJA 🧠",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 20,
+          "unidad": "%"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Además, tu ritmo cardíaco se frena suavemente, calmando tu sistema nervioso de forma casi inmediata.",
+        "rotulo": "",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "🔥 Con estrés",
+          "valorA": 90,
+          "etiquetaB": "💙 Con abrazo",
+          "valorB": 65,
+          "unidad": "latidos"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Lo más sorprendente es que tu cerebro sincroniza sus ondas neuronales con las de la otra persona.",
+        "rotulo": "CEREBROS CONECTADOS ⚡",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿A quién le vas a dar un abrazo largo hoy? Sígueme para más así.",
+        "rotulo": "¿A QUIÉN ABRAZAS HOY? 🎄",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎄"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-24T18-38-18.mp3",
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0,
+      "fin": 0.36
+    },
+    {
+      "texto": "abrazo",
+      "inicio": 0.36,
+      "fin": 0.76
+    },
+    {
+      "texto": "largo",
+      "inicio": 0.76,
+      "fin": 1.12
+    },
+    {
+      "texto": "transforma",
+      "inicio": 1.12,
+      "fin": 2
+    },
+    {
+      "texto": "tu",
+      "inicio": 2,
+      "fin": 2.16
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 2.16,
+      "fin": 2.6
+    },
+    {
+      "texto": "por",
+      "inicio": 2.6,
+      "fin": 2.94
+    },
+    {
+      "texto": "completo.",
+      "inicio": 2.94,
+      "fin": 3.5
+    },
+    {
+      "texto": "Al",
+      "inicio": 4,
+      "fin": 4.2
+    },
+    {
+      "texto": "apretar",
+      "inicio": 4.2,
+      "fin": 4.62
+    },
+    {
+      "texto": "a",
+      "inicio": 4.62,
+      "fin": 4.72
+    },
+    {
+      "texto": "alguien",
+      "inicio": 4.72,
+      "fin": 4.92
+    },
+    {
+      "texto": "querido,",
+      "inicio": 4.92,
+      "fin": 5.38
+    },
+    {
+      "texto": "tu",
+      "inicio": 5.38,
+      "fin": 5.68
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 5.68,
+      "fin": 6
+    },
+    {
+      "texto": "libera",
+      "inicio": 6,
+      "fin": 6.5
+    },
+    {
+      "texto": "oxitocina.",
+      "inicio": 6.5,
+      "fin": 7.36
+    },
+    {
+      "texto": "Pero",
+      "inicio": 7.82,
+      "fin": 8.14
+    },
+    {
+      "texto": "hay",
+      "inicio": 8.14,
+      "fin": 8.38
+    },
+    {
+      "texto": "un",
+      "inicio": 8.38,
+      "fin": 8.5
+    },
+    {
+      "texto": "detalle",
+      "inicio": 8.5,
+      "fin": 8.84
+    },
+    {
+      "texto": "que",
+      "inicio": 8.84,
+      "fin": 9.06
+    },
+    {
+      "texto": "casi",
+      "inicio": 9.06,
+      "fin": 9.48
+    },
+    {
+      "texto": "nadie",
+      "inicio": 9.48,
+      "fin": 9.82
+    },
+    {
+      "texto": "sabe.",
+      "inicio": 9.82,
+      "fin": 10.2
+    },
+    {
+      "texto": "El",
+      "inicio": 10.7,
+      "fin": 10.84
+    },
+    {
+      "texto": "cortisol,",
+      "inicio": 10.84,
+      "fin": 11.38
+    },
+    {
+      "texto": "que",
+      "inicio": 11.9,
+      "fin": 12
+    },
+    {
+      "texto": "es",
+      "inicio": 12,
+      "fin": 12.14
+    },
+    {
+      "texto": "la",
+      "inicio": 12.14,
+      "fin": 12.24
+    },
+    {
+      "texto": "hormona",
+      "inicio": 12.24,
+      "fin": 12.5
+    },
+    {
+      "texto": "del",
+      "inicio": 12.5,
+      "fin": 12.7
+    },
+    {
+      "texto": "estrés,",
+      "inicio": 12.7,
+      "fin": 13.06
+    },
+    {
+      "texto": "cae",
+      "inicio": 13.52,
+      "fin": 13.8
+    },
+    {
+      "texto": "hasta",
+      "inicio": 13.8,
+      "fin": 14
+    },
+    {
+      "texto": "un",
+      "inicio": 14,
+      "fin": 14.2
+    },
+    {
+      "texto": "20",
+      "inicio": 14.2,
+      "fin": 14.54
+    },
+    {
+      "texto": "por",
+      "inicio": 14.54,
+      "fin": 14.76
+    },
+    {
+      "texto": "ciento",
+      "inicio": 14.76,
+      "fin": 14.98
+    },
+    {
+      "texto": "en",
+      "inicio": 14.98,
+      "fin": 15.36
+    },
+    {
+      "texto": "pocos",
+      "inicio": 15.36,
+      "fin": 15.76
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 15.76,
+      "fin": 16.16
+    },
+    {
+      "texto": "Además,",
+      "inicio": 16.82,
+      "fin": 17.3
+    },
+    {
+      "texto": "tu",
+      "inicio": 17.8,
+      "fin": 17.88
+    },
+    {
+      "texto": "ritmo",
+      "inicio": 17.88,
+      "fin": 18.22
+    },
+    {
+      "texto": "cardíaco",
+      "inicio": 18.22,
+      "fin": 18.76
+    },
+    {
+      "texto": "se",
+      "inicio": 18.76,
+      "fin": 18.94
+    },
+    {
+      "texto": "frena",
+      "inicio": 18.94,
+      "fin": 19.3
+    },
+    {
+      "texto": "suavemente,",
+      "inicio": 19.3,
+      "fin": 20.16
+    },
+    {
+      "texto": "calmando",
+      "inicio": 20.48,
+      "fin": 21.02
+    },
+    {
+      "texto": "tu",
+      "inicio": 21.02,
+      "fin": 21.18
+    },
+    {
+      "texto": "sistema",
+      "inicio": 21.18,
+      "fin": 21.58
+    },
+    {
+      "texto": "nervioso",
+      "inicio": 21.58,
+      "fin": 22.08
+    },
+    {
+      "texto": "de",
+      "inicio": 22.08,
+      "fin": 22.34
+    },
+    {
+      "texto": "forma",
+      "inicio": 22.34,
+      "fin": 22.62
+    },
+    {
+      "texto": "casi",
+      "inicio": 22.62,
+      "fin": 23.08
+    },
+    {
+      "texto": "inmediata.",
+      "inicio": 23.08,
+      "fin": 23.7
+    },
+    {
+      "texto": "Lo",
+      "inicio": 24.34,
+      "fin": 24.64
+    },
+    {
+      "texto": "más",
+      "inicio": 24.64,
+      "fin": 24.96
+    },
+    {
+      "texto": "sorprendente",
+      "inicio": 24.96,
+      "fin": 25.68
+    },
+    {
+      "texto": "es",
+      "inicio": 25.68,
+      "fin": 26.18
+    },
+    {
+      "texto": "que",
+      "inicio": 26.18,
+      "fin": 26.3
+    },
+    {
+      "texto": "tu",
+      "inicio": 26.3,
+      "fin": 26.44
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 26.44,
+      "fin": 26.88
+    },
+    {
+      "texto": "sincroniza",
+      "inicio": 26.88,
+      "fin": 27.74
+    },
+    {
+      "texto": "sus",
+      "inicio": 27.74,
+      "fin": 27.96
+    },
+    {
+      "texto": "ondas",
+      "inicio": 27.96,
+      "fin": 28.28
+    },
+    {
+      "texto": "neuronales",
+      "inicio": 28.28,
+      "fin": 28.9
+    },
+    {
+      "texto": "con",
+      "inicio": 28.9,
+      "fin": 29.28
+    },
+    {
+      "texto": "las",
+      "inicio": 29.28,
+      "fin": 29.48
+    },
+    {
+      "texto": "de",
+      "inicio": 29.48,
+      "fin": 29.62
+    },
+    {
+      "texto": "la",
+      "inicio": 29.62,
+      "fin": 29.72
+    },
+    {
+      "texto": "otra",
+      "inicio": 29.72,
+      "fin": 29.92
+    },
+    {
+      "texto": "persona.",
+      "inicio": 29.92,
+      "fin": 30.4
+    },
+    {
+      "texto": "¿A",
+      "inicio": 31.02,
+      "fin": 31.2
+    },
+    {
+      "texto": "quién",
+      "inicio": 31.2,
+      "fin": 31.4
+    },
+    {
+      "texto": "le",
+      "inicio": 31.4,
+      "fin": 31.56
+    },
+    {
+      "texto": "vas",
+      "inicio": 31.56,
+      "fin": 31.74
+    },
+    {
+      "texto": "a",
+      "inicio": 31.74,
+      "fin": 31.84
+    },
+    {
+      "texto": "dar",
+      "inicio": 31.84,
+      "fin": 31.98
+    },
+    {
+      "texto": "un",
+      "inicio": 31.98,
+      "fin": 32.1
+    },
+    {
+      "texto": "abrazo",
+      "inicio": 32.1,
+      "fin": 32.44
+    },
+    {
+      "texto": "largo",
+      "inicio": 32.44,
+      "fin": 32.66
+    },
+    {
+      "texto": "hoy?",
+      "inicio": 32.66,
+      "fin": 32.98
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 33.48,
+      "fin": 33.9
+    },
+    {
+      "texto": "para",
+      "inicio": 33.9,
+      "fin": 34.12
+    },
+    {
+      "texto": "más",
+      "inicio": 34.12,
+      "fin": 34.3
+    },
+    {
+      "texto": "así.",
+      "inicio": 34.3,
+      "fin": 34.56
+    }
+  ],
+  "cortes": [
+    0,
+    3.88,
+    10.58,
+    16.7,
+    24.22,
+    30.9
+  ],
+  "duracion": 36.160000000000004,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 4,
+    "fuente": 4,
+    "subtitulos": 1,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 0
+  }
+}

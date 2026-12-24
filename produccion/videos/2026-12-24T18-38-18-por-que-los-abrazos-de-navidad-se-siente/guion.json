@@ -1,0 +1,91 @@
+{
+  "tema": "Por qué los abrazos de Navidad se sienten tan bien",
+  "titulo": "El poder secreto de un abrazo en Navidad 🫂🎄",
+  "descripcion": "Descubre lo que le ocurre a tu cuerpo y a tu mente cuando recibes un abrazo largo en esta temporada navideña.",
+  "hashtags": [
+    "#curiosidades,#navidad,#ciencia,#cerebro,#datoscuriosos"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[warmly] Un abrazo largo transforma tu cerebro por completo.",
+      "rotulo": "UN ABRAZO TE CAMBIA 🫂",
+      "entorno": "navidad",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Al apretar a alguien querido, tu cuerpo libera oxitocina. Pero hay un detalle que casi nadie sabe.",
+      "rotulo": "HORMONA DEL AFECTO 💕",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[curious] El cortisol, que es la hormona del estrés, cae hasta un 20 por ciento en pocos segundos.",
+      "rotulo": "EL ESTRÉS BAJA 🧠",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 20,
+        "unidad": "%"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Además, tu ritmo cardíaco se frena suavemente, calmando tu sistema nervioso de forma casi inmediata.",
+      "rotulo": "",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "🔥 Con estrés",
+        "valorA": 90,
+        "etiquetaB": "💙 Con abrazo",
+        "valorB": 65,
+        "unidad": "latidos"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Lo más sorprendente es que tu cerebro sincroniza sus ondas neuronales con las de la otra persona.",
+      "rotulo": "CEREBROS CONECTADOS ⚡",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿A quién le vas a dar un abrazo largo hoy? Sígueme para más así.",
+      "rotulo": "¿A QUIÉN ABRAZAS HOY? 🎄",
+      "entorno": "navidad",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🎄"
+    }
+  ]
+}
