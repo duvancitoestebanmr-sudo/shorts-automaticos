@@ -1,0 +1,95 @@
+{
+  "tema": "Los gatos no sienten el sabor dulce",
+  "titulo": "Tu gato jamás sabrá a qué sabe un postre 🐱",
+  "descripcion": "¿Sabías que los gatos no pueden saborear los alimentos dulces? Descubre la razón evolutiva detrás del sentido del gusto de los felinos.",
+  "hashtags": [
+    "#curiosidades",
+    "#gatos",
+    "#datoscuriosos",
+    "#mascotas",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Tu gato no sabe a qué sabe un postre.",
+      "rotulo": "SIN SABOR DULCE 🐱",
+      "entorno": "casa",
+      "personaje": "gato",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Aunque le ofrezcas pastel o helado, no sentirá nada dulce, pero hay un motivo científico increíble.",
+      "rotulo": "¿POR QUÉ PASA ESTO?",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "A diferencia de ti, los felinos tienen cero receptores funcionales para detectar el azúcar en su lengua.",
+      "rotulo": "RECEPTORES DULCES 👅",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 0,
+        "unidad": "receptores"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "[impressed] Un humano tiene miles de papilas gustativas, mientras que un gato apenas alcanza unas cuantas.",
+      "rotulo": "",
+      "entorno": "parque",
+      "personaje": "gato",
+      "accion": "olfatear",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "🐱 GATO",
+        "valorA": 470,
+        "etiquetaB": "👤 HUMANO",
+        "valorB": 9000,
+        "unidad": "papilas"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Evolucionaron como carnívoros estrictos, así que su cerebro prefiere detectar la grasa y la carne fresca.",
+      "rotulo": "AMANTES DE LA CARNE 🥩",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🥩"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Tu gato ha intentado robarte algo dulce alguna vez? Sígueme para más así.",
+      "rotulo": "¿QUÉ OPINAS? 🐱",
+      "entorno": "casa",
+      "personaje": "gato",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}

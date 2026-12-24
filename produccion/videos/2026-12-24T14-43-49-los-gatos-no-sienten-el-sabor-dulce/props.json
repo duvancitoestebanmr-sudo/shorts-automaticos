@@ -1,0 +1,548 @@
+{
+  "guion": {
+    "tema": "Los gatos no sienten el sabor dulce",
+    "titulo": "Tu gato jamás sabrá a qué sabe un postre 🐱",
+    "descripcion": "¿Sabías que los gatos no pueden saborear los alimentos dulces? Descubre la razón evolutiva detrás del sentido del gusto de los felinos.",
+    "hashtags": [
+      "#curiosidades",
+      "#gatos",
+      "#datoscuriosos",
+      "#mascotas",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Tu gato no sabe a qué sabe un postre.",
+        "rotulo": "SIN SABOR DULCE 🐱",
+        "entorno": "casa",
+        "personaje": "gato",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Aunque le ofrezcas pastel o helado, no sentirá nada dulce, pero hay un motivo científico increíble.",
+        "rotulo": "¿POR QUÉ PASA ESTO?",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "A diferencia de ti, los felinos tienen cero receptores funcionales para detectar el azúcar en su lengua.",
+        "rotulo": "RECEPTORES DULCES 👅",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 0,
+          "unidad": "receptores"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "[impressed] Un humano tiene miles de papilas gustativas, mientras que un gato apenas alcanza unas cuantas.",
+        "rotulo": "",
+        "entorno": "parque",
+        "personaje": "gato",
+        "accion": "olfatear",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "🐱 GATO",
+          "valorA": 470,
+          "etiquetaB": "👤 HUMANO",
+          "valorB": 9000,
+          "unidad": "papilas"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Evolucionaron como carnívoros estrictos, así que su cerebro prefiere detectar la grasa y la carne fresca.",
+        "rotulo": "AMANTES DE LA CARNE 🥩",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🥩"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Tu gato ha intentado robarte algo dulce alguna vez? Sígueme para más así.",
+        "rotulo": "¿QUÉ OPINAS? 🐱",
+        "entorno": "casa",
+        "personaje": "gato",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-24T14-43-49.mp3",
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0,
+      "fin": 0.58
+    },
+    {
+      "texto": "gato",
+      "inicio": 0.58,
+      "fin": 0.9
+    },
+    {
+      "texto": "no",
+      "inicio": 0.9,
+      "fin": 1.18
+    },
+    {
+      "texto": "sabe",
+      "inicio": 1.18,
+      "fin": 1.64
+    },
+    {
+      "texto": "a",
+      "inicio": 1.64,
+      "fin": 1.86
+    },
+    {
+      "texto": "qué",
+      "inicio": 1.86,
+      "fin": 2
+    },
+    {
+      "texto": "sabe",
+      "inicio": 2,
+      "fin": 2.3
+    },
+    {
+      "texto": "un",
+      "inicio": 2.3,
+      "fin": 2.48
+    },
+    {
+      "texto": "postre.",
+      "inicio": 2.48,
+      "fin": 2.96
+    },
+    {
+      "texto": "Aunque",
+      "inicio": 3.36,
+      "fin": 3.66
+    },
+    {
+      "texto": "le",
+      "inicio": 3.66,
+      "fin": 3.86
+    },
+    {
+      "texto": "ofrezcas",
+      "inicio": 3.86,
+      "fin": 4.26
+    },
+    {
+      "texto": "pastel",
+      "inicio": 4.26,
+      "fin": 4.8
+    },
+    {
+      "texto": "o",
+      "inicio": 4.8,
+      "fin": 5.12
+    },
+    {
+      "texto": "helado,",
+      "inicio": 5.12,
+      "fin": 5.52
+    },
+    {
+      "texto": "no",
+      "inicio": 5.92,
+      "fin": 6.02
+    },
+    {
+      "texto": "sentirá",
+      "inicio": 6.02,
+      "fin": 6.5
+    },
+    {
+      "texto": "nada",
+      "inicio": 6.5,
+      "fin": 6.66
+    },
+    {
+      "texto": "dulce,",
+      "inicio": 6.66,
+      "fin": 7.1
+    },
+    {
+      "texto": "pero",
+      "inicio": 7.44,
+      "fin": 7.68
+    },
+    {
+      "texto": "hay",
+      "inicio": 7.68,
+      "fin": 7.86
+    },
+    {
+      "texto": "un",
+      "inicio": 7.86,
+      "fin": 7.96
+    },
+    {
+      "texto": "motivo",
+      "inicio": 7.96,
+      "fin": 8.36
+    },
+    {
+      "texto": "científico",
+      "inicio": 8.36,
+      "fin": 9.04
+    },
+    {
+      "texto": "increíble.",
+      "inicio": 9.04,
+      "fin": 9.54
+    },
+    {
+      "texto": "A",
+      "inicio": 10.02,
+      "fin": 10.22
+    },
+    {
+      "texto": "diferencia",
+      "inicio": 10.22,
+      "fin": 10.52
+    },
+    {
+      "texto": "de",
+      "inicio": 10.52,
+      "fin": 10.96
+    },
+    {
+      "texto": "ti,",
+      "inicio": 10.96,
+      "fin": 11.12
+    },
+    {
+      "texto": "los",
+      "inicio": 11.58,
+      "fin": 11.7
+    },
+    {
+      "texto": "felinos",
+      "inicio": 11.7,
+      "fin": 12.06
+    },
+    {
+      "texto": "tienen",
+      "inicio": 12.06,
+      "fin": 12.4
+    },
+    {
+      "texto": "cero",
+      "inicio": 12.4,
+      "fin": 12.9
+    },
+    {
+      "texto": "receptores",
+      "inicio": 12.9,
+      "fin": 13.46
+    },
+    {
+      "texto": "funcionales",
+      "inicio": 13.46,
+      "fin": 14.18
+    },
+    {
+      "texto": "para",
+      "inicio": 14.18,
+      "fin": 14.38
+    },
+    {
+      "texto": "detectar",
+      "inicio": 14.38,
+      "fin": 14.88
+    },
+    {
+      "texto": "el",
+      "inicio": 14.88,
+      "fin": 14.98
+    },
+    {
+      "texto": "azúcar",
+      "inicio": 14.98,
+      "fin": 15.26
+    },
+    {
+      "texto": "en",
+      "inicio": 15.26,
+      "fin": 15.44
+    },
+    {
+      "texto": "su",
+      "inicio": 15.44,
+      "fin": 15.54
+    },
+    {
+      "texto": "lengua.",
+      "inicio": 15.54,
+      "fin": 15.86
+    },
+    {
+      "texto": "Un",
+      "inicio": 16.34,
+      "fin": 16.5
+    },
+    {
+      "texto": "humano",
+      "inicio": 16.5,
+      "fin": 16.76
+    },
+    {
+      "texto": "tiene",
+      "inicio": 16.76,
+      "fin": 17.12
+    },
+    {
+      "texto": "miles",
+      "inicio": 17.12,
+      "fin": 17.64
+    },
+    {
+      "texto": "de",
+      "inicio": 17.64,
+      "fin": 17.88
+    },
+    {
+      "texto": "papilas",
+      "inicio": 17.88,
+      "fin": 18.32
+    },
+    {
+      "texto": "gustativas,",
+      "inicio": 18.32,
+      "fin": 18.84
+    },
+    {
+      "texto": "mientras",
+      "inicio": 19.34,
+      "fin": 19.58
+    },
+    {
+      "texto": "que",
+      "inicio": 19.58,
+      "fin": 19.8
+    },
+    {
+      "texto": "un",
+      "inicio": 19.8,
+      "fin": 19.98
+    },
+    {
+      "texto": "gato",
+      "inicio": 19.98,
+      "fin": 20.28
+    },
+    {
+      "texto": "apenas",
+      "inicio": 20.28,
+      "fin": 20.86
+    },
+    {
+      "texto": "alcanza",
+      "inicio": 20.86,
+      "fin": 21.44
+    },
+    {
+      "texto": "unas",
+      "inicio": 21.44,
+      "fin": 21.6
+    },
+    {
+      "texto": "cuantas.",
+      "inicio": 21.6,
+      "fin": 21.96
+    },
+    {
+      "texto": "Evolucionaron",
+      "inicio": 22.72,
+      "fin": 23.4
+    },
+    {
+      "texto": "como",
+      "inicio": 23.4,
+      "fin": 23.66
+    },
+    {
+      "texto": "carnívoros",
+      "inicio": 23.66,
+      "fin": 24.3
+    },
+    {
+      "texto": "estrictos,",
+      "inicio": 24.3,
+      "fin": 24.88
+    },
+    {
+      "texto": "así",
+      "inicio": 25.2,
+      "fin": 25.4
+    },
+    {
+      "texto": "que",
+      "inicio": 25.4,
+      "fin": 25.56
+    },
+    {
+      "texto": "su",
+      "inicio": 25.56,
+      "fin": 25.7
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 25.7,
+      "fin": 26.16
+    },
+    {
+      "texto": "prefiere",
+      "inicio": 26.16,
+      "fin": 26.64
+    },
+    {
+      "texto": "detectar",
+      "inicio": 26.64,
+      "fin": 27.18
+    },
+    {
+      "texto": "la",
+      "inicio": 27.18,
+      "fin": 27.28
+    },
+    {
+      "texto": "grasa",
+      "inicio": 27.28,
+      "fin": 27.72
+    },
+    {
+      "texto": "y",
+      "inicio": 27.72,
+      "fin": 27.92
+    },
+    {
+      "texto": "la",
+      "inicio": 27.92,
+      "fin": 28.04
+    },
+    {
+      "texto": "carne",
+      "inicio": 28.04,
+      "fin": 28.3
+    },
+    {
+      "texto": "fresca.",
+      "inicio": 28.3,
+      "fin": 28.78
+    },
+    {
+      "texto": "¿Tu",
+      "inicio": 29.34,
+      "fin": 29.4
+    },
+    {
+      "texto": "gato",
+      "inicio": 29.4,
+      "fin": 29.7
+    },
+    {
+      "texto": "ha",
+      "inicio": 29.7,
+      "fin": 29.78
+    },
+    {
+      "texto": "intentado",
+      "inicio": 29.78,
+      "fin": 30.18
+    },
+    {
+      "texto": "robarte",
+      "inicio": 30.18,
+      "fin": 30.6
+    },
+    {
+      "texto": "algo",
+      "inicio": 30.6,
+      "fin": 30.8
+    },
+    {
+      "texto": "dulce",
+      "inicio": 30.8,
+      "fin": 31.16
+    },
+    {
+      "texto": "alguna",
+      "inicio": 31.16,
+      "fin": 31.36
+    },
+    {
+      "texto": "vez?",
+      "inicio": 31.36,
+      "fin": 31.68
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 32.06,
+      "fin": 32.54
+    },
+    {
+      "texto": "para",
+      "inicio": 32.54,
+      "fin": 32.76
+    },
+    {
+      "texto": "más",
+      "inicio": 32.76,
+      "fin": 32.96
+    },
+    {
+      "texto": "así.",
+      "inicio": 32.96,
+      "fin": 33.22
+    }
+  ],
+  "cortes": [
+    0,
+    3.2399999999999998,
+    9.9,
+    16.22,
+    22.599999999999998,
+    29.22
+  ],
+  "duracion": 34.82,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 3,
+    "fuente": 2,
+    "subtitulos": 0,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 2
+  }
+}
