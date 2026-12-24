@@ -1,0 +1,522 @@
+{
+  "guion": {
+    "tema": "Los vikingos llegaron a América siglos antes que Colón",
+    "titulo": "Colón no fue el primer europeo en América ⛵",
+    "descripcion": "Quinientos años antes de Colón, navegantes vikingos liderados por Leif Erikson pisaron el continente americano. En Canadá todavía se conservan ruinas de su asentamiento en L'Anse aux Meadows.",
+    "hashtags": [
+      "#curiosidadesBD",
+      "#vikingos",
+      "#historia",
+      "#datoscuriosos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[impressed] Colón no fue el primer europeo en América.",
+        "rotulo": "NO FUE EL PRIMERO ⛵",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⛵"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Quinientos años antes de su viaje, unos navegantes legendarios ya pisaban este continente.",
+        "rotulo": "500 AÑOS ANTES 🗺️",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[curious] Cerca del año mil, el explorador vikingo Leif Erikson cruzó el helado océano Atlántico.",
+        "rotulo": "EL AÑO DE LA LLEGADA ⚔️",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 1000,
+          "unidad": "d.c."
+        },
+        "emoji": "⚔️"
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Ellos levantaron su propia aldea de madera en Canadá, adelantándose por cinco siglos a la historia oficial.",
+        "rotulo": "",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "Vikingos 🛡️",
+          "valorA": 1000,
+          "etiquetaB": "Colón ⛵",
+          "valorB": 1492,
+          "unidad": "años"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y lo más sorprendente es que hoy se conservan restos reales de sus viviendas bajo el césped.",
+        "rotulo": "RUINAS REALES EN CANADÁ 🏛️",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏛️"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Sabías que los vikingos llegaron primero a América? Sígueme para más así.",
+        "rotulo": "¿LO SABÍAS? 🤔",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-24T10-43-56.mp3",
+  "palabras": [
+    {
+      "texto": "Colón",
+      "inicio": 0,
+      "fin": 0.8400000000000001
+    },
+    {
+      "texto": "no",
+      "inicio": 0.84,
+      "fin": 1.26
+    },
+    {
+      "texto": "fue",
+      "inicio": 1.26,
+      "fin": 1.64
+    },
+    {
+      "texto": "el",
+      "inicio": 1.64,
+      "fin": 1.8
+    },
+    {
+      "texto": "primer",
+      "inicio": 1.8,
+      "fin": 2.1
+    },
+    {
+      "texto": "europeo",
+      "inicio": 2.1,
+      "fin": 2.72
+    },
+    {
+      "texto": "en",
+      "inicio": 2.72,
+      "fin": 2.86
+    },
+    {
+      "texto": "América.",
+      "inicio": 2.86,
+      "fin": 3.3
+    },
+    {
+      "texto": "Quinientos",
+      "inicio": 3.3,
+      "fin": 4.08
+    },
+    {
+      "texto": "años",
+      "inicio": 4.08,
+      "fin": 4.74
+    },
+    {
+      "texto": "antes",
+      "inicio": 4.74,
+      "fin": 5.12
+    },
+    {
+      "texto": "de",
+      "inicio": 5.12,
+      "fin": 5.3
+    },
+    {
+      "texto": "su",
+      "inicio": 5.3,
+      "fin": 5.44
+    },
+    {
+      "texto": "viaje,",
+      "inicio": 5.44,
+      "fin": 5.74
+    },
+    {
+      "texto": "unos",
+      "inicio": 6.14,
+      "fin": 6.32
+    },
+    {
+      "texto": "navegantes",
+      "inicio": 6.32,
+      "fin": 6.9
+    },
+    {
+      "texto": "legendarios",
+      "inicio": 6.9,
+      "fin": 7.7
+    },
+    {
+      "texto": "ya",
+      "inicio": 7.7,
+      "fin": 8.1
+    },
+    {
+      "texto": "pisaban",
+      "inicio": 8.1,
+      "fin": 8.56
+    },
+    {
+      "texto": "este",
+      "inicio": 8.56,
+      "fin": 8.8
+    },
+    {
+      "texto": "continente.",
+      "inicio": 8.8,
+      "fin": 9.44
+    },
+    {
+      "texto": "Cerca",
+      "inicio": 9.82,
+      "fin": 10.16
+    },
+    {
+      "texto": "del",
+      "inicio": 10.16,
+      "fin": 10.36
+    },
+    {
+      "texto": "año",
+      "inicio": 10.36,
+      "fin": 10.54
+    },
+    {
+      "texto": "mil,",
+      "inicio": 10.54,
+      "fin": 11.18
+    },
+    {
+      "texto": "el",
+      "inicio": 11.18,
+      "fin": 11.26
+    },
+    {
+      "texto": "explorador",
+      "inicio": 11.26,
+      "fin": 11.86
+    },
+    {
+      "texto": "vikingo",
+      "inicio": 11.86,
+      "fin": 12.46
+    },
+    {
+      "texto": "Leif",
+      "inicio": 12.46,
+      "fin": 12.86
+    },
+    {
+      "texto": "Erikson",
+      "inicio": 12.86,
+      "fin": 13.52
+    },
+    {
+      "texto": "cruzó",
+      "inicio": 13.52,
+      "fin": 14
+    },
+    {
+      "texto": "el",
+      "inicio": 14,
+      "fin": 14.16
+    },
+    {
+      "texto": "helado",
+      "inicio": 14.16,
+      "fin": 14.54
+    },
+    {
+      "texto": "océano",
+      "inicio": 14.54,
+      "fin": 15.02
+    },
+    {
+      "texto": "Atlántico.",
+      "inicio": 15.02,
+      "fin": 15.6
+    },
+    {
+      "texto": "Ellos",
+      "inicio": 16.02,
+      "fin": 16.34
+    },
+    {
+      "texto": "levantaron",
+      "inicio": 16.34,
+      "fin": 16.86
+    },
+    {
+      "texto": "su",
+      "inicio": 16.86,
+      "fin": 17.08
+    },
+    {
+      "texto": "propia",
+      "inicio": 17.08,
+      "fin": 17.42
+    },
+    {
+      "texto": "aldea",
+      "inicio": 17.42,
+      "fin": 17.72
+    },
+    {
+      "texto": "de",
+      "inicio": 17.72,
+      "fin": 17.9
+    },
+    {
+      "texto": "madera",
+      "inicio": 17.9,
+      "fin": 18.26
+    },
+    {
+      "texto": "en",
+      "inicio": 18.26,
+      "fin": 18.42
+    },
+    {
+      "texto": "Canadá,",
+      "inicio": 18.42,
+      "fin": 19.1
+    },
+    {
+      "texto": "adelantándose",
+      "inicio": 19.22,
+      "fin": 20.12
+    },
+    {
+      "texto": "por",
+      "inicio": 20.12,
+      "fin": 20.36
+    },
+    {
+      "texto": "cinco",
+      "inicio": 20.36,
+      "fin": 20.78
+    },
+    {
+      "texto": "siglos",
+      "inicio": 20.78,
+      "fin": 21.26
+    },
+    {
+      "texto": "a",
+      "inicio": 21.26,
+      "fin": 21.46
+    },
+    {
+      "texto": "la",
+      "inicio": 21.46,
+      "fin": 21.52
+    },
+    {
+      "texto": "historia",
+      "inicio": 21.52,
+      "fin": 21.82
+    },
+    {
+      "texto": "oficial.",
+      "inicio": 21.82,
+      "fin": 22.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 22.9,
+      "fin": 23.02
+    },
+    {
+      "texto": "lo",
+      "inicio": 23.02,
+      "fin": 23.12
+    },
+    {
+      "texto": "más",
+      "inicio": 23.12,
+      "fin": 23.34
+    },
+    {
+      "texto": "sorprendente",
+      "inicio": 23.34,
+      "fin": 23.98
+    },
+    {
+      "texto": "es",
+      "inicio": 23.98,
+      "fin": 24.28
+    },
+    {
+      "texto": "que",
+      "inicio": 24.28,
+      "fin": 24.44
+    },
+    {
+      "texto": "hoy",
+      "inicio": 24.44,
+      "fin": 24.66
+    },
+    {
+      "texto": "se",
+      "inicio": 24.66,
+      "fin": 24.8
+    },
+    {
+      "texto": "conservan",
+      "inicio": 24.8,
+      "fin": 25.42
+    },
+    {
+      "texto": "restos",
+      "inicio": 25.42,
+      "fin": 25.82
+    },
+    {
+      "texto": "reales",
+      "inicio": 25.82,
+      "fin": 26.4
+    },
+    {
+      "texto": "de",
+      "inicio": 26.4,
+      "fin": 26.5
+    },
+    {
+      "texto": "sus",
+      "inicio": 26.5,
+      "fin": 26.68
+    },
+    {
+      "texto": "viviendas",
+      "inicio": 26.68,
+      "fin": 27.2
+    },
+    {
+      "texto": "bajo",
+      "inicio": 27.2,
+      "fin": 27.4
+    },
+    {
+      "texto": "el",
+      "inicio": 27.4,
+      "fin": 27.6
+    },
+    {
+      "texto": "césped.",
+      "inicio": 27.6,
+      "fin": 27.92
+    },
+    {
+      "texto": "¿Sabías",
+      "inicio": 28.42,
+      "fin": 28.88
+    },
+    {
+      "texto": "que",
+      "inicio": 28.88,
+      "fin": 29.06
+    },
+    {
+      "texto": "los",
+      "inicio": 29.06,
+      "fin": 29.2
+    },
+    {
+      "texto": "vikingos",
+      "inicio": 29.2,
+      "fin": 29.74
+    },
+    {
+      "texto": "llegaron",
+      "inicio": 29.74,
+      "fin": 30.1
+    },
+    {
+      "texto": "primero",
+      "inicio": 30.1,
+      "fin": 30.44
+    },
+    {
+      "texto": "a",
+      "inicio": 30.44,
+      "fin": 30.44
+    },
+    {
+      "texto": "América?",
+      "inicio": 30.44,
+      "fin": 30.96
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 31.36,
+      "fin": 31.84
+    },
+    {
+      "texto": "para",
+      "inicio": 31.84,
+      "fin": 32.06
+    },
+    {
+      "texto": "más",
+      "inicio": 32.06,
+      "fin": 32.28
+    },
+    {
+      "texto": "así.",
+      "inicio": 32.28,
+      "fin": 32.52
+    }
+  ],
+  "cortes": [
+    0,
+    3.1799999999999997,
+    9.700000000000001,
+    15.9,
+    22.779999999999998,
+    28.3
+  ],
+  "duracion": 34.120000000000005,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 2,
+    "fuente": 0,
+    "subtitulos": 2,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 1
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "tema": "Los vikingos llegaron a América siglos antes que Colón",
+  "titulo": "Colón no fue el primer europeo en América ⛵",
+  "descripcion": "Quinientos años antes de Colón, navegantes vikingos liderados por Leif Erikson pisaron el continente americano. En Canadá todavía se conservan ruinas de su asentamiento en L'Anse aux Meadows.",
+  "hashtags": [
+    "#curiosidadesBD",
+    "#vikingos",
+    "#historia",
+    "#datoscuriosos"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[impressed] Colón no fue el primer europeo en América.",
+      "rotulo": "NO FUE EL PRIMERO ⛵",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "⛵"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Quinientos años antes de su viaje, unos navegantes legendarios ya pisaban este continente.",
+      "rotulo": "500 AÑOS ANTES 🗺️",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[curious] Cerca del año mil, el explorador vikingo Leif Erikson cruzó el helado océano Atlántico.",
+      "rotulo": "EL AÑO DE LA LLEGADA ⚔️",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 1000,
+        "unidad": "d.c."
+      },
+      "emoji": "⚔️"
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Ellos levantaron su propia aldea de madera en Canadá, adelantándose por cinco siglos a la historia oficial.",
+      "rotulo": "",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "Vikingos 🛡️",
+        "valorA": 1000,
+        "etiquetaB": "Colón ⛵",
+        "valorB": 1492,
+        "unidad": "años"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Y lo más sorprendente es que hoy se conservan restos reales de sus viviendas bajo el césped.",
+      "rotulo": "RUINAS REALES EN CANADÁ 🏛️",
+      "entorno": "calle",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🏛️"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Sabías que los vikingos llegaron primero a América? Sígueme para más así.",
+      "rotulo": "¿LO SABÍAS? 🤔",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}
