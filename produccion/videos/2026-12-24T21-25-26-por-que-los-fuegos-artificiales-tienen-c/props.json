@@ -1,0 +1,536 @@
+{
+  "guion": {
+    "tema": "Por qué los fuegos artificiales tienen colores",
+    "titulo": "¡La ciencia secreta detrás de los fuegos artificiales! 🎆",
+    "descripcion": "Descubre por qué las luces en el cielo nocturno cambian de color según los metales que contienen. El secreto detrás de cada explosión brillante explicado en segundos.",
+    "hashtags": [
+      "#curiosidades",
+      "#fuegosartificiales",
+      "#ciencia",
+      "#datoscuriosos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[impressed] Cada color de los fuegos artificiales es un metal distinto quemándose.",
+        "rotulo": "METALES EN EL CIELO 🎆",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎆"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Al explotar, la pólvora alcanza temperaturas altísimas y activa una reacción química fascinante.",
+        "rotulo": "REACCIÓN QUÍMICA 🔥",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Para lograr ese tono rojo intenso, se necesitan más de 1000 grados Celsius calentando estroncio.",
+        "rotulo": "CALOR PARA CREAR ROJO 🔥",
+        "entorno": "espacio",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 1000,
+          "unidad": "grados"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Cada elemento aporta su propia magia a la noche:",
+        "rotulo": "METALES Y COLORES 🎨",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [
+          "🧪 Estroncio: Rojo",
+          "🪙 Cobre: Azul",
+          "🍌 Sodio: Amarillo",
+          "🥬 Bario: Verde"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Pero el color azul es el más difícil de fabricar porque si se calienta demasiado, el tono desaparece por completo.",
+        "rotulo": "EL AZUL ES EL MÁS DIFÍCIL 💙",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Cuál es tu color favorito cuando ves luces en el cielo? Sígueme para más datos fascinantes.",
+        "rotulo": "¡COMENTA TU FAVORITO! ✨",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎆"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-24T21-25-26.mp3",
+  "palabras": [
+    {
+      "texto": "Cada",
+      "inicio": 0,
+      "fin": 0.32
+    },
+    {
+      "texto": "color",
+      "inicio": 0.32,
+      "fin": 0.66
+    },
+    {
+      "texto": "de",
+      "inicio": 0.66,
+      "fin": 0.86
+    },
+    {
+      "texto": "los",
+      "inicio": 0.86,
+      "fin": 1
+    },
+    {
+      "texto": "fuegos",
+      "inicio": 1,
+      "fin": 1.3
+    },
+    {
+      "texto": "artificiales",
+      "inicio": 1.3,
+      "fin": 2.22
+    },
+    {
+      "texto": "es",
+      "inicio": 2.22,
+      "fin": 2.52
+    },
+    {
+      "texto": "un",
+      "inicio": 2.52,
+      "fin": 2.72
+    },
+    {
+      "texto": "metal",
+      "inicio": 2.72,
+      "fin": 2.96
+    },
+    {
+      "texto": "distinto",
+      "inicio": 2.96,
+      "fin": 3.54
+    },
+    {
+      "texto": "quemándose.",
+      "inicio": 3.54,
+      "fin": 4.2
+    },
+    {
+      "texto": "Al",
+      "inicio": 4.56,
+      "fin": 4.8
+    },
+    {
+      "texto": "explotar,",
+      "inicio": 4.8,
+      "fin": 5.68
+    },
+    {
+      "texto": "la",
+      "inicio": 6.12,
+      "fin": 6.22
+    },
+    {
+      "texto": "pólvora",
+      "inicio": 6.22,
+      "fin": 6.6
+    },
+    {
+      "texto": "alcanza",
+      "inicio": 6.6,
+      "fin": 7.04
+    },
+    {
+      "texto": "temperaturas",
+      "inicio": 7.04,
+      "fin": 7.72
+    },
+    {
+      "texto": "altísimas",
+      "inicio": 7.72,
+      "fin": 8.62
+    },
+    {
+      "texto": "y",
+      "inicio": 8.62,
+      "fin": 9.18
+    },
+    {
+      "texto": "activa",
+      "inicio": 9.18,
+      "fin": 9.58
+    },
+    {
+      "texto": "una",
+      "inicio": 9.58,
+      "fin": 9.74
+    },
+    {
+      "texto": "reacción",
+      "inicio": 9.74,
+      "fin": 10.26
+    },
+    {
+      "texto": "química",
+      "inicio": 10.26,
+      "fin": 10.82
+    },
+    {
+      "texto": "fascinante.",
+      "inicio": 10.82,
+      "fin": 11.98
+    },
+    {
+      "texto": "Para",
+      "inicio": 12.52,
+      "fin": 12.8
+    },
+    {
+      "texto": "lograr",
+      "inicio": 12.8,
+      "fin": 13.16
+    },
+    {
+      "texto": "ese",
+      "inicio": 13.16,
+      "fin": 13.32
+    },
+    {
+      "texto": "tono",
+      "inicio": 13.32,
+      "fin": 13.64
+    },
+    {
+      "texto": "rojo",
+      "inicio": 13.64,
+      "fin": 13.96
+    },
+    {
+      "texto": "intenso,",
+      "inicio": 13.96,
+      "fin": 14.52
+    },
+    {
+      "texto": "se",
+      "inicio": 14.76,
+      "fin": 15.02
+    },
+    {
+      "texto": "necesitan",
+      "inicio": 15.02,
+      "fin": 15.56
+    },
+    {
+      "texto": "más",
+      "inicio": 15.56,
+      "fin": 15.82
+    },
+    {
+      "texto": "de",
+      "inicio": 15.82,
+      "fin": 16.06
+    },
+    {
+      "texto": "1000",
+      "inicio": 16.06,
+      "fin": 16.48
+    },
+    {
+      "texto": "grados",
+      "inicio": 16.48,
+      "fin": 16.92
+    },
+    {
+      "texto": "Celsius",
+      "inicio": 16.92,
+      "fin": 17.32
+    },
+    {
+      "texto": "calentando",
+      "inicio": 17.32,
+      "fin": 18.18
+    },
+    {
+      "texto": "estroncio.",
+      "inicio": 18.18,
+      "fin": 18.98
+    },
+    {
+      "texto": "Cada",
+      "inicio": 19.62,
+      "fin": 19.94
+    },
+    {
+      "texto": "elemento",
+      "inicio": 19.94,
+      "fin": 20.44
+    },
+    {
+      "texto": "aporta",
+      "inicio": 20.44,
+      "fin": 21.02
+    },
+    {
+      "texto": "su",
+      "inicio": 21.02,
+      "fin": 21.3
+    },
+    {
+      "texto": "propia",
+      "inicio": 21.3,
+      "fin": 21.74
+    },
+    {
+      "texto": "magia",
+      "inicio": 21.74,
+      "fin": 22.14
+    },
+    {
+      "texto": "a",
+      "inicio": 22.14,
+      "fin": 22.24
+    },
+    {
+      "texto": "la",
+      "inicio": 22.24,
+      "fin": 22.28
+    },
+    {
+      "texto": "noche:",
+      "inicio": 22.28,
+      "fin": 22.58
+    },
+    {
+      "texto": "Pero",
+      "inicio": 23.2,
+      "fin": 23.46
+    },
+    {
+      "texto": "el",
+      "inicio": 23.46,
+      "fin": 23.58
+    },
+    {
+      "texto": "color",
+      "inicio": 23.58,
+      "fin": 23.76
+    },
+    {
+      "texto": "azul",
+      "inicio": 23.76,
+      "fin": 24.14
+    },
+    {
+      "texto": "es",
+      "inicio": 24.14,
+      "fin": 24.76
+    },
+    {
+      "texto": "el",
+      "inicio": 24.76,
+      "fin": 24.92
+    },
+    {
+      "texto": "más",
+      "inicio": 24.92,
+      "fin": 25.22
+    },
+    {
+      "texto": "difícil",
+      "inicio": 25.22,
+      "fin": 25.64
+    },
+    {
+      "texto": "de",
+      "inicio": 25.64,
+      "fin": 25.88
+    },
+    {
+      "texto": "fabricar",
+      "inicio": 25.88,
+      "fin": 26.44
+    },
+    {
+      "texto": "porque",
+      "inicio": 26.44,
+      "fin": 27.08
+    },
+    {
+      "texto": "si",
+      "inicio": 27.08,
+      "fin": 27.3
+    },
+    {
+      "texto": "se",
+      "inicio": 27.3,
+      "fin": 27.46
+    },
+    {
+      "texto": "calienta",
+      "inicio": 27.46,
+      "fin": 28
+    },
+    {
+      "texto": "demasiado,",
+      "inicio": 28,
+      "fin": 28.32
+    },
+    {
+      "texto": "el",
+      "inicio": 28.86,
+      "fin": 29.18
+    },
+    {
+      "texto": "tono",
+      "inicio": 29.18,
+      "fin": 29.58
+    },
+    {
+      "texto": "desaparece",
+      "inicio": 29.58,
+      "fin": 30.26
+    },
+    {
+      "texto": "por",
+      "inicio": 30.26,
+      "fin": 30.58
+    },
+    {
+      "texto": "completo.",
+      "inicio": 30.58,
+      "fin": 31.14
+    },
+    {
+      "texto": "¿Cuál",
+      "inicio": 31.96,
+      "fin": 32.22
+    },
+    {
+      "texto": "es",
+      "inicio": 32.22,
+      "fin": 32.34
+    },
+    {
+      "texto": "tu",
+      "inicio": 32.34,
+      "fin": 32.42
+    },
+    {
+      "texto": "color",
+      "inicio": 32.42,
+      "fin": 32.64
+    },
+    {
+      "texto": "favorito",
+      "inicio": 32.64,
+      "fin": 33.22
+    },
+    {
+      "texto": "cuando",
+      "inicio": 33.22,
+      "fin": 33.44
+    },
+    {
+      "texto": "ves",
+      "inicio": 33.44,
+      "fin": 33.7
+    },
+    {
+      "texto": "luces",
+      "inicio": 33.7,
+      "fin": 34.02
+    },
+    {
+      "texto": "en",
+      "inicio": 34.02,
+      "fin": 34.2
+    },
+    {
+      "texto": "el",
+      "inicio": 34.2,
+      "fin": 34.32
+    },
+    {
+      "texto": "cielo?",
+      "inicio": 34.32,
+      "fin": 34.54
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 35.24,
+      "fin": 35.78
+    },
+    {
+      "texto": "para",
+      "inicio": 35.78,
+      "fin": 36.04
+    },
+    {
+      "texto": "más",
+      "inicio": 36.04,
+      "fin": 36.32
+    },
+    {
+      "texto": "datos",
+      "inicio": 36.32,
+      "fin": 36.62
+    },
+    {
+      "texto": "fascinantes.",
+      "inicio": 36.62,
+      "fin": 37.32
+    }
+  ],
+  "cortes": [
+    0,
+    4.4399999999999995,
+    12.4,
+    19.5,
+    23.08,
+    31.84
+  ],
+  "duracion": 38.92,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 5,
+    "fuente": 1,
+    "subtitulos": 2,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 1
+  }
+}

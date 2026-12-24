@@ -1,0 +1,93 @@
+{
+  "tema": "Por qué los fuegos artificiales tienen colores",
+  "titulo": "¡La ciencia secreta detrás de los fuegos artificiales! 🎆",
+  "descripcion": "Descubre por qué las luces en el cielo nocturno cambian de color según los metales que contienen. El secreto detrás de cada explosión brillante explicado en segundos.",
+  "hashtags": [
+    "#curiosidades",
+    "#fuegosartificiales",
+    "#ciencia",
+    "#datoscuriosos"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[impressed] Cada color de los fuegos artificiales es un metal distinto quemándose.",
+      "rotulo": "METALES EN EL CIELO 🎆",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🎆"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Al explotar, la pólvora alcanza temperaturas altísimas y activa una reacción química fascinante.",
+      "rotulo": "REACCIÓN QUÍMICA 🔥",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Para lograr ese tono rojo intenso, se necesitan más de 1000 grados Celsius calentando estroncio.",
+      "rotulo": "CALOR PARA CREAR ROJO 🔥",
+      "entorno": "espacio",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 1000,
+        "unidad": "grados"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "lista",
+      "voz": "Cada elemento aporta su propia magia a la noche:",
+      "rotulo": "METALES Y COLORES 🎨",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [
+        "🧪 Estroncio: Rojo",
+        "🪙 Cobre: Azul",
+        "🍌 Sodio: Amarillo",
+        "🥬 Bario: Verde"
+      ],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Pero el color azul es el más difícil de fabricar porque si se calienta demasiado, el tono desaparece por completo.",
+      "rotulo": "EL AZUL ES EL MÁS DIFÍCIL 💙",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Cuál es tu color favorito cuando ves luces en el cielo? Sígueme para más datos fascinantes.",
+      "rotulo": "¡COMENTA TU FAVORITO! ✨",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🎆"
+    }
+  ]
+}
