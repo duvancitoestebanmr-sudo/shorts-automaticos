@@ -1,0 +1,95 @@
+{
+  "tema": "El monte Everest sigue creciendo",
+  "titulo": "¡El monte Everest todavía está creciendo! 🏔️",
+  "descripcion": "El monte Everest no ha terminado de crecer. Descubre cómo las placas tectónicas y la erosión de los ríos hacen que la cima más alta del planeta siga elevándose año con año.",
+  "hashtags": [
+    "#everest",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#geologia",
+    "#planeta"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "La montaña más alta del mundo todavía crece.",
+      "rotulo": "EL EVEREST CRECE 🏔️",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🏔️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] El monte Everest gana altura cada año, pero lo que empuja su cima no es solo la Tierra chocando.",
+      "rotulo": "CADA AÑO MÁS ALTO 📈",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Las placas tectónicas bajo Asia chocan sin parar y lo elevan unos cuatro milímetros cada doce meses.",
+      "rotulo": "CRECIMIENTO ANUAL 📏",
+      "entorno": "espacio",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 4,
+        "unidad": "milímetros"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Su altura actual de 8848 metros es enorme comparada con los 4808 del Mont Blanc en Europa.",
+      "rotulo": "",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "🏔️ Mont Blanc",
+        "valorA": 4808,
+        "etiquetaB": "🏔️ Everest",
+        "valorB": 8848,
+        "unidad": "metros"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Pero lo más raro es que un río cercano está erosionando tanto terreno que la montaña se volvió más liviana y flota hacia arriba.",
+      "rotulo": "¡EL RÍO LO LEVANTA! 🌊",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌊"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Sabías que las montañas pueden seguir creciendo? Sígueme para más así.",
+      "rotulo": "¿LO SABÍAS? 🤔",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}

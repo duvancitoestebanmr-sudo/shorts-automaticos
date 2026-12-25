@@ -1,0 +1,598 @@
+{
+  "guion": {
+    "tema": "El monte Everest sigue creciendo",
+    "titulo": "¡El monte Everest todavía está creciendo! 🏔️",
+    "descripcion": "El monte Everest no ha terminado de crecer. Descubre cómo las placas tectónicas y la erosión de los ríos hacen que la cima más alta del planeta siga elevándose año con año.",
+    "hashtags": [
+      "#everest",
+      "#curiosidades",
+      "#datoscuriosos",
+      "#geologia",
+      "#planeta"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "La montaña más alta del mundo todavía crece.",
+        "rotulo": "EL EVEREST CRECE 🏔️",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏔️"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] El monte Everest gana altura cada año, pero lo que empuja su cima no es solo la Tierra chocando.",
+        "rotulo": "CADA AÑO MÁS ALTO 📈",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Las placas tectónicas bajo Asia chocan sin parar y lo elevan unos cuatro milímetros cada doce meses.",
+        "rotulo": "CRECIMIENTO ANUAL 📏",
+        "entorno": "espacio",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 4,
+          "unidad": "milímetros"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Su altura actual de 8848 metros es enorme comparada con los 4808 del Mont Blanc en Europa.",
+        "rotulo": "",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "🏔️ Mont Blanc",
+          "valorA": 4808,
+          "etiquetaB": "🏔️ Everest",
+          "valorB": 8848,
+          "unidad": "metros"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Pero lo más raro es que un río cercano está erosionando tanto terreno que la montaña se volvió más liviana y flota hacia arriba.",
+        "rotulo": "¡EL RÍO LO LEVANTA! 🌊",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌊"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Sabías que las montañas pueden seguir creciendo? Sígueme para más así.",
+        "rotulo": "¿LO SABÍAS? 🤔",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-25T10-36-27.mp3",
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0,
+      "fin": 0.32
+    },
+    {
+      "texto": "montaña",
+      "inicio": 0.32,
+      "fin": 0.94
+    },
+    {
+      "texto": "más",
+      "inicio": 0.94,
+      "fin": 1.14
+    },
+    {
+      "texto": "alta",
+      "inicio": 1.14,
+      "fin": 1.38
+    },
+    {
+      "texto": "del",
+      "inicio": 1.38,
+      "fin": 1.6
+    },
+    {
+      "texto": "mundo",
+      "inicio": 1.6,
+      "fin": 1.88
+    },
+    {
+      "texto": "todavía",
+      "inicio": 1.88,
+      "fin": 2.62
+    },
+    {
+      "texto": "crece.",
+      "inicio": 2.62,
+      "fin": 3.28
+    },
+    {
+      "texto": "El",
+      "inicio": 3.76,
+      "fin": 4.04
+    },
+    {
+      "texto": "monte",
+      "inicio": 4.04,
+      "fin": 4.38
+    },
+    {
+      "texto": "Everest",
+      "inicio": 4.38,
+      "fin": 4.86
+    },
+    {
+      "texto": "gana",
+      "inicio": 4.86,
+      "fin": 5.32
+    },
+    {
+      "texto": "altura",
+      "inicio": 5.32,
+      "fin": 5.64
+    },
+    {
+      "texto": "cada",
+      "inicio": 5.64,
+      "fin": 6.02
+    },
+    {
+      "texto": "año,",
+      "inicio": 6.02,
+      "fin": 6.42
+    },
+    {
+      "texto": "pero",
+      "inicio": 6.78,
+      "fin": 6.98
+    },
+    {
+      "texto": "lo",
+      "inicio": 6.98,
+      "fin": 7.12
+    },
+    {
+      "texto": "que",
+      "inicio": 7.12,
+      "fin": 7.24
+    },
+    {
+      "texto": "empuja",
+      "inicio": 7.24,
+      "fin": 7.62
+    },
+    {
+      "texto": "su",
+      "inicio": 7.62,
+      "fin": 7.8
+    },
+    {
+      "texto": "cima",
+      "inicio": 7.8,
+      "fin": 8.08
+    },
+    {
+      "texto": "no",
+      "inicio": 8.08,
+      "fin": 8.5
+    },
+    {
+      "texto": "es",
+      "inicio": 8.5,
+      "fin": 8.7
+    },
+    {
+      "texto": "solo",
+      "inicio": 8.7,
+      "fin": 8.84
+    },
+    {
+      "texto": "la",
+      "inicio": 8.84,
+      "fin": 9.02
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 9.02,
+      "fin": 9.22
+    },
+    {
+      "texto": "chocando.",
+      "inicio": 9.22,
+      "fin": 9.7
+    },
+    {
+      "texto": "Las",
+      "inicio": 10.18,
+      "fin": 10.44
+    },
+    {
+      "texto": "placas",
+      "inicio": 10.44,
+      "fin": 10.84
+    },
+    {
+      "texto": "tectónicas",
+      "inicio": 10.84,
+      "fin": 11.38
+    },
+    {
+      "texto": "bajo",
+      "inicio": 11.38,
+      "fin": 11.62
+    },
+    {
+      "texto": "Asia",
+      "inicio": 11.62,
+      "fin": 11.98
+    },
+    {
+      "texto": "chocan",
+      "inicio": 11.98,
+      "fin": 12.62
+    },
+    {
+      "texto": "sin",
+      "inicio": 12.62,
+      "fin": 12.98
+    },
+    {
+      "texto": "parar",
+      "inicio": 12.98,
+      "fin": 13.32
+    },
+    {
+      "texto": "y",
+      "inicio": 13.32,
+      "fin": 13.86
+    },
+    {
+      "texto": "lo",
+      "inicio": 13.86,
+      "fin": 13.96
+    },
+    {
+      "texto": "elevan",
+      "inicio": 13.96,
+      "fin": 14.26
+    },
+    {
+      "texto": "unos",
+      "inicio": 14.26,
+      "fin": 14.5
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 14.5,
+      "fin": 14.94
+    },
+    {
+      "texto": "milímetros",
+      "inicio": 14.94,
+      "fin": 15.56
+    },
+    {
+      "texto": "cada",
+      "inicio": 15.56,
+      "fin": 15.98
+    },
+    {
+      "texto": "doce",
+      "inicio": 15.98,
+      "fin": 16.28
+    },
+    {
+      "texto": "meses.",
+      "inicio": 16.28,
+      "fin": 16.58
+    },
+    {
+      "texto": "Su",
+      "inicio": 17.14,
+      "fin": 17.36
+    },
+    {
+      "texto": "altura",
+      "inicio": 17.36,
+      "fin": 17.6
+    },
+    {
+      "texto": "actual",
+      "inicio": 17.6,
+      "fin": 18.02
+    },
+    {
+      "texto": "de",
+      "inicio": 18.02,
+      "fin": 18.32
+    },
+    {
+      "texto": "8848",
+      "inicio": 18.32,
+      "fin": 19.86
+    },
+    {
+      "texto": "metros",
+      "inicio": 19.86,
+      "fin": 20.38
+    },
+    {
+      "texto": "es",
+      "inicio": 20.38,
+      "fin": 20.8
+    },
+    {
+      "texto": "enorme",
+      "inicio": 20.8,
+      "fin": 21.32
+    },
+    {
+      "texto": "comparada",
+      "inicio": 21.32,
+      "fin": 22.06
+    },
+    {
+      "texto": "con",
+      "inicio": 22.06,
+      "fin": 22.28
+    },
+    {
+      "texto": "los",
+      "inicio": 22.28,
+      "fin": 22.44
+    },
+    {
+      "texto": "4808",
+      "inicio": 22.44,
+      "fin": 23.92
+    },
+    {
+      "texto": "del",
+      "inicio": 23.92,
+      "fin": 24.22
+    },
+    {
+      "texto": "Mont",
+      "inicio": 24.22,
+      "fin": 24.48
+    },
+    {
+      "texto": "Blanc",
+      "inicio": 24.48,
+      "fin": 24.86
+    },
+    {
+      "texto": "en",
+      "inicio": 24.86,
+      "fin": 25.16
+    },
+    {
+      "texto": "Europa.",
+      "inicio": 25.16,
+      "fin": 25.42
+    },
+    {
+      "texto": "Pero",
+      "inicio": 25.970000000000002,
+      "fin": 26.3
+    },
+    {
+      "texto": "lo",
+      "inicio": 26.3,
+      "fin": 26.48
+    },
+    {
+      "texto": "más",
+      "inicio": 26.48,
+      "fin": 26.8
+    },
+    {
+      "texto": "raro",
+      "inicio": 26.8,
+      "fin": 27.18
+    },
+    {
+      "texto": "es",
+      "inicio": 27.18,
+      "fin": 27.74
+    },
+    {
+      "texto": "que",
+      "inicio": 27.74,
+      "fin": 27.88
+    },
+    {
+      "texto": "un",
+      "inicio": 27.88,
+      "fin": 28.04
+    },
+    {
+      "texto": "río",
+      "inicio": 28.04,
+      "fin": 28.32
+    },
+    {
+      "texto": "cercano",
+      "inicio": 28.32,
+      "fin": 28.86
+    },
+    {
+      "texto": "está",
+      "inicio": 28.86,
+      "fin": 29.3
+    },
+    {
+      "texto": "erosionando",
+      "inicio": 29.3,
+      "fin": 30.08
+    },
+    {
+      "texto": "tanto",
+      "inicio": 30.08,
+      "fin": 30.54
+    },
+    {
+      "texto": "terreno",
+      "inicio": 30.54,
+      "fin": 31.14
+    },
+    {
+      "texto": "que",
+      "inicio": 31.14,
+      "fin": 31.56
+    },
+    {
+      "texto": "la",
+      "inicio": 31.56,
+      "fin": 31.68
+    },
+    {
+      "texto": "montaña",
+      "inicio": 31.68,
+      "fin": 32.1
+    },
+    {
+      "texto": "se",
+      "inicio": 32.1,
+      "fin": 32.24
+    },
+    {
+      "texto": "volvió",
+      "inicio": 32.24,
+      "fin": 32.6
+    },
+    {
+      "texto": "más",
+      "inicio": 32.6,
+      "fin": 32.78
+    },
+    {
+      "texto": "liviana",
+      "inicio": 32.78,
+      "fin": 33.28
+    },
+    {
+      "texto": "y",
+      "inicio": 33.28,
+      "fin": 33.56
+    },
+    {
+      "texto": "flota",
+      "inicio": 33.56,
+      "fin": 34.04
+    },
+    {
+      "texto": "hacia",
+      "inicio": 34.04,
+      "fin": 34.24
+    },
+    {
+      "texto": "arriba.",
+      "inicio": 34.24,
+      "fin": 34.52
+    },
+    {
+      "texto": "¿Sabías",
+      "inicio": 34.98,
+      "fin": 35.52
+    },
+    {
+      "texto": "que",
+      "inicio": 35.52,
+      "fin": 35.68
+    },
+    {
+      "texto": "las",
+      "inicio": 35.68,
+      "fin": 35.8
+    },
+    {
+      "texto": "montañas",
+      "inicio": 35.8,
+      "fin": 36.28
+    },
+    {
+      "texto": "pueden",
+      "inicio": 36.28,
+      "fin": 36.46
+    },
+    {
+      "texto": "seguir",
+      "inicio": 36.46,
+      "fin": 36.76
+    },
+    {
+      "texto": "creciendo?",
+      "inicio": 36.76,
+      "fin": 37.26
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 37.6,
+      "fin": 38
+    },
+    {
+      "texto": "para",
+      "inicio": 38,
+      "fin": 38.2
+    },
+    {
+      "texto": "más",
+      "inicio": 38.2,
+      "fin": 38.36
+    },
+    {
+      "texto": "así.",
+      "inicio": 38.36,
+      "fin": 38.6
+    }
+  ],
+  "cortes": [
+    0,
+    3.6399999999999997,
+    10.06,
+    17.02,
+    25.85,
+    34.86
+  ],
+  "duracion": 40.2,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 0,
+    "fuente": 3,
+    "subtitulos": 0,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 2
+  }
+}
