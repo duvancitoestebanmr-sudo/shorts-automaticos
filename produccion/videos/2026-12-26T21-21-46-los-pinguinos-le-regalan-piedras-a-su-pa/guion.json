@@ -1,0 +1,89 @@
+{
+  "tema": "Los pingüinos le regalan piedras a su pareja",
+  "titulo": "El curioso regalo de amor de los pingüinos 🐧🪨",
+  "descripcion": "Los pingüinos Papúa tienen una de las tradiciones de apareamiento más tiernas y curiosas del reino animal: regalar la piedra perfecta.",
+  "hashtags": [
+    "#curiosidades",
+    "#pingüinos",
+    "#animales",
+    "#datoscuriosos",
+    "#naturaleza"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Los pingüinos conquistan a su pareja regalando una piedra.",
+      "rotulo": "AMOR DE PINGÜINO 🐧",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐧"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] El macho camina por toda la playa buscando la piedra más lisa y pulida de todas.",
+      "rotulo": "LA PIEDRA PERFECTA 🪨",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🪨"
+    },
+    {
+      "tipo": "dato",
+      "voz": "Si la hembra la acepta en su nido, se vuelven una sola pareja de por vida.",
+      "rotulo": "UNA PAREJA DE POR VIDA 💍",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 1,
+        "unidad": "pareja"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Pero la playa es enorme y encontrar rocas perfectas es muy difícil. Y aquí ocurre lo peor.",
+      "rotulo": "EL PROBLEMA EN LA PLAYA 🏖️",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[playful] Si un pingüino no encuentra una buena, espera a que su vecino se distraiga y se la roba.",
+      "rotulo": "¡LADRONES DE PIEDRAS! 🐧",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐧"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Aceptarías una piedra bonita si te la regala la persona que quieres? Sígueme para más así.",
+      "rotulo": "¿ACEPTARÍAS EL REGALO? 🪨",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}

@@ -1,0 +1,572 @@
+{
+  "guion": {
+    "tema": "Los pingüinos le regalan piedras a su pareja",
+    "titulo": "El curioso regalo de amor de los pingüinos 🐧🪨",
+    "descripcion": "Los pingüinos Papúa tienen una de las tradiciones de apareamiento más tiernas y curiosas del reino animal: regalar la piedra perfecta.",
+    "hashtags": [
+      "#curiosidades",
+      "#pingüinos",
+      "#animales",
+      "#datoscuriosos",
+      "#naturaleza"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Los pingüinos conquistan a su pareja regalando una piedra.",
+        "rotulo": "AMOR DE PINGÜINO 🐧",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐧"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] El macho camina por toda la playa buscando la piedra más lisa y pulida de todas.",
+        "rotulo": "LA PIEDRA PERFECTA 🪨",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🪨"
+      },
+      {
+        "tipo": "dato",
+        "voz": "Si la hembra la acepta en su nido, se vuelven una sola pareja de por vida.",
+        "rotulo": "UNA PAREJA DE POR VIDA 💍",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 1,
+          "unidad": "pareja"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Pero la playa es enorme y encontrar rocas perfectas es muy difícil. Y aquí ocurre lo peor.",
+        "rotulo": "EL PROBLEMA EN LA PLAYA 🏖️",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[playful] Si un pingüino no encuentra una buena, espera a que su vecino se distraiga y se la roba.",
+        "rotulo": "¡LADRONES DE PIEDRAS! 🐧",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐧"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Aceptarías una piedra bonita si te la regala la persona que quieres? Sígueme para más así.",
+        "rotulo": "¿ACEPTARÍAS EL REGALO? 🪨",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-26T21-21-46.mp3",
+  "palabras": [
+    {
+      "texto": "Los",
+      "inicio": 0,
+      "fin": 0.38000000000000006
+    },
+    {
+      "texto": "pingüinos",
+      "inicio": 0.38,
+      "fin": 0.8600000000000001
+    },
+    {
+      "texto": "conquistan",
+      "inicio": 0.86,
+      "fin": 1.44
+    },
+    {
+      "texto": "a",
+      "inicio": 1.44,
+      "fin": 1.56
+    },
+    {
+      "texto": "su",
+      "inicio": 1.56,
+      "fin": 1.66
+    },
+    {
+      "texto": "pareja",
+      "inicio": 1.66,
+      "fin": 2.08
+    },
+    {
+      "texto": "regalando",
+      "inicio": 2.08,
+      "fin": 2.84
+    },
+    {
+      "texto": "una",
+      "inicio": 2.84,
+      "fin": 3
+    },
+    {
+      "texto": "piedra.",
+      "inicio": 3,
+      "fin": 3.4
+    },
+    {
+      "texto": "El",
+      "inicio": 3.94,
+      "fin": 4.16
+    },
+    {
+      "texto": "macho",
+      "inicio": 4.16,
+      "fin": 4.56
+    },
+    {
+      "texto": "camina",
+      "inicio": 4.56,
+      "fin": 4.9
+    },
+    {
+      "texto": "por",
+      "inicio": 4.9,
+      "fin": 5.18
+    },
+    {
+      "texto": "toda",
+      "inicio": 5.18,
+      "fin": 5.48
+    },
+    {
+      "texto": "la",
+      "inicio": 5.48,
+      "fin": 5.74
+    },
+    {
+      "texto": "playa",
+      "inicio": 5.74,
+      "fin": 6.1
+    },
+    {
+      "texto": "buscando",
+      "inicio": 6.1,
+      "fin": 6.32
+    },
+    {
+      "texto": "la",
+      "inicio": 6.32,
+      "fin": 6.68
+    },
+    {
+      "texto": "piedra",
+      "inicio": 6.68,
+      "fin": 7.04
+    },
+    {
+      "texto": "más",
+      "inicio": 7.04,
+      "fin": 7.36
+    },
+    {
+      "texto": "lisa",
+      "inicio": 7.36,
+      "fin": 7.78
+    },
+    {
+      "texto": "y",
+      "inicio": 7.78,
+      "fin": 7.92
+    },
+    {
+      "texto": "pulida",
+      "inicio": 7.92,
+      "fin": 8.3
+    },
+    {
+      "texto": "de",
+      "inicio": 8.3,
+      "fin": 8.46
+    },
+    {
+      "texto": "todas.",
+      "inicio": 8.46,
+      "fin": 8.7
+    },
+    {
+      "texto": "Si",
+      "inicio": 9.28,
+      "fin": 9.54
+    },
+    {
+      "texto": "la",
+      "inicio": 9.54,
+      "fin": 9.68
+    },
+    {
+      "texto": "hembra",
+      "inicio": 9.68,
+      "fin": 9.94
+    },
+    {
+      "texto": "la",
+      "inicio": 9.94,
+      "fin": 10.06
+    },
+    {
+      "texto": "acepta",
+      "inicio": 10.06,
+      "fin": 10.4
+    },
+    {
+      "texto": "en",
+      "inicio": 10.4,
+      "fin": 10.48
+    },
+    {
+      "texto": "su",
+      "inicio": 10.48,
+      "fin": 10.58
+    },
+    {
+      "texto": "nido,",
+      "inicio": 10.58,
+      "fin": 10.86
+    },
+    {
+      "texto": "se",
+      "inicio": 11.06,
+      "fin": 11.14
+    },
+    {
+      "texto": "vuelven",
+      "inicio": 11.14,
+      "fin": 11.44
+    },
+    {
+      "texto": "una",
+      "inicio": 11.44,
+      "fin": 11.7
+    },
+    {
+      "texto": "sola",
+      "inicio": 11.7,
+      "fin": 12.06
+    },
+    {
+      "texto": "pareja",
+      "inicio": 12.06,
+      "fin": 12.56
+    },
+    {
+      "texto": "de",
+      "inicio": 12.56,
+      "fin": 12.7
+    },
+    {
+      "texto": "por",
+      "inicio": 12.7,
+      "fin": 12.86
+    },
+    {
+      "texto": "vida.",
+      "inicio": 12.86,
+      "fin": 13.12
+    },
+    {
+      "texto": "Pero",
+      "inicio": 13.62,
+      "fin": 13.9
+    },
+    {
+      "texto": "la",
+      "inicio": 13.9,
+      "fin": 14.06
+    },
+    {
+      "texto": "playa",
+      "inicio": 14.06,
+      "fin": 14.36
+    },
+    {
+      "texto": "es",
+      "inicio": 14.36,
+      "fin": 14.46
+    },
+    {
+      "texto": "enorme",
+      "inicio": 14.46,
+      "fin": 14.8
+    },
+    {
+      "texto": "y",
+      "inicio": 14.8,
+      "fin": 15.32
+    },
+    {
+      "texto": "encontrar",
+      "inicio": 15.32,
+      "fin": 15.7
+    },
+    {
+      "texto": "rocas",
+      "inicio": 15.7,
+      "fin": 16.02
+    },
+    {
+      "texto": "perfectas",
+      "inicio": 16.02,
+      "fin": 16.7
+    },
+    {
+      "texto": "es",
+      "inicio": 16.7,
+      "fin": 17.02
+    },
+    {
+      "texto": "muy",
+      "inicio": 17.02,
+      "fin": 17.3
+    },
+    {
+      "texto": "difícil.",
+      "inicio": 17.3,
+      "fin": 17.7
+    },
+    {
+      "texto": "Y",
+      "inicio": 18.34,
+      "fin": 18.5
+    },
+    {
+      "texto": "aquí",
+      "inicio": 18.5,
+      "fin": 18.74
+    },
+    {
+      "texto": "ocurre",
+      "inicio": 18.74,
+      "fin": 19.2
+    },
+    {
+      "texto": "lo",
+      "inicio": 19.2,
+      "fin": 19.3
+    },
+    {
+      "texto": "peor.",
+      "inicio": 19.3,
+      "fin": 19.64
+    },
+    {
+      "texto": "Si",
+      "inicio": 20.08,
+      "fin": 20.26
+    },
+    {
+      "texto": "un",
+      "inicio": 20.26,
+      "fin": 20.38
+    },
+    {
+      "texto": "pingüino",
+      "inicio": 20.38,
+      "fin": 20.76
+    },
+    {
+      "texto": "no",
+      "inicio": 20.76,
+      "fin": 20.9
+    },
+    {
+      "texto": "encuentra",
+      "inicio": 20.9,
+      "fin": 21.24
+    },
+    {
+      "texto": "una",
+      "inicio": 21.24,
+      "fin": 21.56
+    },
+    {
+      "texto": "buena,",
+      "inicio": 21.56,
+      "fin": 21.92
+    },
+    {
+      "texto": "espera",
+      "inicio": 21.92,
+      "fin": 22.16
+    },
+    {
+      "texto": "a",
+      "inicio": 22.16,
+      "fin": 22.16
+    },
+    {
+      "texto": "que",
+      "inicio": 22.16,
+      "fin": 22.36
+    },
+    {
+      "texto": "su",
+      "inicio": 22.36,
+      "fin": 22.52
+    },
+    {
+      "texto": "vecino",
+      "inicio": 22.52,
+      "fin": 22.84
+    },
+    {
+      "texto": "se",
+      "inicio": 22.84,
+      "fin": 23.02
+    },
+    {
+      "texto": "distraiga",
+      "inicio": 23.02,
+      "fin": 23.56
+    },
+    {
+      "texto": "y",
+      "inicio": 23.56,
+      "fin": 23.8
+    },
+    {
+      "texto": "se",
+      "inicio": 23.8,
+      "fin": 23.9
+    },
+    {
+      "texto": "la",
+      "inicio": 23.9,
+      "fin": 24.04
+    },
+    {
+      "texto": "roba.",
+      "inicio": 24.04,
+      "fin": 24.38
+    },
+    {
+      "texto": "¿Aceptarías",
+      "inicio": 24.94,
+      "fin": 25.52
+    },
+    {
+      "texto": "una",
+      "inicio": 25.52,
+      "fin": 25.74
+    },
+    {
+      "texto": "piedra",
+      "inicio": 25.74,
+      "fin": 26.1
+    },
+    {
+      "texto": "bonita",
+      "inicio": 26.1,
+      "fin": 26.52
+    },
+    {
+      "texto": "si",
+      "inicio": 26.52,
+      "fin": 26.72
+    },
+    {
+      "texto": "te",
+      "inicio": 26.72,
+      "fin": 26.84
+    },
+    {
+      "texto": "la",
+      "inicio": 26.84,
+      "fin": 26.96
+    },
+    {
+      "texto": "regala",
+      "inicio": 26.96,
+      "fin": 27.24
+    },
+    {
+      "texto": "la",
+      "inicio": 27.4,
+      "fin": 27.42
+    },
+    {
+      "texto": "persona",
+      "inicio": 27.42,
+      "fin": 27.76
+    },
+    {
+      "texto": "que",
+      "inicio": 27.76,
+      "fin": 27.96
+    },
+    {
+      "texto": "quieres?",
+      "inicio": 27.96,
+      "fin": 28.28
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 28.720000000000002,
+      "fin": 29.12
+    },
+    {
+      "texto": "para",
+      "inicio": 29.12,
+      "fin": 29.32
+    },
+    {
+      "texto": "más",
+      "inicio": 29.32,
+      "fin": 29.52
+    },
+    {
+      "texto": "así.",
+      "inicio": 29.52,
+      "fin": 29.78
+    }
+  ],
+  "cortes": [
+    0,
+    3.82,
+    9.16,
+    13.5,
+    19.959999999999997,
+    24.82
+  ],
+  "duracion": 31.380000000000003,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 2,
+    "fuente": 2,
+    "subtitulos": 2,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 1
+  }
+}
