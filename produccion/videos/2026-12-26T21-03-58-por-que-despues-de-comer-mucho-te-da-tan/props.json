@@ -1,0 +1,505 @@
+{
+  "guion": {
+    "tema": "Por qué después de comer mucho te da tanto sueño",
+    "titulo": "El pavo no da sueño: la verdadera razón del mal del puerco 🦃😴",
+    "descripcion": "Ese cansancio profundo tras una gran comida no es culpa del pavo. Descubre cómo tu digestión y el cerebro activan el modo de descanso.",
+    "hashtags": [
+      "#curiosidades",
+      "#datoscuriosos",
+      "#maldelpuerco",
+      "#cuerpohumano",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "El pavo no causa tu sueño tras comer.",
+        "rotulo": "NO ES CULPA DEL PAVO 🦃",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦃"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Culpamos siempre al triptófano, pero tu cuerpo está haciendo algo completamente distinto.",
+        "rotulo": "EL VERDADERO CULPABLE 🧠",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Al llenar el estómago, la digestión exige hasta el 70 por ciento de tu energía.",
+        "rotulo": "ENERGÍA PARA DIGERIR ⚡",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 70,
+          "unidad": "por ciento"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Para procesar semejante festín, tu organismo activa este par de respuestas inmediatas:",
+        "rotulo": "LO QUE HACE TU CUERPO 🔄",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [
+          "🫀 Sangre al estómago",
+          "💤 Modo de descanso"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Pero lo más raro ocurre al comer carbohidratos: el cerebro libera serotonina y melatonina, las hormonas para dormir.",
+        "rotulo": "HORMONAS DEL SUEÑO 😴",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Te da el famoso mal del puerco tras almorzar? Sígueme para más datos.",
+        "rotulo": "¿TE DA MAL DEL PUERCO? 😴",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-26T21-03-58.mp3",
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0,
+      "fin": 0.36
+    },
+    {
+      "texto": "pavo",
+      "inicio": 0.36,
+      "fin": 0.78
+    },
+    {
+      "texto": "no",
+      "inicio": 0.78,
+      "fin": 1.14
+    },
+    {
+      "texto": "causa",
+      "inicio": 1.14,
+      "fin": 1.54
+    },
+    {
+      "texto": "tu",
+      "inicio": 1.54,
+      "fin": 1.78
+    },
+    {
+      "texto": "sueño",
+      "inicio": 1.78,
+      "fin": 2.08
+    },
+    {
+      "texto": "tras",
+      "inicio": 2.08,
+      "fin": 2.28
+    },
+    {
+      "texto": "comer.",
+      "inicio": 2.28,
+      "fin": 2.6
+    },
+    {
+      "texto": "Culpamos",
+      "inicio": 3.04,
+      "fin": 3.52
+    },
+    {
+      "texto": "siempre",
+      "inicio": 3.52,
+      "fin": 3.82
+    },
+    {
+      "texto": "al",
+      "inicio": 3.82,
+      "fin": 4.02
+    },
+    {
+      "texto": "triptófano,",
+      "inicio": 4.02,
+      "fin": 4.6
+    },
+    {
+      "texto": "pero",
+      "inicio": 4.94,
+      "fin": 5.12
+    },
+    {
+      "texto": "tu",
+      "inicio": 5.12,
+      "fin": 5.28
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 5.28,
+      "fin": 5.48
+    },
+    {
+      "texto": "está",
+      "inicio": 5.48,
+      "fin": 5.74
+    },
+    {
+      "texto": "haciendo",
+      "inicio": 5.74,
+      "fin": 6
+    },
+    {
+      "texto": "algo",
+      "inicio": 6,
+      "fin": 6.3
+    },
+    {
+      "texto": "completamente",
+      "inicio": 6.3,
+      "fin": 6.98
+    },
+    {
+      "texto": "distinto.",
+      "inicio": 6.98,
+      "fin": 7.66
+    },
+    {
+      "texto": "Al",
+      "inicio": 8.18,
+      "fin": 8.38
+    },
+    {
+      "texto": "llenar",
+      "inicio": 8.38,
+      "fin": 8.64
+    },
+    {
+      "texto": "el",
+      "inicio": 8.64,
+      "fin": 8.76
+    },
+    {
+      "texto": "estómago,",
+      "inicio": 8.76,
+      "fin": 9.22
+    },
+    {
+      "texto": "la",
+      "inicio": 9.62,
+      "fin": 9.66
+    },
+    {
+      "texto": "digestión",
+      "inicio": 9.66,
+      "fin": 10.14
+    },
+    {
+      "texto": "exige",
+      "inicio": 10.14,
+      "fin": 10.52
+    },
+    {
+      "texto": "hasta",
+      "inicio": 10.52,
+      "fin": 10.88
+    },
+    {
+      "texto": "el",
+      "inicio": 10.88,
+      "fin": 11.06
+    },
+    {
+      "texto": "70",
+      "inicio": 11.06,
+      "fin": 11.44
+    },
+    {
+      "texto": "por",
+      "inicio": 11.44,
+      "fin": 11.629999999999999
+    },
+    {
+      "texto": "ciento",
+      "inicio": 11.629999999999999,
+      "fin": 11.82
+    },
+    {
+      "texto": "de",
+      "inicio": 11.82,
+      "fin": 12.2
+    },
+    {
+      "texto": "tu",
+      "inicio": 12.2,
+      "fin": 12.3
+    },
+    {
+      "texto": "energía.",
+      "inicio": 12.3,
+      "fin": 12.62
+    },
+    {
+      "texto": "Para",
+      "inicio": 13.16,
+      "fin": 13.38
+    },
+    {
+      "texto": "procesar",
+      "inicio": 13.38,
+      "fin": 13.86
+    },
+    {
+      "texto": "semejante",
+      "inicio": 13.86,
+      "fin": 14.4
+    },
+    {
+      "texto": "festín,",
+      "inicio": 14.4,
+      "fin": 14.9
+    },
+    {
+      "texto": "tu",
+      "inicio": 15.28,
+      "fin": 15.36
+    },
+    {
+      "texto": "organismo",
+      "inicio": 15.36,
+      "fin": 15.82
+    },
+    {
+      "texto": "activa",
+      "inicio": 15.82,
+      "fin": 16.26
+    },
+    {
+      "texto": "este",
+      "inicio": 16.26,
+      "fin": 16.62
+    },
+    {
+      "texto": "par",
+      "inicio": 16.62,
+      "fin": 16.82
+    },
+    {
+      "texto": "de",
+      "inicio": 16.82,
+      "fin": 16.94
+    },
+    {
+      "texto": "respuestas",
+      "inicio": 16.94,
+      "fin": 17.36
+    },
+    {
+      "texto": "inmediatas:",
+      "inicio": 17.36,
+      "fin": 17.92
+    },
+    {
+      "texto": "Pero",
+      "inicio": 18.4,
+      "fin": 18.68
+    },
+    {
+      "texto": "lo",
+      "inicio": 18.68,
+      "fin": 18.84
+    },
+    {
+      "texto": "más",
+      "inicio": 18.84,
+      "fin": 19.1
+    },
+    {
+      "texto": "raro",
+      "inicio": 19.1,
+      "fin": 19.48
+    },
+    {
+      "texto": "ocurre",
+      "inicio": 19.48,
+      "fin": 20.04
+    },
+    {
+      "texto": "al",
+      "inicio": 20.04,
+      "fin": 20.14
+    },
+    {
+      "texto": "comer",
+      "inicio": 20.14,
+      "fin": 20.36
+    },
+    {
+      "texto": "carbohidratos:",
+      "inicio": 20.36,
+      "fin": 20.96
+    },
+    {
+      "texto": "el",
+      "inicio": 21.5,
+      "fin": 21.66
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 21.66,
+      "fin": 22.06
+    },
+    {
+      "texto": "libera",
+      "inicio": 22.06,
+      "fin": 22.46
+    },
+    {
+      "texto": "serotonina",
+      "inicio": 22.46,
+      "fin": 23.14
+    },
+    {
+      "texto": "y",
+      "inicio": 23.14,
+      "fin": 23.38
+    },
+    {
+      "texto": "melatonina,",
+      "inicio": 23.38,
+      "fin": 23.94
+    },
+    {
+      "texto": "las",
+      "inicio": 24.34,
+      "fin": 24.5
+    },
+    {
+      "texto": "hormonas",
+      "inicio": 24.5,
+      "fin": 24.88
+    },
+    {
+      "texto": "para",
+      "inicio": 24.88,
+      "fin": 25.1
+    },
+    {
+      "texto": "dormir.",
+      "inicio": 25.1,
+      "fin": 25.36
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 26.08,
+      "fin": 26.16
+    },
+    {
+      "texto": "da",
+      "inicio": 26.16,
+      "fin": 26.3
+    },
+    {
+      "texto": "el",
+      "inicio": 26.3,
+      "fin": 26.38
+    },
+    {
+      "texto": "famoso",
+      "inicio": 26.38,
+      "fin": 26.58
+    },
+    {
+      "texto": "mal",
+      "inicio": 26.58,
+      "fin": 27
+    },
+    {
+      "texto": "del",
+      "inicio": 27,
+      "fin": 27.16
+    },
+    {
+      "texto": "puerco",
+      "inicio": 27.16,
+      "fin": 27.52
+    },
+    {
+      "texto": "tras",
+      "inicio": 27.52,
+      "fin": 27.68
+    },
+    {
+      "texto": "almorzar?",
+      "inicio": 27.68,
+      "fin": 28.12
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 28.12,
+      "fin": 28.98
+    },
+    {
+      "texto": "para",
+      "inicio": 28.98,
+      "fin": 29.18
+    },
+    {
+      "texto": "más",
+      "inicio": 29.18,
+      "fin": 29.36
+    },
+    {
+      "texto": "datos.",
+      "inicio": 29.36,
+      "fin": 29.58
+    }
+  ],
+  "cortes": [
+    0,
+    2.92,
+    8.06,
+    13.040000000000001,
+    18.279999999999998,
+    25.959999999999997
+  ],
+  "duracion": 31.18,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 1,
+    "fuente": 0,
+    "subtitulos": 1,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 0
+  }
+}

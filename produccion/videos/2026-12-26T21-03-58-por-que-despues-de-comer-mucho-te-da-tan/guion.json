@@ -1,0 +1,92 @@
+{
+  "tema": "Por qué después de comer mucho te da tanto sueño",
+  "titulo": "El pavo no da sueño: la verdadera razón del mal del puerco 🦃😴",
+  "descripcion": "Ese cansancio profundo tras una gran comida no es culpa del pavo. Descubre cómo tu digestión y el cerebro activan el modo de descanso.",
+  "hashtags": [
+    "#curiosidades",
+    "#datoscuriosos",
+    "#maldelpuerco",
+    "#cuerpohumano",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "El pavo no causa tu sueño tras comer.",
+      "rotulo": "NO ES CULPA DEL PAVO 🦃",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🦃"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Culpamos siempre al triptófano, pero tu cuerpo está haciendo algo completamente distinto.",
+      "rotulo": "EL VERDADERO CULPABLE 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Al llenar el estómago, la digestión exige hasta el 70 por ciento de tu energía.",
+      "rotulo": "ENERGÍA PARA DIGERIR ⚡",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 70,
+        "unidad": "por ciento"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "lista",
+      "voz": "Para procesar semejante festín, tu organismo activa este par de respuestas inmediatas:",
+      "rotulo": "LO QUE HACE TU CUERPO 🔄",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [
+        "🫀 Sangre al estómago",
+        "💤 Modo de descanso"
+      ],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Pero lo más raro ocurre al comer carbohidratos: el cerebro libera serotonina y melatonina, las hormonas para dormir.",
+      "rotulo": "HORMONAS DEL SUEÑO 😴",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Te da el famoso mal del puerco tras almorzar? Sígueme para más datos.",
+      "rotulo": "¿TE DA MAL DEL PUERCO? 😴",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}
