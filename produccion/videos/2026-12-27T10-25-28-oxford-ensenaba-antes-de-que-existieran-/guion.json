@@ -1,0 +1,95 @@
+{
+  "tema": "Oxford enseñaba antes de que existieran los aztecas",
+  "titulo": "¡Oxford es MÁS VIEJA que el Imperio azteca! 🏛️",
+  "descripcion": "La Universidad de Oxford ya impartía clases mucho antes de que se fundara Tenochtitlan. Descubre este increíble choque de fechas históricas que casi nadie conoce.",
+  "hashtags": [
+    "#curiosidades",
+    "#historia",
+    "#datoscuriosos",
+    "#oxford",
+    "#aztecas"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Oxford existía antes que el Imperio azteca.",
+      "rotulo": "¡OXFORD ES MÁS VIEJA! 🏛️",
+      "entorno": "calle",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🏛️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Cuando pensamos en castillos medievales ingleses, imaginamos una época lejana. Pero hay un detalle que casi nadie nota.",
+      "rotulo": "HISTORIA INCREÍBLE",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Las clases en Oxford comenzaron cerca del año 1096, cuando ni se soñaba con el continente americano.",
+      "rotulo": "AÑO DE FUNDACIÓN 📚",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 1096,
+        "unidad": "año"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "En cambio, Tenochtitlan fue fundada cientos de años después por la civilización mexica.",
+      "rotulo": "",
+      "entorno": "noche",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "🏛️ Oxford",
+        "valorA": 1096,
+        "etiquetaB": "🦅 Tenochtitlan",
+        "valorB": 1325,
+        "unidad": "año"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Para cuando los aztecas construían su imperio, ¡Oxford ya llevaba activa más de dos siglos!",
+      "rotulo": "¡200 AÑOS ANTES! 🤯",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🏛️"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Te imaginabas que una universidad fuera más antigua que un imperio entero? Sígueme para más datos.",
+      "rotulo": "¿LO SABÍAS? 💡",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}

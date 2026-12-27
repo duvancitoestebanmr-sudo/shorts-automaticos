@@ -1,0 +1,548 @@
+{
+  "guion": {
+    "tema": "Oxford enseñaba antes de que existieran los aztecas",
+    "titulo": "¡Oxford es MÁS VIEJA que el Imperio azteca! 🏛️",
+    "descripcion": "La Universidad de Oxford ya impartía clases mucho antes de que se fundara Tenochtitlan. Descubre este increíble choque de fechas históricas que casi nadie conoce.",
+    "hashtags": [
+      "#curiosidades",
+      "#historia",
+      "#datoscuriosos",
+      "#oxford",
+      "#aztecas"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Oxford existía antes que el Imperio azteca.",
+        "rotulo": "¡OXFORD ES MÁS VIEJA! 🏛️",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏛️"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Cuando pensamos en castillos medievales ingleses, imaginamos una época lejana. Pero hay un detalle que casi nadie nota.",
+        "rotulo": "HISTORIA INCREÍBLE",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Las clases en Oxford comenzaron cerca del año 1096, cuando ni se soñaba con el continente americano.",
+        "rotulo": "AÑO DE FUNDACIÓN 📚",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 1096,
+          "unidad": "año"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "En cambio, Tenochtitlan fue fundada cientos de años después por la civilización mexica.",
+        "rotulo": "",
+        "entorno": "noche",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "🏛️ Oxford",
+          "valorA": 1096,
+          "etiquetaB": "🦅 Tenochtitlan",
+          "valorB": 1325,
+          "unidad": "año"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Para cuando los aztecas construían su imperio, ¡Oxford ya llevaba activa más de dos siglos!",
+        "rotulo": "¡200 AÑOS ANTES! 🤯",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🏛️"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Te imaginabas que una universidad fuera más antigua que un imperio entero? Sígueme para más datos.",
+        "rotulo": "¿LO SABÍAS? 💡",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-27T10-25-28.mp3",
+  "palabras": [
+    {
+      "texto": "Oxford",
+      "inicio": 0,
+      "fin": 0.64
+    },
+    {
+      "texto": "existía",
+      "inicio": 0.64,
+      "fin": 1.46
+    },
+    {
+      "texto": "antes",
+      "inicio": 1.46,
+      "fin": 1.88
+    },
+    {
+      "texto": "que",
+      "inicio": 1.88,
+      "fin": 2.08
+    },
+    {
+      "texto": "el",
+      "inicio": 2.08,
+      "fin": 2.16
+    },
+    {
+      "texto": "Imperio",
+      "inicio": 2.16,
+      "fin": 2.44
+    },
+    {
+      "texto": "azteca.",
+      "inicio": 2.44,
+      "fin": 2.88
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 3.28,
+      "fin": 3.48
+    },
+    {
+      "texto": "pensamos",
+      "inicio": 3.48,
+      "fin": 3.98
+    },
+    {
+      "texto": "en",
+      "inicio": 3.98,
+      "fin": 4.2
+    },
+    {
+      "texto": "castillos",
+      "inicio": 4.2,
+      "fin": 4.58
+    },
+    {
+      "texto": "medievales",
+      "inicio": 4.58,
+      "fin": 5.28
+    },
+    {
+      "texto": "ingleses,",
+      "inicio": 5.28,
+      "fin": 5.9
+    },
+    {
+      "texto": "imaginamos",
+      "inicio": 5.9,
+      "fin": 6.74
+    },
+    {
+      "texto": "una",
+      "inicio": 6.74,
+      "fin": 6.98
+    },
+    {
+      "texto": "época",
+      "inicio": 6.98,
+      "fin": 7.22
+    },
+    {
+      "texto": "lejana.",
+      "inicio": 7.22,
+      "fin": 7.7
+    },
+    {
+      "texto": "Pero",
+      "inicio": 8.02,
+      "fin": 8.32
+    },
+    {
+      "texto": "hay",
+      "inicio": 8.32,
+      "fin": 8.5
+    },
+    {
+      "texto": "un",
+      "inicio": 8.5,
+      "fin": 8.62
+    },
+    {
+      "texto": "detalle",
+      "inicio": 8.62,
+      "fin": 9.02
+    },
+    {
+      "texto": "que",
+      "inicio": 9.02,
+      "fin": 9.3
+    },
+    {
+      "texto": "casi",
+      "inicio": 9.3,
+      "fin": 9.62
+    },
+    {
+      "texto": "nadie",
+      "inicio": 9.62,
+      "fin": 9.9
+    },
+    {
+      "texto": "nota.",
+      "inicio": 9.9,
+      "fin": 10.22
+    },
+    {
+      "texto": "Las",
+      "inicio": 10.84,
+      "fin": 11.12
+    },
+    {
+      "texto": "clases",
+      "inicio": 11.12,
+      "fin": 11.44
+    },
+    {
+      "texto": "en",
+      "inicio": 11.44,
+      "fin": 11.66
+    },
+    {
+      "texto": "Oxford",
+      "inicio": 11.66,
+      "fin": 11.96
+    },
+    {
+      "texto": "comenzaron",
+      "inicio": 11.96,
+      "fin": 12.62
+    },
+    {
+      "texto": "cerca",
+      "inicio": 12.62,
+      "fin": 12.96
+    },
+    {
+      "texto": "del",
+      "inicio": 12.96,
+      "fin": 13.24
+    },
+    {
+      "texto": "año",
+      "inicio": 13.24,
+      "fin": 13.5
+    },
+    {
+      "texto": "1096,",
+      "inicio": 13.5,
+      "fin": 14.26
+    },
+    {
+      "texto": "cuando",
+      "inicio": 14.88,
+      "fin": 15.18
+    },
+    {
+      "texto": "ni",
+      "inicio": 15.18,
+      "fin": 15.42
+    },
+    {
+      "texto": "se",
+      "inicio": 15.42,
+      "fin": 15.56
+    },
+    {
+      "texto": "soñaba",
+      "inicio": 15.56,
+      "fin": 16.06
+    },
+    {
+      "texto": "con",
+      "inicio": 16.06,
+      "fin": 16.26
+    },
+    {
+      "texto": "el",
+      "inicio": 16.26,
+      "fin": 16.38
+    },
+    {
+      "texto": "continente",
+      "inicio": 16.38,
+      "fin": 16.82
+    },
+    {
+      "texto": "americano.",
+      "inicio": 16.82,
+      "fin": 17.4
+    },
+    {
+      "texto": "En",
+      "inicio": 18.08,
+      "fin": 18.24
+    },
+    {
+      "texto": "cambio,",
+      "inicio": 18.24,
+      "fin": 18.62
+    },
+    {
+      "texto": "Tenochtitlan",
+      "inicio": 19.08,
+      "fin": 19.88
+    },
+    {
+      "texto": "fue",
+      "inicio": 19.88,
+      "fin": 20.08
+    },
+    {
+      "texto": "fundada",
+      "inicio": 20.08,
+      "fin": 20.5
+    },
+    {
+      "texto": "cientos",
+      "inicio": 20.5,
+      "fin": 21.06
+    },
+    {
+      "texto": "de",
+      "inicio": 21.06,
+      "fin": 21.3
+    },
+    {
+      "texto": "años",
+      "inicio": 21.3,
+      "fin": 21.5
+    },
+    {
+      "texto": "después",
+      "inicio": 21.5,
+      "fin": 21.94
+    },
+    {
+      "texto": "por",
+      "inicio": 21.94,
+      "fin": 22.24
+    },
+    {
+      "texto": "la",
+      "inicio": 22.24,
+      "fin": 22.36
+    },
+    {
+      "texto": "civilización",
+      "inicio": 22.36,
+      "fin": 22.96
+    },
+    {
+      "texto": "mexica.",
+      "inicio": 22.96,
+      "fin": 23.46
+    },
+    {
+      "texto": "Para",
+      "inicio": 24.12,
+      "fin": 24.38
+    },
+    {
+      "texto": "cuando",
+      "inicio": 24.38,
+      "fin": 24.62
+    },
+    {
+      "texto": "los",
+      "inicio": 24.62,
+      "fin": 24.94
+    },
+    {
+      "texto": "aztecas",
+      "inicio": 24.94,
+      "fin": 25.28
+    },
+    {
+      "texto": "construían",
+      "inicio": 25.28,
+      "fin": 25.92
+    },
+    {
+      "texto": "su",
+      "inicio": 25.92,
+      "fin": 26.1
+    },
+    {
+      "texto": "imperio,",
+      "inicio": 26.1,
+      "fin": 26.56
+    },
+    {
+      "texto": "¡Oxford",
+      "inicio": 26.82,
+      "fin": 27.24
+    },
+    {
+      "texto": "ya",
+      "inicio": 27.24,
+      "fin": 27.48
+    },
+    {
+      "texto": "llevaba",
+      "inicio": 27.48,
+      "fin": 27.78
+    },
+    {
+      "texto": "activa",
+      "inicio": 27.78,
+      "fin": 28.34
+    },
+    {
+      "texto": "más",
+      "inicio": 28.34,
+      "fin": 28.66
+    },
+    {
+      "texto": "de",
+      "inicio": 28.66,
+      "fin": 28.86
+    },
+    {
+      "texto": "dos",
+      "inicio": 28.86,
+      "fin": 29.06
+    },
+    {
+      "texto": "siglos!",
+      "inicio": 29.06,
+      "fin": 29.44
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 30.04,
+      "fin": 30.22
+    },
+    {
+      "texto": "imaginabas",
+      "inicio": 30.22,
+      "fin": 30.92
+    },
+    {
+      "texto": "que",
+      "inicio": 30.92,
+      "fin": 31.02
+    },
+    {
+      "texto": "una",
+      "inicio": 31.02,
+      "fin": 31.2
+    },
+    {
+      "texto": "universidad",
+      "inicio": 31.2,
+      "fin": 31.82
+    },
+    {
+      "texto": "fuera",
+      "inicio": 31.82,
+      "fin": 32.02
+    },
+    {
+      "texto": "más",
+      "inicio": 32.02,
+      "fin": 32.36
+    },
+    {
+      "texto": "antigua",
+      "inicio": 32.36,
+      "fin": 32.82
+    },
+    {
+      "texto": "que",
+      "inicio": 32.82,
+      "fin": 32.92
+    },
+    {
+      "texto": "un",
+      "inicio": 32.92,
+      "fin": 33.06
+    },
+    {
+      "texto": "imperio",
+      "inicio": 33.06,
+      "fin": 33.42
+    },
+    {
+      "texto": "entero?",
+      "inicio": 33.42,
+      "fin": 33.78
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 34.32,
+      "fin": 34.78
+    },
+    {
+      "texto": "para",
+      "inicio": 34.78,
+      "fin": 34.98
+    },
+    {
+      "texto": "más",
+      "inicio": 34.98,
+      "fin": 35.18
+    },
+    {
+      "texto": "datos.",
+      "inicio": 35.18,
+      "fin": 35.42
+    }
+  ],
+  "cortes": [
+    0,
+    3.1599999999999997,
+    10.72,
+    17.959999999999997,
+    24,
+    29.919999999999998
+  ],
+  "duracion": 37.02,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 3,
+    "fuente": 4,
+    "subtitulos": 0,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 2
+  }
+}
