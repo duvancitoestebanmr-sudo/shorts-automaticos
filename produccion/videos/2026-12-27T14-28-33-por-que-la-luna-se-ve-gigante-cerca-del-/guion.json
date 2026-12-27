@@ -1,0 +1,95 @@
+{
+  "tema": "Por qué la Luna se ve gigante cerca del horizonte",
+  "titulo": "La Luna gigante es una ilusión de tu mente 🌕",
+  "descripcion": "Descubre por qué la Luna parece mucho más grande cuando está cerca del horizonte y cómo tu cerebro crea este asombroso efecto visual.",
+  "hashtags": [
+    "#curiosidades",
+    "#luna",
+    "#datoscuriosos",
+    "#ciencia",
+    "#espacio"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "La Luna gigante es un truco de tu cerebro.",
+      "rotulo": "TRUCO DE TU CEREBRO 🌕",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌕"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Cuando está pegada al suelo parece enorme, pero hay un detalle que casi nadie nota.",
+      "rotulo": "¿POR QUÉ SE VE ASÍ?",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Si la mides con una moneda, el tamaño exacto de la Luna no cambia en nada.",
+      "rotulo": "",
+      "entorno": "espacio",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "Luna alta",
+        "valorA": 1,
+        "etiquetaB": "Luna baja",
+        "valorB": 1,
+        "unidad": "tamaño"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Tu mente compara la Luna con edificios y árboles del fondo, engañando a tus ojos.",
+      "rotulo": "TU MENTE TE ENGAÑA 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[impressed] Si tapas la Luna con tu dedo pulgar, verás que la cubres por completo a cualquier hora.",
+      "rotulo": "PRUÉBALO ESTA NOCHE 🤏",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 100,
+        "unidad": "por ciento igual"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Alguna vez pensaste que la Luna cambiaba de tamaño? Sígueme para más datos.",
+      "rotulo": "¿TE HA PASADO? 💬",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌕"
+    }
+  ]
+}
