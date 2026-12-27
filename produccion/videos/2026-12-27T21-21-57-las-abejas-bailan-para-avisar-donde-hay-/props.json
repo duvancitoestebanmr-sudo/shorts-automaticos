@@ -1,0 +1,532 @@
+{
+  "guion": {
+    "tema": "Las abejas bailan para avisar dónde hay flores",
+    "titulo": "¡Las abejas se dan direcciones BAILANDO! 🐝",
+    "descripcion": "Descubre el asombroso lenguaje del baile que usan las abejas para comunicarse y encontrar flores a kilómetros de distancia.",
+    "hashtags": [
+      "#curiosidades",
+      "#abejas",
+      "#datoscuriosos",
+      "#naturaleza",
+      "#animales"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Las abejas se dan direcciones bailando.",
+        "rotulo": "DIRECCIONES BAILANDO 🐝",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐝"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Cuando una abeja encuentra un jardín lleno de flores, vuelve a su panal con un secreto increíble.",
+        "rotulo": "EL SECRETO DE LA COLMENA 🍯",
+        "entorno": "cielo",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Realiza una danza trazando un ocho y sacudiendo el abdomen hasta cien veces por segundo.",
+        "rotulo": "MOVIMIENTOS POR SEGUNDO 🐝",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 100,
+          "unidad": "veces"
+        },
+        "emoji": "🐝"
+      },
+      {
+        "tipo": "escena",
+        "voz": "El ángulo con el que se mueve le muestra a las demás la ubicación exacta usando el Sol.",
+        "rotulo": "USAN EL SOL DE BRÚJULA ☀️",
+        "entorno": "espacio",
+        "personaje": "ninguno",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Pero lo más raro es que la duración del meneo calcula la distancia exacta hasta la comida.",
+        "rotulo": "¡CALCULAN LA DISTANCIA! 🗺️",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Te imaginas bailar para dar una dirección? Sígueme para más así.",
+        "rotulo": "¿TE LO IMAGINABAS? 🐝",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐝"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-27T21-21-57.mp3",
+  "palabras": [
+    {
+      "texto": "Las",
+      "inicio": 0,
+      "fin": 0.42
+    },
+    {
+      "texto": "abejas",
+      "inicio": 0.42,
+      "fin": 0.88
+    },
+    {
+      "texto": "se",
+      "inicio": 0.88,
+      "fin": 1.14
+    },
+    {
+      "texto": "dan",
+      "inicio": 1.14,
+      "fin": 1.28
+    },
+    {
+      "texto": "direcciones",
+      "inicio": 1.28,
+      "fin": 1.76
+    },
+    {
+      "texto": "bailando.",
+      "inicio": 1.76,
+      "fin": 2.34
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 2.76,
+      "fin": 2.92
+    },
+    {
+      "texto": "una",
+      "inicio": 2.92,
+      "fin": 3.26
+    },
+    {
+      "texto": "abeja",
+      "inicio": 3.26,
+      "fin": 3.62
+    },
+    {
+      "texto": "encuentra",
+      "inicio": 3.62,
+      "fin": 4.02
+    },
+    {
+      "texto": "un",
+      "inicio": 4.02,
+      "fin": 4.18
+    },
+    {
+      "texto": "jardín",
+      "inicio": 4.18,
+      "fin": 4.52
+    },
+    {
+      "texto": "lleno",
+      "inicio": 4.52,
+      "fin": 4.96
+    },
+    {
+      "texto": "de",
+      "inicio": 4.96,
+      "fin": 5.1
+    },
+    {
+      "texto": "flores,",
+      "inicio": 5.1,
+      "fin": 5.46
+    },
+    {
+      "texto": "vuelve",
+      "inicio": 5.8,
+      "fin": 6.2
+    },
+    {
+      "texto": "a",
+      "inicio": 6.2,
+      "fin": 6.28
+    },
+    {
+      "texto": "su",
+      "inicio": 6.28,
+      "fin": 6.4
+    },
+    {
+      "texto": "panal",
+      "inicio": 6.4,
+      "fin": 6.62
+    },
+    {
+      "texto": "con",
+      "inicio": 6.62,
+      "fin": 6.9
+    },
+    {
+      "texto": "un",
+      "inicio": 6.9,
+      "fin": 7.06
+    },
+    {
+      "texto": "secreto",
+      "inicio": 7.06,
+      "fin": 7.74
+    },
+    {
+      "texto": "increíble.",
+      "inicio": 7.74,
+      "fin": 8.28
+    },
+    {
+      "texto": "Realiza",
+      "inicio": 8.66,
+      "fin": 9.12
+    },
+    {
+      "texto": "una",
+      "inicio": 9.12,
+      "fin": 9.32
+    },
+    {
+      "texto": "danza",
+      "inicio": 9.32,
+      "fin": 9.68
+    },
+    {
+      "texto": "trazando",
+      "inicio": 9.68,
+      "fin": 10.28
+    },
+    {
+      "texto": "un",
+      "inicio": 10.28,
+      "fin": 10.48
+    },
+    {
+      "texto": "ocho",
+      "inicio": 10.48,
+      "fin": 10.82
+    },
+    {
+      "texto": "y",
+      "inicio": 10.82,
+      "fin": 11.24
+    },
+    {
+      "texto": "sacudiendo",
+      "inicio": 11.24,
+      "fin": 11.82
+    },
+    {
+      "texto": "el",
+      "inicio": 11.82,
+      "fin": 11.98
+    },
+    {
+      "texto": "abdomen",
+      "inicio": 11.98,
+      "fin": 12.32
+    },
+    {
+      "texto": "hasta",
+      "inicio": 12.32,
+      "fin": 12.72
+    },
+    {
+      "texto": "cien",
+      "inicio": 12.72,
+      "fin": 13.2
+    },
+    {
+      "texto": "veces",
+      "inicio": 13.2,
+      "fin": 13.52
+    },
+    {
+      "texto": "por",
+      "inicio": 13.52,
+      "fin": 13.78
+    },
+    {
+      "texto": "segundo.",
+      "inicio": 13.78,
+      "fin": 14.16
+    },
+    {
+      "texto": "El",
+      "inicio": 14.62,
+      "fin": 14.84
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 14.84,
+      "fin": 15.08
+    },
+    {
+      "texto": "con",
+      "inicio": 15.08,
+      "fin": 15.36
+    },
+    {
+      "texto": "el",
+      "inicio": 15.36,
+      "fin": 15.46
+    },
+    {
+      "texto": "que",
+      "inicio": 15.46,
+      "fin": 15.56
+    },
+    {
+      "texto": "se",
+      "inicio": 15.56,
+      "fin": 15.7
+    },
+    {
+      "texto": "mueve",
+      "inicio": 15.7,
+      "fin": 16.02
+    },
+    {
+      "texto": "le",
+      "inicio": 16.02,
+      "fin": 16.42
+    },
+    {
+      "texto": "muestra",
+      "inicio": 16.42,
+      "fin": 16.82
+    },
+    {
+      "texto": "a",
+      "inicio": 16.82,
+      "fin": 16.82
+    },
+    {
+      "texto": "las",
+      "inicio": 16.82,
+      "fin": 17.06
+    },
+    {
+      "texto": "demás",
+      "inicio": 17.06,
+      "fin": 17.32
+    },
+    {
+      "texto": "la",
+      "inicio": 17.32,
+      "fin": 17.56
+    },
+    {
+      "texto": "ubicación",
+      "inicio": 17.56,
+      "fin": 18.04
+    },
+    {
+      "texto": "exacta",
+      "inicio": 18.04,
+      "fin": 18.76
+    },
+    {
+      "texto": "usando",
+      "inicio": 18.76,
+      "fin": 19.14
+    },
+    {
+      "texto": "el",
+      "inicio": 19.14,
+      "fin": 19.38
+    },
+    {
+      "texto": "Sol.",
+      "inicio": 19.38,
+      "fin": 19.56
+    },
+    {
+      "texto": "Pero",
+      "inicio": 20.08,
+      "fin": 20.46
+    },
+    {
+      "texto": "lo",
+      "inicio": 20.46,
+      "fin": 20.66
+    },
+    {
+      "texto": "más",
+      "inicio": 20.66,
+      "fin": 21.1
+    },
+    {
+      "texto": "raro",
+      "inicio": 21.1,
+      "fin": 21.5
+    },
+    {
+      "texto": "es",
+      "inicio": 21.5,
+      "fin": 22
+    },
+    {
+      "texto": "que",
+      "inicio": 22,
+      "fin": 22.1
+    },
+    {
+      "texto": "la",
+      "inicio": 22.1,
+      "fin": 22.24
+    },
+    {
+      "texto": "duración",
+      "inicio": 22.24,
+      "fin": 22.76
+    },
+    {
+      "texto": "del",
+      "inicio": 22.76,
+      "fin": 22.98
+    },
+    {
+      "texto": "meneo",
+      "inicio": 22.98,
+      "fin": 23.42
+    },
+    {
+      "texto": "calcula",
+      "inicio": 23.42,
+      "fin": 24
+    },
+    {
+      "texto": "la",
+      "inicio": 24,
+      "fin": 24.1
+    },
+    {
+      "texto": "distancia",
+      "inicio": 24.1,
+      "fin": 24.64
+    },
+    {
+      "texto": "exacta",
+      "inicio": 24.64,
+      "fin": 25.32
+    },
+    {
+      "texto": "hasta",
+      "inicio": 25.32,
+      "fin": 25.48
+    },
+    {
+      "texto": "la",
+      "inicio": 25.48,
+      "fin": 25.6
+    },
+    {
+      "texto": "comida.",
+      "inicio": 25.6,
+      "fin": 25.94
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 26.42,
+      "fin": 26.56
+    },
+    {
+      "texto": "imaginas",
+      "inicio": 26.56,
+      "fin": 27.12
+    },
+    {
+      "texto": "bailar",
+      "inicio": 27.12,
+      "fin": 27.54
+    },
+    {
+      "texto": "para",
+      "inicio": 27.54,
+      "fin": 27.74
+    },
+    {
+      "texto": "dar",
+      "inicio": 27.74,
+      "fin": 27.96
+    },
+    {
+      "texto": "una",
+      "inicio": 27.96,
+      "fin": 28.12
+    },
+    {
+      "texto": "dirección?",
+      "inicio": 28.12,
+      "fin": 28.58
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 28.58,
+      "fin": 29.5
+    },
+    {
+      "texto": "para",
+      "inicio": 29.5,
+      "fin": 29.74
+    },
+    {
+      "texto": "más",
+      "inicio": 29.74,
+      "fin": 29.96
+    },
+    {
+      "texto": "así.",
+      "inicio": 29.96,
+      "fin": 30.22
+    }
+  ],
+  "cortes": [
+    0,
+    2.6399999999999997,
+    8.540000000000001,
+    14.5,
+    19.959999999999997,
+    26.3
+  ],
+  "duracion": 31.82,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 0,
+    "fuente": 0,
+    "subtitulos": 0,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 2
+  }
+}

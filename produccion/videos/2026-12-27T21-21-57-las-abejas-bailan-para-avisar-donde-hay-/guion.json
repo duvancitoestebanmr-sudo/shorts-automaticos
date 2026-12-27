@@ -1,0 +1,89 @@
+{
+  "tema": "Las abejas bailan para avisar dónde hay flores",
+  "titulo": "¡Las abejas se dan direcciones BAILANDO! 🐝",
+  "descripcion": "Descubre el asombroso lenguaje del baile que usan las abejas para comunicarse y encontrar flores a kilómetros de distancia.",
+  "hashtags": [
+    "#curiosidades",
+    "#abejas",
+    "#datoscuriosos",
+    "#naturaleza",
+    "#animales"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Las abejas se dan direcciones bailando.",
+      "rotulo": "DIRECCIONES BAILANDO 🐝",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐝"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Cuando una abeja encuentra un jardín lleno de flores, vuelve a su panal con un secreto increíble.",
+      "rotulo": "EL SECRETO DE LA COLMENA 🍯",
+      "entorno": "cielo",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Realiza una danza trazando un ocho y sacudiendo el abdomen hasta cien veces por segundo.",
+      "rotulo": "MOVIMIENTOS POR SEGUNDO 🐝",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 100,
+        "unidad": "veces"
+      },
+      "emoji": "🐝"
+    },
+    {
+      "tipo": "escena",
+      "voz": "El ángulo con el que se mueve le muestra a las demás la ubicación exacta usando el Sol.",
+      "rotulo": "USAN EL SOL DE BRÚJULA ☀️",
+      "entorno": "espacio",
+      "personaje": "ninguno",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Pero lo más raro es que la duración del meneo calcula la distancia exacta hasta la comida.",
+      "rotulo": "¡CALCULAN LA DISTANCIA! 🗺️",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Te imaginas bailar para dar una dirección? Sígueme para más así.",
+      "rotulo": "¿TE LO IMAGINABAS? 🐝",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐝"
+    }
+  ]
+}
