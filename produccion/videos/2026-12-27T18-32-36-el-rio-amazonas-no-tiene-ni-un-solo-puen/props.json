@@ -1,0 +1,519 @@
+{
+  "guion": {
+    "tema": "El río Amazonas no tiene ni un solo puente",
+    "titulo": "¡El Amazonas no tiene ni UN solo puente! 🌊",
+    "descripcion": "A pesar de recorrer miles de kilómetros y cruzar varios países, el río Amazonas no cuenta con un solo puente. Las brutales crecidas en época de lluvias cambian el paisaje y hacen imposible construir sobre sus orillas.",
+    "hashtags": [
+      "#amazonas"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Ningún puente cruza el río Amazonas.",
+        "rotulo": "0 PUENTES EN EL AMAZONAS 🌊",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌊"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Cruza casi todo un continente, pero hay un detalle natural que frena a cualquier ingeniero.",
+        "rotulo": "¿POR QUÉ NINGUNO? 🌉",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Mide más de seis mil cuatrocientos kilómetros y lo navegan miles de embarcaciones todos los días.",
+        "rotulo": "LONGITUD DEL AMAZONAS 📏",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 6400,
+          "unidad": "kilómetros"
+        },
+        "emoji": "🚢"
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "En época seca mide cuatro kilómetros de ancho, pero cuando llegan las lluvias cambia drásticamente.",
+        "rotulo": "",
+        "entorno": "noche",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "Época seca ☀️",
+          "valorA": 4,
+          "etiquetaB": "Época de lluvia 🌧️",
+          "valorB": 50,
+          "unidad": "kilómetros de ancho"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] El agua sube diez metros y se expande tanto que deja cualquier estructura aislada en el barro.",
+        "rotulo": "EL RÍO TRAGA LA TIERRA 🌊",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Te animarías a cruzar este gigante en bote? Sígueme para más así.",
+        "rotulo": "¿CRUZARÍAS EN BOTE? 🛶",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-27T18-32-36.mp3",
+  "palabras": [
+    {
+      "texto": "Ningún",
+      "inicio": 0,
+      "fin": 0.66
+    },
+    {
+      "texto": "puente",
+      "inicio": 0.66,
+      "fin": 1.14
+    },
+    {
+      "texto": "cruza",
+      "inicio": 1.14,
+      "fin": 1.66
+    },
+    {
+      "texto": "el",
+      "inicio": 1.66,
+      "fin": 1.82
+    },
+    {
+      "texto": "río",
+      "inicio": 1.82,
+      "fin": 2.06
+    },
+    {
+      "texto": "Amazonas.",
+      "inicio": 2.06,
+      "fin": 2.8
+    },
+    {
+      "texto": "Cruza",
+      "inicio": 3.04,
+      "fin": 3.46
+    },
+    {
+      "texto": "casi",
+      "inicio": 3.46,
+      "fin": 3.88
+    },
+    {
+      "texto": "todo",
+      "inicio": 3.88,
+      "fin": 4.28
+    },
+    {
+      "texto": "un",
+      "inicio": 4.28,
+      "fin": 4.48
+    },
+    {
+      "texto": "continente,",
+      "inicio": 4.48,
+      "fin": 5.08
+    },
+    {
+      "texto": "pero",
+      "inicio": 5.3,
+      "fin": 5.54
+    },
+    {
+      "texto": "hay",
+      "inicio": 5.54,
+      "fin": 5.7
+    },
+    {
+      "texto": "un",
+      "inicio": 5.7,
+      "fin": 5.84
+    },
+    {
+      "texto": "detalle",
+      "inicio": 5.84,
+      "fin": 6.22
+    },
+    {
+      "texto": "natural",
+      "inicio": 6.22,
+      "fin": 6.62
+    },
+    {
+      "texto": "que",
+      "inicio": 6.62,
+      "fin": 6.88
+    },
+    {
+      "texto": "frena",
+      "inicio": 6.88,
+      "fin": 7.22
+    },
+    {
+      "texto": "a",
+      "inicio": 7.22,
+      "fin": 7.5
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 7.5,
+      "fin": 7.94
+    },
+    {
+      "texto": "ingeniero.",
+      "inicio": 7.94,
+      "fin": 8.52
+    },
+    {
+      "texto": "Mide",
+      "inicio": 8.92,
+      "fin": 9.16
+    },
+    {
+      "texto": "más",
+      "inicio": 9.16,
+      "fin": 9.4
+    },
+    {
+      "texto": "de",
+      "inicio": 9.4,
+      "fin": 9.6
+    },
+    {
+      "texto": "seis",
+      "inicio": 9.6,
+      "fin": 9.926666666666666
+    },
+    {
+      "texto": "mil",
+      "inicio": 9.926666666666666,
+      "fin": 10.253333333333334
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 10.253333333333334,
+      "fin": 10.58
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 10.58,
+      "fin": 11.44
+    },
+    {
+      "texto": "y",
+      "inicio": 11.44,
+      "fin": 11.86
+    },
+    {
+      "texto": "lo",
+      "inicio": 11.86,
+      "fin": 11.98
+    },
+    {
+      "texto": "navegan",
+      "inicio": 11.98,
+      "fin": 12.4
+    },
+    {
+      "texto": "miles",
+      "inicio": 12.4,
+      "fin": 12.82
+    },
+    {
+      "texto": "de",
+      "inicio": 12.82,
+      "fin": 13.04
+    },
+    {
+      "texto": "embarcaciones",
+      "inicio": 13.04,
+      "fin": 13.6
+    },
+    {
+      "texto": "todos",
+      "inicio": 13.6,
+      "fin": 14.02
+    },
+    {
+      "texto": "los",
+      "inicio": 14.02,
+      "fin": 14.3
+    },
+    {
+      "texto": "días.",
+      "inicio": 14.3,
+      "fin": 14.52
+    },
+    {
+      "texto": "En",
+      "inicio": 14.96,
+      "fin": 15.14
+    },
+    {
+      "texto": "época",
+      "inicio": 15.14,
+      "fin": 15.38
+    },
+    {
+      "texto": "seca",
+      "inicio": 15.38,
+      "fin": 15.8
+    },
+    {
+      "texto": "mide",
+      "inicio": 16.04,
+      "fin": 16.24
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 16.24,
+      "fin": 16.68
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 16.68,
+      "fin": 17.28
+    },
+    {
+      "texto": "de",
+      "inicio": 17.28,
+      "fin": 17.52
+    },
+    {
+      "texto": "ancho,",
+      "inicio": 17.52,
+      "fin": 17.8
+    },
+    {
+      "texto": "pero",
+      "inicio": 18.08,
+      "fin": 18.28
+    },
+    {
+      "texto": "cuando",
+      "inicio": 18.28,
+      "fin": 18.52
+    },
+    {
+      "texto": "llegan",
+      "inicio": 18.52,
+      "fin": 18.94
+    },
+    {
+      "texto": "las",
+      "inicio": 18.94,
+      "fin": 19.12
+    },
+    {
+      "texto": "lluvias",
+      "inicio": 19.12,
+      "fin": 19.5
+    },
+    {
+      "texto": "cambia",
+      "inicio": 19.5,
+      "fin": 20.2
+    },
+    {
+      "texto": "drásticamente.",
+      "inicio": 20.2,
+      "fin": 20.94
+    },
+    {
+      "texto": "El",
+      "inicio": 21.5,
+      "fin": 21.64
+    },
+    {
+      "texto": "agua",
+      "inicio": 21.64,
+      "fin": 21.82
+    },
+    {
+      "texto": "sube",
+      "inicio": 21.82,
+      "fin": 22.22
+    },
+    {
+      "texto": "diez",
+      "inicio": 22.22,
+      "fin": 22.64
+    },
+    {
+      "texto": "metros",
+      "inicio": 22.64,
+      "fin": 23.08
+    },
+    {
+      "texto": "y",
+      "inicio": 23.08,
+      "fin": 23.5
+    },
+    {
+      "texto": "se",
+      "inicio": 23.5,
+      "fin": 23.6
+    },
+    {
+      "texto": "expande",
+      "inicio": 23.6,
+      "fin": 24.1
+    },
+    {
+      "texto": "tanto",
+      "inicio": 24.1,
+      "fin": 24.46
+    },
+    {
+      "texto": "que",
+      "inicio": 24.46,
+      "fin": 24.78
+    },
+    {
+      "texto": "deja",
+      "inicio": 24.78,
+      "fin": 25
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 25,
+      "fin": 25.4
+    },
+    {
+      "texto": "estructura",
+      "inicio": 25.4,
+      "fin": 26.14
+    },
+    {
+      "texto": "aislada",
+      "inicio": 26.14,
+      "fin": 26.54
+    },
+    {
+      "texto": "en",
+      "inicio": 26.54,
+      "fin": 26.68
+    },
+    {
+      "texto": "el",
+      "inicio": 26.68,
+      "fin": 26.8
+    },
+    {
+      "texto": "barro.",
+      "inicio": 26.8,
+      "fin": 27.14
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 27.52,
+      "fin": 27.62
+    },
+    {
+      "texto": "animarías",
+      "inicio": 27.62,
+      "fin": 28.12
+    },
+    {
+      "texto": "a",
+      "inicio": 28.12,
+      "fin": 28.3
+    },
+    {
+      "texto": "cruzar",
+      "inicio": 28.3,
+      "fin": 28.58
+    },
+    {
+      "texto": "este",
+      "inicio": 28.58,
+      "fin": 28.82
+    },
+    {
+      "texto": "gigante",
+      "inicio": 28.82,
+      "fin": 29.22
+    },
+    {
+      "texto": "en",
+      "inicio": 29.22,
+      "fin": 29.34
+    },
+    {
+      "texto": "bote?",
+      "inicio": 29.34,
+      "fin": 29.64
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 30.06,
+      "fin": 30.54
+    },
+    {
+      "texto": "para",
+      "inicio": 30.54,
+      "fin": 30.76
+    },
+    {
+      "texto": "más",
+      "inicio": 30.76,
+      "fin": 30.96
+    },
+    {
+      "texto": "así.",
+      "inicio": 30.96,
+      "fin": 31.22
+    }
+  ],
+  "cortes": [
+    0,
+    2.92,
+    8.8,
+    14.840000000000002,
+    21.38,
+    27.4
+  ],
+  "duracion": 32.82,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 5,
+    "fuente": 3,
+    "subtitulos": 2,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 1
+  }
+}

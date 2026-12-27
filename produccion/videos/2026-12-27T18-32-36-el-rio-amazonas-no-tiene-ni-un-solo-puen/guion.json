@@ -1,0 +1,91 @@
+{
+  "tema": "El río Amazonas no tiene ni un solo puente",
+  "titulo": "¡El Amazonas no tiene ni UN solo puente! 🌊",
+  "descripcion": "A pesar de recorrer miles de kilómetros y cruzar varios países, el río Amazonas no cuenta con un solo puente. Las brutales crecidas en época de lluvias cambian el paisaje y hacen imposible construir sobre sus orillas.",
+  "hashtags": [
+    "#amazonas"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Ningún puente cruza el río Amazonas.",
+      "rotulo": "0 PUENTES EN EL AMAZONAS 🌊",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌊"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Cruza casi todo un continente, pero hay un detalle natural que frena a cualquier ingeniero.",
+      "rotulo": "¿POR QUÉ NINGUNO? 🌉",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Mide más de seis mil cuatrocientos kilómetros y lo navegan miles de embarcaciones todos los días.",
+      "rotulo": "LONGITUD DEL AMAZONAS 📏",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 6400,
+        "unidad": "kilómetros"
+      },
+      "emoji": "🚢"
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "En época seca mide cuatro kilómetros de ancho, pero cuando llegan las lluvias cambia drásticamente.",
+      "rotulo": "",
+      "entorno": "noche",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "Época seca ☀️",
+        "valorA": 4,
+        "etiquetaB": "Época de lluvia 🌧️",
+        "valorB": 50,
+        "unidad": "kilómetros de ancho"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] El agua sube diez metros y se expande tanto que deja cualquier estructura aislada en el barro.",
+      "rotulo": "EL RÍO TRAGA LA TIERRA 🌊",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Te animarías a cruzar este gigante en bote? Sígueme para más así.",
+      "rotulo": "¿CRUZARÍAS EN BOTE? 🛶",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}
