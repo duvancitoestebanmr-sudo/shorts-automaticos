@@ -1,0 +1,94 @@
+{
+  "tema": "Por qué el trueno suena después del rayo",
+  "titulo": "¡Calcula la distancia de una tormenta con este truco! ⚡",
+  "descripcion": "Descubre por qué la luz del rayo y el sonido del trueno no llegan al mismo tiempo. Un truco sencillo para saber si la tormenta está cerca.",
+  "hashtags": [
+    "#curiosidades",
+    "#ciencia",
+    "#tormentas",
+    "#datoscuriosos"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[curious] Cuenta los segundos justo al ver un rayo.",
+      "rotulo": "DISTANCIA DE LA TORMENTA ⚡",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "⚡"
+    },
+    {
+      "tipo": "escena",
+      "voz": "La luz y el sonido nacen al mismo instante, pero hay un detalle con la velocidad.",
+      "rotulo": "¿POR QUÉ LLEGA DESPUÉS? 🌩️",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "La luz del rayo viaja casi al instante, mientras que el sonido avanza como un auto lento.",
+      "rotulo": "",
+      "entorno": "calle",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "Sonido 🔊",
+        "valorA": 340,
+        "etiquetaB": "Luz ⚡",
+        "valorB": 300000000,
+        "unidad": "m/s"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Por eso, si cuentas tres segundos enteros, la tormenta está exactamente a un kilómetro.",
+      "rotulo": "DISTANCIA POR SEGUNDO ⏱️",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 3,
+        "unidad": "segundos por km"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Si escuchas el estruendo al mismo tiempo del resplandor, el rayo cayó justo a tu lado.",
+      "rotulo": "¡CAYÓ AL LADO TUYO! 💥",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌩️"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Alguna vez contaste los segundos en una tormenta? Sígueme para más así.",
+      "rotulo": "¡CUÉNTAME EN COMENTARIOS! 💬",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}

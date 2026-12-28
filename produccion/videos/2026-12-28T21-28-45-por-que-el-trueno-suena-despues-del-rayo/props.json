@@ -1,0 +1,532 @@
+{
+  "guion": {
+    "tema": "Por qué el trueno suena después del rayo",
+    "titulo": "¡Calcula la distancia de una tormenta con este truco! ⚡",
+    "descripcion": "Descubre por qué la luz del rayo y el sonido del trueno no llegan al mismo tiempo. Un truco sencillo para saber si la tormenta está cerca.",
+    "hashtags": [
+      "#curiosidades",
+      "#ciencia",
+      "#tormentas",
+      "#datoscuriosos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[curious] Cuenta los segundos justo al ver un rayo.",
+        "rotulo": "DISTANCIA DE LA TORMENTA ⚡",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "⚡"
+      },
+      {
+        "tipo": "escena",
+        "voz": "La luz y el sonido nacen al mismo instante, pero hay un detalle con la velocidad.",
+        "rotulo": "¿POR QUÉ LLEGA DESPUÉS? 🌩️",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "La luz del rayo viaja casi al instante, mientras que el sonido avanza como un auto lento.",
+        "rotulo": "",
+        "entorno": "calle",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "Sonido 🔊",
+          "valorA": 340,
+          "etiquetaB": "Luz ⚡",
+          "valorB": 300000000,
+          "unidad": "m/s"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Por eso, si cuentas tres segundos enteros, la tormenta está exactamente a un kilómetro.",
+        "rotulo": "DISTANCIA POR SEGUNDO ⏱️",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 3,
+          "unidad": "segundos por km"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Si escuchas el estruendo al mismo tiempo del resplandor, el rayo cayó justo a tu lado.",
+        "rotulo": "¡CAYÓ AL LADO TUYO! 💥",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌩️"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Alguna vez contaste los segundos en una tormenta? Sígueme para más así.",
+        "rotulo": "¡CUÉNTAME EN COMENTARIOS! 💬",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-28T21-28-45.mp3",
+  "palabras": [
+    {
+      "texto": "Cuenta",
+      "inicio": 0,
+      "fin": 0.54
+    },
+    {
+      "texto": "los",
+      "inicio": 0.54,
+      "fin": 0.74
+    },
+    {
+      "texto": "segundos",
+      "inicio": 0.74,
+      "fin": 1.22
+    },
+    {
+      "texto": "justo",
+      "inicio": 1.22,
+      "fin": 1.7
+    },
+    {
+      "texto": "al",
+      "inicio": 1.7,
+      "fin": 1.94
+    },
+    {
+      "texto": "ver",
+      "inicio": 1.94,
+      "fin": 2.1
+    },
+    {
+      "texto": "un",
+      "inicio": 2.1,
+      "fin": 2.24
+    },
+    {
+      "texto": "rayo.",
+      "inicio": 2.24,
+      "fin": 2.6
+    },
+    {
+      "texto": "La",
+      "inicio": 2.96,
+      "fin": 3.1
+    },
+    {
+      "texto": "luz",
+      "inicio": 3.1,
+      "fin": 3.32
+    },
+    {
+      "texto": "y",
+      "inicio": 3.32,
+      "fin": 3.5
+    },
+    {
+      "texto": "el",
+      "inicio": 3.5,
+      "fin": 3.6
+    },
+    {
+      "texto": "sonido",
+      "inicio": 3.6,
+      "fin": 4
+    },
+    {
+      "texto": "nacen",
+      "inicio": 4,
+      "fin": 4.62
+    },
+    {
+      "texto": "al",
+      "inicio": 4.62,
+      "fin": 4.8
+    },
+    {
+      "texto": "mismo",
+      "inicio": 4.8,
+      "fin": 5.02
+    },
+    {
+      "texto": "instante,",
+      "inicio": 5.02,
+      "fin": 5.5
+    },
+    {
+      "texto": "pero",
+      "inicio": 5.76,
+      "fin": 6.12
+    },
+    {
+      "texto": "hay",
+      "inicio": 6.12,
+      "fin": 6.32
+    },
+    {
+      "texto": "un",
+      "inicio": 6.32,
+      "fin": 6.48
+    },
+    {
+      "texto": "detalle",
+      "inicio": 6.48,
+      "fin": 6.88
+    },
+    {
+      "texto": "con",
+      "inicio": 6.88,
+      "fin": 7.1
+    },
+    {
+      "texto": "la",
+      "inicio": 7.1,
+      "fin": 7.22
+    },
+    {
+      "texto": "velocidad.",
+      "inicio": 7.22,
+      "fin": 7.52
+    },
+    {
+      "texto": "La",
+      "inicio": 8.2,
+      "fin": 8.4
+    },
+    {
+      "texto": "luz",
+      "inicio": 8.4,
+      "fin": 8.62
+    },
+    {
+      "texto": "del",
+      "inicio": 8.62,
+      "fin": 8.82
+    },
+    {
+      "texto": "rayo",
+      "inicio": 8.82,
+      "fin": 9.22
+    },
+    {
+      "texto": "viaja",
+      "inicio": 9.22,
+      "fin": 9.64
+    },
+    {
+      "texto": "casi",
+      "inicio": 9.64,
+      "fin": 10.12
+    },
+    {
+      "texto": "al",
+      "inicio": 10.12,
+      "fin": 10.3
+    },
+    {
+      "texto": "instante,",
+      "inicio": 10.3,
+      "fin": 10.78
+    },
+    {
+      "texto": "mientras",
+      "inicio": 11.08,
+      "fin": 11.38
+    },
+    {
+      "texto": "que",
+      "inicio": 11.38,
+      "fin": 11.62
+    },
+    {
+      "texto": "el",
+      "inicio": 11.62,
+      "fin": 11.74
+    },
+    {
+      "texto": "sonido",
+      "inicio": 11.74,
+      "fin": 12.14
+    },
+    {
+      "texto": "avanza",
+      "inicio": 12.14,
+      "fin": 12.74
+    },
+    {
+      "texto": "como",
+      "inicio": 12.74,
+      "fin": 13.06
+    },
+    {
+      "texto": "un",
+      "inicio": 13.06,
+      "fin": 13.28
+    },
+    {
+      "texto": "auto",
+      "inicio": 13.28,
+      "fin": 13.79
+    },
+    {
+      "texto": "lento.",
+      "inicio": 13.79,
+      "fin": 14.3
+    },
+    {
+      "texto": "Por",
+      "inicio": 14.3,
+      "fin": 14.5
+    },
+    {
+      "texto": "eso,",
+      "inicio": 14.5,
+      "fin": 14.76
+    },
+    {
+      "texto": "si",
+      "inicio": 14.92,
+      "fin": 15.06
+    },
+    {
+      "texto": "cuentas",
+      "inicio": 15.06,
+      "fin": 15.5
+    },
+    {
+      "texto": "tres",
+      "inicio": 15.5,
+      "fin": 15.8
+    },
+    {
+      "texto": "segundos",
+      "inicio": 15.8,
+      "fin": 16.22
+    },
+    {
+      "texto": "enteros,",
+      "inicio": 16.22,
+      "fin": 16.84
+    },
+    {
+      "texto": "la",
+      "inicio": 17.22,
+      "fin": 17.28
+    },
+    {
+      "texto": "tormenta",
+      "inicio": 17.28,
+      "fin": 17.76
+    },
+    {
+      "texto": "está",
+      "inicio": 17.76,
+      "fin": 17.98
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 17.98,
+      "fin": 18.74
+    },
+    {
+      "texto": "a",
+      "inicio": 18.74,
+      "fin": 19.18
+    },
+    {
+      "texto": "un",
+      "inicio": 19.18,
+      "fin": 19.34
+    },
+    {
+      "texto": "kilómetro.",
+      "inicio": 19.34,
+      "fin": 19.86
+    },
+    {
+      "texto": "Si",
+      "inicio": 20.3,
+      "fin": 20.52
+    },
+    {
+      "texto": "escuchas",
+      "inicio": 20.52,
+      "fin": 21.04
+    },
+    {
+      "texto": "el",
+      "inicio": 21.04,
+      "fin": 21.18
+    },
+    {
+      "texto": "estruendo",
+      "inicio": 21.18,
+      "fin": 21.6
+    },
+    {
+      "texto": "al",
+      "inicio": 21.6,
+      "fin": 21.82
+    },
+    {
+      "texto": "mismo",
+      "inicio": 21.82,
+      "fin": 22.08
+    },
+    {
+      "texto": "tiempo",
+      "inicio": 22.08,
+      "fin": 22.4
+    },
+    {
+      "texto": "del",
+      "inicio": 22.4,
+      "fin": 22.66
+    },
+    {
+      "texto": "resplandor,",
+      "inicio": 22.66,
+      "fin": 23.62
+    },
+    {
+      "texto": "el",
+      "inicio": 23.62,
+      "fin": 23.76
+    },
+    {
+      "texto": "rayo",
+      "inicio": 23.76,
+      "fin": 24.12
+    },
+    {
+      "texto": "cayó",
+      "inicio": 24.12,
+      "fin": 24.44
+    },
+    {
+      "texto": "justo",
+      "inicio": 24.44,
+      "fin": 24.78
+    },
+    {
+      "texto": "a",
+      "inicio": 24.78,
+      "fin": 24.98
+    },
+    {
+      "texto": "tu",
+      "inicio": 24.98,
+      "fin": 25.04
+    },
+    {
+      "texto": "lado.",
+      "inicio": 25.04,
+      "fin": 25.3
+    },
+    {
+      "texto": "¿Alguna",
+      "inicio": 25.94,
+      "fin": 26.28
+    },
+    {
+      "texto": "vez",
+      "inicio": 26.28,
+      "fin": 26.48
+    },
+    {
+      "texto": "contaste",
+      "inicio": 26.48,
+      "fin": 26.92
+    },
+    {
+      "texto": "los",
+      "inicio": 26.92,
+      "fin": 27.08
+    },
+    {
+      "texto": "segundos",
+      "inicio": 27.08,
+      "fin": 27.42
+    },
+    {
+      "texto": "en",
+      "inicio": 27.42,
+      "fin": 27.64
+    },
+    {
+      "texto": "una",
+      "inicio": 27.64,
+      "fin": 27.78
+    },
+    {
+      "texto": "tormenta?",
+      "inicio": 27.78,
+      "fin": 28.28
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 28.28,
+      "fin": 29.1
+    },
+    {
+      "texto": "para",
+      "inicio": 29.1,
+      "fin": 29.32
+    },
+    {
+      "texto": "más",
+      "inicio": 29.32,
+      "fin": 29.6
+    },
+    {
+      "texto": "así.",
+      "inicio": 29.6,
+      "fin": 29.86
+    }
+  ],
+  "cortes": [
+    0,
+    2.84,
+    8.08,
+    14.180000000000001,
+    20.18,
+    25.82
+  ],
+  "duracion": 31.46,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 4,
+    "fuente": 3,
+    "subtitulos": 1,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 0
+  }
+}
