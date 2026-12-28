@@ -1,0 +1,542 @@
+{
+  "guion": {
+    "tema": "Por qué recuerdas canciones de la infancia y no lo que comiste ayer",
+    "titulo": "Por qué recuerdas canciones de niño pero no qué comiste ayer 🧠🎶",
+    "descripcion": "Descubre por qué la música se queda guardada en tu cerebro durante décadas mientras que el almuerzo de ayer desaparece de tu memoria tan rápido.",
+    "hashtags": [
+      "#curiosidades",
+      "#cerebro",
+      "#musica",
+      "#datoscuriosos",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[curious] Te sabes canciones de tu infancia... pero olvidaste qué comiste ayer.",
+        "rotulo": "CANCIÓN VS ALMUERZO 🎵",
+        "entorno": "cerebro",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧠"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Tu cerebro guarda recuerdos de formas distintas, y la música guarda un truco secreto.",
+        "rotulo": "TRUCO DEL CEREBRO 💡",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "La comida de ayer se quedó en la memoria de corto plazo, que dura apenas unos segundos.",
+        "rotulo": "MEMORIA CORTO PLAZO ⏱️",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 30,
+          "unidad": "segundos"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "En cambio, esa canción vieja se conectó directamente con una emoción muy fuerte.",
+        "rotulo": "MEMORIA EMOCIONAL ❤️",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Lo más raro es que la música enciende casi todo el cerebro a la vez, creando marcas imborrables.",
+        "rotulo": "¡MEMORIA IMBORRABLE! 🤯",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[playful] ¿Qué canción de tu infancia aún te sabes completa? Sígueme para más así.",
+        "rotulo": "¿CUÁL CANTAS AÚN? 🎶",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-28T14-48-08.mp3",
+  "palabras": [
+    {
+      "texto": "Te",
+      "inicio": 0,
+      "fin": 0.46
+    },
+    {
+      "texto": "sabes",
+      "inicio": 0.46,
+      "fin": 0.8
+    },
+    {
+      "texto": "canciones",
+      "inicio": 0.8,
+      "fin": 1.28
+    },
+    {
+      "texto": "de",
+      "inicio": 1.28,
+      "fin": 1.46
+    },
+    {
+      "texto": "tu",
+      "inicio": 1.46,
+      "fin": 1.56
+    },
+    {
+      "texto": "infancia...",
+      "inicio": 1.56,
+      "fin": 2.06
+    },
+    {
+      "texto": "pero",
+      "inicio": 2.4,
+      "fin": 2.64
+    },
+    {
+      "texto": "olvidaste",
+      "inicio": 2.64,
+      "fin": 3.34
+    },
+    {
+      "texto": "qué",
+      "inicio": 3.34,
+      "fin": 3.6
+    },
+    {
+      "texto": "comiste",
+      "inicio": 3.6,
+      "fin": 4
+    },
+    {
+      "texto": "ayer.",
+      "inicio": 4,
+      "fin": 4.28
+    },
+    {
+      "texto": "Tu",
+      "inicio": 4.92,
+      "fin": 5.08
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 5.08,
+      "fin": 5.66
+    },
+    {
+      "texto": "guarda",
+      "inicio": 5.66,
+      "fin": 6.04
+    },
+    {
+      "texto": "recuerdos",
+      "inicio": 6.04,
+      "fin": 6.48
+    },
+    {
+      "texto": "de",
+      "inicio": 6.48,
+      "fin": 6.62
+    },
+    {
+      "texto": "formas",
+      "inicio": 6.62,
+      "fin": 6.86
+    },
+    {
+      "texto": "distintas,",
+      "inicio": 6.86,
+      "fin": 7.76
+    },
+    {
+      "texto": "y",
+      "inicio": 7.76,
+      "fin": 8.04
+    },
+    {
+      "texto": "la",
+      "inicio": 8.04,
+      "fin": 8.18
+    },
+    {
+      "texto": "música",
+      "inicio": 8.18,
+      "fin": 8.64
+    },
+    {
+      "texto": "guarda",
+      "inicio": 8.64,
+      "fin": 9.2
+    },
+    {
+      "texto": "un",
+      "inicio": 9.2,
+      "fin": 9.3
+    },
+    {
+      "texto": "truco",
+      "inicio": 9.3,
+      "fin": 9.78
+    },
+    {
+      "texto": "secreto.",
+      "inicio": 9.78,
+      "fin": 10.42
+    },
+    {
+      "texto": "La",
+      "inicio": 10.98,
+      "fin": 11.12
+    },
+    {
+      "texto": "comida",
+      "inicio": 11.12,
+      "fin": 11.38
+    },
+    {
+      "texto": "de",
+      "inicio": 11.38,
+      "fin": 11.64
+    },
+    {
+      "texto": "ayer",
+      "inicio": 11.64,
+      "fin": 11.88
+    },
+    {
+      "texto": "se",
+      "inicio": 11.88,
+      "fin": 12.16
+    },
+    {
+      "texto": "quedó",
+      "inicio": 12.16,
+      "fin": 12.42
+    },
+    {
+      "texto": "en",
+      "inicio": 12.42,
+      "fin": 12.52
+    },
+    {
+      "texto": "la",
+      "inicio": 12.52,
+      "fin": 12.6
+    },
+    {
+      "texto": "memoria",
+      "inicio": 12.6,
+      "fin": 12.94
+    },
+    {
+      "texto": "de",
+      "inicio": 12.94,
+      "fin": 13.1
+    },
+    {
+      "texto": "corto",
+      "inicio": 13.1,
+      "fin": 13.4
+    },
+    {
+      "texto": "plazo,",
+      "inicio": 13.4,
+      "fin": 13.74
+    },
+    {
+      "texto": "que",
+      "inicio": 14.02,
+      "fin": 14.22
+    },
+    {
+      "texto": "dura",
+      "inicio": 14.22,
+      "fin": 14.42
+    },
+    {
+      "texto": "apenas",
+      "inicio": 14.42,
+      "fin": 14.8
+    },
+    {
+      "texto": "unos",
+      "inicio": 14.8,
+      "fin": 15.06
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 15.06,
+      "fin": 15.52
+    },
+    {
+      "texto": "En",
+      "inicio": 16.12,
+      "fin": 16.34
+    },
+    {
+      "texto": "cambio,",
+      "inicio": 16.34,
+      "fin": 16.8
+    },
+    {
+      "texto": "esa",
+      "inicio": 17.3,
+      "fin": 17.48
+    },
+    {
+      "texto": "canción",
+      "inicio": 17.48,
+      "fin": 17.88
+    },
+    {
+      "texto": "vieja",
+      "inicio": 17.88,
+      "fin": 18.34
+    },
+    {
+      "texto": "se",
+      "inicio": 18.34,
+      "fin": 18.58
+    },
+    {
+      "texto": "conectó",
+      "inicio": 18.58,
+      "fin": 19.08
+    },
+    {
+      "texto": "directamente",
+      "inicio": 19.08,
+      "fin": 19.68
+    },
+    {
+      "texto": "con",
+      "inicio": 19.68,
+      "fin": 20.32
+    },
+    {
+      "texto": "una",
+      "inicio": 20.32,
+      "fin": 20.48
+    },
+    {
+      "texto": "emoción",
+      "inicio": 20.48,
+      "fin": 20.94
+    },
+    {
+      "texto": "muy",
+      "inicio": 20.94,
+      "fin": 21.26
+    },
+    {
+      "texto": "fuerte.",
+      "inicio": 21.26,
+      "fin": 21.66
+    },
+    {
+      "texto": "Lo",
+      "inicio": 22.38,
+      "fin": 22.62
+    },
+    {
+      "texto": "más",
+      "inicio": 22.62,
+      "fin": 22.96
+    },
+    {
+      "texto": "raro",
+      "inicio": 22.96,
+      "fin": 23.36
+    },
+    {
+      "texto": "es",
+      "inicio": 23.36,
+      "fin": 23.86
+    },
+    {
+      "texto": "que",
+      "inicio": 23.86,
+      "fin": 23.96
+    },
+    {
+      "texto": "la",
+      "inicio": 23.96,
+      "fin": 24.08
+    },
+    {
+      "texto": "música",
+      "inicio": 24.08,
+      "fin": 24.38
+    },
+    {
+      "texto": "enciende",
+      "inicio": 24.38,
+      "fin": 24.92
+    },
+    {
+      "texto": "casi",
+      "inicio": 24.92,
+      "fin": 25.28
+    },
+    {
+      "texto": "todo",
+      "inicio": 25.28,
+      "fin": 25.66
+    },
+    {
+      "texto": "el",
+      "inicio": 25.66,
+      "fin": 25.82
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 25.82,
+      "fin": 26.22
+    },
+    {
+      "texto": "a",
+      "inicio": 26.22,
+      "fin": 26.3
+    },
+    {
+      "texto": "la",
+      "inicio": 26.3,
+      "fin": 26.36
+    },
+    {
+      "texto": "vez,",
+      "inicio": 26.36,
+      "fin": 26.58
+    },
+    {
+      "texto": "creando",
+      "inicio": 26.58,
+      "fin": 27.34
+    },
+    {
+      "texto": "marcas",
+      "inicio": 27.34,
+      "fin": 27.96
+    },
+    {
+      "texto": "imborrables.",
+      "inicio": 27.96,
+      "fin": 28.8
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 29.5,
+      "fin": 29.58
+    },
+    {
+      "texto": "canción",
+      "inicio": 29.58,
+      "fin": 29.92
+    },
+    {
+      "texto": "de",
+      "inicio": 29.92,
+      "fin": 30.12
+    },
+    {
+      "texto": "tu",
+      "inicio": 30.12,
+      "fin": 30.24
+    },
+    {
+      "texto": "infancia",
+      "inicio": 30.24,
+      "fin": 30.74
+    },
+    {
+      "texto": "aún",
+      "inicio": 30.74,
+      "fin": 31.02
+    },
+    {
+      "texto": "te",
+      "inicio": 31.02,
+      "fin": 31.18
+    },
+    {
+      "texto": "sabes",
+      "inicio": 31.18,
+      "fin": 31.4
+    },
+    {
+      "texto": "completa?",
+      "inicio": 31.4,
+      "fin": 31.86
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 32.54,
+      "fin": 33
+    },
+    {
+      "texto": "para",
+      "inicio": 33,
+      "fin": 33.26
+    },
+    {
+      "texto": "más",
+      "inicio": 33.26,
+      "fin": 33.48
+    },
+    {
+      "texto": "así.",
+      "inicio": 33.48,
+      "fin": 33.76
+    }
+  ],
+  "cortes": [
+    0,
+    4.8,
+    10.860000000000001,
+    16,
+    22.259999999999998,
+    29.38
+  ],
+  "duracion": 35.36,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 2,
+    "fuente": 4,
+    "subtitulos": 2,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 1
+  }
+}

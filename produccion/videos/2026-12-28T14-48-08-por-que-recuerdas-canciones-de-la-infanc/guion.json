@@ -1,0 +1,89 @@
+{
+  "tema": "Por qué recuerdas canciones de la infancia y no lo que comiste ayer",
+  "titulo": "Por qué recuerdas canciones de niño pero no qué comiste ayer 🧠🎶",
+  "descripcion": "Descubre por qué la música se queda guardada en tu cerebro durante décadas mientras que el almuerzo de ayer desaparece de tu memoria tan rápido.",
+  "hashtags": [
+    "#curiosidades",
+    "#cerebro",
+    "#musica",
+    "#datoscuriosos",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[curious] Te sabes canciones de tu infancia... pero olvidaste qué comiste ayer.",
+      "rotulo": "CANCIÓN VS ALMUERZO 🎵",
+      "entorno": "cerebro",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🧠"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Tu cerebro guarda recuerdos de formas distintas, y la música guarda un truco secreto.",
+      "rotulo": "TRUCO DEL CEREBRO 💡",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "La comida de ayer se quedó en la memoria de corto plazo, que dura apenas unos segundos.",
+      "rotulo": "MEMORIA CORTO PLAZO ⏱️",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 30,
+        "unidad": "segundos"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "En cambio, esa canción vieja se conectó directamente con una emoción muy fuerte.",
+      "rotulo": "MEMORIA EMOCIONAL ❤️",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Lo más raro es que la música enciende casi todo el cerebro a la vez, creando marcas imborrables.",
+      "rotulo": "¡MEMORIA IMBORRABLE! 🤯",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[playful] ¿Qué canción de tu infancia aún te sabes completa? Sígueme para más así.",
+      "rotulo": "¿CUÁL CANTAS AÚN? 🎶",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}
