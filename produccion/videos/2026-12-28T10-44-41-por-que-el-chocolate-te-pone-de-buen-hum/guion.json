@@ -1,0 +1,93 @@
+{
+  "tema": "Por qué el chocolate te pone de buen humor",
+  "titulo": "El chocolate está hecho para derretirse en tu boca 🍫",
+  "descripcion": "Descubre por qué la química del cacao y su punto de fusión provocan una reacción inmediata en tu cerebro. Un vistazo a la magia detrás de tu dulce favorito.",
+  "hashtags": [
+    "#curiosidades",
+    "#chocolate",
+    "#datoscuriosos",
+    "#ciencia",
+    "#cacao"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "El chocolate está hecho para derretirse en tu boca.",
+      "rotulo": "DERRETIDO EN TU BOCA 🍫",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🍫"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] La manteca se derrite justo a la temperatura de tu cuerpo. Pero el verdadero secreto ocurre en tu cerebro.",
+      "rotulo": "REACCIÓN CEREBRAL 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Su textura cambia por completo exacto a los treinta y cuatro grados centígrados.",
+      "rotulo": "PUNTO DE FUSIÓN 🌡️",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 34,
+        "unidad": "grados"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "lista",
+      "voz": "[playful] Esa sensación física activa al instante tres sustancias mágicas:",
+      "rotulo": "QUÍMICA FELIZ ✨",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [
+        "🧠 Dopamina",
+        "😃 Serotonina",
+        "✨ Encefalinas"
+      ],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Y el detalle más raro es la teobromina, un compuesto que relaja tus músculos como si recibieras un buen abrazo.",
+      "rotulo": "EL PODER OCULTO 🌿",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Sueles comer chocolate para sentirte de buen humor? Sígueme para más así.",
+      "rotulo": "¿TE CAMBIA EL ÁNIMO? 🍫",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🍫"
+    }
+  ]
+}

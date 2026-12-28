@@ -1,0 +1,526 @@
+{
+  "guion": {
+    "tema": "Por qué el chocolate te pone de buen humor",
+    "titulo": "El chocolate está hecho para derretirse en tu boca 🍫",
+    "descripcion": "Descubre por qué la química del cacao y su punto de fusión provocan una reacción inmediata en tu cerebro. Un vistazo a la magia detrás de tu dulce favorito.",
+    "hashtags": [
+      "#curiosidades",
+      "#chocolate",
+      "#datoscuriosos",
+      "#ciencia",
+      "#cacao"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "El chocolate está hecho para derretirse en tu boca.",
+        "rotulo": "DERRETIDO EN TU BOCA 🍫",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🍫"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] La manteca se derrite justo a la temperatura de tu cuerpo. Pero el verdadero secreto ocurre en tu cerebro.",
+        "rotulo": "REACCIÓN CEREBRAL 🧠",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Su textura cambia por completo exacto a los treinta y cuatro grados centígrados.",
+        "rotulo": "PUNTO DE FUSIÓN 🌡️",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 34,
+          "unidad": "grados"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "[playful] Esa sensación física activa al instante tres sustancias mágicas:",
+        "rotulo": "QUÍMICA FELIZ ✨",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [
+          "🧠 Dopamina",
+          "😃 Serotonina",
+          "✨ Encefalinas"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y el detalle más raro es la teobromina, un compuesto que relaja tus músculos como si recibieras un buen abrazo.",
+        "rotulo": "EL PODER OCULTO 🌿",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Sueles comer chocolate para sentirte de buen humor? Sígueme para más así.",
+        "rotulo": "¿TE CAMBIA EL ÁNIMO? 🍫",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🍫"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-28T10-44-41.mp3",
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0,
+      "fin": 0.3
+    },
+    {
+      "texto": "chocolate",
+      "inicio": 0.3,
+      "fin": 0.56
+    },
+    {
+      "texto": "está",
+      "inicio": 0.56,
+      "fin": 1
+    },
+    {
+      "texto": "hecho",
+      "inicio": 1,
+      "fin": 1.24
+    },
+    {
+      "texto": "para",
+      "inicio": 1.24,
+      "fin": 1.48
+    },
+    {
+      "texto": "derretirse",
+      "inicio": 1.48,
+      "fin": 2.04
+    },
+    {
+      "texto": "en",
+      "inicio": 2.04,
+      "fin": 2.16
+    },
+    {
+      "texto": "tu",
+      "inicio": 2.16,
+      "fin": 2.28
+    },
+    {
+      "texto": "boca.",
+      "inicio": 2.28,
+      "fin": 2.58
+    },
+    {
+      "texto": "La",
+      "inicio": 3.16,
+      "fin": 3.26
+    },
+    {
+      "texto": "manteca",
+      "inicio": 3.26,
+      "fin": 3.86
+    },
+    {
+      "texto": "se",
+      "inicio": 3.86,
+      "fin": 4.16
+    },
+    {
+      "texto": "derrite",
+      "inicio": 4.16,
+      "fin": 4.52
+    },
+    {
+      "texto": "justo",
+      "inicio": 4.52,
+      "fin": 4.84
+    },
+    {
+      "texto": "a",
+      "inicio": 4.84,
+      "fin": 5.14
+    },
+    {
+      "texto": "la",
+      "inicio": 5.14,
+      "fin": 5.14
+    },
+    {
+      "texto": "temperatura",
+      "inicio": 5.14,
+      "fin": 5.56
+    },
+    {
+      "texto": "de",
+      "inicio": 5.56,
+      "fin": 5.9
+    },
+    {
+      "texto": "tu",
+      "inicio": 5.9,
+      "fin": 6.04
+    },
+    {
+      "texto": "cuerpo.",
+      "inicio": 6.04,
+      "fin": 6.4
+    },
+    {
+      "texto": "Pero",
+      "inicio": 6.58,
+      "fin": 7.22
+    },
+    {
+      "texto": "el",
+      "inicio": 7.22,
+      "fin": 7.36
+    },
+    {
+      "texto": "verdadero",
+      "inicio": 7.36,
+      "fin": 7.84
+    },
+    {
+      "texto": "secreto",
+      "inicio": 7.84,
+      "fin": 8.44
+    },
+    {
+      "texto": "ocurre",
+      "inicio": 8.44,
+      "fin": 8.96
+    },
+    {
+      "texto": "en",
+      "inicio": 8.96,
+      "fin": 9.04
+    },
+    {
+      "texto": "tu",
+      "inicio": 9.04,
+      "fin": 9.16
+    },
+    {
+      "texto": "cerebro.",
+      "inicio": 9.16,
+      "fin": 9.64
+    },
+    {
+      "texto": "Su",
+      "inicio": 10.22,
+      "fin": 10.4
+    },
+    {
+      "texto": "textura",
+      "inicio": 10.4,
+      "fin": 10.88
+    },
+    {
+      "texto": "cambia",
+      "inicio": 10.88,
+      "fin": 11.3
+    },
+    {
+      "texto": "por",
+      "inicio": 11.3,
+      "fin": 11.48
+    },
+    {
+      "texto": "completo",
+      "inicio": 11.48,
+      "fin": 12.04
+    },
+    {
+      "texto": "exacto",
+      "inicio": 12.22,
+      "fin": 12.9
+    },
+    {
+      "texto": "a",
+      "inicio": 12.9,
+      "fin": 12.98
+    },
+    {
+      "texto": "los",
+      "inicio": 12.98,
+      "fin": 13.12
+    },
+    {
+      "texto": "treinta",
+      "inicio": 13.12,
+      "fin": 13.253333333333332
+    },
+    {
+      "texto": "y",
+      "inicio": 13.253333333333332,
+      "fin": 13.386666666666667
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 13.386666666666667,
+      "fin": 13.52
+    },
+    {
+      "texto": "grados",
+      "inicio": 13.52,
+      "fin": 14.22
+    },
+    {
+      "texto": "centígrados.",
+      "inicio": 14.22,
+      "fin": 14.82
+    },
+    {
+      "texto": "Esa",
+      "inicio": 15.48,
+      "fin": 15.76
+    },
+    {
+      "texto": "sensación",
+      "inicio": 15.76,
+      "fin": 16.32
+    },
+    {
+      "texto": "física",
+      "inicio": 16.32,
+      "fin": 16.8
+    },
+    {
+      "texto": "activa",
+      "inicio": 16.8,
+      "fin": 17.42
+    },
+    {
+      "texto": "al",
+      "inicio": 17.42,
+      "fin": 17.52
+    },
+    {
+      "texto": "instante",
+      "inicio": 17.52,
+      "fin": 18.04
+    },
+    {
+      "texto": "tres",
+      "inicio": 18.04,
+      "fin": 18.4
+    },
+    {
+      "texto": "sustancias",
+      "inicio": 18.4,
+      "fin": 19
+    },
+    {
+      "texto": "mágicas:",
+      "inicio": 19,
+      "fin": 19.58
+    },
+    {
+      "texto": "Y",
+      "inicio": 19.84,
+      "fin": 20.36
+    },
+    {
+      "texto": "el",
+      "inicio": 20.36,
+      "fin": 20.46
+    },
+    {
+      "texto": "detalle",
+      "inicio": 20.46,
+      "fin": 20.8
+    },
+    {
+      "texto": "más",
+      "inicio": 20.8,
+      "fin": 21.02
+    },
+    {
+      "texto": "raro",
+      "inicio": 21.02,
+      "fin": 21.42
+    },
+    {
+      "texto": "es",
+      "inicio": 21.42,
+      "fin": 21.74
+    },
+    {
+      "texto": "la",
+      "inicio": 21.74,
+      "fin": 21.9
+    },
+    {
+      "texto": "teobromina,",
+      "inicio": 21.9,
+      "fin": 22.6
+    },
+    {
+      "texto": "un",
+      "inicio": 23.08,
+      "fin": 23.24
+    },
+    {
+      "texto": "compuesto",
+      "inicio": 23.24,
+      "fin": 23.76
+    },
+    {
+      "texto": "que",
+      "inicio": 23.76,
+      "fin": 23.98
+    },
+    {
+      "texto": "relaja",
+      "inicio": 23.98,
+      "fin": 24.34
+    },
+    {
+      "texto": "tus",
+      "inicio": 24.34,
+      "fin": 24.56
+    },
+    {
+      "texto": "músculos",
+      "inicio": 24.56,
+      "fin": 25.04
+    },
+    {
+      "texto": "como",
+      "inicio": 25.04,
+      "fin": 25.4
+    },
+    {
+      "texto": "si",
+      "inicio": 25.4,
+      "fin": 25.56
+    },
+    {
+      "texto": "recibieras",
+      "inicio": 25.56,
+      "fin": 26.22
+    },
+    {
+      "texto": "un",
+      "inicio": 26.22,
+      "fin": 26.4
+    },
+    {
+      "texto": "buen",
+      "inicio": 26.4,
+      "fin": 26.62
+    },
+    {
+      "texto": "abrazo.",
+      "inicio": 26.62,
+      "fin": 27.14
+    },
+    {
+      "texto": "¿Sueles",
+      "inicio": 27.619999999999997,
+      "fin": 28.08
+    },
+    {
+      "texto": "comer",
+      "inicio": 28.08,
+      "fin": 28.26
+    },
+    {
+      "texto": "chocolate",
+      "inicio": 28.26,
+      "fin": 28.58
+    },
+    {
+      "texto": "para",
+      "inicio": 28.58,
+      "fin": 28.94
+    },
+    {
+      "texto": "sentirte",
+      "inicio": 28.94,
+      "fin": 29.46
+    },
+    {
+      "texto": "de",
+      "inicio": 29.46,
+      "fin": 29.56
+    },
+    {
+      "texto": "buen",
+      "inicio": 29.56,
+      "fin": 29.7
+    },
+    {
+      "texto": "humor?",
+      "inicio": 29.7,
+      "fin": 29.94
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 29.94,
+      "fin": 30.82
+    },
+    {
+      "texto": "para",
+      "inicio": 30.82,
+      "fin": 31.04
+    },
+    {
+      "texto": "más",
+      "inicio": 31.04,
+      "fin": 31.24
+    },
+    {
+      "texto": "así.",
+      "inicio": 31.24,
+      "fin": 31.46
+    }
+  ],
+  "cortes": [
+    0,
+    3.04,
+    10.100000000000001,
+    15.360000000000001,
+    19.72,
+    27.499999999999996
+  ],
+  "duracion": 33.06,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 1,
+    "fuente": 2,
+    "subtitulos": 1,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 0
+  }
+}
