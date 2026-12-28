@@ -1,0 +1,89 @@
+{
+  "tema": "Cómo funciona un código QR",
+  "titulo": "El secreto del código QR que usas todos los días 📱",
+  "descripcion": "Descubre la increíble tecnología detrás de los códigos QR, cómo logran almacenar tanta información y por qué siguen funcionando aunque se rompan.",
+  "hashtags": [
+    "#curiosidades"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Ese cuadrado raro guarda toda tu información.",
+      "rotulo": "EL SECRETO DEL QR 📱",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "📱"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Lo usas para pagar o ver un menú, pero hay un detalle oculto que casi nadie nota.",
+      "rotulo": "¿CÓMO FUNCIONA? 🤔",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "lista",
+      "voz": "Los tres cuadros de las esquinas orientan la cámara para leer el código en cualquier posición.",
+      "rotulo": "SUS PARTES 📐",
+      "entorno": "cocina",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [
+        "⬛ Esquinas de guía",
+        "⬜ Puntos de datos",
+        "🛡️ Corrector de daños"
+      ],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Un código tradicional solo guarda 20 dígitos, pero este almacena una cantidad gigantesca.",
+      "rotulo": "CAPACIDAD MÁXIMA 📊",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 7089,
+        "unidad": "números"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Pero lo más loco es su respaldo: aunque se tape o rompa un 30 por ciento, la pantalla lo lee perfecto.",
+      "rotulo": "¡CASI INDESTRUCTIBLE! 🛡️",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Cuándo fue la última vez que escaneaste un código QR? Sígueme para aprender más.",
+      "rotulo": "¡COMENTA AQUÍ! 👇",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "📱"
+    }
+  ]
+}

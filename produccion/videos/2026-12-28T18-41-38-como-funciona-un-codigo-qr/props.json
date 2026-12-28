@@ -1,0 +1,552 @@
+{
+  "guion": {
+    "tema": "Cómo funciona un código QR",
+    "titulo": "El secreto del código QR que usas todos los días 📱",
+    "descripcion": "Descubre la increíble tecnología detrás de los códigos QR, cómo logran almacenar tanta información y por qué siguen funcionando aunque se rompan.",
+    "hashtags": [
+      "#curiosidades"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Ese cuadrado raro guarda toda tu información.",
+        "rotulo": "EL SECRETO DEL QR 📱",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📱"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Lo usas para pagar o ver un menú, pero hay un detalle oculto que casi nadie nota.",
+        "rotulo": "¿CÓMO FUNCIONA? 🤔",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "lista",
+        "voz": "Los tres cuadros de las esquinas orientan la cámara para leer el código en cualquier posición.",
+        "rotulo": "SUS PARTES 📐",
+        "entorno": "cocina",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [
+          "⬛ Esquinas de guía",
+          "⬜ Puntos de datos",
+          "🛡️ Corrector de daños"
+        ],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Un código tradicional solo guarda 20 dígitos, pero este almacena una cantidad gigantesca.",
+        "rotulo": "CAPACIDAD MÁXIMA 📊",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 7089,
+          "unidad": "números"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Pero lo más loco es su respaldo: aunque se tape o rompa un 30 por ciento, la pantalla lo lee perfecto.",
+        "rotulo": "¡CASI INDESTRUCTIBLE! 🛡️",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Cuándo fue la última vez que escaneaste un código QR? Sígueme para aprender más.",
+        "rotulo": "¡COMENTA AQUÍ! 👇",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📱"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-28T18-41-38.mp3",
+  "palabras": [
+    {
+      "texto": "Ese",
+      "inicio": 0,
+      "fin": 0.42
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 0.42,
+      "fin": 0.82
+    },
+    {
+      "texto": "raro",
+      "inicio": 0.82,
+      "fin": 1.22
+    },
+    {
+      "texto": "guarda",
+      "inicio": 1.22,
+      "fin": 1.76
+    },
+    {
+      "texto": "toda",
+      "inicio": 1.76,
+      "fin": 2.14
+    },
+    {
+      "texto": "tu",
+      "inicio": 2.14,
+      "fin": 2.36
+    },
+    {
+      "texto": "información.",
+      "inicio": 2.36,
+      "fin": 2.84
+    },
+    {
+      "texto": "Lo",
+      "inicio": 3.36,
+      "fin": 3.56
+    },
+    {
+      "texto": "usas",
+      "inicio": 3.56,
+      "fin": 3.76
+    },
+    {
+      "texto": "para",
+      "inicio": 3.76,
+      "fin": 3.96
+    },
+    {
+      "texto": "pagar",
+      "inicio": 3.96,
+      "fin": 4.24
+    },
+    {
+      "texto": "o",
+      "inicio": 4.24,
+      "fin": 4.64
+    },
+    {
+      "texto": "ver",
+      "inicio": 4.64,
+      "fin": 4.82
+    },
+    {
+      "texto": "un",
+      "inicio": 4.82,
+      "fin": 4.94
+    },
+    {
+      "texto": "menú,",
+      "inicio": 4.94,
+      "fin": 5.26
+    },
+    {
+      "texto": "pero",
+      "inicio": 5.52,
+      "fin": 5.78
+    },
+    {
+      "texto": "hay",
+      "inicio": 5.78,
+      "fin": 5.94
+    },
+    {
+      "texto": "un",
+      "inicio": 5.94,
+      "fin": 6.04
+    },
+    {
+      "texto": "detalle",
+      "inicio": 6.04,
+      "fin": 6.32
+    },
+    {
+      "texto": "oculto",
+      "inicio": 6.32,
+      "fin": 6.8
+    },
+    {
+      "texto": "que",
+      "inicio": 6.8,
+      "fin": 7.02
+    },
+    {
+      "texto": "casi",
+      "inicio": 7.02,
+      "fin": 7.36
+    },
+    {
+      "texto": "nadie",
+      "inicio": 7.36,
+      "fin": 7.78
+    },
+    {
+      "texto": "nota.",
+      "inicio": 7.78,
+      "fin": 8.1
+    },
+    {
+      "texto": "Los",
+      "inicio": 8.76,
+      "fin": 9
+    },
+    {
+      "texto": "tres",
+      "inicio": 9,
+      "fin": 9.2
+    },
+    {
+      "texto": "cuadros",
+      "inicio": 9.2,
+      "fin": 9.58
+    },
+    {
+      "texto": "de",
+      "inicio": 9.58,
+      "fin": 9.72
+    },
+    {
+      "texto": "las",
+      "inicio": 9.72,
+      "fin": 9.86
+    },
+    {
+      "texto": "esquinas",
+      "inicio": 9.86,
+      "fin": 10.28
+    },
+    {
+      "texto": "orientan",
+      "inicio": 10.28,
+      "fin": 10.94
+    },
+    {
+      "texto": "la",
+      "inicio": 10.94,
+      "fin": 11.08
+    },
+    {
+      "texto": "cámara",
+      "inicio": 11.08,
+      "fin": 11.36
+    },
+    {
+      "texto": "para",
+      "inicio": 11.36,
+      "fin": 11.64
+    },
+    {
+      "texto": "leer",
+      "inicio": 11.64,
+      "fin": 11.9
+    },
+    {
+      "texto": "el",
+      "inicio": 11.9,
+      "fin": 12.08
+    },
+    {
+      "texto": "código",
+      "inicio": 12.08,
+      "fin": 12.4
+    },
+    {
+      "texto": "en",
+      "inicio": 12.4,
+      "fin": 12.72
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 12.72,
+      "fin": 13.1
+    },
+    {
+      "texto": "posición.",
+      "inicio": 13.1,
+      "fin": 13.66
+    },
+    {
+      "texto": "Un",
+      "inicio": 14.5,
+      "fin": 14.7
+    },
+    {
+      "texto": "código",
+      "inicio": 14.7,
+      "fin": 14.94
+    },
+    {
+      "texto": "tradicional",
+      "inicio": 14.94,
+      "fin": 15.62
+    },
+    {
+      "texto": "solo",
+      "inicio": 15.62,
+      "fin": 16.02
+    },
+    {
+      "texto": "guarda",
+      "inicio": 16.02,
+      "fin": 16.4
+    },
+    {
+      "texto": "20",
+      "inicio": 16.4,
+      "fin": 16.7
+    },
+    {
+      "texto": "dígitos,",
+      "inicio": 16.7,
+      "fin": 17.26
+    },
+    {
+      "texto": "pero",
+      "inicio": 17.66,
+      "fin": 17.9
+    },
+    {
+      "texto": "este",
+      "inicio": 17.9,
+      "fin": 18.2
+    },
+    {
+      "texto": "almacena",
+      "inicio": 18.2,
+      "fin": 18.64
+    },
+    {
+      "texto": "una",
+      "inicio": 18.64,
+      "fin": 18.82
+    },
+    {
+      "texto": "cantidad",
+      "inicio": 18.82,
+      "fin": 19.32
+    },
+    {
+      "texto": "gigantesca.",
+      "inicio": 19.32,
+      "fin": 20.34
+    },
+    {
+      "texto": "Pero",
+      "inicio": 20.64,
+      "fin": 20.96
+    },
+    {
+      "texto": "lo",
+      "inicio": 20.96,
+      "fin": 21.12
+    },
+    {
+      "texto": "más",
+      "inicio": 21.12,
+      "fin": 21.32
+    },
+    {
+      "texto": "loco",
+      "inicio": 21.32,
+      "fin": 21.64
+    },
+    {
+      "texto": "es",
+      "inicio": 21.64,
+      "fin": 21.92
+    },
+    {
+      "texto": "su",
+      "inicio": 21.92,
+      "fin": 22.04
+    },
+    {
+      "texto": "respaldo:",
+      "inicio": 22.04,
+      "fin": 22.54
+    },
+    {
+      "texto": "aunque",
+      "inicio": 22.98,
+      "fin": 23.16
+    },
+    {
+      "texto": "se",
+      "inicio": 23.16,
+      "fin": 23.38
+    },
+    {
+      "texto": "tape",
+      "inicio": 23.38,
+      "fin": 23.7
+    },
+    {
+      "texto": "o",
+      "inicio": 23.7,
+      "fin": 23.92
+    },
+    {
+      "texto": "rompa",
+      "inicio": 23.92,
+      "fin": 24.22
+    },
+    {
+      "texto": "un",
+      "inicio": 24.22,
+      "fin": 24.36
+    },
+    {
+      "texto": "30",
+      "inicio": 24.36,
+      "fin": 25.22
+    },
+    {
+      "texto": "por",
+      "inicio": 25.22,
+      "fin": 25.22
+    },
+    {
+      "texto": "ciento,",
+      "inicio": 25.22,
+      "fin": 25.22
+    },
+    {
+      "texto": "la",
+      "inicio": 25.22,
+      "fin": 25.6
+    },
+    {
+      "texto": "pantalla",
+      "inicio": 25.6,
+      "fin": 25.96
+    },
+    {
+      "texto": "lo",
+      "inicio": 25.96,
+      "fin": 26.24
+    },
+    {
+      "texto": "lee",
+      "inicio": 26.24,
+      "fin": 26.4
+    },
+    {
+      "texto": "perfecto.",
+      "inicio": 26.4,
+      "fin": 27.04
+    },
+    {
+      "texto": "¿Cuándo",
+      "inicio": 27.04,
+      "fin": 27.7
+    },
+    {
+      "texto": "fue",
+      "inicio": 27.7,
+      "fin": 27.8
+    },
+    {
+      "texto": "la",
+      "inicio": 27.8,
+      "fin": 27.9
+    },
+    {
+      "texto": "última",
+      "inicio": 27.9,
+      "fin": 28.14
+    },
+    {
+      "texto": "vez",
+      "inicio": 28.14,
+      "fin": 28.38
+    },
+    {
+      "texto": "que",
+      "inicio": 28.38,
+      "fin": 28.48
+    },
+    {
+      "texto": "escaneaste",
+      "inicio": 28.48,
+      "fin": 28.94
+    },
+    {
+      "texto": "un",
+      "inicio": 28.94,
+      "fin": 29.08
+    },
+    {
+      "texto": "código",
+      "inicio": 29.08,
+      "fin": 29.3
+    },
+    {
+      "texto": "QR?",
+      "inicio": 29.3,
+      "fin": 29.76
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 30.3,
+      "fin": 30.72
+    },
+    {
+      "texto": "para",
+      "inicio": 30.72,
+      "fin": 30.94
+    },
+    {
+      "texto": "aprender",
+      "inicio": 30.94,
+      "fin": 31.24
+    },
+    {
+      "texto": "más.",
+      "inicio": 31.24,
+      "fin": 31.5
+    }
+  ],
+  "cortes": [
+    0,
+    3.2399999999999998,
+    8.64,
+    14.38,
+    20.52,
+    26.919999999999998
+  ],
+  "duracion": 33.1,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 3,
+    "fuente": 1,
+    "subtitulos": 0,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 2
+  }
+}
