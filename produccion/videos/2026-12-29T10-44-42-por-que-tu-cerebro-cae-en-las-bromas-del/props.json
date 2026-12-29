@@ -1,0 +1,527 @@
+{
+  "guion": {
+    "tema": "Por qué tu cerebro cae en las bromas del Día de los Inocentes",
+    "titulo": "Por qué tu cerebro siempre cae en las bromas 🤡",
+    "descripcion": "Aunque estés alerta en el Día de los Inocentes, tu mente está diseñada para creer antes de dudar. Descubre cómo la evolución hace que caigas una y otra vez.",
+    "hashtags": [
+      "#curiosidades",
+      "#diadelosinocentes",
+      "#cerebrohumano",
+      "#cienciadivertida",
+      "#datoscuriosos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Caerás en una broma aunque sepas qué día es.",
+        "rotulo": "VAS A CAER HOY 🤡",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🤡"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Tu cerebro no es ingenuo, pero tiene un truco biológico que nadie puede desactivar.",
+        "rotulo": "TRUCO BIOLÓGICO 🧠",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Para ahorrar energía, tu mente tarda apenas doscientos milisegundos en aceptar cualquier historia como real.",
+        "rotulo": "CREER CUALQUIER HISTORIA ⏱️",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 200,
+          "unidad": "milisegundos"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La duda llega tarde. Detectar el engaño exige activar zonas lógicas que consumen el doble de esfuerzo.",
+        "rotulo": "DUDAR CUESTA EL DOBLE ⚡",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Por eso los mejores bromistas usan gente de confianza: ante amigos, tu guardia baja por completo.",
+        "rotulo": "EL VERDADERO PELIGRO 👀",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya te hicieron caer en alguna broma hoy? Sígueme para más curiosidades.",
+        "rotulo": "¿YA CAÍSTE HOY? 😂",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎭"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-29T10-44-42.mp3",
+  "palabras": [
+    {
+      "texto": "Caerás",
+      "inicio": 0,
+      "fin": 0.54
+    },
+    {
+      "texto": "en",
+      "inicio": 0.54,
+      "fin": 0.7
+    },
+    {
+      "texto": "una",
+      "inicio": 0.7,
+      "fin": 0.88
+    },
+    {
+      "texto": "broma",
+      "inicio": 0.88,
+      "fin": 1.26
+    },
+    {
+      "texto": "aunque",
+      "inicio": 1.26,
+      "fin": 1.64
+    },
+    {
+      "texto": "sepas",
+      "inicio": 1.64,
+      "fin": 2.12
+    },
+    {
+      "texto": "qué",
+      "inicio": 2.12,
+      "fin": 2.26
+    },
+    {
+      "texto": "día",
+      "inicio": 2.26,
+      "fin": 2.46
+    },
+    {
+      "texto": "es.",
+      "inicio": 2.46,
+      "fin": 2.78
+    },
+    {
+      "texto": "Tu",
+      "inicio": 3.14,
+      "fin": 3.34
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 3.34,
+      "fin": 3.86
+    },
+    {
+      "texto": "no",
+      "inicio": 3.86,
+      "fin": 4.18
+    },
+    {
+      "texto": "es",
+      "inicio": 4.18,
+      "fin": 4.34
+    },
+    {
+      "texto": "ingenuo,",
+      "inicio": 4.34,
+      "fin": 4.84
+    },
+    {
+      "texto": "pero",
+      "inicio": 5.06,
+      "fin": 5.26
+    },
+    {
+      "texto": "tiene",
+      "inicio": 5.26,
+      "fin": 5.6
+    },
+    {
+      "texto": "un",
+      "inicio": 5.6,
+      "fin": 5.74
+    },
+    {
+      "texto": "truco",
+      "inicio": 5.74,
+      "fin": 5.96
+    },
+    {
+      "texto": "biológico",
+      "inicio": 5.96,
+      "fin": 6.54
+    },
+    {
+      "texto": "que",
+      "inicio": 6.54,
+      "fin": 6.8
+    },
+    {
+      "texto": "nadie",
+      "inicio": 6.8,
+      "fin": 7.2
+    },
+    {
+      "texto": "puede",
+      "inicio": 7.2,
+      "fin": 7.58
+    },
+    {
+      "texto": "desactivar.",
+      "inicio": 7.58,
+      "fin": 8.28
+    },
+    {
+      "texto": "Para",
+      "inicio": 8.7,
+      "fin": 8.88
+    },
+    {
+      "texto": "ahorrar",
+      "inicio": 8.88,
+      "fin": 9.18
+    },
+    {
+      "texto": "energía,",
+      "inicio": 9.18,
+      "fin": 9.6
+    },
+    {
+      "texto": "tu",
+      "inicio": 10.12,
+      "fin": 10.18
+    },
+    {
+      "texto": "mente",
+      "inicio": 10.18,
+      "fin": 10.46
+    },
+    {
+      "texto": "tarda",
+      "inicio": 10.46,
+      "fin": 10.84
+    },
+    {
+      "texto": "apenas",
+      "inicio": 10.84,
+      "fin": 11.16
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 11.16,
+      "fin": 11.72
+    },
+    {
+      "texto": "milisegundos",
+      "inicio": 11.72,
+      "fin": 12.68
+    },
+    {
+      "texto": "en",
+      "inicio": 12.68,
+      "fin": 13.08
+    },
+    {
+      "texto": "aceptar",
+      "inicio": 13.08,
+      "fin": 13.6
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 13.6,
+      "fin": 13.9
+    },
+    {
+      "texto": "historia",
+      "inicio": 13.9,
+      "fin": 14.64
+    },
+    {
+      "texto": "como",
+      "inicio": 14.64,
+      "fin": 14.9
+    },
+    {
+      "texto": "real.",
+      "inicio": 14.9,
+      "fin": 15.18
+    },
+    {
+      "texto": "La",
+      "inicio": 15.64,
+      "fin": 15.84
+    },
+    {
+      "texto": "duda",
+      "inicio": 15.84,
+      "fin": 16.1
+    },
+    {
+      "texto": "llega",
+      "inicio": 16.1,
+      "fin": 16.5
+    },
+    {
+      "texto": "tarde.",
+      "inicio": 16.5,
+      "fin": 16.84
+    },
+    {
+      "texto": "Detectar",
+      "inicio": 17.44,
+      "fin": 17.92
+    },
+    {
+      "texto": "el",
+      "inicio": 17.92,
+      "fin": 18.04
+    },
+    {
+      "texto": "engaño",
+      "inicio": 18.04,
+      "fin": 18.52
+    },
+    {
+      "texto": "exige",
+      "inicio": 18.52,
+      "fin": 19.04
+    },
+    {
+      "texto": "activar",
+      "inicio": 19.04,
+      "fin": 19.48
+    },
+    {
+      "texto": "zonas",
+      "inicio": 19.48,
+      "fin": 19.78
+    },
+    {
+      "texto": "lógicas",
+      "inicio": 19.78,
+      "fin": 20.34
+    },
+    {
+      "texto": "que",
+      "inicio": 20.34,
+      "fin": 20.56
+    },
+    {
+      "texto": "consumen",
+      "inicio": 20.56,
+      "fin": 21.12
+    },
+    {
+      "texto": "el",
+      "inicio": 21.12,
+      "fin": 21.32
+    },
+    {
+      "texto": "doble",
+      "inicio": 21.32,
+      "fin": 21.68
+    },
+    {
+      "texto": "de",
+      "inicio": 21.68,
+      "fin": 21.84
+    },
+    {
+      "texto": "esfuerzo.",
+      "inicio": 21.84,
+      "fin": 22.28
+    },
+    {
+      "texto": "Por",
+      "inicio": 22.66,
+      "fin": 22.86
+    },
+    {
+      "texto": "eso",
+      "inicio": 22.86,
+      "fin": 23.12
+    },
+    {
+      "texto": "los",
+      "inicio": 23.32,
+      "fin": 23.42
+    },
+    {
+      "texto": "mejores",
+      "inicio": 23.42,
+      "fin": 23.9
+    },
+    {
+      "texto": "bromistas",
+      "inicio": 23.9,
+      "fin": 24.48
+    },
+    {
+      "texto": "usan",
+      "inicio": 24.48,
+      "fin": 25
+    },
+    {
+      "texto": "gente",
+      "inicio": 25,
+      "fin": 25.24
+    },
+    {
+      "texto": "de",
+      "inicio": 25.24,
+      "fin": 25.4
+    },
+    {
+      "texto": "confianza:",
+      "inicio": 25.4,
+      "fin": 25.92
+    },
+    {
+      "texto": "ante",
+      "inicio": 26.3,
+      "fin": 26.7
+    },
+    {
+      "texto": "amigos,",
+      "inicio": 26.7,
+      "fin": 27.02
+    },
+    {
+      "texto": "tu",
+      "inicio": 27.3,
+      "fin": 27.4
+    },
+    {
+      "texto": "guardia",
+      "inicio": 27.4,
+      "fin": 27.76
+    },
+    {
+      "texto": "baja",
+      "inicio": 27.76,
+      "fin": 28.06
+    },
+    {
+      "texto": "por",
+      "inicio": 28.06,
+      "fin": 28.3
+    },
+    {
+      "texto": "completo.",
+      "inicio": 28.3,
+      "fin": 28.7
+    },
+    {
+      "texto": "¿Ya",
+      "inicio": 29.16,
+      "fin": 29.38
+    },
+    {
+      "texto": "te",
+      "inicio": 29.38,
+      "fin": 29.5
+    },
+    {
+      "texto": "hicieron",
+      "inicio": 29.5,
+      "fin": 29.78
+    },
+    {
+      "texto": "caer",
+      "inicio": 29.78,
+      "fin": 30.08
+    },
+    {
+      "texto": "en",
+      "inicio": 30.08,
+      "fin": 30.18
+    },
+    {
+      "texto": "alguna",
+      "inicio": 30.18,
+      "fin": 30.4
+    },
+    {
+      "texto": "broma",
+      "inicio": 30.4,
+      "fin": 30.78
+    },
+    {
+      "texto": "hoy?",
+      "inicio": 30.78,
+      "fin": 31
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 31.28,
+      "fin": 31.78
+    },
+    {
+      "texto": "para",
+      "inicio": 31.78,
+      "fin": 32
+    },
+    {
+      "texto": "más",
+      "inicio": 32,
+      "fin": 32.22
+    },
+    {
+      "texto": "curiosidades.",
+      "inicio": 32.22,
+      "fin": 32.82
+    }
+  ],
+  "cortes": [
+    0,
+    3.02,
+    8.58,
+    15.520000000000001,
+    22.54,
+    29.04
+  ],
+  "duracion": 34.42,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 5,
+    "fuente": 0,
+    "subtitulos": 2,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 1
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "tema": "Por qué tu cerebro cae en las bromas del Día de los Inocentes",
+  "titulo": "Por qué tu cerebro siempre cae en las bromas 🤡",
+  "descripcion": "Aunque estés alerta en el Día de los Inocentes, tu mente está diseñada para creer antes de dudar. Descubre cómo la evolución hace que caigas una y otra vez.",
+  "hashtags": [
+    "#curiosidades",
+    "#diadelosinocentes",
+    "#cerebrohumano",
+    "#cienciadivertida",
+    "#datoscuriosos"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Caerás en una broma aunque sepas qué día es.",
+      "rotulo": "VAS A CAER HOY 🤡",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🤡"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Tu cerebro no es ingenuo, pero tiene un truco biológico que nadie puede desactivar.",
+      "rotulo": "TRUCO BIOLÓGICO 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Para ahorrar energía, tu mente tarda apenas doscientos milisegundos en aceptar cualquier historia como real.",
+      "rotulo": "CREER CUALQUIER HISTORIA ⏱️",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 200,
+        "unidad": "milisegundos"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "La duda llega tarde. Detectar el engaño exige activar zonas lógicas que consumen el doble de esfuerzo.",
+      "rotulo": "DUDAR CUESTA EL DOBLE ⚡",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Por eso los mejores bromistas usan gente de confianza: ante amigos, tu guardia baja por completo.",
+      "rotulo": "EL VERDADERO PELIGRO 👀",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Ya te hicieron caer en alguna broma hoy? Sígueme para más curiosidades.",
+      "rotulo": "¿YA CAÍSTE HOY? 😂",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🎭"
+    }
+  ]
+}
