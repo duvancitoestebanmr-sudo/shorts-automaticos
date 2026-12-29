@@ -1,0 +1,93 @@
+{
+  "tema": "Por qué el año empieza el 1 de enero",
+  "titulo": "El año no siempre empezó el 1 de enero 🗓️",
+  "descripcion": "Descubre cómo el calendario romano cambió el inicio del año y por qué los nombres de varios meses ya no coinciden con su posición actual.",
+  "hashtags": [
+    "#curiosidades",
+    "#historia",
+    "#datoscuriosos",
+    "#calendario",
+    "#sabiasque"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "El año no siempre empezó el 1 de enero.",
+      "rotulo": "¡ENERO NO ERA EL PRIMERO! 🗓️",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🗓️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Antiguamente el año iniciaba en marzo con la primavera, pero un emperador cambió las reglas.",
+      "rotulo": "EL AÑO EMPEZABA EN MARZO 🌸",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "En el año 45 antes de Cristo, Julio César decretó un nuevo calendario oficial.",
+      "rotulo": "REFORMA DE JULIO CÉSAR 🏛️",
+      "entorno": "calle",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 45,
+        "unidad": "a. c."
+      },
+      "emoji": "🏛️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Eligió enero en honor a Jano, el dios romano que mira al pasado y al futuro.",
+      "rotulo": "JANO: DIOS DE DOS CARAS 🎭",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "lista",
+      "voz": "[impressed] Lo más raro es que los nombres de los meses quedaron desordenados para siempre:",
+      "rotulo": "LOS MESES CORRIDOS 🗓️",
+      "entorno": "cocina",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [
+        "7️⃣ septiembre era el 7",
+        "8️⃣ octubre era el 8",
+        "🔟 diciembre era el 10"
+      ],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Te gustaría que el año comenzara en marzo? Sígueme para más datos.",
+      "rotulo": "¿VOLVEMOS A MARZO? 🤔",
+      "entorno": "navidad",
+      "personaje": "persona",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}
