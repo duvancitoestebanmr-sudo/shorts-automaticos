@@ -1,0 +1,583 @@
+{
+  "guion": {
+    "tema": "En el fondo del mar hay lagos y ríos",
+    "titulo": "¡Hay lagos y ríos escondidos bajo el océano! 🌊",
+    "descripcion": "Descubre los impactantes lagos submarinos que se forman en lo más profundo del mar. Agua tan densa y salada que forma sus propias orillas y corrientes.",
+    "hashtags": [
+      "#curiosidades",
+      "#datoscuriosos",
+      "#mar",
+      "#oceanos",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[curious] Hay lagos bajo el mar con orillas y todo.",
+        "rotulo": "LAGOS BAJO EL MAR 🌊",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌊"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Tienen sus propios ríos y olas, pero lo que les pasa a los peces aquí es muy extraño.",
+        "rotulo": "RÍOS SUBMARINOS 🧂",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🐟"
+      },
+      {
+        "tipo": "dato",
+        "voz": "Tienen hasta cinco veces más sal que el resto del agua, haciéndola tan densa que no se mezclan.",
+        "rotulo": "SALINIDAD EXTREMA 🌊",
+        "entorno": "oceano",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 5,
+          "unidad": "veces más sal"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "La concentración de minerales crea una barrera física visible como la superficie de un lago común.",
+        "rotulo": "",
+        "entorno": "oceano",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "🌊 Agua común",
+          "valorA": 35,
+          "etiquetaB": "🧂 Lago submarino",
+          "valorB": 180,
+          "unidad": "gramos de sal por litro"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Esta agua es tan tóxica que si un pez entra por error, entra en shock al instante.",
+        "rotulo": "TÓXICO PARA PECES ☠️",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦀"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Te atreverías a bucear cerca de un lago bajo el mar? Sígueme para más así.",
+        "rotulo": "¿NADARÍAS AHÍ? 🏊",
+        "entorno": "oceano",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-29T18-44-32.mp3",
+  "palabras": [
+    {
+      "texto": "Hay",
+      "inicio": 0,
+      "fin": 0.32
+    },
+    {
+      "texto": "lagos",
+      "inicio": 0.32,
+      "fin": 0.8
+    },
+    {
+      "texto": "bajo",
+      "inicio": 0.8,
+      "fin": 1.04
+    },
+    {
+      "texto": "el",
+      "inicio": 1.04,
+      "fin": 1.28
+    },
+    {
+      "texto": "mar",
+      "inicio": 1.28,
+      "fin": 1.5
+    },
+    {
+      "texto": "con",
+      "inicio": 1.78,
+      "fin": 1.96
+    },
+    {
+      "texto": "orillas",
+      "inicio": 1.96,
+      "fin": 2.38
+    },
+    {
+      "texto": "y",
+      "inicio": 2.38,
+      "fin": 2.6
+    },
+    {
+      "texto": "todo.",
+      "inicio": 2.6,
+      "fin": 2.9
+    },
+    {
+      "texto": "Tienen",
+      "inicio": 3.24,
+      "fin": 3.44
+    },
+    {
+      "texto": "sus",
+      "inicio": 3.44,
+      "fin": 3.7
+    },
+    {
+      "texto": "propios",
+      "inicio": 3.7,
+      "fin": 4.12
+    },
+    {
+      "texto": "ríos",
+      "inicio": 4.12,
+      "fin": 4.6
+    },
+    {
+      "texto": "y",
+      "inicio": 4.6,
+      "fin": 4.78
+    },
+    {
+      "texto": "olas,",
+      "inicio": 4.78,
+      "fin": 5.18
+    },
+    {
+      "texto": "pero",
+      "inicio": 5.3,
+      "fin": 5.56
+    },
+    {
+      "texto": "lo",
+      "inicio": 5.56,
+      "fin": 5.72
+    },
+    {
+      "texto": "que",
+      "inicio": 5.72,
+      "fin": 5.84
+    },
+    {
+      "texto": "les",
+      "inicio": 5.84,
+      "fin": 6.02
+    },
+    {
+      "texto": "pasa",
+      "inicio": 6.02,
+      "fin": 6.28
+    },
+    {
+      "texto": "a",
+      "inicio": 6.28,
+      "fin": 6.44
+    },
+    {
+      "texto": "los",
+      "inicio": 6.44,
+      "fin": 6.58
+    },
+    {
+      "texto": "peces",
+      "inicio": 6.58,
+      "fin": 6.88
+    },
+    {
+      "texto": "aquí",
+      "inicio": 6.88,
+      "fin": 7.18
+    },
+    {
+      "texto": "es",
+      "inicio": 7.18,
+      "fin": 7.58
+    },
+    {
+      "texto": "muy",
+      "inicio": 7.58,
+      "fin": 7.92
+    },
+    {
+      "texto": "extraño.",
+      "inicio": 7.92,
+      "fin": 8.58
+    },
+    {
+      "texto": "Tienen",
+      "inicio": 8.96,
+      "fin": 9.24
+    },
+    {
+      "texto": "hasta",
+      "inicio": 9.24,
+      "fin": 9.52
+    },
+    {
+      "texto": "cinco",
+      "inicio": 9.52,
+      "fin": 10.04
+    },
+    {
+      "texto": "veces",
+      "inicio": 10.04,
+      "fin": 10.44
+    },
+    {
+      "texto": "más",
+      "inicio": 10.44,
+      "fin": 10.74
+    },
+    {
+      "texto": "sal",
+      "inicio": 10.74,
+      "fin": 11.08
+    },
+    {
+      "texto": "que",
+      "inicio": 11.08,
+      "fin": 11.3
+    },
+    {
+      "texto": "el",
+      "inicio": 11.3,
+      "fin": 11.46
+    },
+    {
+      "texto": "resto",
+      "inicio": 11.46,
+      "fin": 11.72
+    },
+    {
+      "texto": "del",
+      "inicio": 11.72,
+      "fin": 11.92
+    },
+    {
+      "texto": "agua,",
+      "inicio": 11.92,
+      "fin": 12.2
+    },
+    {
+      "texto": "haciéndola",
+      "inicio": 12.2,
+      "fin": 13.16
+    },
+    {
+      "texto": "tan",
+      "inicio": 13.16,
+      "fin": 13.6
+    },
+    {
+      "texto": "densa",
+      "inicio": 13.6,
+      "fin": 14.02
+    },
+    {
+      "texto": "que",
+      "inicio": 14.02,
+      "fin": 14.32
+    },
+    {
+      "texto": "no",
+      "inicio": 14.32,
+      "fin": 14.58
+    },
+    {
+      "texto": "se",
+      "inicio": 14.58,
+      "fin": 14.76
+    },
+    {
+      "texto": "mezclan.",
+      "inicio": 14.76,
+      "fin": 15.24
+    },
+    {
+      "texto": "La",
+      "inicio": 15.62,
+      "fin": 15.78
+    },
+    {
+      "texto": "concentración",
+      "inicio": 15.78,
+      "fin": 16.5
+    },
+    {
+      "texto": "de",
+      "inicio": 16.5,
+      "fin": 16.66
+    },
+    {
+      "texto": "minerales",
+      "inicio": 16.66,
+      "fin": 17.3
+    },
+    {
+      "texto": "crea",
+      "inicio": 17.3,
+      "fin": 17.82
+    },
+    {
+      "texto": "una",
+      "inicio": 17.82,
+      "fin": 17.96
+    },
+    {
+      "texto": "barrera",
+      "inicio": 17.96,
+      "fin": 18.42
+    },
+    {
+      "texto": "física",
+      "inicio": 18.42,
+      "fin": 18.88
+    },
+    {
+      "texto": "visible",
+      "inicio": 18.88,
+      "fin": 19.32
+    },
+    {
+      "texto": "como",
+      "inicio": 19.66,
+      "fin": 19.94
+    },
+    {
+      "texto": "la",
+      "inicio": 19.94,
+      "fin": 20.1
+    },
+    {
+      "texto": "superficie",
+      "inicio": 20.1,
+      "fin": 20.66
+    },
+    {
+      "texto": "de",
+      "inicio": 20.66,
+      "fin": 20.78
+    },
+    {
+      "texto": "un",
+      "inicio": 20.78,
+      "fin": 20.92
+    },
+    {
+      "texto": "lago",
+      "inicio": 20.92,
+      "fin": 21.14
+    },
+    {
+      "texto": "común.",
+      "inicio": 21.14,
+      "fin": 21.48
+    },
+    {
+      "texto": "Esta",
+      "inicio": 22.08,
+      "fin": 22.5
+    },
+    {
+      "texto": "agua",
+      "inicio": 22.5,
+      "fin": 22.84
+    },
+    {
+      "texto": "es",
+      "inicio": 22.84,
+      "fin": 23.1
+    },
+    {
+      "texto": "tan",
+      "inicio": 23.1,
+      "fin": 23.42
+    },
+    {
+      "texto": "tóxica",
+      "inicio": 23.42,
+      "fin": 24.06
+    },
+    {
+      "texto": "que",
+      "inicio": 24.06,
+      "fin": 24.52
+    },
+    {
+      "texto": "si",
+      "inicio": 24.52,
+      "fin": 24.66
+    },
+    {
+      "texto": "un",
+      "inicio": 24.66,
+      "fin": 24.84
+    },
+    {
+      "texto": "pez",
+      "inicio": 24.84,
+      "fin": 25.08
+    },
+    {
+      "texto": "entra",
+      "inicio": 25.08,
+      "fin": 25.3
+    },
+    {
+      "texto": "por",
+      "inicio": 25.3,
+      "fin": 25.56
+    },
+    {
+      "texto": "error,",
+      "inicio": 25.56,
+      "fin": 25.84
+    },
+    {
+      "texto": "entra",
+      "inicio": 26.16,
+      "fin": 26.56
+    },
+    {
+      "texto": "en",
+      "inicio": 26.56,
+      "fin": 26.74
+    },
+    {
+      "texto": "shock",
+      "inicio": 26.74,
+      "fin": 27.02
+    },
+    {
+      "texto": "al",
+      "inicio": 27.02,
+      "fin": 27.2
+    },
+    {
+      "texto": "instante.",
+      "inicio": 27.2,
+      "fin": 27.76
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 28.16,
+      "fin": 28.36
+    },
+    {
+      "texto": "atreverías",
+      "inicio": 28.36,
+      "fin": 28.88
+    },
+    {
+      "texto": "a",
+      "inicio": 28.88,
+      "fin": 29.08
+    },
+    {
+      "texto": "bucear",
+      "inicio": 29.08,
+      "fin": 29.46
+    },
+    {
+      "texto": "cerca",
+      "inicio": 29.46,
+      "fin": 29.74
+    },
+    {
+      "texto": "de",
+      "inicio": 29.74,
+      "fin": 29.92
+    },
+    {
+      "texto": "un",
+      "inicio": 29.92,
+      "fin": 30.02
+    },
+    {
+      "texto": "lago",
+      "inicio": 30.02,
+      "fin": 30.3
+    },
+    {
+      "texto": "bajo",
+      "inicio": 30.3,
+      "fin": 30.46
+    },
+    {
+      "texto": "el",
+      "inicio": 30.46,
+      "fin": 30.66
+    },
+    {
+      "texto": "mar?",
+      "inicio": 30.66,
+      "fin": 30.84
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 31.12,
+      "fin": 31.7
+    },
+    {
+      "texto": "para",
+      "inicio": 31.7,
+      "fin": 31.96
+    },
+    {
+      "texto": "más",
+      "inicio": 31.96,
+      "fin": 32.2
+    },
+    {
+      "texto": "así.",
+      "inicio": 32.2,
+      "fin": 32.48
+    }
+  ],
+  "cortes": [
+    0,
+    3.12,
+    8.840000000000002,
+    15.5,
+    21.959999999999997,
+    28.04
+  ],
+  "duracion": 34.08,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 1,
+    "fuente": 4,
+    "subtitulos": 1,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 0
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "tema": "En el fondo del mar hay lagos y ríos",
+  "titulo": "¡Hay lagos y ríos escondidos bajo el océano! 🌊",
+  "descripcion": "Descubre los impactantes lagos submarinos que se forman en lo más profundo del mar. Agua tan densa y salada que forma sus propias orillas y corrientes.",
+  "hashtags": [
+    "#curiosidades",
+    "#datoscuriosos",
+    "#mar",
+    "#oceanos",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[curious] Hay lagos bajo el mar con orillas y todo.",
+      "rotulo": "LAGOS BAJO EL MAR 🌊",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌊"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Tienen sus propios ríos y olas, pero lo que les pasa a los peces aquí es muy extraño.",
+      "rotulo": "RÍOS SUBMARINOS 🧂",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐟"
+    },
+    {
+      "tipo": "dato",
+      "voz": "Tienen hasta cinco veces más sal que el resto del agua, haciéndola tan densa que no se mezclan.",
+      "rotulo": "SALINIDAD EXTREMA 🌊",
+      "entorno": "oceano",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 5,
+        "unidad": "veces más sal"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "La concentración de minerales crea una barrera física visible como la superficie de un lago común.",
+      "rotulo": "",
+      "entorno": "oceano",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "🌊 Agua común",
+        "valorA": 35,
+        "etiquetaB": "🧂 Lago submarino",
+        "valorB": 180,
+        "unidad": "gramos de sal por litro"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Esta agua es tan tóxica que si un pez entra por error, entra en shock al instante.",
+      "rotulo": "TÓXICO PARA PECES ☠️",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🦀"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Te atreverías a bucear cerca de un lago bajo el mar? Sígueme para más así.",
+      "rotulo": "¿NADARÍAS AHÍ? 🏊",
+      "entorno": "oceano",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}
