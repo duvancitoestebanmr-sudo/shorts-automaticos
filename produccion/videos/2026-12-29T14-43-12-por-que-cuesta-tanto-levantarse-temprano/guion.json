@@ -1,0 +1,95 @@
+{
+  "tema": "Por qué cuesta tanto levantarse temprano",
+  "titulo": "Por qué te cuesta tanto levantarse temprano ⏰😴",
+  "descripcion": "El ciclo circadiano y la producción de melatonina regulan el sueño. Descubre por qué posponer la alarma hace que te sientas más cansado al despertar.",
+  "hashtags": [
+    "#curiosidades",
+    "#datoscuriosos",
+    "#sueño",
+    "#salud mental",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Tu cuerpo tiene su propio reloj sin alarma.",
+      "rotulo": "TU RELOJ INTERNO ⏰",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Dentro de tu cerebro existe una zona que regula cuándo despertar y cuándo sentir cansancio.",
+      "rotulo": "RITMO CIRCADIANO 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Al caer la noche, tu cuerpo produce melatonina unas dos horas antes de irte a la cama.",
+      "rotulo": "HORA DE DORMIR 🌙",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 2,
+        "unidad": "horas"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "La luz azul del celular interrumpe esa señal y reduce la calidad de tus horas de descanso.",
+      "rotulo": "",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "📱 Con celular",
+        "valorA": 4,
+        "etiquetaB": "😴 Sin celular",
+        "valorB": 8,
+        "unidad": "horas"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Pero lo peor ocurre al posponer la alarma: tu cerebro entra en un nuevo ciclo profundo que interrumpes minutos después.",
+      "rotulo": "¡EL ERROR DE POSPONER! ⏰",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Cuántas veces al día pospones tu alarma antes de levantarte? Sígueme para más así.",
+      "rotulo": "¿TE PASA A TI? 😴",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}

@@ -1,0 +1,573 @@
+{
+  "guion": {
+    "tema": "Por qué cuesta tanto levantarse temprano",
+    "titulo": "Por qué te cuesta tanto levantarse temprano ⏰😴",
+    "descripcion": "El ciclo circadiano y la producción de melatonina regulan el sueño. Descubre por qué posponer la alarma hace que te sientas más cansado al despertar.",
+    "hashtags": [
+      "#curiosidades",
+      "#datoscuriosos",
+      "#sueño",
+      "#salud mental",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Tu cuerpo tiene su propio reloj sin alarma.",
+        "rotulo": "TU RELOJ INTERNO ⏰",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Dentro de tu cerebro existe una zona que regula cuándo despertar y cuándo sentir cansancio.",
+        "rotulo": "RITMO CIRCADIANO 🧠",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Al caer la noche, tu cuerpo produce melatonina unas dos horas antes de irte a la cama.",
+        "rotulo": "HORA DE DORMIR 🌙",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 2,
+          "unidad": "horas"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "La luz azul del celular interrumpe esa señal y reduce la calidad de tus horas de descanso.",
+        "rotulo": "",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "📱 Con celular",
+          "valorA": 4,
+          "etiquetaB": "😴 Sin celular",
+          "valorB": 8,
+          "unidad": "horas"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Pero lo peor ocurre al posponer la alarma: tu cerebro entra en un nuevo ciclo profundo que interrumpes minutos después.",
+        "rotulo": "¡EL ERROR DE POSPONER! ⏰",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Cuántas veces al día pospones tu alarma antes de levantarte? Sígueme para más así.",
+        "rotulo": "¿TE PASA A TI? 😴",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-29T14-43-12.mp3",
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0,
+      "fin": 0.24
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 0.24,
+      "fin": 0.6000000000000001
+    },
+    {
+      "texto": "tiene",
+      "inicio": 0.6,
+      "fin": 1.02
+    },
+    {
+      "texto": "su",
+      "inicio": 1.02,
+      "fin": 1.26
+    },
+    {
+      "texto": "propio",
+      "inicio": 1.26,
+      "fin": 1.68
+    },
+    {
+      "texto": "reloj",
+      "inicio": 1.68,
+      "fin": 2.18
+    },
+    {
+      "texto": "sin",
+      "inicio": 2.18,
+      "fin": 2.4
+    },
+    {
+      "texto": "alarma.",
+      "inicio": 2.4,
+      "fin": 2.82
+    },
+    {
+      "texto": "Dentro",
+      "inicio": 3.36,
+      "fin": 3.68
+    },
+    {
+      "texto": "de",
+      "inicio": 3.68,
+      "fin": 3.8
+    },
+    {
+      "texto": "tu",
+      "inicio": 3.8,
+      "fin": 3.92
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 3.92,
+      "fin": 4.38
+    },
+    {
+      "texto": "existe",
+      "inicio": 4.48,
+      "fin": 4.82
+    },
+    {
+      "texto": "una",
+      "inicio": 4.82,
+      "fin": 5.02
+    },
+    {
+      "texto": "zona",
+      "inicio": 5.02,
+      "fin": 5.26
+    },
+    {
+      "texto": "que",
+      "inicio": 5.26,
+      "fin": 5.46
+    },
+    {
+      "texto": "regula",
+      "inicio": 5.46,
+      "fin": 5.8
+    },
+    {
+      "texto": "cuándo",
+      "inicio": 5.8,
+      "fin": 6.24
+    },
+    {
+      "texto": "despertar",
+      "inicio": 6.24,
+      "fin": 6.86
+    },
+    {
+      "texto": "y",
+      "inicio": 6.86,
+      "fin": 7.12
+    },
+    {
+      "texto": "cuándo",
+      "inicio": 7.12,
+      "fin": 7.56
+    },
+    {
+      "texto": "sentir",
+      "inicio": 7.56,
+      "fin": 7.86
+    },
+    {
+      "texto": "cansancio.",
+      "inicio": 7.86,
+      "fin": 8.46
+    },
+    {
+      "texto": "Al",
+      "inicio": 8.9,
+      "fin": 9.1
+    },
+    {
+      "texto": "caer",
+      "inicio": 9.1,
+      "fin": 9.42
+    },
+    {
+      "texto": "la",
+      "inicio": 9.42,
+      "fin": 9.56
+    },
+    {
+      "texto": "noche,",
+      "inicio": 9.56,
+      "fin": 9.82
+    },
+    {
+      "texto": "tu",
+      "inicio": 10.22,
+      "fin": 10.3
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 10.3,
+      "fin": 10.52
+    },
+    {
+      "texto": "produce",
+      "inicio": 10.52,
+      "fin": 10.96
+    },
+    {
+      "texto": "melatonina",
+      "inicio": 10.96,
+      "fin": 11.64
+    },
+    {
+      "texto": "unas",
+      "inicio": 11.64,
+      "fin": 11.92
+    },
+    {
+      "texto": "dos",
+      "inicio": 11.92,
+      "fin": 12.22
+    },
+    {
+      "texto": "horas",
+      "inicio": 12.22,
+      "fin": 12.56
+    },
+    {
+      "texto": "antes",
+      "inicio": 12.56,
+      "fin": 13
+    },
+    {
+      "texto": "de",
+      "inicio": 13,
+      "fin": 13.2
+    },
+    {
+      "texto": "irte",
+      "inicio": 13.2,
+      "fin": 13.46
+    },
+    {
+      "texto": "a",
+      "inicio": 13.46,
+      "fin": 13.52
+    },
+    {
+      "texto": "la",
+      "inicio": 13.52,
+      "fin": 13.6
+    },
+    {
+      "texto": "cama.",
+      "inicio": 13.6,
+      "fin": 13.84
+    },
+    {
+      "texto": "La",
+      "inicio": 14.36,
+      "fin": 14.54
+    },
+    {
+      "texto": "luz",
+      "inicio": 14.54,
+      "fin": 14.7
+    },
+    {
+      "texto": "azul",
+      "inicio": 14.7,
+      "fin": 15.02
+    },
+    {
+      "texto": "del",
+      "inicio": 15.02,
+      "fin": 15.22
+    },
+    {
+      "texto": "celular",
+      "inicio": 15.22,
+      "fin": 15.64
+    },
+    {
+      "texto": "interrumpe",
+      "inicio": 15.64,
+      "fin": 16.66
+    },
+    {
+      "texto": "esa",
+      "inicio": 16.66,
+      "fin": 16.86
+    },
+    {
+      "texto": "señal",
+      "inicio": 16.86,
+      "fin": 17.38
+    },
+    {
+      "texto": "y",
+      "inicio": 17.38,
+      "fin": 17.58
+    },
+    {
+      "texto": "reduce",
+      "inicio": 17.58,
+      "fin": 18.06
+    },
+    {
+      "texto": "la",
+      "inicio": 18.06,
+      "fin": 18.28
+    },
+    {
+      "texto": "calidad",
+      "inicio": 18.28,
+      "fin": 18.56
+    },
+    {
+      "texto": "de",
+      "inicio": 18.56,
+      "fin": 18.84
+    },
+    {
+      "texto": "tus",
+      "inicio": 18.84,
+      "fin": 18.98
+    },
+    {
+      "texto": "horas",
+      "inicio": 18.98,
+      "fin": 19.18
+    },
+    {
+      "texto": "de",
+      "inicio": 19.18,
+      "fin": 19.36
+    },
+    {
+      "texto": "descanso.",
+      "inicio": 19.36,
+      "fin": 19.86
+    },
+    {
+      "texto": "Pero",
+      "inicio": 20.28,
+      "fin": 20.56
+    },
+    {
+      "texto": "lo",
+      "inicio": 20.56,
+      "fin": 20.72
+    },
+    {
+      "texto": "peor",
+      "inicio": 20.72,
+      "fin": 21.1
+    },
+    {
+      "texto": "ocurre",
+      "inicio": 21.1,
+      "fin": 21.66
+    },
+    {
+      "texto": "al",
+      "inicio": 21.66,
+      "fin": 21.8
+    },
+    {
+      "texto": "posponer",
+      "inicio": 21.8,
+      "fin": 22.24
+    },
+    {
+      "texto": "la",
+      "inicio": 22.24,
+      "fin": 22.44
+    },
+    {
+      "texto": "alarma:",
+      "inicio": 22.44,
+      "fin": 22.78
+    },
+    {
+      "texto": "tu",
+      "inicio": 23.22,
+      "fin": 23.32
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 23.32,
+      "fin": 23.76
+    },
+    {
+      "texto": "entra",
+      "inicio": 23.76,
+      "fin": 24.06
+    },
+    {
+      "texto": "en",
+      "inicio": 24.06,
+      "fin": 24.24
+    },
+    {
+      "texto": "un",
+      "inicio": 24.24,
+      "fin": 24.4
+    },
+    {
+      "texto": "nuevo",
+      "inicio": 24.4,
+      "fin": 24.64
+    },
+    {
+      "texto": "ciclo",
+      "inicio": 24.64,
+      "fin": 25.1
+    },
+    {
+      "texto": "profundo",
+      "inicio": 25.1,
+      "fin": 25.6
+    },
+    {
+      "texto": "que",
+      "inicio": 25.6,
+      "fin": 26.08
+    },
+    {
+      "texto": "interrumpes",
+      "inicio": 26.08,
+      "fin": 26.76
+    },
+    {
+      "texto": "minutos",
+      "inicio": 26.76,
+      "fin": 27.08
+    },
+    {
+      "texto": "después.",
+      "inicio": 27.08,
+      "fin": 27.52
+    },
+    {
+      "texto": "¿Cuántas",
+      "inicio": 28.04,
+      "fin": 28.54
+    },
+    {
+      "texto": "veces",
+      "inicio": 28.54,
+      "fin": 28.76
+    },
+    {
+      "texto": "al",
+      "inicio": 28.76,
+      "fin": 29.02
+    },
+    {
+      "texto": "día",
+      "inicio": 29.02,
+      "fin": 29.2
+    },
+    {
+      "texto": "pospones",
+      "inicio": 29.2,
+      "fin": 29.66
+    },
+    {
+      "texto": "tu",
+      "inicio": 29.66,
+      "fin": 29.78
+    },
+    {
+      "texto": "alarma",
+      "inicio": 29.78,
+      "fin": 30.18
+    },
+    {
+      "texto": "antes",
+      "inicio": 30.18,
+      "fin": 30.5
+    },
+    {
+      "texto": "de",
+      "inicio": 30.5,
+      "fin": 30.64
+    },
+    {
+      "texto": "levantarte?",
+      "inicio": 30.64,
+      "fin": 31.22
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 31.56,
+      "fin": 32.06
+    },
+    {
+      "texto": "para",
+      "inicio": 32.06,
+      "fin": 32.28
+    },
+    {
+      "texto": "más",
+      "inicio": 32.28,
+      "fin": 32.5
+    },
+    {
+      "texto": "así.",
+      "inicio": 32.5,
+      "fin": 32.74
+    }
+  ],
+  "cortes": [
+    0,
+    3.2399999999999998,
+    8.780000000000001,
+    14.24,
+    20.16,
+    27.919999999999998
+  ],
+  "duracion": 34.34,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 0,
+    "fuente": 2,
+    "subtitulos": 0,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 2
+  }
+}
