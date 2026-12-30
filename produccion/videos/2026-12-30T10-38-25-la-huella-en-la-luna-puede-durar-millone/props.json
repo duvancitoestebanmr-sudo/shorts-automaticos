@@ -1,0 +1,558 @@
+{
+  "guion": {
+    "tema": "La huella en la Luna puede durar millones de años",
+    "titulo": "Tus pisadas en la Luna duran millones de años 🌕",
+    "descripcion": "Descubre por qué las huellas de los astronautas en la Luna no se borran fácilmente. A diferencia de la Tierra, las condiciones lunares preservan cada paso por eras enteras.",
+    "hashtags": [
+      "#curiosidades",
+      "#espacio",
+      "#luna",
+      "#datoscuriosos",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Tus pisadas en la Luna duran millones de años.",
+        "rotulo": "HUELLAS IMPERECEDERAS 🌕",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🥾"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] En la Tierra el viento y la lluvia borran todo al instante, pero allá ocurre algo muy extraño.",
+        "rotulo": "SIN VIENTO NI LLUVIA 💨",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Al no haber atmósfera, una huella puede quedarse intacta hasta por cien millones de años.",
+        "rotulo": "TIEMPO EN LA LUNA ⏳",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 100,
+          "unidad": "millones de años"
+        },
+        "emoji": "🌕"
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Para darte una idea, duran más que toda la era de los dinosaurios sobre la Tierra.",
+        "rotulo": "",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "🦖 Dinosaurios",
+          "valorA": 165,
+          "etiquetaB": "🥾 Huella lunar",
+          "valorB": 500,
+          "unidad": "millones de años"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Lo único que las destruye muy despacio son los impactos de diminutos meteoritos que caen del espacio.",
+        "rotulo": "MICROMETEORITOS ☄️",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Te gustaría dejar tu propia marca en la Luna? Sígueme para más así.",
+        "rotulo": "¿DEJARÍAS TU HUELLA? 🌖",
+        "entorno": "espacio",
+        "personaje": "persona",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-30T10-38-25.mp3",
+  "palabras": [
+    {
+      "texto": "Tus",
+      "inicio": 0,
+      "fin": 0.28
+    },
+    {
+      "texto": "pisadas",
+      "inicio": 0.28,
+      "fin": 0.8
+    },
+    {
+      "texto": "en",
+      "inicio": 0.8,
+      "fin": 1.06
+    },
+    {
+      "texto": "la",
+      "inicio": 1.06,
+      "fin": 1.2
+    },
+    {
+      "texto": "Luna",
+      "inicio": 1.2,
+      "fin": 1.5
+    },
+    {
+      "texto": "duran",
+      "inicio": 1.5,
+      "fin": 2.02
+    },
+    {
+      "texto": "millones",
+      "inicio": 2.02,
+      "fin": 2.42
+    },
+    {
+      "texto": "de",
+      "inicio": 2.42,
+      "fin": 2.86
+    },
+    {
+      "texto": "años.",
+      "inicio": 2.86,
+      "fin": 3.18
+    },
+    {
+      "texto": "En",
+      "inicio": 3.54,
+      "fin": 3.74
+    },
+    {
+      "texto": "la",
+      "inicio": 3.74,
+      "fin": 3.88
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 3.88,
+      "fin": 4.22
+    },
+    {
+      "texto": "el",
+      "inicio": 4.52,
+      "fin": 4.6
+    },
+    {
+      "texto": "viento",
+      "inicio": 4.6,
+      "fin": 5
+    },
+    {
+      "texto": "y",
+      "inicio": 5,
+      "fin": 5.16
+    },
+    {
+      "texto": "la",
+      "inicio": 5.16,
+      "fin": 5.28
+    },
+    {
+      "texto": "lluvia",
+      "inicio": 5.28,
+      "fin": 5.7
+    },
+    {
+      "texto": "borran",
+      "inicio": 5.7,
+      "fin": 6.16
+    },
+    {
+      "texto": "todo",
+      "inicio": 6.16,
+      "fin": 6.46
+    },
+    {
+      "texto": "al",
+      "inicio": 6.46,
+      "fin": 6.66
+    },
+    {
+      "texto": "instante,",
+      "inicio": 6.66,
+      "fin": 7.16
+    },
+    {
+      "texto": "pero",
+      "inicio": 7.5,
+      "fin": 7.74
+    },
+    {
+      "texto": "allá",
+      "inicio": 7.74,
+      "fin": 8.02
+    },
+    {
+      "texto": "ocurre",
+      "inicio": 8.02,
+      "fin": 8.64
+    },
+    {
+      "texto": "algo",
+      "inicio": 8.64,
+      "fin": 8.88
+    },
+    {
+      "texto": "muy",
+      "inicio": 8.88,
+      "fin": 9.26
+    },
+    {
+      "texto": "extraño.",
+      "inicio": 9.26,
+      "fin": 9.88
+    },
+    {
+      "texto": "Al",
+      "inicio": 10.4,
+      "fin": 10.56
+    },
+    {
+      "texto": "no",
+      "inicio": 10.56,
+      "fin": 10.76
+    },
+    {
+      "texto": "haber",
+      "inicio": 10.76,
+      "fin": 10.96
+    },
+    {
+      "texto": "atmósfera,",
+      "inicio": 10.96,
+      "fin": 11.58
+    },
+    {
+      "texto": "una",
+      "inicio": 12.02,
+      "fin": 12.2
+    },
+    {
+      "texto": "huella",
+      "inicio": 12.2,
+      "fin": 12.54
+    },
+    {
+      "texto": "puede",
+      "inicio": 12.54,
+      "fin": 12.72
+    },
+    {
+      "texto": "quedarse",
+      "inicio": 12.72,
+      "fin": 13.22
+    },
+    {
+      "texto": "intacta",
+      "inicio": 13.22,
+      "fin": 13.88
+    },
+    {
+      "texto": "hasta",
+      "inicio": 13.88,
+      "fin": 14.16
+    },
+    {
+      "texto": "por",
+      "inicio": 14.16,
+      "fin": 14.42
+    },
+    {
+      "texto": "cien",
+      "inicio": 14.42,
+      "fin": 14.72
+    },
+    {
+      "texto": "millones",
+      "inicio": 14.72,
+      "fin": 15.2
+    },
+    {
+      "texto": "de",
+      "inicio": 15.2,
+      "fin": 15.44
+    },
+    {
+      "texto": "años.",
+      "inicio": 15.44,
+      "fin": 15.76
+    },
+    {
+      "texto": "Para",
+      "inicio": 16.16,
+      "fin": 16.48
+    },
+    {
+      "texto": "darte",
+      "inicio": 16.48,
+      "fin": 16.78
+    },
+    {
+      "texto": "una",
+      "inicio": 16.78,
+      "fin": 16.94
+    },
+    {
+      "texto": "idea,",
+      "inicio": 16.94,
+      "fin": 17.24
+    },
+    {
+      "texto": "duran",
+      "inicio": 17.68,
+      "fin": 17.96
+    },
+    {
+      "texto": "más",
+      "inicio": 17.96,
+      "fin": 18.16
+    },
+    {
+      "texto": "que",
+      "inicio": 18.16,
+      "fin": 18.36
+    },
+    {
+      "texto": "toda",
+      "inicio": 18.36,
+      "fin": 18.7
+    },
+    {
+      "texto": "la",
+      "inicio": 18.7,
+      "fin": 18.96
+    },
+    {
+      "texto": "era",
+      "inicio": 18.96,
+      "fin": 19.22
+    },
+    {
+      "texto": "de",
+      "inicio": 19.22,
+      "fin": 19.38
+    },
+    {
+      "texto": "los",
+      "inicio": 19.38,
+      "fin": 19.5
+    },
+    {
+      "texto": "dinosaurios",
+      "inicio": 19.5,
+      "fin": 20.14
+    },
+    {
+      "texto": "sobre",
+      "inicio": 20.14,
+      "fin": 20.4
+    },
+    {
+      "texto": "la",
+      "inicio": 20.4,
+      "fin": 20.54
+    },
+    {
+      "texto": "Tierra.",
+      "inicio": 20.54,
+      "fin": 20.88
+    },
+    {
+      "texto": "Lo",
+      "inicio": 21.56,
+      "fin": 21.76
+    },
+    {
+      "texto": "único",
+      "inicio": 21.76,
+      "fin": 22.04
+    },
+    {
+      "texto": "que",
+      "inicio": 22.04,
+      "fin": 22.24
+    },
+    {
+      "texto": "las",
+      "inicio": 22.24,
+      "fin": 22.38
+    },
+    {
+      "texto": "destruye",
+      "inicio": 22.38,
+      "fin": 22.9
+    },
+    {
+      "texto": "muy",
+      "inicio": 22.9,
+      "fin": 23.16
+    },
+    {
+      "texto": "despacio",
+      "inicio": 23.16,
+      "fin": 23.8
+    },
+    {
+      "texto": "son",
+      "inicio": 23.8,
+      "fin": 24.24
+    },
+    {
+      "texto": "los",
+      "inicio": 24.24,
+      "fin": 24.4
+    },
+    {
+      "texto": "impactos",
+      "inicio": 24.4,
+      "fin": 25
+    },
+    {
+      "texto": "de",
+      "inicio": 25,
+      "fin": 25.12
+    },
+    {
+      "texto": "diminutos",
+      "inicio": 25.12,
+      "fin": 25.7
+    },
+    {
+      "texto": "meteoritos",
+      "inicio": 25.7,
+      "fin": 26.32
+    },
+    {
+      "texto": "que",
+      "inicio": 26.32,
+      "fin": 26.58
+    },
+    {
+      "texto": "caen",
+      "inicio": 26.58,
+      "fin": 26.88
+    },
+    {
+      "texto": "del",
+      "inicio": 26.88,
+      "fin": 27
+    },
+    {
+      "texto": "espacio.",
+      "inicio": 27,
+      "fin": 27.46
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 27.46,
+      "fin": 28.08
+    },
+    {
+      "texto": "gustaría",
+      "inicio": 28.08,
+      "fin": 28.4
+    },
+    {
+      "texto": "dejar",
+      "inicio": 28.4,
+      "fin": 28.86
+    },
+    {
+      "texto": "tu",
+      "inicio": 28.86,
+      "fin": 29.04
+    },
+    {
+      "texto": "propia",
+      "inicio": 29.04,
+      "fin": 29.4
+    },
+    {
+      "texto": "marca",
+      "inicio": 29.4,
+      "fin": 29.8
+    },
+    {
+      "texto": "en",
+      "inicio": 29.8,
+      "fin": 29.94
+    },
+    {
+      "texto": "la",
+      "inicio": 29.94,
+      "fin": 30.02
+    },
+    {
+      "texto": "Luna?",
+      "inicio": 30.02,
+      "fin": 30.32
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 30.32,
+      "fin": 31.08
+    },
+    {
+      "texto": "para",
+      "inicio": 31.08,
+      "fin": 31.32
+    },
+    {
+      "texto": "más",
+      "inicio": 31.32,
+      "fin": 31.52
+    },
+    {
+      "texto": "así.",
+      "inicio": 31.52,
+      "fin": 31.74
+    }
+  ],
+  "cortes": [
+    0,
+    3.42,
+    10.280000000000001,
+    16.04,
+    21.439999999999998,
+    27.34
+  ],
+  "duracion": 33.339999999999996,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 3,
+    "fuente": 3,
+    "subtitulos": 0,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 2
+  }
+}

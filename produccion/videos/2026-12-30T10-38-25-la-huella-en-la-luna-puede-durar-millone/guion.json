@@ -1,0 +1,95 @@
+{
+  "tema": "La huella en la Luna puede durar millones de años",
+  "titulo": "Tus pisadas en la Luna duran millones de años 🌕",
+  "descripcion": "Descubre por qué las huellas de los astronautas en la Luna no se borran fácilmente. A diferencia de la Tierra, las condiciones lunares preservan cada paso por eras enteras.",
+  "hashtags": [
+    "#curiosidades",
+    "#espacio",
+    "#luna",
+    "#datoscuriosos",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Tus pisadas en la Luna duran millones de años.",
+      "rotulo": "HUELLAS IMPERECEDERAS 🌕",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🥾"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] En la Tierra el viento y la lluvia borran todo al instante, pero allá ocurre algo muy extraño.",
+      "rotulo": "SIN VIENTO NI LLUVIA 💨",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Al no haber atmósfera, una huella puede quedarse intacta hasta por cien millones de años.",
+      "rotulo": "TIEMPO EN LA LUNA ⏳",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 100,
+        "unidad": "millones de años"
+      },
+      "emoji": "🌕"
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Para darte una idea, duran más que toda la era de los dinosaurios sobre la Tierra.",
+      "rotulo": "",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "🦖 Dinosaurios",
+        "valorA": 165,
+        "etiquetaB": "🥾 Huella lunar",
+        "valorB": 500,
+        "unidad": "millones de años"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Lo único que las destruye muy despacio son los impactos de diminutos meteoritos que caen del espacio.",
+      "rotulo": "MICROMETEORITOS ☄️",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Te gustaría dejar tu propia marca en la Luna? Sígueme para más así.",
+      "rotulo": "¿DEJARÍAS TU HUELLA? 🌖",
+      "entorno": "espacio",
+      "personaje": "persona",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}
