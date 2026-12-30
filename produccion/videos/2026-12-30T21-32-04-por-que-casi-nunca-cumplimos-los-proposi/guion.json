@@ -1,0 +1,89 @@
+{
+  "tema": "Por qué casi nunca cumplimos los propósitos de año nuevo",
+  "titulo": "¿Por qué abandonamos los propósitos de año nuevo? 🎯",
+  "descripcion": "Casi todos dejamos nuestras metas antes de febrero, pero la culpa no es de tu fuerza de voluntad. Descubre cómo reacciona tu cerebro a los cambios drásticos y el truco para lograr lo que te propones.",
+  "hashtags": [
+    "#curiosidades",
+    "#habitos",
+    "#cerebro",
+    "#añonuevo",
+    "#psicologia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "La mayoría abandona sus propósitos antes de febrero.",
+      "rotulo": "METAS DE AÑO NUEVO 🎯",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🎯"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Y no es culpa de tu fuerza de voluntad. Tu mente esconde una trampa que pocos conocen.",
+      "rotulo": "LA TRAMPA DE TU MENTE 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[curious] De hecho, cerca del ochenta por ciento de las personas se rinde antes de que termine el mes.",
+      "rotulo": "ABANDONAN SUS METAS 📉",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 80,
+        "unidad": "%"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Tu cerebro busca ahorrar energía y percibe las metas radicales como una amenaza inmediata a su rutina.",
+      "rotulo": "METAS DEMASIADO GRANDES 🛑",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Pero la ciencia descubrió la solución: engañarlo con microhábitos tan ridículamente pequeños que no le den pereza.",
+      "rotulo": "EL TRUCO DE MICROHÁBITOS 💡",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🧠"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Cuál fue el propósito que te prometiste este año? Sígueme para más así.",
+      "rotulo": "¿CUÁL FUE TU META? ✍️",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🎯"
+    }
+  ]
+}

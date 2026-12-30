@@ -1,0 +1,562 @@
+{
+  "guion": {
+    "tema": "Por qué casi nunca cumplimos los propósitos de año nuevo",
+    "titulo": "¿Por qué abandonamos los propósitos de año nuevo? 🎯",
+    "descripcion": "Casi todos dejamos nuestras metas antes de febrero, pero la culpa no es de tu fuerza de voluntad. Descubre cómo reacciona tu cerebro a los cambios drásticos y el truco para lograr lo que te propones.",
+    "hashtags": [
+      "#curiosidades",
+      "#habitos",
+      "#cerebro",
+      "#añonuevo",
+      "#psicologia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "La mayoría abandona sus propósitos antes de febrero.",
+        "rotulo": "METAS DE AÑO NUEVO 🎯",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎯"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y no es culpa de tu fuerza de voluntad. Tu mente esconde una trampa que pocos conocen.",
+        "rotulo": "LA TRAMPA DE TU MENTE 🧠",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[curious] De hecho, cerca del ochenta por ciento de las personas se rinde antes de que termine el mes.",
+        "rotulo": "ABANDONAN SUS METAS 📉",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 80,
+          "unidad": "%"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Tu cerebro busca ahorrar energía y percibe las metas radicales como una amenaza inmediata a su rutina.",
+        "rotulo": "METAS DEMASIADO GRANDES 🛑",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Pero la ciencia descubrió la solución: engañarlo con microhábitos tan ridículamente pequeños que no le den pereza.",
+        "rotulo": "EL TRUCO DE MICROHÁBITOS 💡",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🧠"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Cuál fue el propósito que te prometiste este año? Sígueme para más así.",
+        "rotulo": "¿CUÁL FUE TU META? ✍️",
+        "entorno": "parque",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🎯"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-30T21-32-04.mp3",
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0,
+      "fin": 0.26
+    },
+    {
+      "texto": "mayoría",
+      "inicio": 0.26,
+      "fin": 0.56
+    },
+    {
+      "texto": "abandona",
+      "inicio": 0.56,
+      "fin": 1.5
+    },
+    {
+      "texto": "sus",
+      "inicio": 1.5,
+      "fin": 1.7
+    },
+    {
+      "texto": "propósitos",
+      "inicio": 1.7,
+      "fin": 2.3
+    },
+    {
+      "texto": "antes",
+      "inicio": 2.3,
+      "fin": 2.86
+    },
+    {
+      "texto": "de",
+      "inicio": 2.86,
+      "fin": 3.06
+    },
+    {
+      "texto": "febrero.",
+      "inicio": 3.06,
+      "fin": 3.52
+    },
+    {
+      "texto": "Y",
+      "inicio": 3.52,
+      "fin": 3.9
+    },
+    {
+      "texto": "no",
+      "inicio": 3.9,
+      "fin": 4.1
+    },
+    {
+      "texto": "es",
+      "inicio": 4.1,
+      "fin": 4.28
+    },
+    {
+      "texto": "culpa",
+      "inicio": 4.28,
+      "fin": 4.48
+    },
+    {
+      "texto": "de",
+      "inicio": 4.48,
+      "fin": 4.72
+    },
+    {
+      "texto": "tu",
+      "inicio": 4.72,
+      "fin": 4.78
+    },
+    {
+      "texto": "fuerza",
+      "inicio": 4.78,
+      "fin": 5.02
+    },
+    {
+      "texto": "de",
+      "inicio": 5.02,
+      "fin": 5.2
+    },
+    {
+      "texto": "voluntad.",
+      "inicio": 5.2,
+      "fin": 5.6
+    },
+    {
+      "texto": "Tu",
+      "inicio": 5.86,
+      "fin": 5.88
+    },
+    {
+      "texto": "mente",
+      "inicio": 5.88,
+      "fin": 6.2
+    },
+    {
+      "texto": "esconde",
+      "inicio": 6.2,
+      "fin": 6.76
+    },
+    {
+      "texto": "una",
+      "inicio": 6.76,
+      "fin": 6.94
+    },
+    {
+      "texto": "trampa",
+      "inicio": 6.94,
+      "fin": 7.24
+    },
+    {
+      "texto": "que",
+      "inicio": 7.24,
+      "fin": 7.44
+    },
+    {
+      "texto": "pocos",
+      "inicio": 7.44,
+      "fin": 7.84
+    },
+    {
+      "texto": "conocen.",
+      "inicio": 7.84,
+      "fin": 8.36
+    },
+    {
+      "texto": "De",
+      "inicio": 8.6,
+      "fin": 8.72
+    },
+    {
+      "texto": "hecho,",
+      "inicio": 8.72,
+      "fin": 9.02
+    },
+    {
+      "texto": "cerca",
+      "inicio": 9.42,
+      "fin": 9.6
+    },
+    {
+      "texto": "del",
+      "inicio": 9.6,
+      "fin": 9.82
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 9.82,
+      "fin": 10.053333333333333
+    },
+    {
+      "texto": "por",
+      "inicio": 10.053333333333333,
+      "fin": 10.286666666666667
+    },
+    {
+      "texto": "ciento",
+      "inicio": 10.286666666666667,
+      "fin": 10.52
+    },
+    {
+      "texto": "de",
+      "inicio": 10.52,
+      "fin": 10.86
+    },
+    {
+      "texto": "las",
+      "inicio": 10.86,
+      "fin": 10.98
+    },
+    {
+      "texto": "personas",
+      "inicio": 10.98,
+      "fin": 11.42
+    },
+    {
+      "texto": "se",
+      "inicio": 11.42,
+      "fin": 11.8
+    },
+    {
+      "texto": "rinde",
+      "inicio": 11.8,
+      "fin": 12.08
+    },
+    {
+      "texto": "antes",
+      "inicio": 12.08,
+      "fin": 12.52
+    },
+    {
+      "texto": "de",
+      "inicio": 12.52,
+      "fin": 12.7
+    },
+    {
+      "texto": "que",
+      "inicio": 12.7,
+      "fin": 12.78
+    },
+    {
+      "texto": "termine",
+      "inicio": 12.78,
+      "fin": 13.1
+    },
+    {
+      "texto": "el",
+      "inicio": 13.1,
+      "fin": 13.24
+    },
+    {
+      "texto": "mes.",
+      "inicio": 13.24,
+      "fin": 13.4
+    },
+    {
+      "texto": "Tu",
+      "inicio": 13.66,
+      "fin": 13.76
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 13.76,
+      "fin": 14.28
+    },
+    {
+      "texto": "busca",
+      "inicio": 14.28,
+      "fin": 14.66
+    },
+    {
+      "texto": "ahorrar",
+      "inicio": 14.66,
+      "fin": 15
+    },
+    {
+      "texto": "energía",
+      "inicio": 15,
+      "fin": 15.48
+    },
+    {
+      "texto": "y",
+      "inicio": 15.48,
+      "fin": 15.92
+    },
+    {
+      "texto": "percibe",
+      "inicio": 15.92,
+      "fin": 16.28
+    },
+    {
+      "texto": "las",
+      "inicio": 16.28,
+      "fin": 16.44
+    },
+    {
+      "texto": "metas",
+      "inicio": 16.44,
+      "fin": 16.72
+    },
+    {
+      "texto": "radicales",
+      "inicio": 16.72,
+      "fin": 17.38
+    },
+    {
+      "texto": "como",
+      "inicio": 17.38,
+      "fin": 17.58
+    },
+    {
+      "texto": "una",
+      "inicio": 17.58,
+      "fin": 17.8
+    },
+    {
+      "texto": "amenaza",
+      "inicio": 17.8,
+      "fin": 18.26
+    },
+    {
+      "texto": "inmediata",
+      "inicio": 18.26,
+      "fin": 18.72
+    },
+    {
+      "texto": "a",
+      "inicio": 18.72,
+      "fin": 18.92
+    },
+    {
+      "texto": "su",
+      "inicio": 18.92,
+      "fin": 18.92
+    },
+    {
+      "texto": "rutina.",
+      "inicio": 18.92,
+      "fin": 19.32
+    },
+    {
+      "texto": "Pero",
+      "inicio": 19.5,
+      "fin": 19.68
+    },
+    {
+      "texto": "la",
+      "inicio": 19.68,
+      "fin": 19.84
+    },
+    {
+      "texto": "ciencia",
+      "inicio": 19.84,
+      "fin": 20.22
+    },
+    {
+      "texto": "descubrió",
+      "inicio": 20.22,
+      "fin": 20.92
+    },
+    {
+      "texto": "la",
+      "inicio": 20.92,
+      "fin": 21.06
+    },
+    {
+      "texto": "solución:",
+      "inicio": 21.06,
+      "fin": 21.58
+    },
+    {
+      "texto": "engañarlo",
+      "inicio": 21.96,
+      "fin": 22.68
+    },
+    {
+      "texto": "con",
+      "inicio": 22.68,
+      "fin": 23
+    },
+    {
+      "texto": "microhábitos",
+      "inicio": 23,
+      "fin": 23.98
+    },
+    {
+      "texto": "tan",
+      "inicio": 23.98,
+      "fin": 24.24
+    },
+    {
+      "texto": "ridículamente",
+      "inicio": 24.24,
+      "fin": 24.98
+    },
+    {
+      "texto": "pequeños",
+      "inicio": 24.98,
+      "fin": 25.62
+    },
+    {
+      "texto": "que",
+      "inicio": 25.62,
+      "fin": 25.8
+    },
+    {
+      "texto": "no",
+      "inicio": 25.8,
+      "fin": 26.02
+    },
+    {
+      "texto": "le",
+      "inicio": 26.02,
+      "fin": 26.16
+    },
+    {
+      "texto": "den",
+      "inicio": 26.16,
+      "fin": 26.53
+    },
+    {
+      "texto": "pereza.",
+      "inicio": 26.53,
+      "fin": 26.9
+    },
+    {
+      "texto": "¿Cuál",
+      "inicio": 26.9,
+      "fin": 27.12
+    },
+    {
+      "texto": "fue",
+      "inicio": 27.12,
+      "fin": 27.24
+    },
+    {
+      "texto": "el",
+      "inicio": 27.24,
+      "fin": 27.34
+    },
+    {
+      "texto": "propósito",
+      "inicio": 27.34,
+      "fin": 27.78
+    },
+    {
+      "texto": "que",
+      "inicio": 27.78,
+      "fin": 27.88
+    },
+    {
+      "texto": "te",
+      "inicio": 27.88,
+      "fin": 27.98
+    },
+    {
+      "texto": "prometiste",
+      "inicio": 27.98,
+      "fin": 28.46
+    },
+    {
+      "texto": "este",
+      "inicio": 28.46,
+      "fin": 28.66
+    },
+    {
+      "texto": "año?",
+      "inicio": 28.66,
+      "fin": 28.92
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 29.16,
+      "fin": 29.6
+    },
+    {
+      "texto": "para",
+      "inicio": 29.6,
+      "fin": 29.82
+    },
+    {
+      "texto": "más",
+      "inicio": 29.82,
+      "fin": 30.02
+    },
+    {
+      "texto": "así.",
+      "inicio": 30.02,
+      "fin": 30.24
+    }
+  ],
+  "cortes": [
+    0,
+    3.4,
+    8.48,
+    13.540000000000001,
+    19.38,
+    26.779999999999998
+  ],
+  "duracion": 31.84,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 5,
+    "fuente": 2,
+    "subtitulos": 2,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 1
+  }
+}
