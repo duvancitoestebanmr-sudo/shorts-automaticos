@@ -1,0 +1,106 @@
+{
+  "tema": "Por qué los años se sienten más cortos a medida que creces",
+  "titulo": "Por qué los años pasan cada vez más rápido ⏳",
+  "descripcion": "Si sientes que los meses se van volando, no es tu imaginación. La ciencia explica cómo el cerebro mide el tiempo a través de las nuevas experiencias.",
+  "hashtags": [
+    "#curiosidades",
+    "#mente",
+    "#datoscuriosos",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[impressed] Este año se te pasó volando.",
+      "rotulo": "EL TIEMPO VUELA ⏳",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Y el próximo se sentirá aún más rápido, pero no es tu imaginación.",
+      "rotulo": "NO ES IMAGINACIÓN",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Para un niño de diez años, doce meses son el diez por ciento de toda su vida.",
+      "rotulo": "",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "👶 Años 10",
+        "valorA": 10,
+        "etiquetaB": "👨 Años 50",
+        "valorB": 2,
+        "unidad": "por ciento de vida"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Pero hay algo más profundo dentro de tu cabeza que casi nadie sabe.",
+      "rotulo": "EL TRUCO MENTAL 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[curious] De niño registras cerca de 100 recuerdos totalmente nuevos cada mes.",
+      "rotulo": "RECUERDOS NUEVOS ✨",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 100,
+        "unidad": "recuerdos"
+      },
+      "emoji": "💡"
+    },
+    {
+      "tipo": "escena",
+      "voz": "De adulto prima la rutina, y al no guardar datos nuevos, el cerebro borra el tiempo.",
+      "rotulo": "RUTINA BORRA TIEMPO",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Sientes que esta semana se fue muy rápido? Sígueme para más así.",
+      "rotulo": "¿TE PASÓ ESTA SEMANA?",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}

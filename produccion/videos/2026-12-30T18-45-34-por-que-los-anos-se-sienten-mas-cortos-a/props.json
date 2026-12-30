@@ -1,0 +1,570 @@
+{
+  "guion": {
+    "tema": "Por qué los años se sienten más cortos a medida que creces",
+    "titulo": "Por qué los años pasan cada vez más rápido ⏳",
+    "descripcion": "Si sientes que los meses se van volando, no es tu imaginación. La ciencia explica cómo el cerebro mide el tiempo a través de las nuevas experiencias.",
+    "hashtags": [
+      "#curiosidades",
+      "#mente",
+      "#datoscuriosos",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[impressed] Este año se te pasó volando.",
+        "rotulo": "EL TIEMPO VUELA ⏳",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y el próximo se sentirá aún más rápido, pero no es tu imaginación.",
+        "rotulo": "NO ES IMAGINACIÓN",
+        "entorno": "calle",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Para un niño de diez años, doce meses son el diez por ciento de toda su vida.",
+        "rotulo": "",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "👶 Años 10",
+          "valorA": 10,
+          "etiquetaB": "👨 Años 50",
+          "valorB": 2,
+          "unidad": "por ciento de vida"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Pero hay algo más profundo dentro de tu cabeza que casi nadie sabe.",
+        "rotulo": "EL TRUCO MENTAL 🧠",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[curious] De niño registras cerca de 100 recuerdos totalmente nuevos cada mes.",
+        "rotulo": "RECUERDOS NUEVOS ✨",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 100,
+          "unidad": "recuerdos"
+        },
+        "emoji": "💡"
+      },
+      {
+        "tipo": "escena",
+        "voz": "De adulto prima la rutina, y al no guardar datos nuevos, el cerebro borra el tiempo.",
+        "rotulo": "RUTINA BORRA TIEMPO",
+        "entorno": "cocina",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Sientes que esta semana se fue muy rápido? Sígueme para más así.",
+        "rotulo": "¿TE PASÓ ESTA SEMANA?",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-30T18-45-34.mp3",
+  "palabras": [
+    {
+      "texto": "Este",
+      "inicio": 0,
+      "fin": 0.56
+    },
+    {
+      "texto": "año",
+      "inicio": 0.56,
+      "fin": 0.88
+    },
+    {
+      "texto": "se",
+      "inicio": 0.88,
+      "fin": 1.04
+    },
+    {
+      "texto": "te",
+      "inicio": 1.04,
+      "fin": 1.16
+    },
+    {
+      "texto": "pasó",
+      "inicio": 1.16,
+      "fin": 1.44
+    },
+    {
+      "texto": "volando.",
+      "inicio": 1.44,
+      "fin": 2.2
+    },
+    {
+      "texto": "Y",
+      "inicio": 2.2,
+      "fin": 2.8
+    },
+    {
+      "texto": "el",
+      "inicio": 2.8,
+      "fin": 2.94
+    },
+    {
+      "texto": "próximo",
+      "inicio": 2.94,
+      "fin": 3.28
+    },
+    {
+      "texto": "se",
+      "inicio": 3.28,
+      "fin": 3.62
+    },
+    {
+      "texto": "sentirá",
+      "inicio": 3.62,
+      "fin": 4.12
+    },
+    {
+      "texto": "aún",
+      "inicio": 4.12,
+      "fin": 4.58
+    },
+    {
+      "texto": "más",
+      "inicio": 4.58,
+      "fin": 4.88
+    },
+    {
+      "texto": "rápido,",
+      "inicio": 4.88,
+      "fin": 5.22
+    },
+    {
+      "texto": "pero",
+      "inicio": 5.56,
+      "fin": 5.82
+    },
+    {
+      "texto": "no",
+      "inicio": 5.82,
+      "fin": 5.98
+    },
+    {
+      "texto": "es",
+      "inicio": 5.98,
+      "fin": 6.1
+    },
+    {
+      "texto": "tu",
+      "inicio": 6.1,
+      "fin": 6.14
+    },
+    {
+      "texto": "imaginación.",
+      "inicio": 6.14,
+      "fin": 6.68
+    },
+    {
+      "texto": "Para",
+      "inicio": 7.24,
+      "fin": 7.48
+    },
+    {
+      "texto": "un",
+      "inicio": 7.48,
+      "fin": 7.68
+    },
+    {
+      "texto": "niño",
+      "inicio": 7.68,
+      "fin": 7.9
+    },
+    {
+      "texto": "de",
+      "inicio": 7.9,
+      "fin": 8.1
+    },
+    {
+      "texto": "diez",
+      "inicio": 8.1,
+      "fin": 8.38
+    },
+    {
+      "texto": "años,",
+      "inicio": 8.38,
+      "fin": 8.74
+    },
+    {
+      "texto": "doce",
+      "inicio": 8.74,
+      "fin": 9.44
+    },
+    {
+      "texto": "meses",
+      "inicio": 9.44,
+      "fin": 9.84
+    },
+    {
+      "texto": "son",
+      "inicio": 9.84,
+      "fin": 10.38
+    },
+    {
+      "texto": "el",
+      "inicio": 10.38,
+      "fin": 10.58
+    },
+    {
+      "texto": "diez",
+      "inicio": 10.58,
+      "fin": 10.826666666666666
+    },
+    {
+      "texto": "por",
+      "inicio": 10.826666666666666,
+      "fin": 11.073333333333334
+    },
+    {
+      "texto": "ciento",
+      "inicio": 11.073333333333334,
+      "fin": 11.32
+    },
+    {
+      "texto": "de",
+      "inicio": 11.32,
+      "fin": 11.62
+    },
+    {
+      "texto": "toda",
+      "inicio": 11.62,
+      "fin": 11.96
+    },
+    {
+      "texto": "su",
+      "inicio": 11.96,
+      "fin": 12.2
+    },
+    {
+      "texto": "vida.",
+      "inicio": 12.2,
+      "fin": 12.46
+    },
+    {
+      "texto": "Pero",
+      "inicio": 12.86,
+      "fin": 13.16
+    },
+    {
+      "texto": "hay",
+      "inicio": 13.16,
+      "fin": 13.36
+    },
+    {
+      "texto": "algo",
+      "inicio": 13.36,
+      "fin": 13.62
+    },
+    {
+      "texto": "más",
+      "inicio": 13.62,
+      "fin": 13.94
+    },
+    {
+      "texto": "profundo",
+      "inicio": 13.94,
+      "fin": 14.5
+    },
+    {
+      "texto": "dentro",
+      "inicio": 14.5,
+      "fin": 14.78
+    },
+    {
+      "texto": "de",
+      "inicio": 14.78,
+      "fin": 15.04
+    },
+    {
+      "texto": "tu",
+      "inicio": 15.04,
+      "fin": 15.14
+    },
+    {
+      "texto": "cabeza",
+      "inicio": 15.14,
+      "fin": 15.56
+    },
+    {
+      "texto": "que",
+      "inicio": 15.56,
+      "fin": 16.1
+    },
+    {
+      "texto": "casi",
+      "inicio": 16.1,
+      "fin": 16.48
+    },
+    {
+      "texto": "nadie",
+      "inicio": 16.48,
+      "fin": 16.76
+    },
+    {
+      "texto": "sabe.",
+      "inicio": 16.76,
+      "fin": 17.1
+    },
+    {
+      "texto": "De",
+      "inicio": 17.68,
+      "fin": 17.88
+    },
+    {
+      "texto": "niño",
+      "inicio": 17.88,
+      "fin": 18.18
+    },
+    {
+      "texto": "registras",
+      "inicio": 18.88,
+      "fin": 19.2
+    },
+    {
+      "texto": "cerca",
+      "inicio": 19.2,
+      "fin": 19.5
+    },
+    {
+      "texto": "de",
+      "inicio": 19.5,
+      "fin": 19.76
+    },
+    {
+      "texto": "100",
+      "inicio": 19.76,
+      "fin": 20.12
+    },
+    {
+      "texto": "recuerdos",
+      "inicio": 20.12,
+      "fin": 20.82
+    },
+    {
+      "texto": "totalmente",
+      "inicio": 20.82,
+      "fin": 21.38
+    },
+    {
+      "texto": "nuevos",
+      "inicio": 21.38,
+      "fin": 21.9
+    },
+    {
+      "texto": "cada",
+      "inicio": 21.9,
+      "fin": 22.28
+    },
+    {
+      "texto": "mes.",
+      "inicio": 22.28,
+      "fin": 22.62
+    },
+    {
+      "texto": "De",
+      "inicio": 23.16,
+      "fin": 23.36
+    },
+    {
+      "texto": "adulto",
+      "inicio": 23.36,
+      "fin": 23.92
+    },
+    {
+      "texto": "prima",
+      "inicio": 24.2,
+      "fin": 24.34
+    },
+    {
+      "texto": "la",
+      "inicio": 24.34,
+      "fin": 24.5
+    },
+    {
+      "texto": "rutina,",
+      "inicio": 24.5,
+      "fin": 24.92
+    },
+    {
+      "texto": "y",
+      "inicio": 25.34,
+      "fin": 25.58
+    },
+    {
+      "texto": "al",
+      "inicio": 25.58,
+      "fin": 25.7
+    },
+    {
+      "texto": "no",
+      "inicio": 25.7,
+      "fin": 25.88
+    },
+    {
+      "texto": "guardar",
+      "inicio": 25.88,
+      "fin": 26.2
+    },
+    {
+      "texto": "datos",
+      "inicio": 26.2,
+      "fin": 26.5
+    },
+    {
+      "texto": "nuevos,",
+      "inicio": 26.5,
+      "fin": 26.86
+    },
+    {
+      "texto": "el",
+      "inicio": 27.38,
+      "fin": 27.48
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 27.48,
+      "fin": 28
+    },
+    {
+      "texto": "borra",
+      "inicio": 28,
+      "fin": 28.42
+    },
+    {
+      "texto": "el",
+      "inicio": 28.42,
+      "fin": 28.5
+    },
+    {
+      "texto": "tiempo.",
+      "inicio": 28.5,
+      "fin": 28.8
+    },
+    {
+      "texto": "¿Sientes",
+      "inicio": 29.5,
+      "fin": 29.8
+    },
+    {
+      "texto": "que",
+      "inicio": 29.8,
+      "fin": 30.04
+    },
+    {
+      "texto": "esta",
+      "inicio": 30.04,
+      "fin": 30.22
+    },
+    {
+      "texto": "semana",
+      "inicio": 30.22,
+      "fin": 30.56
+    },
+    {
+      "texto": "se",
+      "inicio": 30.56,
+      "fin": 30.76
+    },
+    {
+      "texto": "fue",
+      "inicio": 30.76,
+      "fin": 30.96
+    },
+    {
+      "texto": "muy",
+      "inicio": 30.96,
+      "fin": 31.26
+    },
+    {
+      "texto": "rápido?",
+      "inicio": 31.26,
+      "fin": 32.14
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 32.14,
+      "fin": 32.74
+    },
+    {
+      "texto": "para",
+      "inicio": 32.74,
+      "fin": 33.02
+    },
+    {
+      "texto": "más",
+      "inicio": 33.02,
+      "fin": 33.3
+    },
+    {
+      "texto": "así.",
+      "inicio": 33.3,
+      "fin": 33.56
+    }
+  ],
+  "cortes": [
+    0,
+    2.08,
+    7.12,
+    12.74,
+    17.56,
+    23.04,
+    29.38
+  ],
+  "duracion": 35.160000000000004,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 4,
+    "fuente": 0,
+    "subtitulos": 1,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 0
+  }
+}
