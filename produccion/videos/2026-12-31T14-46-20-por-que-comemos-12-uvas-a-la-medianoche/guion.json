@@ -1,0 +1,105 @@
+{
+  "tema": "Por qué comemos 12 uvas a la medianoche",
+  "titulo": "Comes 12 uvas en Año Nuevo sin saber esto 🍇",
+  "descripcion": "Comer doce uvas al ritmo de las campanadas parece un rito ancestral de buena suerte. Sin embargo, su verdadero origen esconde una brillante estrategia comercial.",
+  "hashtags": [
+    "#curiosidades",
+    "#añonuevo",
+    "#uvas",
+    "#tradiciones",
+    "#datoscuriosos"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[curious] Comes doce uvas a medianoche sin saber su verdadero origen.",
+      "rotulo": "EL ORIGEN DE LAS UVAS 🍇",
+      "entorno": "navidad",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🍇"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Parece una tradición milenaria para atraer abundancia, pero oculta un secreto comercial increíble.",
+      "rotulo": "¿MISTICISMO O NEGOCIO? 🤔",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Todo comenzó en España a inicios del siglo pasado con cosechadores de fruta desesperados.",
+      "rotulo": "COSECHA EN PROBLEMAS 🌾",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[impressed] En el año mil novecientos nueve hubo una producción enorme que amenazaba con pudrirse.",
+      "rotulo": "COSECHA DE 1909 📅",
+      "entorno": "cocina",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 1909,
+        "unidad": "año del truco"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "lista",
+      "voz": "Para vender la fruta sobrante inventaron tres ideas geniales en su campaña:",
+      "rotulo": "EL PLAN PERFECTO 💡",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [
+        "🍇 Uvas de la suerte",
+        "🔔 Una por campanada",
+        "✨ Deseos del año"
+      ],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "El truco funcionó tan bien que convirtieron un excedente agrícola en una costumbre mundial.",
+      "rotulo": "¡ÉXITO MUNDIAL! 🌍",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[playful] ¿Logras comerte las doce uvas sin atragantarte a medianoche? Sígueme para más así.",
+      "rotulo": "¿CUMPLES EL RITO? 🍇",
+      "entorno": "navidad",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🍇"
+    }
+  ]
+}
