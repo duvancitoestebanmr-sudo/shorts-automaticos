@@ -1,0 +1,100 @@
+{
+  "tema": "El origen de la Novena de Aguinaldos",
+  "titulo": "La novena que rezas tiene siglos de historia 🎄",
+  "descripcion": "Descubre cómo nació la tradicional Novena de Aguinaldos que se reza cada diciembre en varios países de Latinoamérica, una costumbre creada hace más de doscientos años.",
+  "hashtags": [
+    "#navidad",
+    "#curiosidades",
+    "#historia",
+    "#diciembre"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "La novena que rezas tiene siglos de historia.",
+      "rotulo": "HISTORIA NAVIDEÑA 🎄",
+      "entorno": "navidad",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "📖"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Todo comenzó en el siglo dieciocho en la ciudad de Bogotá.",
+      "rotulo": "BOGOTÁ COLONIAL 🇨🇴",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Una religiosa llamada María Ignacia pidió que escribieran un texto especial.",
+      "rotulo": "UNA PETICIÓN ÚNICA",
+      "entorno": "navidad",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 1787,
+        "unidad": "año"
+      },
+      "emoji": "⛪"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] El creador original fue un sacerdote que mezcló la devoción con la poesía.",
+      "rotulo": "POESÍA Y DEVOCIÓN",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Pero un detalle casi nadie sabe es que el texto cambió bastante con los años.",
+      "rotulo": "CAMBIOS SORPRENDENTES",
+      "entorno": "navidad",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "✨"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Una madre del siglo veinte le añadió los famosos gozos que cantas hoy.",
+      "rotulo": "LOS GOZOS CLÁSICOS",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Ya sabes qué día te toca rezar este año? Sígueme para más así.",
+      "rotulo": "TU TURNO HOY",
+      "entorno": "navidad",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🕯️"
+    }
+  ]
+}

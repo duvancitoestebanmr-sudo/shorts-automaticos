@@ -1,0 +1,544 @@
+{
+  "guion": {
+    "tema": "El origen de la Novena de Aguinaldos",
+    "titulo": "La novena que rezas tiene siglos de historia 🎄",
+    "descripcion": "Descubre cómo nació la tradicional Novena de Aguinaldos que se reza cada diciembre en varios países de Latinoamérica, una costumbre creada hace más de doscientos años.",
+    "hashtags": [
+      "#navidad",
+      "#curiosidades",
+      "#historia",
+      "#diciembre"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "La novena que rezas tiene siglos de historia.",
+        "rotulo": "HISTORIA NAVIDEÑA 🎄",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "📖"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Todo comenzó en el siglo dieciocho en la ciudad de Bogotá.",
+        "rotulo": "BOGOTÁ COLONIAL 🇨🇴",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Una religiosa llamada María Ignacia pidió que escribieran un texto especial.",
+        "rotulo": "UNA PETICIÓN ÚNICA",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 1787,
+          "unidad": "año"
+        },
+        "emoji": "⛪"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] El creador original fue un sacerdote que mezcló la devoción con la poesía.",
+        "rotulo": "POESÍA Y DEVOCIÓN",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Pero un detalle casi nadie sabe es que el texto cambió bastante con los años.",
+        "rotulo": "CAMBIOS SORPRENDENTES",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "✨"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Una madre del siglo veinte le añadió los famosos gozos que cantas hoy.",
+        "rotulo": "LOS GOZOS CLÁSICOS",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Ya sabes qué día te toca rezar este año? Sígueme para más así.",
+        "rotulo": "TU TURNO HOY",
+        "entorno": "navidad",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🕯️"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-31T21-27-52.mp3",
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0,
+      "fin": 0.44
+    },
+    {
+      "texto": "novena",
+      "inicio": 0.44,
+      "fin": 0.96
+    },
+    {
+      "texto": "que",
+      "inicio": 0.96,
+      "fin": 1.14
+    },
+    {
+      "texto": "rezas",
+      "inicio": 1.14,
+      "fin": 1.6
+    },
+    {
+      "texto": "tiene",
+      "inicio": 1.6,
+      "fin": 1.94
+    },
+    {
+      "texto": "siglos",
+      "inicio": 1.94,
+      "fin": 2.6
+    },
+    {
+      "texto": "de",
+      "inicio": 2.6,
+      "fin": 2.8
+    },
+    {
+      "texto": "historia.",
+      "inicio": 2.8,
+      "fin": 3.28
+    },
+    {
+      "texto": "Todo",
+      "inicio": 3.9,
+      "fin": 4.14
+    },
+    {
+      "texto": "comenzó",
+      "inicio": 4.14,
+      "fin": 4.7
+    },
+    {
+      "texto": "en",
+      "inicio": 4.7,
+      "fin": 4.82
+    },
+    {
+      "texto": "el",
+      "inicio": 4.82,
+      "fin": 4.96
+    },
+    {
+      "texto": "siglo",
+      "inicio": 4.96,
+      "fin": 5.24
+    },
+    {
+      "texto": "dieciocho",
+      "inicio": 5.24,
+      "fin": 5.84
+    },
+    {
+      "texto": "en",
+      "inicio": 5.84,
+      "fin": 5.96
+    },
+    {
+      "texto": "la",
+      "inicio": 5.96,
+      "fin": 6.08
+    },
+    {
+      "texto": "ciudad",
+      "inicio": 6.08,
+      "fin": 6.34
+    },
+    {
+      "texto": "de",
+      "inicio": 6.34,
+      "fin": 6.54
+    },
+    {
+      "texto": "Bogotá.",
+      "inicio": 6.54,
+      "fin": 7.06
+    },
+    {
+      "texto": "Una",
+      "inicio": 7.56,
+      "fin": 7.78
+    },
+    {
+      "texto": "religiosa",
+      "inicio": 7.78,
+      "fin": 8.42
+    },
+    {
+      "texto": "llamada",
+      "inicio": 8.42,
+      "fin": 8.9
+    },
+    {
+      "texto": "María",
+      "inicio": 8.9,
+      "fin": 9.26
+    },
+    {
+      "texto": "Ignacia",
+      "inicio": 9.26,
+      "fin": 9.88
+    },
+    {
+      "texto": "pidió",
+      "inicio": 9.88,
+      "fin": 10.48
+    },
+    {
+      "texto": "que",
+      "inicio": 10.48,
+      "fin": 10.6
+    },
+    {
+      "texto": "escribieran",
+      "inicio": 10.6,
+      "fin": 11.16
+    },
+    {
+      "texto": "un",
+      "inicio": 11.16,
+      "fin": 11.36
+    },
+    {
+      "texto": "texto",
+      "inicio": 11.36,
+      "fin": 11.66
+    },
+    {
+      "texto": "especial.",
+      "inicio": 11.66,
+      "fin": 12.18
+    },
+    {
+      "texto": "El",
+      "inicio": 12.84,
+      "fin": 12.98
+    },
+    {
+      "texto": "creador",
+      "inicio": 12.98,
+      "fin": 13.38
+    },
+    {
+      "texto": "original",
+      "inicio": 13.38,
+      "fin": 13.92
+    },
+    {
+      "texto": "fue",
+      "inicio": 13.92,
+      "fin": 14.2
+    },
+    {
+      "texto": "un",
+      "inicio": 14.2,
+      "fin": 14.34
+    },
+    {
+      "texto": "sacerdote",
+      "inicio": 14.34,
+      "fin": 14.92
+    },
+    {
+      "texto": "que",
+      "inicio": 14.92,
+      "fin": 15.12
+    },
+    {
+      "texto": "mezcló",
+      "inicio": 15.12,
+      "fin": 15.54
+    },
+    {
+      "texto": "la",
+      "inicio": 15.54,
+      "fin": 15.68
+    },
+    {
+      "texto": "devoción",
+      "inicio": 15.68,
+      "fin": 16.12
+    },
+    {
+      "texto": "con",
+      "inicio": 16.12,
+      "fin": 16.32
+    },
+    {
+      "texto": "la",
+      "inicio": 16.32,
+      "fin": 16.48
+    },
+    {
+      "texto": "poesía.",
+      "inicio": 16.48,
+      "fin": 17
+    },
+    {
+      "texto": "Pero",
+      "inicio": 17.4,
+      "fin": 17.66
+    },
+    {
+      "texto": "un",
+      "inicio": 17.66,
+      "fin": 17.86
+    },
+    {
+      "texto": "detalle",
+      "inicio": 17.86,
+      "fin": 18.22
+    },
+    {
+      "texto": "casi",
+      "inicio": 18.22,
+      "fin": 18.56
+    },
+    {
+      "texto": "nadie",
+      "inicio": 18.56,
+      "fin": 18.98
+    },
+    {
+      "texto": "sabe",
+      "inicio": 18.98,
+      "fin": 19.4
+    },
+    {
+      "texto": "es",
+      "inicio": 19.4,
+      "fin": 20.02
+    },
+    {
+      "texto": "que",
+      "inicio": 20.02,
+      "fin": 20.12
+    },
+    {
+      "texto": "el",
+      "inicio": 20.12,
+      "fin": 20.22
+    },
+    {
+      "texto": "texto",
+      "inicio": 20.22,
+      "fin": 20.52
+    },
+    {
+      "texto": "cambió",
+      "inicio": 20.52,
+      "fin": 20.98
+    },
+    {
+      "texto": "bastante",
+      "inicio": 20.98,
+      "fin": 21.38
+    },
+    {
+      "texto": "con",
+      "inicio": 21.38,
+      "fin": 21.64
+    },
+    {
+      "texto": "los",
+      "inicio": 21.64,
+      "fin": 21.78
+    },
+    {
+      "texto": "años.",
+      "inicio": 21.78,
+      "fin": 22.08
+    },
+    {
+      "texto": "Una",
+      "inicio": 22.66,
+      "fin": 22.94
+    },
+    {
+      "texto": "madre",
+      "inicio": 22.94,
+      "fin": 23.28
+    },
+    {
+      "texto": "del",
+      "inicio": 23.28,
+      "fin": 23.5
+    },
+    {
+      "texto": "siglo",
+      "inicio": 23.5,
+      "fin": 23.8
+    },
+    {
+      "texto": "veinte",
+      "inicio": 23.8,
+      "fin": 24.18
+    },
+    {
+      "texto": "le",
+      "inicio": 24.18,
+      "fin": 24.48
+    },
+    {
+      "texto": "añadió",
+      "inicio": 24.48,
+      "fin": 24.94
+    },
+    {
+      "texto": "los",
+      "inicio": 24.94,
+      "fin": 25.12
+    },
+    {
+      "texto": "famosos",
+      "inicio": 25.12,
+      "fin": 25.62
+    },
+    {
+      "texto": "gozos",
+      "inicio": 25.62,
+      "fin": 26.04
+    },
+    {
+      "texto": "que",
+      "inicio": 26.04,
+      "fin": 26.28
+    },
+    {
+      "texto": "cantas",
+      "inicio": 26.28,
+      "fin": 26.68
+    },
+    {
+      "texto": "hoy.",
+      "inicio": 26.68,
+      "fin": 26.9
+    },
+    {
+      "texto": "¿Ya",
+      "inicio": 27.42,
+      "fin": 27.58
+    },
+    {
+      "texto": "sabes",
+      "inicio": 27.58,
+      "fin": 27.88
+    },
+    {
+      "texto": "qué",
+      "inicio": 27.88,
+      "fin": 28.08
+    },
+    {
+      "texto": "día",
+      "inicio": 28.08,
+      "fin": 28.24
+    },
+    {
+      "texto": "te",
+      "inicio": 28.24,
+      "fin": 28.42
+    },
+    {
+      "texto": "toca",
+      "inicio": 28.42,
+      "fin": 28.62
+    },
+    {
+      "texto": "rezar",
+      "inicio": 28.62,
+      "fin": 28.96
+    },
+    {
+      "texto": "este",
+      "inicio": 28.96,
+      "fin": 29.2
+    },
+    {
+      "texto": "año?",
+      "inicio": 29.2,
+      "fin": 29.5
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 29.88,
+      "fin": 30.4
+    },
+    {
+      "texto": "para",
+      "inicio": 30.4,
+      "fin": 30.62
+    },
+    {
+      "texto": "más",
+      "inicio": 30.62,
+      "fin": 30.84
+    },
+    {
+      "texto": "así.",
+      "inicio": 30.84,
+      "fin": 31.12
+    }
+  ],
+  "cortes": [
+    0,
+    3.78,
+    7.4399999999999995,
+    12.72,
+    17.279999999999998,
+    22.54,
+    27.3
+  ],
+  "duracion": 32.72,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 3,
+    "fuente": 0,
+    "subtitulos": 0,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 2
+  }
+}
