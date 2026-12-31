@@ -1,0 +1,94 @@
+{
+  "tema": "Por qué lloramos de felicidad",
+  "titulo": "Por qué lloras cuando estás muy feliz 😭🧠",
+  "descripcion": "Llorar de alegría parece contradictorio, pero tu cerebro lo hace por una razón biológica fascinante. Descubre cómo tu cuerpo regula las emociones extremas.",
+  "hashtags": [
+    "#curiosidades",
+    "#datoscuriosos",
+    "#cerebro",
+    "#ciencia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[impressed] Lloras cuando estás feliz… y no es raro.",
+      "rotulo": "LLORAR DE FELICIDAD 😭",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "😭"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Cuando sientes una alegría desbordante, tu cerebro entra en cortocircuito porque no distingue la felicidad extrema del estrés.",
+      "rotulo": "CEREBRO CONFUNDIDO 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Por eso activa las glándulas lagrimales en menos de 1 segundo para liberar el exceso de energía acumulada.",
+      "rotulo": "TIEMPO DE REACCIÓN ⏱️",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 1,
+        "unidad": "segundo"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Este llanto emocional contiene hasta 4 veces más hormonas relajantes que el llanto común causado por una mota de polvo.",
+      "rotulo": "",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "Lágrima común 💧",
+        "valorA": 1,
+        "etiquetaB": "Lágrima de emoción 😭",
+        "valorB": 4,
+        "unidad": "veces más hormonas"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Básicamente, tu cuerpo suelta lágrimas como un freno de emergencia para devolverte la calma antes de que colapses de emoción.",
+      "rotulo": "FRENO DE EMERGENCIA 🛑",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Has llorado alguna vez de mucha alegría? Sígueme para más así.",
+      "rotulo": "¿TE HA PASADO? 💬",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🥹"
+    }
+  ]
+}

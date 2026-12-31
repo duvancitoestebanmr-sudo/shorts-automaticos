@@ -1,0 +1,592 @@
+{
+  "guion": {
+    "tema": "Por qué lloramos de felicidad",
+    "titulo": "Por qué lloras cuando estás muy feliz 😭🧠",
+    "descripcion": "Llorar de alegría parece contradictorio, pero tu cerebro lo hace por una razón biológica fascinante. Descubre cómo tu cuerpo regula las emociones extremas.",
+    "hashtags": [
+      "#curiosidades",
+      "#datoscuriosos",
+      "#cerebro",
+      "#ciencia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "[impressed] Lloras cuando estás feliz… y no es raro.",
+        "rotulo": "LLORAR DE FELICIDAD 😭",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "😭"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Cuando sientes una alegría desbordante, tu cerebro entra en cortocircuito porque no distingue la felicidad extrema del estrés.",
+        "rotulo": "CEREBRO CONFUNDIDO 🧠",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "Por eso activa las glándulas lagrimales en menos de 1 segundo para liberar el exceso de energía acumulada.",
+        "rotulo": "TIEMPO DE REACCIÓN ⏱️",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 1,
+          "unidad": "segundo"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Este llanto emocional contiene hasta 4 veces más hormonas relajantes que el llanto común causado por una mota de polvo.",
+        "rotulo": "",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "Lágrima común 💧",
+          "valorA": 1,
+          "etiquetaB": "Lágrima de emoción 😭",
+          "valorB": 4,
+          "unidad": "veces más hormonas"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Básicamente, tu cuerpo suelta lágrimas como un freno de emergencia para devolverte la calma antes de que colapses de emoción.",
+        "rotulo": "FRENO DE EMERGENCIA 🛑",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[warmly] ¿Has llorado alguna vez de mucha alegría? Sígueme para más así.",
+        "rotulo": "¿TE HA PASADO? 💬",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🥹"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-31T10-41-59.mp3",
+  "palabras": [
+    {
+      "texto": "Lloras",
+      "inicio": 0,
+      "fin": 0.64
+    },
+    {
+      "texto": "cuando",
+      "inicio": 0.64,
+      "fin": 0.86
+    },
+    {
+      "texto": "estás",
+      "inicio": 0.86,
+      "fin": 1.24
+    },
+    {
+      "texto": "feliz…",
+      "inicio": 1.24,
+      "fin": 1.68
+    },
+    {
+      "texto": "y",
+      "inicio": 2.08,
+      "fin": 2.16
+    },
+    {
+      "texto": "no",
+      "inicio": 2.16,
+      "fin": 2.28
+    },
+    {
+      "texto": "es",
+      "inicio": 2.28,
+      "fin": 2.4
+    },
+    {
+      "texto": "raro.",
+      "inicio": 2.4,
+      "fin": 2.78
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 3.18,
+      "fin": 3.46
+    },
+    {
+      "texto": "sientes",
+      "inicio": 3.46,
+      "fin": 3.88
+    },
+    {
+      "texto": "una",
+      "inicio": 3.88,
+      "fin": 4.16
+    },
+    {
+      "texto": "alegría",
+      "inicio": 4.16,
+      "fin": 4.62
+    },
+    {
+      "texto": "desbordante,",
+      "inicio": 4.62,
+      "fin": 5.42
+    },
+    {
+      "texto": "tu",
+      "inicio": 5.82,
+      "fin": 5.98
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 5.98,
+      "fin": 6.4
+    },
+    {
+      "texto": "entra",
+      "inicio": 6.4,
+      "fin": 6.7
+    },
+    {
+      "texto": "en",
+      "inicio": 6.7,
+      "fin": 6.88
+    },
+    {
+      "texto": "cortocircuito",
+      "inicio": 6.88,
+      "fin": 8.04
+    },
+    {
+      "texto": "porque",
+      "inicio": 8.04,
+      "fin": 8.32
+    },
+    {
+      "texto": "no",
+      "inicio": 8.32,
+      "fin": 8.52
+    },
+    {
+      "texto": "distingue",
+      "inicio": 8.52,
+      "fin": 8.98
+    },
+    {
+      "texto": "la",
+      "inicio": 8.98,
+      "fin": 9.14
+    },
+    {
+      "texto": "felicidad",
+      "inicio": 9.14,
+      "fin": 9.66
+    },
+    {
+      "texto": "extrema",
+      "inicio": 9.66,
+      "fin": 10.28
+    },
+    {
+      "texto": "del",
+      "inicio": 10.28,
+      "fin": 10.62
+    },
+    {
+      "texto": "estrés.",
+      "inicio": 10.62,
+      "fin": 11.02
+    },
+    {
+      "texto": "Por",
+      "inicio": 11.56,
+      "fin": 11.78
+    },
+    {
+      "texto": "eso",
+      "inicio": 11.78,
+      "fin": 12.04
+    },
+    {
+      "texto": "activa",
+      "inicio": 12.34,
+      "fin": 12.78
+    },
+    {
+      "texto": "las",
+      "inicio": 12.78,
+      "fin": 12.94
+    },
+    {
+      "texto": "glándulas",
+      "inicio": 12.94,
+      "fin": 13.34
+    },
+    {
+      "texto": "lagrimales",
+      "inicio": 13.34,
+      "fin": 13.92
+    },
+    {
+      "texto": "en",
+      "inicio": 13.92,
+      "fin": 14.18
+    },
+    {
+      "texto": "menos",
+      "inicio": 14.18,
+      "fin": 14.48
+    },
+    {
+      "texto": "de",
+      "inicio": 14.48,
+      "fin": 14.72
+    },
+    {
+      "texto": "1",
+      "inicio": 14.72,
+      "fin": 14.94
+    },
+    {
+      "texto": "segundo",
+      "inicio": 14.94,
+      "fin": 15.4
+    },
+    {
+      "texto": "para",
+      "inicio": 15.4,
+      "fin": 15.9
+    },
+    {
+      "texto": "liberar",
+      "inicio": 15.9,
+      "fin": 16.34
+    },
+    {
+      "texto": "el",
+      "inicio": 16.34,
+      "fin": 16.48
+    },
+    {
+      "texto": "exceso",
+      "inicio": 16.48,
+      "fin": 16.94
+    },
+    {
+      "texto": "de",
+      "inicio": 16.94,
+      "fin": 17
+    },
+    {
+      "texto": "energía",
+      "inicio": 17,
+      "fin": 17.26
+    },
+    {
+      "texto": "acumulada.",
+      "inicio": 17.26,
+      "fin": 17.9
+    },
+    {
+      "texto": "Este",
+      "inicio": 18.48,
+      "fin": 18.74
+    },
+    {
+      "texto": "llanto",
+      "inicio": 18.74,
+      "fin": 18.98
+    },
+    {
+      "texto": "emocional",
+      "inicio": 18.98,
+      "fin": 19.48
+    },
+    {
+      "texto": "contiene",
+      "inicio": 19.48,
+      "fin": 19.98
+    },
+    {
+      "texto": "hasta",
+      "inicio": 19.98,
+      "fin": 20.22
+    },
+    {
+      "texto": "4",
+      "inicio": 20.22,
+      "fin": 20.66
+    },
+    {
+      "texto": "veces",
+      "inicio": 20.66,
+      "fin": 21.06
+    },
+    {
+      "texto": "más",
+      "inicio": 21.06,
+      "fin": 21.28
+    },
+    {
+      "texto": "hormonas",
+      "inicio": 21.28,
+      "fin": 21.68
+    },
+    {
+      "texto": "relajantes",
+      "inicio": 21.68,
+      "fin": 22.34
+    },
+    {
+      "texto": "que",
+      "inicio": 22.34,
+      "fin": 22.9
+    },
+    {
+      "texto": "el",
+      "inicio": 22.9,
+      "fin": 23
+    },
+    {
+      "texto": "llanto",
+      "inicio": 23,
+      "fin": 23.2
+    },
+    {
+      "texto": "común",
+      "inicio": 23.2,
+      "fin": 23.58
+    },
+    {
+      "texto": "causado",
+      "inicio": 23.58,
+      "fin": 24.08
+    },
+    {
+      "texto": "por",
+      "inicio": 24.08,
+      "fin": 24.28
+    },
+    {
+      "texto": "una",
+      "inicio": 24.28,
+      "fin": 24.42
+    },
+    {
+      "texto": "mota",
+      "inicio": 24.42,
+      "fin": 24.7
+    },
+    {
+      "texto": "de",
+      "inicio": 24.7,
+      "fin": 24.78
+    },
+    {
+      "texto": "polvo.",
+      "inicio": 24.78,
+      "fin": 25.08
+    },
+    {
+      "texto": "Básicamente,",
+      "inicio": 25.72,
+      "fin": 26.28
+    },
+    {
+      "texto": "tu",
+      "inicio": 26.58,
+      "fin": 26.78
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 26.78,
+      "fin": 27.04
+    },
+    {
+      "texto": "suelta",
+      "inicio": 27.04,
+      "fin": 27.5
+    },
+    {
+      "texto": "lágrimas",
+      "inicio": 27.5,
+      "fin": 28.1
+    },
+    {
+      "texto": "como",
+      "inicio": 28.1,
+      "fin": 28.42
+    },
+    {
+      "texto": "un",
+      "inicio": 28.42,
+      "fin": 28.64
+    },
+    {
+      "texto": "freno",
+      "inicio": 28.64,
+      "fin": 29.04
+    },
+    {
+      "texto": "de",
+      "inicio": 29.04,
+      "fin": 29.1
+    },
+    {
+      "texto": "emergencia",
+      "inicio": 29.1,
+      "fin": 29.72
+    },
+    {
+      "texto": "para",
+      "inicio": 30.2,
+      "fin": 30.22
+    },
+    {
+      "texto": "devolverte",
+      "inicio": 30.22,
+      "fin": 30.76
+    },
+    {
+      "texto": "la",
+      "inicio": 30.76,
+      "fin": 30.88
+    },
+    {
+      "texto": "calma",
+      "inicio": 30.88,
+      "fin": 31.28
+    },
+    {
+      "texto": "antes",
+      "inicio": 31.28,
+      "fin": 31.76
+    },
+    {
+      "texto": "de",
+      "inicio": 31.76,
+      "fin": 31.92
+    },
+    {
+      "texto": "que",
+      "inicio": 31.92,
+      "fin": 32.02
+    },
+    {
+      "texto": "colapses",
+      "inicio": 32.02,
+      "fin": 32.48
+    },
+    {
+      "texto": "de",
+      "inicio": 32.48,
+      "fin": 32.6
+    },
+    {
+      "texto": "emoción.",
+      "inicio": 32.6,
+      "fin": 32.98
+    },
+    {
+      "texto": "¿Has",
+      "inicio": 33.58,
+      "fin": 33.68
+    },
+    {
+      "texto": "llorado",
+      "inicio": 33.68,
+      "fin": 34
+    },
+    {
+      "texto": "alguna",
+      "inicio": 34,
+      "fin": 34.26
+    },
+    {
+      "texto": "vez",
+      "inicio": 34.26,
+      "fin": 34.5
+    },
+    {
+      "texto": "de",
+      "inicio": 34.5,
+      "fin": 34.62
+    },
+    {
+      "texto": "mucha",
+      "inicio": 34.62,
+      "fin": 34.88
+    },
+    {
+      "texto": "alegría?",
+      "inicio": 34.88,
+      "fin": 35.4
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 35.76,
+      "fin": 36.16
+    },
+    {
+      "texto": "para",
+      "inicio": 36.16,
+      "fin": 36.36
+    },
+    {
+      "texto": "más",
+      "inicio": 36.36,
+      "fin": 36.56
+    },
+    {
+      "texto": "así.",
+      "inicio": 36.56,
+      "fin": 36.78
+    }
+  ],
+  "cortes": [
+    0,
+    3.06,
+    11.440000000000001,
+    18.36,
+    25.599999999999998,
+    33.46
+  ],
+  "duracion": 38.38,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 0,
+    "fuente": 4,
+    "subtitulos": 0,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 2
+  }
+}
