@@ -1,0 +1,77 @@
+{
+  "tema": "Cuánto viajaste alrededor del Sol este año sin moverte",
+  "titulo": "Viajaste 940 millones de kilómetros este año sin moverte ☀️",
+  "descripcion": "Descubre la increíble distancia que recorres cada año mientras la Tierra orbita alrededor del Sol sin que te des cuenta.",
+  "hashtags": [
+    "#curiosidades",
+    "#espacio",
+    "#ciencia",
+    "#datoscuriosos",
+    "#planeta"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Este año viajaste 940 millones de kilómetros sin salir de casa.",
+      "rotulo": "940 MILLONES DE KM ☀️",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌍"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Tu cama, tu sofá y tú han volado por el cosmos a una gran velocidad.",
+      "rotulo": "VOLANDO POR EL COSMOS",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "La Tierra se mueve por el espacio a unos 107 mil kilómetros por hora.",
+      "rotulo": "VELOCIDAD DE LA TIERRA",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 107000,
+        "unidad": "kilómetros por hora"
+      },
+      "emoji": "🚀"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Y lo más loco es que nuestro sistema solar tampoco se queda quieto.",
+      "rotulo": "EL SISTEMA SE MUEVE",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🪐"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿A qué otro planeta te gustaría viajar este año? Sígueme para más así.",
+      "rotulo": "¿A DÓNDE VIAJARÍAS?",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "✨"
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "guion": {
+    "tema": "Cuánto viajaste alrededor del Sol este año sin moverte",
+    "titulo": "Viajaste 940 millones de kilómetros este año sin moverte ☀️",
+    "descripcion": "Descubre la increíble distancia que recorres cada año mientras la Tierra orbita alrededor del Sol sin que te des cuenta.",
+    "hashtags": [
+      "#curiosidades",
+      "#espacio",
+      "#ciencia",
+      "#datoscuriosos",
+      "#planeta"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Este año viajaste 940 millones de kilómetros sin salir de casa.",
+        "rotulo": "940 MILLONES DE KM ☀️",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌍"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Tu cama, tu sofá y tú han volado por el cosmos a una gran velocidad.",
+        "rotulo": "VOLANDO POR EL COSMOS",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "La Tierra se mueve por el espacio a unos 107 mil kilómetros por hora.",
+        "rotulo": "VELOCIDAD DE LA TIERRA",
+        "entorno": "cielo",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 107000,
+          "unidad": "kilómetros por hora"
+        },
+        "emoji": "🚀"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Y lo más loco es que nuestro sistema solar tampoco se queda quieto.",
+        "rotulo": "EL SISTEMA SE MUEVE",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🪐"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿A qué otro planeta te gustaría viajar este año? Sígueme para más así.",
+        "rotulo": "¿A DÓNDE VIAJARÍAS?",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "✨"
+      }
+    ]
+  },
+  "audio": "auto/voz-2026-12-31T18-39-56.mp3",
+  "palabras": [
+    {
+      "texto": "Este",
+      "inicio": 0,
+      "fin": 0.44
+    },
+    {
+      "texto": "año",
+      "inicio": 0.44,
+      "fin": 0.8
+    },
+    {
+      "texto": "viajaste",
+      "inicio": 1.08,
+      "fin": 1.58
+    },
+    {
+      "texto": "940",
+      "inicio": 1.58,
+      "fin": 2.9799999999999995
+    },
+    {
+      "texto": "millones",
+      "inicio": 2.98,
+      "fin": 3.48
+    },
+    {
+      "texto": "de",
+      "inicio": 3.48,
+      "fin": 3.8
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 3.8,
+      "fin": 4.42
+    },
+    {
+      "texto": "sin",
+      "inicio": 4.42,
+      "fin": 4.88
+    },
+    {
+      "texto": "salir",
+      "inicio": 4.88,
+      "fin": 5.28
+    },
+    {
+      "texto": "de",
+      "inicio": 5.28,
+      "fin": 5.48
+    },
+    {
+      "texto": "casa.",
+      "inicio": 5.48,
+      "fin": 5.82
+    },
+    {
+      "texto": "Tu",
+      "inicio": 6.64,
+      "fin": 6.74
+    },
+    {
+      "texto": "cama,",
+      "inicio": 6.74,
+      "fin": 7.16
+    },
+    {
+      "texto": "tu",
+      "inicio": 7.44,
+      "fin": 7.52
+    },
+    {
+      "texto": "sofá",
+      "inicio": 7.52,
+      "fin": 7.92
+    },
+    {
+      "texto": "y",
+      "inicio": 7.92,
+      "fin": 8
+    },
+    {
+      "texto": "tú",
+      "inicio": 8,
+      "fin": 8.22
+    },
+    {
+      "texto": "han",
+      "inicio": 8.22,
+      "fin": 8.52
+    },
+    {
+      "texto": "volado",
+      "inicio": 8.52,
+      "fin": 8.94
+    },
+    {
+      "texto": "por",
+      "inicio": 8.94,
+      "fin": 9.14
+    },
+    {
+      "texto": "el",
+      "inicio": 9.14,
+      "fin": 9.26
+    },
+    {
+      "texto": "cosmos",
+      "inicio": 9.26,
+      "fin": 9.66
+    },
+    {
+      "texto": "a",
+      "inicio": 9.66,
+      "fin": 10
+    },
+    {
+      "texto": "una",
+      "inicio": 10,
+      "fin": 10.2
+    },
+    {
+      "texto": "gran",
+      "inicio": 10.2,
+      "fin": 10.64
+    },
+    {
+      "texto": "velocidad.",
+      "inicio": 10.64,
+      "fin": 11.2
+    },
+    {
+      "texto": "La",
+      "inicio": 11.94,
+      "fin": 12.18
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 12.18,
+      "fin": 12.54
+    },
+    {
+      "texto": "se",
+      "inicio": 12.54,
+      "fin": 12.72
+    },
+    {
+      "texto": "mueve",
+      "inicio": 12.72,
+      "fin": 13.02
+    },
+    {
+      "texto": "por",
+      "inicio": 13.02,
+      "fin": 13.16
+    },
+    {
+      "texto": "el",
+      "inicio": 13.16,
+      "fin": 13.3
+    },
+    {
+      "texto": "espacio",
+      "inicio": 13.3,
+      "fin": 13.68
+    },
+    {
+      "texto": "a",
+      "inicio": 13.68,
+      "fin": 14.04
+    },
+    {
+      "texto": "unos",
+      "inicio": 14.04,
+      "fin": 14.24
+    },
+    {
+      "texto": "107",
+      "inicio": 14.24,
+      "fin": 15.08
+    },
+    {
+      "texto": "mil",
+      "inicio": 15.08,
+      "fin": 15.38
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 15.38,
+      "fin": 15.96
+    },
+    {
+      "texto": "por",
+      "inicio": 15.96,
+      "fin": 16.24
+    },
+    {
+      "texto": "hora.",
+      "inicio": 16.24,
+      "fin": 16.46
+    },
+    {
+      "texto": "Y",
+      "inicio": 17,
+      "fin": 17.06
+    },
+    {
+      "texto": "lo",
+      "inicio": 17.06,
+      "fin": 17.2
+    },
+    {
+      "texto": "más",
+      "inicio": 17.2,
+      "fin": 17.4
+    },
+    {
+      "texto": "loco",
+      "inicio": 17.4,
+      "fin": 17.78
+    },
+    {
+      "texto": "es",
+      "inicio": 17.78,
+      "fin": 18.06
+    },
+    {
+      "texto": "que",
+      "inicio": 18.06,
+      "fin": 18.18
+    },
+    {
+      "texto": "nuestro",
+      "inicio": 18.18,
+      "fin": 18.32
+    },
+    {
+      "texto": "sistema",
+      "inicio": 18.32,
+      "fin": 18.9
+    },
+    {
+      "texto": "solar",
+      "inicio": 18.9,
+      "fin": 19.26
+    },
+    {
+      "texto": "tampoco",
+      "inicio": 19.26,
+      "fin": 19.76
+    },
+    {
+      "texto": "se",
+      "inicio": 19.76,
+      "fin": 20.06
+    },
+    {
+      "texto": "queda",
+      "inicio": 20.06,
+      "fin": 20.28
+    },
+    {
+      "texto": "quieto.",
+      "inicio": 20.28,
+      "fin": 20.98
+    },
+    {
+      "texto": "¿A",
+      "inicio": 21.22,
+      "fin": 21.34
+    },
+    {
+      "texto": "qué",
+      "inicio": 21.34,
+      "fin": 21.48
+    },
+    {
+      "texto": "otro",
+      "inicio": 21.48,
+      "fin": 21.68
+    },
+    {
+      "texto": "planeta",
+      "inicio": 21.68,
+      "fin": 22.04
+    },
+    {
+      "texto": "te",
+      "inicio": 22.04,
+      "fin": 22.26
+    },
+    {
+      "texto": "gustaría",
+      "inicio": 22.26,
+      "fin": 22.6
+    },
+    {
+      "texto": "viajar",
+      "inicio": 22.6,
+      "fin": 22.98
+    },
+    {
+      "texto": "este",
+      "inicio": 22.98,
+      "fin": 23.24
+    },
+    {
+      "texto": "año?",
+      "inicio": 23.24,
+      "fin": 23.52
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 23.9,
+      "fin": 24.24
+    },
+    {
+      "texto": "para",
+      "inicio": 24.24,
+      "fin": 24.48
+    },
+    {
+      "texto": "más",
+      "inicio": 24.48,
+      "fin": 24.68
+    },
+    {
+      "texto": "así.",
+      "inicio": 24.68,
+      "fin": 24.92
+    }
+  ],
+  "cortes": [
+    0,
+    6.52,
+    11.82,
+    16.88,
+    21.099999999999998
+  ],
+  "duracion": 26.520000000000003,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 2,
+    "fuente": 3,
+    "subtitulos": 2,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 1
+  }
+}
