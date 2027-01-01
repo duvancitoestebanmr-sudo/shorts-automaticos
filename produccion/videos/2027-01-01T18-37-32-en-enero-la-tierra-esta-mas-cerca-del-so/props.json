@@ -1,0 +1,533 @@
+{
+  "guion": {
+    "tema": "En enero la Tierra está más cerca del Sol",
+    "titulo": "¡En enero estamos más cerca del Sol que nunca! ☀️🌍",
+    "descripcion": "Aunque pienses que el invierno significa estar lejos del Sol, en realidad la Tierra alcanza su punto más cercano a inicios de enero. Descubre por qué la distancia no es lo que cambia el clima.",
+    "hashtags": [
+      "#curiosidades",
+      "#datoscuriosos",
+      "#espacio",
+      "#ciencia",
+      "#astronomia"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "En enero estamos más cerca del Sol que nunca.",
+        "rotulo": "MÁS CERCA DEL SOL ☀️",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "☀️"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Pero mientras muchos sienten frío, un detalle en el espacio explica este misterio.",
+        "rotulo": "UN MISTERIO ESPACIAL 🌌",
+        "entorno": "cielo",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "A inicios de año, la Tierra se ubica a 147 millones de kilómetros del Sol.",
+        "rotulo": "DISTANCIA EN ENERO 📏",
+        "entorno": "espacio",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 147,
+          "unidad": "millones de km"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "Estamos unos 5 millones de kilómetros más cerca en enero que durante el mes de julio.",
+        "rotulo": "",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "☀️ En enero",
+          "valorA": 147,
+          "etiquetaB": "❄️ En julio",
+          "valorB": 152,
+          "unidad": "millones de km"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Lo que define el clima no es la distancia, sino la inclinación de nuestro planeta.",
+        "rotulo": "EL SECRET0 PLANETARIO 🌍",
+        "entorno": "espacio",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🌍"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[curious] ¿Te imaginabas que la Tierra se acercaba tanto en invierno? Sígueme para más datos así.",
+        "rotulo": "¿TE LO IMAGINABAS? 🤔",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      }
+    ]
+  },
+  "audio": "auto/voz-2027-01-01T18-37-32.mp3",
+  "palabras": [
+    {
+      "texto": "En",
+      "inicio": 0,
+      "fin": 0.5
+    },
+    {
+      "texto": "enero",
+      "inicio": 0.5,
+      "fin": 0.92
+    },
+    {
+      "texto": "estamos",
+      "inicio": 1.12,
+      "fin": 1.52
+    },
+    {
+      "texto": "más",
+      "inicio": 1.52,
+      "fin": 1.98
+    },
+    {
+      "texto": "cerca",
+      "inicio": 1.98,
+      "fin": 2.38
+    },
+    {
+      "texto": "del",
+      "inicio": 2.38,
+      "fin": 2.62
+    },
+    {
+      "texto": "Sol",
+      "inicio": 2.62,
+      "fin": 2.86
+    },
+    {
+      "texto": "que",
+      "inicio": 2.86,
+      "fin": 3.1
+    },
+    {
+      "texto": "nunca.",
+      "inicio": 3.1,
+      "fin": 3.54
+    },
+    {
+      "texto": "Pero",
+      "inicio": 4.1,
+      "fin": 4.4
+    },
+    {
+      "texto": "mientras",
+      "inicio": 4.4,
+      "fin": 4.76
+    },
+    {
+      "texto": "muchos",
+      "inicio": 4.76,
+      "fin": 5.16
+    },
+    {
+      "texto": "sienten",
+      "inicio": 5.16,
+      "fin": 5.64
+    },
+    {
+      "texto": "frío,",
+      "inicio": 5.64,
+      "fin": 6.04
+    },
+    {
+      "texto": "un",
+      "inicio": 6.54,
+      "fin": 6.7
+    },
+    {
+      "texto": "detalle",
+      "inicio": 6.7,
+      "fin": 7.1
+    },
+    {
+      "texto": "en",
+      "inicio": 7.1,
+      "fin": 7.3
+    },
+    {
+      "texto": "el",
+      "inicio": 7.3,
+      "fin": 7.4
+    },
+    {
+      "texto": "espacio",
+      "inicio": 7.4,
+      "fin": 7.84
+    },
+    {
+      "texto": "explica",
+      "inicio": 7.84,
+      "fin": 8.6
+    },
+    {
+      "texto": "este",
+      "inicio": 8.6,
+      "fin": 8.86
+    },
+    {
+      "texto": "misterio.",
+      "inicio": 8.86,
+      "fin": 9.46
+    },
+    {
+      "texto": "A",
+      "inicio": 10.34,
+      "fin": 10.72
+    },
+    {
+      "texto": "inicios",
+      "inicio": 10.72,
+      "fin": 11.12
+    },
+    {
+      "texto": "de",
+      "inicio": 11.12,
+      "fin": 11.34
+    },
+    {
+      "texto": "año,",
+      "inicio": 11.34,
+      "fin": 11.6
+    },
+    {
+      "texto": "la",
+      "inicio": 11.9,
+      "fin": 11.96
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 11.96,
+      "fin": 12.28
+    },
+    {
+      "texto": "se",
+      "inicio": 12.28,
+      "fin": 12.46
+    },
+    {
+      "texto": "ubica",
+      "inicio": 12.46,
+      "fin": 12.82
+    },
+    {
+      "texto": "a",
+      "inicio": 12.82,
+      "fin": 12.98
+    },
+    {
+      "texto": "147",
+      "inicio": 12.98,
+      "fin": 14.12
+    },
+    {
+      "texto": "millones",
+      "inicio": 14.12,
+      "fin": 14.52
+    },
+    {
+      "texto": "de",
+      "inicio": 14.52,
+      "fin": 14.9
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 14.9,
+      "fin": 15.38
+    },
+    {
+      "texto": "del",
+      "inicio": 15.38,
+      "fin": 15.62
+    },
+    {
+      "texto": "Sol.",
+      "inicio": 15.62,
+      "fin": 15.9
+    },
+    {
+      "texto": "Estamos",
+      "inicio": 16.58,
+      "fin": 17.02
+    },
+    {
+      "texto": "unos",
+      "inicio": 17.02,
+      "fin": 17.36
+    },
+    {
+      "texto": "5",
+      "inicio": 17.36,
+      "fin": 17.78
+    },
+    {
+      "texto": "millones",
+      "inicio": 17.78,
+      "fin": 18.2
+    },
+    {
+      "texto": "de",
+      "inicio": 18.2,
+      "fin": 18.44
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 18.44,
+      "fin": 18.94
+    },
+    {
+      "texto": "más",
+      "inicio": 18.94,
+      "fin": 19.3
+    },
+    {
+      "texto": "cerca",
+      "inicio": 19.3,
+      "fin": 19.66
+    },
+    {
+      "texto": "en",
+      "inicio": 19.66,
+      "fin": 19.94
+    },
+    {
+      "texto": "enero",
+      "inicio": 19.94,
+      "fin": 20.32
+    },
+    {
+      "texto": "que",
+      "inicio": 20.32,
+      "fin": 20.58
+    },
+    {
+      "texto": "durante",
+      "inicio": 20.58,
+      "fin": 20.84
+    },
+    {
+      "texto": "el",
+      "inicio": 20.84,
+      "fin": 21.12
+    },
+    {
+      "texto": "mes",
+      "inicio": 21.12,
+      "fin": 21.26
+    },
+    {
+      "texto": "de",
+      "inicio": 21.26,
+      "fin": 21.42
+    },
+    {
+      "texto": "julio.",
+      "inicio": 21.42,
+      "fin": 21.84
+    },
+    {
+      "texto": "Lo",
+      "inicio": 23.16,
+      "fin": 23.5
+    },
+    {
+      "texto": "que",
+      "inicio": 23.5,
+      "fin": 23.66
+    },
+    {
+      "texto": "define",
+      "inicio": 23.66,
+      "fin": 24.06
+    },
+    {
+      "texto": "el",
+      "inicio": 24.06,
+      "fin": 24.3
+    },
+    {
+      "texto": "clima",
+      "inicio": 24.3,
+      "fin": 24.68
+    },
+    {
+      "texto": "no",
+      "inicio": 24.68,
+      "fin": 25.1
+    },
+    {
+      "texto": "es",
+      "inicio": 25.1,
+      "fin": 25.32
+    },
+    {
+      "texto": "la",
+      "inicio": 25.32,
+      "fin": 25.46
+    },
+    {
+      "texto": "distancia,",
+      "inicio": 25.46,
+      "fin": 26.04
+    },
+    {
+      "texto": "sino",
+      "inicio": 26.3,
+      "fin": 26.62
+    },
+    {
+      "texto": "la",
+      "inicio": 26.62,
+      "fin": 26.92
+    },
+    {
+      "texto": "inclinación",
+      "inicio": 26.92,
+      "fin": 27.62
+    },
+    {
+      "texto": "de",
+      "inicio": 27.62,
+      "fin": 27.82
+    },
+    {
+      "texto": "nuestro",
+      "inicio": 27.82,
+      "fin": 27.98
+    },
+    {
+      "texto": "planeta.",
+      "inicio": 27.98,
+      "fin": 28.48
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 29.379999999999995,
+      "fin": 29.979999999999997
+    },
+    {
+      "texto": "imaginabas",
+      "inicio": 29.979999999999997,
+      "fin": 30.58
+    },
+    {
+      "texto": "que",
+      "inicio": 30.58,
+      "fin": 30.7
+    },
+    {
+      "texto": "la",
+      "inicio": 30.7,
+      "fin": 30.84
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 30.84,
+      "fin": 31.14
+    },
+    {
+      "texto": "se",
+      "inicio": 31.14,
+      "fin": 31.28
+    },
+    {
+      "texto": "acercaba",
+      "inicio": 31.28,
+      "fin": 31.8
+    },
+    {
+      "texto": "tanto",
+      "inicio": 31.8,
+      "fin": 32.18
+    },
+    {
+      "texto": "en",
+      "inicio": 32.18,
+      "fin": 32.4
+    },
+    {
+      "texto": "invierno?",
+      "inicio": 32.4,
+      "fin": 32.84
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 33.86,
+      "fin": 34.38
+    },
+    {
+      "texto": "para",
+      "inicio": 34.38,
+      "fin": 34.62
+    },
+    {
+      "texto": "más",
+      "inicio": 34.62,
+      "fin": 34.9
+    },
+    {
+      "texto": "datos",
+      "inicio": 34.9,
+      "fin": 35.22
+    },
+    {
+      "texto": "así.",
+      "inicio": 35.22,
+      "fin": 35.5
+    }
+  ],
+  "cortes": [
+    0,
+    3.9799999999999995,
+    10.22,
+    16.459999999999997,
+    23.04,
+    29.259999999999994
+  ],
+  "duracion": 37.1,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 0,
+    "fuente": 1,
+    "subtitulos": 0,
+    "transiciones": 3,
+    "camara": 2,
+    "rotulo": 2
+  }
+}

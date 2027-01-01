@@ -1,0 +1,95 @@
+{
+  "tema": "En enero la Tierra está más cerca del Sol",
+  "titulo": "¡En enero estamos más cerca del Sol que nunca! ☀️🌍",
+  "descripcion": "Aunque pienses que el invierno significa estar lejos del Sol, en realidad la Tierra alcanza su punto más cercano a inicios de enero. Descubre por qué la distancia no es lo que cambia el clima.",
+  "hashtags": [
+    "#curiosidades",
+    "#datoscuriosos",
+    "#espacio",
+    "#ciencia",
+    "#astronomia"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "En enero estamos más cerca del Sol que nunca.",
+      "rotulo": "MÁS CERCA DEL SOL ☀️",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "☀️"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Pero mientras muchos sienten frío, un detalle en el espacio explica este misterio.",
+      "rotulo": "UN MISTERIO ESPACIAL 🌌",
+      "entorno": "cielo",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "A inicios de año, la Tierra se ubica a 147 millones de kilómetros del Sol.",
+      "rotulo": "DISTANCIA EN ENERO 📏",
+      "entorno": "espacio",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 147,
+        "unidad": "millones de km"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "Estamos unos 5 millones de kilómetros más cerca en enero que durante el mes de julio.",
+      "rotulo": "",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "☀️ En enero",
+        "valorA": 147,
+        "etiquetaB": "❄️ En julio",
+        "valorB": 152,
+        "unidad": "millones de km"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Lo que define el clima no es la distancia, sino la inclinación de nuestro planeta.",
+      "rotulo": "EL SECRET0 PLANETARIO 🌍",
+      "entorno": "espacio",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🌍"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[curious] ¿Te imaginabas que la Tierra se acercaba tanto en invierno? Sígueme para más datos así.",
+      "rotulo": "¿TE LO IMAGINABAS? 🤔",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}
