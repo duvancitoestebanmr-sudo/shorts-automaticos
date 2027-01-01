@@ -1,0 +1,527 @@
+{
+  "guion": {
+    "tema": "El perezoso nada mejor de lo que camina",
+    "titulo": "¡El perezoso nada 3 veces más rápido! 🦥",
+    "descripcion": "Aunque en la tierra se mueven muy despacio, los perezosos son nadadores sorprendentes. Descubre cómo cruzan ríos enteros para sobrevivir y buscar pareja.",
+    "hashtags": [
+      "#perezoso",
+      "#animales",
+      "#curiosidades",
+      "#datoscuriosos"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Los perezosos nadan tres veces más rápido.",
+        "rotulo": "NADAN 3 VECES MÁS RÁPIDO 🦥",
+        "entorno": "oceano",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦥"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] En la tierra sus músculos son tan débiles que apenas logran arrastrarse, pero flotando todo cambia.",
+        "rotulo": "EN TIERRA CASI NO PUEDEN",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "comparacion",
+        "voz": "En la tierra recorren dos metros por minuto, pero nadando alcanzan seis metros fácilmente.",
+        "rotulo": "",
+        "entorno": "oceano",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": {
+          "etiquetaA": "🦥 En tierra",
+          "valorA": 2,
+          "etiquetaB": "🏊 En agua",
+          "valorB": 6,
+          "unidad": "m/min"
+        },
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[impressed] Además, pueden ralentizar su corazón para aguantar la respiración bajo el agua hasta cuarenta minutos.",
+        "rotulo": "TIEMPO BAJO EL AGUA ⏱️",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 40,
+          "unidad": "minutos"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Lo más curioso es que usan este súper poder para cruzar ríos gigantescos y buscar pareja.",
+        "rotulo": "BUSCAN PAREJA NADANDO 💚",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦥"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Te imaginabas a este animalito nadando como un nadador olímpico? Sígueme para más así.",
+        "rotulo": "¿LO IMAGINABAS NADANDO? 🦥",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🦥"
+      }
+    ]
+  },
+  "audio": "auto/voz-2027-01-01T10-43-09.mp3",
+  "palabras": [
+    {
+      "texto": "Los",
+      "inicio": 0,
+      "fin": 0.5
+    },
+    {
+      "texto": "perezosos",
+      "inicio": 0.5,
+      "fin": 1.5
+    },
+    {
+      "texto": "nadan",
+      "inicio": 1.5,
+      "fin": 2.08
+    },
+    {
+      "texto": "tres",
+      "inicio": 2.08,
+      "fin": 2.48
+    },
+    {
+      "texto": "veces",
+      "inicio": 2.48,
+      "fin": 2.94
+    },
+    {
+      "texto": "más",
+      "inicio": 2.94,
+      "fin": 3.24
+    },
+    {
+      "texto": "rápido.",
+      "inicio": 3.24,
+      "fin": 3.76
+    },
+    {
+      "texto": "En",
+      "inicio": 4.26,
+      "fin": 4.46
+    },
+    {
+      "texto": "la",
+      "inicio": 4.46,
+      "fin": 4.56
+    },
+    {
+      "texto": "tierra",
+      "inicio": 4.56,
+      "fin": 4.88
+    },
+    {
+      "texto": "sus",
+      "inicio": 5.2,
+      "fin": 5.3
+    },
+    {
+      "texto": "músculos",
+      "inicio": 5.3,
+      "fin": 5.74
+    },
+    {
+      "texto": "son",
+      "inicio": 5.74,
+      "fin": 6.04
+    },
+    {
+      "texto": "tan",
+      "inicio": 6.04,
+      "fin": 6.32
+    },
+    {
+      "texto": "débiles",
+      "inicio": 6.32,
+      "fin": 6.8
+    },
+    {
+      "texto": "que",
+      "inicio": 6.8,
+      "fin": 7.1
+    },
+    {
+      "texto": "apenas",
+      "inicio": 7.1,
+      "fin": 7.64
+    },
+    {
+      "texto": "logran",
+      "inicio": 7.64,
+      "fin": 8.12
+    },
+    {
+      "texto": "arrastrarse,",
+      "inicio": 8.12,
+      "fin": 8.76
+    },
+    {
+      "texto": "pero",
+      "inicio": 9.06,
+      "fin": 9.28
+    },
+    {
+      "texto": "flotando",
+      "inicio": 9.28,
+      "fin": 9.82
+    },
+    {
+      "texto": "todo",
+      "inicio": 9.82,
+      "fin": 10.4
+    },
+    {
+      "texto": "cambia.",
+      "inicio": 10.4,
+      "fin": 10.96
+    },
+    {
+      "texto": "En",
+      "inicio": 11.42,
+      "fin": 11.58
+    },
+    {
+      "texto": "la",
+      "inicio": 11.58,
+      "fin": 11.68
+    },
+    {
+      "texto": "tierra",
+      "inicio": 11.68,
+      "fin": 11.98
+    },
+    {
+      "texto": "recorren",
+      "inicio": 12.26,
+      "fin": 12.72
+    },
+    {
+      "texto": "dos",
+      "inicio": 12.72,
+      "fin": 13
+    },
+    {
+      "texto": "metros",
+      "inicio": 13,
+      "fin": 13.4
+    },
+    {
+      "texto": "por",
+      "inicio": 13.4,
+      "fin": 13.68
+    },
+    {
+      "texto": "minuto,",
+      "inicio": 13.68,
+      "fin": 14.14
+    },
+    {
+      "texto": "pero",
+      "inicio": 14.4,
+      "fin": 14.6
+    },
+    {
+      "texto": "nadando",
+      "inicio": 14.6,
+      "fin": 15.16
+    },
+    {
+      "texto": "alcanzan",
+      "inicio": 15.16,
+      "fin": 15.84
+    },
+    {
+      "texto": "seis",
+      "inicio": 15.84,
+      "fin": 16.26
+    },
+    {
+      "texto": "metros",
+      "inicio": 16.26,
+      "fin": 16.72
+    },
+    {
+      "texto": "fácilmente.",
+      "inicio": 16.72,
+      "fin": 17.78
+    },
+    {
+      "texto": "Además,",
+      "inicio": 18.2,
+      "fin": 18.6
+    },
+    {
+      "texto": "pueden",
+      "inicio": 19,
+      "fin": 19.3
+    },
+    {
+      "texto": "ralentizar",
+      "inicio": 19.3,
+      "fin": 19.9
+    },
+    {
+      "texto": "su",
+      "inicio": 19.9,
+      "fin": 20.12
+    },
+    {
+      "texto": "corazón",
+      "inicio": 20.12,
+      "fin": 20.5
+    },
+    {
+      "texto": "para",
+      "inicio": 20.5,
+      "fin": 20.84
+    },
+    {
+      "texto": "aguantar",
+      "inicio": 20.84,
+      "fin": 21.26
+    },
+    {
+      "texto": "la",
+      "inicio": 21.26,
+      "fin": 21.36
+    },
+    {
+      "texto": "respiración",
+      "inicio": 21.36,
+      "fin": 21.96
+    },
+    {
+      "texto": "bajo",
+      "inicio": 21.96,
+      "fin": 22.18
+    },
+    {
+      "texto": "el",
+      "inicio": 22.18,
+      "fin": 22.36
+    },
+    {
+      "texto": "agua",
+      "inicio": 22.36,
+      "fin": 22.62
+    },
+    {
+      "texto": "hasta",
+      "inicio": 22.62,
+      "fin": 22.96
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 22.96,
+      "fin": 23.4
+    },
+    {
+      "texto": "minutos.",
+      "inicio": 23.4,
+      "fin": 24.08
+    },
+    {
+      "texto": "Lo",
+      "inicio": 24.08,
+      "fin": 24.92
+    },
+    {
+      "texto": "más",
+      "inicio": 24.92,
+      "fin": 25.14
+    },
+    {
+      "texto": "curioso",
+      "inicio": 25.14,
+      "fin": 25.78
+    },
+    {
+      "texto": "es",
+      "inicio": 25.78,
+      "fin": 26.08
+    },
+    {
+      "texto": "que",
+      "inicio": 26.08,
+      "fin": 26.24
+    },
+    {
+      "texto": "usan",
+      "inicio": 26.24,
+      "fin": 26.6
+    },
+    {
+      "texto": "este",
+      "inicio": 26.6,
+      "fin": 26.82
+    },
+    {
+      "texto": "súper",
+      "inicio": 26.82,
+      "fin": 27.22
+    },
+    {
+      "texto": "poder",
+      "inicio": 27.22,
+      "fin": 27.64
+    },
+    {
+      "texto": "para",
+      "inicio": 27.64,
+      "fin": 28
+    },
+    {
+      "texto": "cruzar",
+      "inicio": 28,
+      "fin": 28.44
+    },
+    {
+      "texto": "ríos",
+      "inicio": 28.44,
+      "fin": 28.9
+    },
+    {
+      "texto": "gigantescos",
+      "inicio": 28.9,
+      "fin": 29.86
+    },
+    {
+      "texto": "y",
+      "inicio": 29.86,
+      "fin": 30.1
+    },
+    {
+      "texto": "buscar",
+      "inicio": 30.1,
+      "fin": 30.4
+    },
+    {
+      "texto": "pareja.",
+      "inicio": 30.4,
+      "fin": 31
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 31.4,
+      "fin": 31.58
+    },
+    {
+      "texto": "imaginabas",
+      "inicio": 31.58,
+      "fin": 32.28
+    },
+    {
+      "texto": "a",
+      "inicio": 32.28,
+      "fin": 32.38
+    },
+    {
+      "texto": "este",
+      "inicio": 32.38,
+      "fin": 32.56
+    },
+    {
+      "texto": "animalito",
+      "inicio": 32.56,
+      "fin": 33.1
+    },
+    {
+      "texto": "nadando",
+      "inicio": 33.1,
+      "fin": 33.64
+    },
+    {
+      "texto": "como",
+      "inicio": 33.64,
+      "fin": 33.9
+    },
+    {
+      "texto": "un",
+      "inicio": 33.9,
+      "fin": 34.1
+    },
+    {
+      "texto": "nadador",
+      "inicio": 34.1,
+      "fin": 34.46
+    },
+    {
+      "texto": "olímpico?",
+      "inicio": 34.46,
+      "fin": 35
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 35.44,
+      "fin": 35.92
+    },
+    {
+      "texto": "para",
+      "inicio": 35.92,
+      "fin": 36.1
+    },
+    {
+      "texto": "más",
+      "inicio": 36.1,
+      "fin": 36.28
+    },
+    {
+      "texto": "así.",
+      "inicio": 36.28,
+      "fin": 36.5
+    }
+  ],
+  "cortes": [
+    0,
+    4.14,
+    11.3,
+    18.08,
+    23.959999999999997,
+    31.279999999999998
+  ],
+  "duracion": 38.1,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 4,
+    "fuente": 2,
+    "subtitulos": 1,
+    "transiciones": 1,
+    "camara": 0,
+    "rotulo": 0
+  }
+}

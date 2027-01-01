@@ -1,0 +1,94 @@
+{
+  "tema": "El perezoso nada mejor de lo que camina",
+  "titulo": "¡El perezoso nada 3 veces más rápido! 🦥",
+  "descripcion": "Aunque en la tierra se mueven muy despacio, los perezosos son nadadores sorprendentes. Descubre cómo cruzan ríos enteros para sobrevivir y buscar pareja.",
+  "hashtags": [
+    "#perezoso",
+    "#animales",
+    "#curiosidades",
+    "#datoscuriosos"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Los perezosos nadan tres veces más rápido.",
+      "rotulo": "NADAN 3 VECES MÁS RÁPIDO 🦥",
+      "entorno": "oceano",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🦥"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] En la tierra sus músculos son tan débiles que apenas logran arrastrarse, pero flotando todo cambia.",
+      "rotulo": "EN TIERRA CASI NO PUEDEN",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "comparacion",
+      "voz": "En la tierra recorren dos metros por minuto, pero nadando alcanzan seis metros fácilmente.",
+      "rotulo": "",
+      "entorno": "oceano",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": {
+        "etiquetaA": "🦥 En tierra",
+        "valorA": 2,
+        "etiquetaB": "🏊 En agua",
+        "valorB": 6,
+        "unidad": "m/min"
+      },
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[impressed] Además, pueden ralentizar su corazón para aguantar la respiración bajo el agua hasta cuarenta minutos.",
+      "rotulo": "TIEMPO BAJO EL AGUA ⏱️",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 40,
+        "unidad": "minutos"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Lo más curioso es que usan este súper poder para cruzar ríos gigantescos y buscar pareja.",
+      "rotulo": "BUSCAN PAREJA NADANDO 💚",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🦥"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Te imaginabas a este animalito nadando como un nadador olímpico? Sígueme para más así.",
+      "rotulo": "¿LO IMAGINABAS NADANDO? 🦥",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🦥"
+    }
+  ]
+}
