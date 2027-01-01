@@ -1,0 +1,93 @@
+{
+  "tema": "El efecto del nuevo comienzo (Fresh Start Effect)",
+  "titulo": "El primero de enero tu cerebro se siente nuevo 🧠✨",
+  "descripcion": "Descubre qué es el efecto del nuevo comienzo y por qué tu mente se llena de motivación al empezar un nuevo año o fecha especial. La psicología nos explica este fenómeno fascinante.",
+  "hashtags": [
+    "#curiosidades",
+    "#psicologia",
+    "#datoscuriosos",
+    "#mente",
+    "#añonuevo"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "El primero de enero tu cerebro se siente nuevo.",
+      "rotulo": "CEREBRO NUEVO EN ENERO 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "No es solo ilusión: la ciencia llama a esto el efecto del nuevo comienzo, y la razón te sorprenderá.",
+      "rotulo": "EFECTO NUEVO COMIENZO 🗓️",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "En este día, la motivación para iniciar un cambio positivo aumenta hasta un 140 por ciento.",
+      "rotulo": "MOTIVACIÓN AL MÁXIMO 📈",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 140,
+        "unidad": "por ciento"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "lista",
+      "voz": "[curious] Tu mente usa ciertos marcadores de tiempo para reiniciar tu historia personal:",
+      "rotulo": "MARCADORES MENTALES ⏰",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "quieto",
+      "items": [
+        "🗓️ El inicio de mes",
+        "🎂 Tu cumpleaños",
+        "🎆 El primero de enero"
+      ],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Al separar a tu 'yo' del pasado de tu 'yo' actual, sientes que los fallos anteriores ya no te pertenecen.",
+      "rotulo": "TU YO PASADO QUEDA ATRÁS ✨",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[warmly] ¿Sentiste esta energía en el inicio de año? Sígueme para más así.",
+      "rotulo": "¿SENTISTE ESTA ENERGÍA? 🧠",
+      "entorno": "cocina",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    }
+  ]
+}
