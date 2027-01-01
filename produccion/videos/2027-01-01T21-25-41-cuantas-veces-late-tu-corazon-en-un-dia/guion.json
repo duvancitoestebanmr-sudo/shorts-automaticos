@@ -1,0 +1,89 @@
+{
+  "tema": "Cuántas veces late tu corazón en un día",
+  "titulo": "Tu corazón late 100.000 veces al día 🫀",
+  "descripcion": "El corazón humano es un motor incansable. Descubre cuántas veces late en 24 horas y la increíble cantidad de sangre que bombea mientras vives tu día.",
+  "hashtags": [
+    "#curiosidades",
+    "#cuerpohumano",
+    "#datoscuriosos",
+    "#ciencia",
+    "#salud"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "Tu corazón trabajó muchísimo mientras dormías.",
+      "rotulo": "MIENTRAS DORMÍAS 🫀",
+      "entorno": "noche",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🫀"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Aunque no te diste cuenta, no paró ni un segundo y lo que logra cada día te va a impresionar.",
+      "rotulo": "NUNCA SE DETIENE ⚡",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "En apenas veinticuatro horas, tu corazón da unas cien mil pulsaciones completas sin detenerse jamás.",
+      "rotulo": "LATIDOS CADA DÍA 💓",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 100000,
+        "unidad": "latidos"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[impressed] Con ese ritmo imparable bombea más de siete mil litros de sangre, llenando unas treinta bañeras enteras.",
+      "rotulo": "7.000 LITROS DE SANGRE 🩸",
+      "entorno": "parque",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[whispers] Pero lo más loco es que genera tanta energía física al día que podría mover un camión treinta kilómetros.",
+      "rotulo": "ENERGÍA DE UN CAMIÓN 🚚",
+      "entorno": "calle",
+      "personaje": "emoji",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🚚"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "¿Alguna vez te has tomado el pulso nada más despertar? Sígueme para más así.",
+      "rotulo": "¿SENTISTE TU PULSO HOY? 💓",
+      "entorno": "casa",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🫀"
+    }
+  ]
+}

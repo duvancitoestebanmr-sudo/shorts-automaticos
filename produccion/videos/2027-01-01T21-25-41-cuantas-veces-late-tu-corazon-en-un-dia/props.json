@@ -1,0 +1,567 @@
+{
+  "guion": {
+    "tema": "Cuántas veces late tu corazón en un día",
+    "titulo": "Tu corazón late 100.000 veces al día 🫀",
+    "descripcion": "El corazón humano es un motor incansable. Descubre cuántas veces late en 24 horas y la increíble cantidad de sangre que bombea mientras vives tu día.",
+    "hashtags": [
+      "#curiosidades",
+      "#cuerpohumano",
+      "#datoscuriosos",
+      "#ciencia",
+      "#salud"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "Tu corazón trabajó muchísimo mientras dormías.",
+        "rotulo": "MIENTRAS DORMÍAS 🫀",
+        "entorno": "noche",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🫀"
+      },
+      {
+        "tipo": "escena",
+        "voz": "Aunque no te diste cuenta, no paró ni un segundo y lo que logra cada día te va a impresionar.",
+        "rotulo": "NUNCA SE DETIENE ⚡",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "En apenas veinticuatro horas, tu corazón da unas cien mil pulsaciones completas sin detenerse jamás.",
+        "rotulo": "LATIDOS CADA DÍA 💓",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 100000,
+          "unidad": "latidos"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[impressed] Con ese ritmo imparable bombea más de siete mil litros de sangre, llenando unas treinta bañeras enteras.",
+        "rotulo": "7.000 LITROS DE SANGRE 🩸",
+        "entorno": "parque",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "[whispers] Pero lo más loco es que genera tanta energía física al día que podría mover un camión treinta kilómetros.",
+        "rotulo": "ENERGÍA DE UN CAMIÓN 🚚",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🚚"
+      },
+      {
+        "tipo": "cierre",
+        "voz": "¿Alguna vez te has tomado el pulso nada más despertar? Sígueme para más así.",
+        "rotulo": "¿SENTISTE TU PULSO HOY? 💓",
+        "entorno": "casa",
+        "personaje": "emoji",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "🫀"
+      }
+    ]
+  },
+  "audio": "auto/voz-2027-01-01T21-25-41.mp3",
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0,
+      "fin": 0.34
+    },
+    {
+      "texto": "corazón",
+      "inicio": 0.34,
+      "fin": 0.74
+    },
+    {
+      "texto": "trabajó",
+      "inicio": 0.74,
+      "fin": 1.28
+    },
+    {
+      "texto": "muchísimo",
+      "inicio": 1.28,
+      "fin": 1.92
+    },
+    {
+      "texto": "mientras",
+      "inicio": 1.92,
+      "fin": 2.26
+    },
+    {
+      "texto": "dormías.",
+      "inicio": 2.26,
+      "fin": 2.9
+    },
+    {
+      "texto": "Aunque",
+      "inicio": 3.24,
+      "fin": 3.42
+    },
+    {
+      "texto": "no",
+      "inicio": 3.42,
+      "fin": 3.62
+    },
+    {
+      "texto": "te",
+      "inicio": 3.62,
+      "fin": 3.74
+    },
+    {
+      "texto": "diste",
+      "inicio": 3.74,
+      "fin": 4.02
+    },
+    {
+      "texto": "cuenta,",
+      "inicio": 4.02,
+      "fin": 4.32
+    },
+    {
+      "texto": "no",
+      "inicio": 4.32,
+      "fin": 4.7
+    },
+    {
+      "texto": "paró",
+      "inicio": 4.7,
+      "fin": 4.96
+    },
+    {
+      "texto": "ni",
+      "inicio": 4.96,
+      "fin": 5.12
+    },
+    {
+      "texto": "un",
+      "inicio": 5.12,
+      "fin": 5.28
+    },
+    {
+      "texto": "segundo",
+      "inicio": 5.28,
+      "fin": 5.74
+    },
+    {
+      "texto": "y",
+      "inicio": 5.74,
+      "fin": 6.24
+    },
+    {
+      "texto": "lo",
+      "inicio": 6.24,
+      "fin": 6.38
+    },
+    {
+      "texto": "que",
+      "inicio": 6.38,
+      "fin": 6.5
+    },
+    {
+      "texto": "logra",
+      "inicio": 6.5,
+      "fin": 6.78
+    },
+    {
+      "texto": "cada",
+      "inicio": 6.78,
+      "fin": 6.96
+    },
+    {
+      "texto": "día",
+      "inicio": 6.96,
+      "fin": 7.32
+    },
+    {
+      "texto": "te",
+      "inicio": 7.32,
+      "fin": 7.58
+    },
+    {
+      "texto": "va",
+      "inicio": 7.58,
+      "fin": 7.78
+    },
+    {
+      "texto": "a",
+      "inicio": 7.78,
+      "fin": 8
+    },
+    {
+      "texto": "impresionar.",
+      "inicio": 8,
+      "fin": 8.38
+    },
+    {
+      "texto": "En",
+      "inicio": 8.86,
+      "fin": 9.04
+    },
+    {
+      "texto": "apenas",
+      "inicio": 9.04,
+      "fin": 9.34
+    },
+    {
+      "texto": "veinticuatro",
+      "inicio": 9.34,
+      "fin": 9.86
+    },
+    {
+      "texto": "horas,",
+      "inicio": 9.86,
+      "fin": 10.28
+    },
+    {
+      "texto": "tu",
+      "inicio": 10.28,
+      "fin": 10.72
+    },
+    {
+      "texto": "corazón",
+      "inicio": 10.72,
+      "fin": 11.06
+    },
+    {
+      "texto": "da",
+      "inicio": 11.06,
+      "fin": 11.28
+    },
+    {
+      "texto": "unas",
+      "inicio": 11.28,
+      "fin": 11.46
+    },
+    {
+      "texto": "cien",
+      "inicio": 11.46,
+      "fin": 11.71
+    },
+    {
+      "texto": "mil",
+      "inicio": 11.71,
+      "fin": 11.96
+    },
+    {
+      "texto": "pulsaciones",
+      "inicio": 11.96,
+      "fin": 12.5
+    },
+    {
+      "texto": "completas",
+      "inicio": 12.5,
+      "fin": 13.26
+    },
+    {
+      "texto": "sin",
+      "inicio": 13.26,
+      "fin": 13.62
+    },
+    {
+      "texto": "detenerse",
+      "inicio": 13.62,
+      "fin": 14.26
+    },
+    {
+      "texto": "jamás.",
+      "inicio": 14.26,
+      "fin": 14.74
+    },
+    {
+      "texto": "Con",
+      "inicio": 15.22,
+      "fin": 15.58
+    },
+    {
+      "texto": "ese",
+      "inicio": 15.58,
+      "fin": 15.8
+    },
+    {
+      "texto": "ritmo",
+      "inicio": 15.8,
+      "fin": 16.14
+    },
+    {
+      "texto": "imparable",
+      "inicio": 16.14,
+      "fin": 16.7
+    },
+    {
+      "texto": "bombea",
+      "inicio": 16.7,
+      "fin": 17.34
+    },
+    {
+      "texto": "más",
+      "inicio": 17.34,
+      "fin": 17.5
+    },
+    {
+      "texto": "de",
+      "inicio": 17.5,
+      "fin": 17.66
+    },
+    {
+      "texto": "siete",
+      "inicio": 17.66,
+      "fin": 17.990000000000002
+    },
+    {
+      "texto": "mil",
+      "inicio": 17.990000000000002,
+      "fin": 18.32
+    },
+    {
+      "texto": "litros",
+      "inicio": 18.32,
+      "fin": 18.64
+    },
+    {
+      "texto": "de",
+      "inicio": 18.64,
+      "fin": 18.78
+    },
+    {
+      "texto": "sangre,",
+      "inicio": 18.78,
+      "fin": 19.14
+    },
+    {
+      "texto": "llenando",
+      "inicio": 19.48,
+      "fin": 19.98
+    },
+    {
+      "texto": "unas",
+      "inicio": 19.98,
+      "fin": 20.22
+    },
+    {
+      "texto": "treinta",
+      "inicio": 20.22,
+      "fin": 20.58
+    },
+    {
+      "texto": "bañeras",
+      "inicio": 20.58,
+      "fin": 21.14
+    },
+    {
+      "texto": "enteras.",
+      "inicio": 21.14,
+      "fin": 21.78
+    },
+    {
+      "texto": "Pero",
+      "inicio": 22.3,
+      "fin": 22.62
+    },
+    {
+      "texto": "lo",
+      "inicio": 22.62,
+      "fin": 22.78
+    },
+    {
+      "texto": "más",
+      "inicio": 22.78,
+      "fin": 23.04
+    },
+    {
+      "texto": "loco",
+      "inicio": 23.04,
+      "fin": 23.42
+    },
+    {
+      "texto": "es",
+      "inicio": 23.42,
+      "fin": 23.86
+    },
+    {
+      "texto": "que",
+      "inicio": 23.86,
+      "fin": 23.98
+    },
+    {
+      "texto": "genera",
+      "inicio": 23.98,
+      "fin": 24.4
+    },
+    {
+      "texto": "tanta",
+      "inicio": 24.4,
+      "fin": 24.66
+    },
+    {
+      "texto": "energía",
+      "inicio": 24.66,
+      "fin": 25.14
+    },
+    {
+      "texto": "física",
+      "inicio": 25.14,
+      "fin": 25.5
+    },
+    {
+      "texto": "al",
+      "inicio": 25.5,
+      "fin": 25.76
+    },
+    {
+      "texto": "día",
+      "inicio": 25.76,
+      "fin": 25.96
+    },
+    {
+      "texto": "que",
+      "inicio": 25.96,
+      "fin": 26.42
+    },
+    {
+      "texto": "podría",
+      "inicio": 26.42,
+      "fin": 26.8
+    },
+    {
+      "texto": "mover",
+      "inicio": 26.8,
+      "fin": 27.06
+    },
+    {
+      "texto": "un",
+      "inicio": 27.06,
+      "fin": 27.26
+    },
+    {
+      "texto": "camión",
+      "inicio": 27.26,
+      "fin": 27.6
+    },
+    {
+      "texto": "treinta",
+      "inicio": 27.6,
+      "fin": 28
+    },
+    {
+      "texto": "kilómetros.",
+      "inicio": 28,
+      "fin": 28.64
+    },
+    {
+      "texto": "¿Alguna",
+      "inicio": 29.22,
+      "fin": 29.7
+    },
+    {
+      "texto": "vez",
+      "inicio": 29.7,
+      "fin": 29.82
+    },
+    {
+      "texto": "te",
+      "inicio": 29.82,
+      "fin": 29.98
+    },
+    {
+      "texto": "has",
+      "inicio": 29.98,
+      "fin": 30.08
+    },
+    {
+      "texto": "tomado",
+      "inicio": 30.08,
+      "fin": 30.38
+    },
+    {
+      "texto": "el",
+      "inicio": 30.38,
+      "fin": 30.48
+    },
+    {
+      "texto": "pulso",
+      "inicio": 30.48,
+      "fin": 30.82
+    },
+    {
+      "texto": "nada",
+      "inicio": 30.82,
+      "fin": 31.08
+    },
+    {
+      "texto": "más",
+      "inicio": 31.08,
+      "fin": 31.32
+    },
+    {
+      "texto": "despertar?",
+      "inicio": 31.32,
+      "fin": 31.86
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 32.34,
+      "fin": 32.82
+    },
+    {
+      "texto": "para",
+      "inicio": 32.82,
+      "fin": 33.04
+    },
+    {
+      "texto": "más",
+      "inicio": 33.04,
+      "fin": 33.24
+    },
+    {
+      "texto": "así.",
+      "inicio": 33.24,
+      "fin": 33.48
+    }
+  ],
+  "cortes": [
+    0,
+    3.12,
+    8.74,
+    15.100000000000001,
+    22.18,
+    29.099999999999998
+  ],
+  "duracion": 35.08,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 1,
+    "fuente": 3,
+    "subtitulos": 1,
+    "transiciones": 0,
+    "camara": 1,
+    "rotulo": 0
+  }
+}
