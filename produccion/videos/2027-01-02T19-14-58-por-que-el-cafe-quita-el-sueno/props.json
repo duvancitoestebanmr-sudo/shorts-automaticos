@@ -1,0 +1,548 @@
+{
+  "guion": {
+    "tema": "Por qué el café quita el sueño",
+    "titulo": "El café no te da energía: así engaña a tu cerebro ☕",
+    "descripcion": "Descubre la ciencia detrás del café y por qué en realidad no te da energía, sino que bloquea la molécula que te causa cansancio en el cerebro.",
+    "hashtags": [
+      "#curiosidadesnet#cafe#datoscuriosos#ciencia#salud"
+    ],
+    "escenas": [
+      {
+        "tipo": "gancho",
+        "voz": "El café no te da energía: engaña a tu cerebro.",
+        "rotulo": "EL CAFÉ TE ENGAÑA ☕",
+        "entorno": "cocina",
+        "personaje": "emoji",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "☕"
+      },
+      {
+        "tipo": "escena",
+        "voz": "[curious] Mientras estás despierto, tu cerebro acumula adenosina, la sustancia que te dice que estás cansado.",
+        "rotulo": "LA QUÍMICA DEL SUEÑO 🧠",
+        "entorno": "cerebro",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "La cafeína se disfraza de adenosina, bloquea sus receptores y oculta el cansancio sin quitarlo de verdad.",
+        "rotulo": "FALSO BLOQUEO ☕",
+        "entorno": "casa",
+        "personaje": "persona",
+        "accion": "esperar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "dato",
+        "voz": "[impressed] Por eso una sola taza tarda hasta 6 horas en reducir su efecto a la mitad.",
+        "rotulo": "TIEMPO EN TU CUERPO ⏰",
+        "entorno": "cielo",
+        "personaje": "ninguno",
+        "accion": "quieto",
+        "items": [],
+        "comparacion": null,
+        "cifra": {
+          "valor": 6,
+          "unidad": "horas"
+        },
+        "emoji": null
+      },
+      {
+        "tipo": "escena",
+        "voz": "Pero al agotarse la cafeína, toda esa adenosina acumulada entra de golpe y sientes un cansancio enorme.",
+        "rotulo": "EL FAMOSO BAJÓN 💥",
+        "entorno": "noche",
+        "personaje": "persona",
+        "accion": "caminar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": null
+      },
+      {
+        "tipo": "cierre",
+        "voz": "[playful] ¿Cuántas tazas de café necesitas para aguantar tu día? Sígueme para más así.",
+        "rotulo": "¿CUÁNTOS CAFÉS TOMAS? ☕",
+        "entorno": "calle",
+        "personaje": "emoji",
+        "accion": "saltar",
+        "items": [],
+        "comparacion": null,
+        "cifra": null,
+        "emoji": "☕"
+      }
+    ]
+  },
+  "audio": "auto/voz-2027-01-02T19-14-58.mp3",
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0,
+      "fin": 0.32
+    },
+    {
+      "texto": "café",
+      "inicio": 0.32,
+      "fin": 0.66
+    },
+    {
+      "texto": "no",
+      "inicio": 0.66,
+      "fin": 1.16
+    },
+    {
+      "texto": "te",
+      "inicio": 1.16,
+      "fin": 1.36
+    },
+    {
+      "texto": "da",
+      "inicio": 1.36,
+      "fin": 1.48
+    },
+    {
+      "texto": "energía:",
+      "inicio": 1.48,
+      "fin": 1.94
+    },
+    {
+      "texto": "engaña",
+      "inicio": 2.32,
+      "fin": 2.92
+    },
+    {
+      "texto": "a",
+      "inicio": 2.92,
+      "fin": 3.12
+    },
+    {
+      "texto": "tu",
+      "inicio": 3.12,
+      "fin": 3.22
+    },
+    {
+      "texto": "cerebro.",
+      "inicio": 3.22,
+      "fin": 3.72
+    },
+    {
+      "texto": "Mientras",
+      "inicio": 3.96,
+      "fin": 4.32
+    },
+    {
+      "texto": "estás",
+      "inicio": 4.32,
+      "fin": 4.62
+    },
+    {
+      "texto": "despierto,",
+      "inicio": 4.62,
+      "fin": 5.14
+    },
+    {
+      "texto": "tu",
+      "inicio": 5.52,
+      "fin": 5.62
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 5.62,
+      "fin": 6
+    },
+    {
+      "texto": "acumula",
+      "inicio": 6,
+      "fin": 6.52
+    },
+    {
+      "texto": "adenosina,",
+      "inicio": 6.52,
+      "fin": 7.12
+    },
+    {
+      "texto": "la",
+      "inicio": 7.44,
+      "fin": 7.58
+    },
+    {
+      "texto": "sustancia",
+      "inicio": 7.58,
+      "fin": 8.14
+    },
+    {
+      "texto": "que",
+      "inicio": 8.14,
+      "fin": 8.36
+    },
+    {
+      "texto": "te",
+      "inicio": 8.36,
+      "fin": 8.5
+    },
+    {
+      "texto": "dice",
+      "inicio": 8.5,
+      "fin": 8.76
+    },
+    {
+      "texto": "que",
+      "inicio": 8.76,
+      "fin": 8.94
+    },
+    {
+      "texto": "estás",
+      "inicio": 8.94,
+      "fin": 9.2
+    },
+    {
+      "texto": "cansado.",
+      "inicio": 9.2,
+      "fin": 9.76
+    },
+    {
+      "texto": "La",
+      "inicio": 10.06,
+      "fin": 10.16
+    },
+    {
+      "texto": "cafeína",
+      "inicio": 10.16,
+      "fin": 10.74
+    },
+    {
+      "texto": "se",
+      "inicio": 10.74,
+      "fin": 10.96
+    },
+    {
+      "texto": "disfraza",
+      "inicio": 10.96,
+      "fin": 11.52
+    },
+    {
+      "texto": "de",
+      "inicio": 11.52,
+      "fin": 11.68
+    },
+    {
+      "texto": "adenosina,",
+      "inicio": 11.68,
+      "fin": 12.3
+    },
+    {
+      "texto": "bloquea",
+      "inicio": 12.6,
+      "fin": 13.04
+    },
+    {
+      "texto": "sus",
+      "inicio": 13.04,
+      "fin": 13.22
+    },
+    {
+      "texto": "receptores",
+      "inicio": 13.22,
+      "fin": 13.82
+    },
+    {
+      "texto": "y",
+      "inicio": 13.82,
+      "fin": 14.14
+    },
+    {
+      "texto": "oculta",
+      "inicio": 14.14,
+      "fin": 14.64
+    },
+    {
+      "texto": "el",
+      "inicio": 14.64,
+      "fin": 14.74
+    },
+    {
+      "texto": "cansancio",
+      "inicio": 14.74,
+      "fin": 15.28
+    },
+    {
+      "texto": "sin",
+      "inicio": 15.28,
+      "fin": 15.52
+    },
+    {
+      "texto": "quitarlo",
+      "inicio": 15.52,
+      "fin": 16
+    },
+    {
+      "texto": "de",
+      "inicio": 16,
+      "fin": 16.12
+    },
+    {
+      "texto": "verdad.",
+      "inicio": 16.12,
+      "fin": 16.36
+    },
+    {
+      "texto": "Por",
+      "inicio": 16.62,
+      "fin": 16.86
+    },
+    {
+      "texto": "eso",
+      "inicio": 16.86,
+      "fin": 17.16
+    },
+    {
+      "texto": "una",
+      "inicio": 17.16,
+      "fin": 17.66
+    },
+    {
+      "texto": "sola",
+      "inicio": 17.66,
+      "fin": 17.92
+    },
+    {
+      "texto": "taza",
+      "inicio": 17.92,
+      "fin": 18.32
+    },
+    {
+      "texto": "tarda",
+      "inicio": 18.32,
+      "fin": 18.74
+    },
+    {
+      "texto": "hasta",
+      "inicio": 18.74,
+      "fin": 19.02
+    },
+    {
+      "texto": "6",
+      "inicio": 19.02,
+      "fin": 19.52
+    },
+    {
+      "texto": "horas",
+      "inicio": 19.52,
+      "fin": 19.82
+    },
+    {
+      "texto": "en",
+      "inicio": 19.82,
+      "fin": 20.02
+    },
+    {
+      "texto": "reducir",
+      "inicio": 20.02,
+      "fin": 20.44
+    },
+    {
+      "texto": "su",
+      "inicio": 20.44,
+      "fin": 20.58
+    },
+    {
+      "texto": "efecto",
+      "inicio": 20.58,
+      "fin": 20.88
+    },
+    {
+      "texto": "a",
+      "inicio": 20.88,
+      "fin": 21.04
+    },
+    {
+      "texto": "la",
+      "inicio": 21.04,
+      "fin": 21.08
+    },
+    {
+      "texto": "mitad.",
+      "inicio": 21.08,
+      "fin": 21.34
+    },
+    {
+      "texto": "Pero",
+      "inicio": 21.56,
+      "fin": 21.84
+    },
+    {
+      "texto": "al",
+      "inicio": 21.84,
+      "fin": 22
+    },
+    {
+      "texto": "agotarse",
+      "inicio": 22,
+      "fin": 22.48
+    },
+    {
+      "texto": "la",
+      "inicio": 22.48,
+      "fin": 22.64
+    },
+    {
+      "texto": "cafeína,",
+      "inicio": 22.64,
+      "fin": 23.18
+    },
+    {
+      "texto": "toda",
+      "inicio": 23.62,
+      "fin": 23.84
+    },
+    {
+      "texto": "esa",
+      "inicio": 23.84,
+      "fin": 24.22
+    },
+    {
+      "texto": "adenosina",
+      "inicio": 24.22,
+      "fin": 24.84
+    },
+    {
+      "texto": "acumulada",
+      "inicio": 24.84,
+      "fin": 25.52
+    },
+    {
+      "texto": "entra",
+      "inicio": 25.52,
+      "fin": 26.06
+    },
+    {
+      "texto": "de",
+      "inicio": 26.06,
+      "fin": 26.26
+    },
+    {
+      "texto": "golpe",
+      "inicio": 26.26,
+      "fin": 26.54
+    },
+    {
+      "texto": "y",
+      "inicio": 26.54,
+      "fin": 26.9
+    },
+    {
+      "texto": "sientes",
+      "inicio": 26.9,
+      "fin": 27.22
+    },
+    {
+      "texto": "un",
+      "inicio": 27.22,
+      "fin": 27.46
+    },
+    {
+      "texto": "cansancio",
+      "inicio": 27.46,
+      "fin": 27.98
+    },
+    {
+      "texto": "enorme.",
+      "inicio": 27.98,
+      "fin": 28.36
+    },
+    {
+      "texto": "¿Cuántas",
+      "inicio": 28.36,
+      "fin": 29.14
+    },
+    {
+      "texto": "tazas",
+      "inicio": 29.14,
+      "fin": 29.44
+    },
+    {
+      "texto": "de",
+      "inicio": 29.44,
+      "fin": 29.56
+    },
+    {
+      "texto": "café",
+      "inicio": 29.56,
+      "fin": 29.78
+    },
+    {
+      "texto": "necesitas",
+      "inicio": 29.78,
+      "fin": 30.38
+    },
+    {
+      "texto": "para",
+      "inicio": 30.38,
+      "fin": 30.6
+    },
+    {
+      "texto": "aguantar",
+      "inicio": 30.6,
+      "fin": 31
+    },
+    {
+      "texto": "tu",
+      "inicio": 31,
+      "fin": 31.12
+    },
+    {
+      "texto": "día?",
+      "inicio": 31.12,
+      "fin": 31.36
+    },
+    {
+      "texto": "Sígueme",
+      "inicio": 31.62,
+      "fin": 32.06
+    },
+    {
+      "texto": "para",
+      "inicio": 32.06,
+      "fin": 32.26
+    },
+    {
+      "texto": "más",
+      "inicio": 32.26,
+      "fin": 32.46
+    },
+    {
+      "texto": "así.",
+      "inicio": 32.46,
+      "fin": 32.68
+    }
+  ],
+  "cortes": [
+    0,
+    3.84,
+    9.940000000000001,
+    16.5,
+    21.439999999999998,
+    28.24
+  ],
+  "duracion": 34.28,
+  "estilo": "garabato",
+  "apariencia": {
+    "paleta": 3,
+    "fuente": 2,
+    "subtitulos": 0,
+    "transiciones": 2,
+    "camara": 3,
+    "rotulo": 2
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "tema": "Por qué el café quita el sueño",
+  "titulo": "El café no te da energía: así engaña a tu cerebro ☕",
+  "descripcion": "Descubre la ciencia detrás del café y por qué en realidad no te da energía, sino que bloquea la molécula que te causa cansancio en el cerebro.",
+  "hashtags": [
+    "#curiosidadesnet#cafe#datoscuriosos#ciencia#salud"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "El café no te da energía: engaña a tu cerebro.",
+      "rotulo": "EL CAFÉ TE ENGAÑA ☕",
+      "entorno": "cocina",
+      "personaje": "emoji",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "☕"
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Mientras estás despierto, tu cerebro acumula adenosina, la sustancia que te dice que estás cansado.",
+      "rotulo": "LA QUÍMICA DEL SUEÑO 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "La cafeína se disfraza de adenosina, bloquea sus receptores y oculta el cansancio sin quitarlo de verdad.",
+      "rotulo": "FALSO BLOQUEO ☕",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "[impressed] Por eso una sola taza tarda hasta 6 horas en reducir su efecto a la mitad.",
+      "rotulo": "TIEMPO EN TU CUERPO ⏰",
+      "entorno": "cielo",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 6,
+        "unidad": "horas"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "Pero al agotarse la cafeína, toda esa adenosina acumulada entra de golpe y sientes un cansancio enorme.",
+      "rotulo": "EL FAMOSO BAJÓN 💥",
+      "entorno": "noche",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[playful] ¿Cuántas tazas de café necesitas para aguantar tu día? Sígueme para más así.",
+      "rotulo": "¿CUÁNTOS CAFÉS TOMAS? ☕",
+      "entorno": "calle",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "☕"
+    }
+  ]
+}
