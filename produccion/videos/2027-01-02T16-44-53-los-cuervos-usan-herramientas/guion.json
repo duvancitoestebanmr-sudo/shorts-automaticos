@@ -1,0 +1,89 @@
+{
+  "tema": "Los cuervos usan herramientas",
+  "titulo": "¡Este pájaro fabrica sus propias herramientas! 🐦‍⬛",
+  "descripcion": "Los cuervos son de las criaturas más inteligentes del planeta. Descubre cómo fabrican herramientas y resuelven problemas complejos en su día a día.",
+  "hashtags": [
+    "#curiosidades",
+    "#animales",
+    "#datoscuriosos",
+    "#cuervos",
+    "#naturaleza"
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "voz": "[impressed] Este pájaro fabrica sus propias herramientas.",
+      "rotulo": "PÁJAROS CON HERRAMIENTAS 🐦‍⬛",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐦‍⬛"
+    },
+    {
+      "tipo": "escena",
+      "voz": "Los cuervos doblan ramas y crean ganchos para sacar alimento de troncos profundos, pero lo último te dejará helado.",
+      "rotulo": "INGENIEROS ANIMALES 🌿",
+      "entorno": "calle",
+      "personaje": "persona",
+      "accion": "caminar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "dato",
+      "voz": "Su cerebro apenas pesa unos 15 gramos, pero tienen la inteligencia equivalente a un niño de siete años.",
+      "rotulo": "PESO DE SU CEREBRO 🧠",
+      "entorno": "cerebro",
+      "personaje": "ninguno",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": {
+        "valor": 15,
+        "unidad": "gramos"
+      },
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "[curious] Incluso recuerdan rostros humanos durante años. Si los tratas mal, le avisan a toda su parvada.",
+      "rotulo": "NUNCA OLVIDAN UN ROSTRO 👁️",
+      "entorno": "casa",
+      "personaje": "persona",
+      "accion": "esperar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": null
+    },
+    {
+      "tipo": "escena",
+      "voz": "En Japón tiran nueces en los semáforos para que los autos las rompan y luego cruzan a comer.",
+      "rotulo": "¡USAN EL TRÁFICO! 🚦",
+      "entorno": "cielo",
+      "personaje": "emoji",
+      "accion": "quieto",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🚗"
+    },
+    {
+      "tipo": "cierre",
+      "voz": "[playful] ¿Imaginabas que un ave fuera tan lista? Sígueme para más así.",
+      "rotulo": "¿LO SABÍAS? 🧠",
+      "entorno": "parque",
+      "personaje": "emoji",
+      "accion": "saltar",
+      "items": [],
+      "comparacion": null,
+      "cifra": null,
+      "emoji": "🐦‍⬛"
+    }
+  ]
+}
